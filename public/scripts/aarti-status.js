@@ -77,7 +77,7 @@
 (function () {
   document.querySelectorAll('.player[data-channel]').forEach(function (p) {
     var frame = p.querySelector('iframe'), off = p.querySelector('.player-off'), msg = p.querySelector('[data-msg]'), badge = p.querySelector('[data-badge]');
-    fetch('/api/live?channel=' + encodeURIComponent(p.dataset.channel))
+    fetch('/api/live?channel=' + encodeURIComponent(p.dataset.channel) + '&t=' + Math.floor(Date.now() / 300000))
       .then(function (r) { return r.json(); })
       .then(function (j) {
         if (!j.videoId) { if (msg) msg.textContent = 'Not live right now. Please check back at the next aarti.'; return; }
