@@ -9,7 +9,7 @@ const embed = d.youtube_video_id
 ---
 <div class="player">
   {embed ? (
-    <iframe src={embed} title={`${d.name} live darshan`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
+    <iframe src={embed} title={`${d.name} live darshan`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
   ) : (
     <div class="player-off">
       <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#FBE3CC"/><path d="M26 20l20 12-20 12z" fill="#E39A5A"/></svg>

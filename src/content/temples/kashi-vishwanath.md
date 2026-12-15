@@ -6,7 +6,7 @@ city: Varanasi
 state: Uttar Pradesh
 deity: Shiva
 group: 12 Jyotirlingas
-youtube_channel_id: ""
+youtube_channel_id: "UCdMj2twWfMHXrWgX5oVdoyA"
 official_live_url: https://shrikashivishwanath.org/
 aartis:
   - { name: Mangala Aarti, time: "03:00" }

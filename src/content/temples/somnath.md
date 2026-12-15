@@ -6,7 +6,7 @@ city: Prabhas Patan
 state: Gujarat
 deity: Shiva
 group: 12 Jyotirlingas
-youtube_channel_id: ""
+youtube_channel_id: "UCT1egsvA08YcdMLiEu1DTRg"
 official_live_url: https://somnath.org/Home/Live-Darshan
 aartis:
   - { name: Pratah Aarti, time: "07:00" }
