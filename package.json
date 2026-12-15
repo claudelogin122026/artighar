@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "bundle:panchang": "esbuild scripts/panchang-fn.mjs --bundle --platform=node --format=esm --minify --outfile=netlify/functions/panchang.mjs"
   },
   "dependencies": {
     "astro": "^5.0.0",
