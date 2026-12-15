@@ -2,6 +2,8 @@
 page_address: hanuman-ji-ki-aarti
 title: Aarti Kije Hanuman Lala Ki
 title_hi: आरती कीजै हनुमान लला की
+state: All India
+language: Hindi
 deity: Hanuman
 summary: The traditional aarti of Lord Hanuman, sung on Tuesdays, Saturdays and Hanuman Jayanti.
 summary_hi: श्री हनुमान जी की पारंपरिक आरती, जो मंगलवार, शनिवार और हनुमान जयंती पर गाई जाती है।

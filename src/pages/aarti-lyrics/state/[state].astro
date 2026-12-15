@@ -1,0 +1,35 @@
+---
+import Base from '../../../layouts/Base.astro';
+import LyricCard from '../../../components/LyricCard.astro';
+import { getCollection } from 'astro:content';
+import { stateSlug, fontHref, STATE_LANGUAGE, lang } from '../../../lib/languages';
+export async function getStaticPaths() {
+  const all = await getCollection('lyrics', ({ data }) => data.published);
+  const states = [...new Set(all.map((l) => l.data.state))];
+  return states.map((s) => ({ params: { state: stateSlug(s) }, props: { state: s, list: all.filter((l) => l.data.state === s) } }));
+}
+const { state, list } = Astro.props;
+const main = STATE_LANGUAGE[state] ?? 'Hindi';
+const L = lang(main);
+const fonts = [...new Set([fontHref(main), ...list.map((l) => fontHref(l.data.language))].filter(Boolean))];
+const temples = (await getCollection('temples', ({ data }) => data.published && data.state === state));
+---
+<Base title={`${state} Aarti Lyrics in ${main} | ${state} की आरतियाँ`} description={`Aartis sung in ${state}, in ${main} with English transliteration and meaning.`} active="lyrics">
+  {fonts.map((f) => <link slot="head" href={f} rel="stylesheet" />)}
+  <section style="background:var(--soft)">
+    <div class="wrap" style="padding-top:36px;padding-bottom:28px">
+      <p class="small muted" style="margin:0 0 12px"><a href="/aarti-lyrics/">Aarti Lyrics</a> › {state}</p>
+      <h1 style="font-size:clamp(30px,4vw,40px)">{state === 'All India' ? 'Aartis sung across India' : `Aartis of ${state}`}</h1>
+      <p lang={L.code} style={`margin:6px 0 0;font-size:22px;font-family:${L.family};color:var(--muted)`}>{L.native}{main !== 'Hindi' && ' · English'}</p>
+    </div>
+  </section>
+  <div class="wrap section">
+    <div class="grid">{list.map((l) => <LyricCard l={l} />)}</div>
+    {temples.length > 0 && (
+      <section style="margin-top:40px">
+        <h2 style="font-size:22px;margin-bottom:14px">Live darshan in {state}</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:10px">{temples.map((t) => <a class="chip" href={`/temples/${t.id}/`}>{t.data.name}</a>)}</div>
+      </section>
+    )}
+  </div>
+</Base>

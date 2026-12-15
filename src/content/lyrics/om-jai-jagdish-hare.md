@@ -2,6 +2,8 @@
 page_address: om-jai-jagdish-hare
 title: Om Jai Jagdish Hare
 title_hi: ॐ जय जगदीश हरे
+state: All India
+language: Hindi
 deity: Vishnu
 summary: The most widely sung Hindu aarti, in praise of Lord Vishnu (Jagdish, Lord of the universe).
 summary_hi: भगवान विष्णु (जगदीश) की सबसे प्रसिद्ध आरती, जो लगभग हर घर और मंदिर में गाई जाती है।

@@ -2,7 +2,7 @@
 import { fmt12 } from '../lib/aartis';
 const { a, showTemple = true } = Astro.props;
 ---
-<div class="aarti-row" data-time={a.time} data-deity={a.deity}>
+<div class="aarti-row" data-time={a.time} data-deity={a.deity} data-region={a.state}>
   <span class="time">{fmt12(a.time)}</span>
   <span class="what"><strong>{a.name}</strong>{showTemple && <> · <a href={`/temples/${a.slug}/`}>{a.temple}</a><br /><span class="small muted">{a.city}, {a.state}</span></>}</span>
   <span class="status" aria-live="polite"></span>

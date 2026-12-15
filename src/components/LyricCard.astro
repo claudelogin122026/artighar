@@ -1,0 +1,11 @@
+---
+import { lang, fontHref } from '../lib/languages';
+const { l } = Astro.props;
+const L = lang(l.data.language);
+---
+<a href={`/aarti-lyrics/${l.id}/`} class="card" style="padding:20px;color:var(--text);display:block">
+  <p lang={L.code} style={`margin:0;font-size:22px;font-family:${L.family}`}>{l.data.title_hi}</p>
+  <p style="margin:2px 0 8px;font-weight:600">{l.data.title}</p>
+  <p class="small muted" style="margin:0 0 10px">{l.data.summary}</p>
+  <span class="small" style="color:var(--accent);font-weight:600">{l.data.language} · {l.data.state}</span>
+</a>

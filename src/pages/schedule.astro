@@ -6,6 +6,7 @@ import home from '../data/home.json';
 
 const aartis = await allAartis();
 const deities = ['All', ...new Set(aartis.map((a) => a.deity))];
+const states = ['All states', ...[...new Set(aartis.map((a) => a.state))].sort()];
 const parts = dayParts
   .map((p) => ({ ...p, rows: aartis.filter((a) => a.time >= p.from && a.time <= p.to) }))
   .filter((p) => p.rows.length);
@@ -19,6 +20,10 @@ const wa = home.whatsapp_number ? `https://wa.me/${home.whatsapp_number.replace(
       <div style="display:flex;flex-wrap:wrap;gap:10px" role="group" aria-label="Filter by deity">
         {deities.map((d, i) => <button type="button" class="chip" data-filter={d} aria-pressed={i === 0 ? 'true' : 'false'}>{d}</button>)}
       </div>
+      <p class="small" style="margin:16px 0 8px;font-weight:600">By state · राज्य अनुसार</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px" role="group" aria-label="Filter by state">
+        {states.map((st, i) => <button type="button" class="chip" data-filter-state={st} aria-pressed={i === 0 ? 'true' : 'false'}>{st}</button>)}
+      </div>
     </div>
   </section>
 
@@ -30,6 +35,7 @@ const wa = home.whatsapp_number ? `https://wa.me/${home.whatsapp_number.replace(
           {p.rows.map((a) => <AartiRow a={a} />)}
         </div>
       ))}
+      <p id="no-match" class="muted" hidden style="padding:16px;background:var(--soft);border-radius:12px">No aartis for this choice yet. Try another deity or state.</p>
       <p class="small muted">Times are in India time (IST). Temples change timings with seasons and festivals.</p>
     </div>
     <aside id="alerts" style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:20px">

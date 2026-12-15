@@ -46,25 +46,28 @@
     applyFilter();
   }
   // Deity filter on the schedule page
-  var active = 'All';
+  var active = 'All', activeState = 'All states';
   function applyFilter() {
     var groups = document.querySelectorAll('[data-filter-target] .day-part');
     if (!groups.length) return;
     groups.forEach(function (g) {
       var any = false;
       g.querySelectorAll('.aarti-row').forEach(function (row) {
-        var show = active === 'All' || row.dataset.deity === active;
+        var show = (active === 'All' || row.dataset.deity === active) && (activeState === 'All states' || row.dataset.region === activeState);
         row.hidden = !show;
         if (show) any = true;
       });
       g.hidden = !any;
     });
+    var none = document.getElementById('no-match');
+    if (none) none.hidden = [].some.call(groups, function (g) { return !g.hidden; });
   }
   document.addEventListener('click', function (e) {
-    var b = e.target.closest('[data-filter]');
+    var b = e.target.closest('[data-filter], [data-filter-state]');
     if (!b) return;
-    active = b.dataset.filter;
-    document.querySelectorAll('[data-filter]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    var key = b.hasAttribute('data-filter') ? 'data-filter' : 'data-filter-state';
+    if (key === 'data-filter') active = b.dataset.filter; else activeState = b.dataset.filterState;
+    document.querySelectorAll('[' + key + ']').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
     applyFilter();
   });
   var today = document.getElementById('today');

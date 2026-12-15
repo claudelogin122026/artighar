@@ -78,6 +78,8 @@ const lyrics = defineCollection({
     summary_hi: z.string().optional(),
     author: z.string().optional(),
     body_hi: z.string(),
+    state: z.string().default('All India'),
+    language: z.string().default('Hindi'),
     temple: z.string().optional(),
     published: z.boolean().default(true),
   }),

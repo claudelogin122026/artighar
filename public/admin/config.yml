@@ -89,16 +89,18 @@ collections:
     create: true
     slug: '{{fields.page_address}}'
     identifier_field: title
-    summary: '{{title_hi}} · {{title}}'
+    summary: '{{title_hi}} · {{title}} · {{state}}'
     fields:
       - { label: Page address, name: page_address, widget: string, hint: 'Lowercase with hyphens, e.g. om-jai-shiv-omkara', pattern: ['^[a-z0-9-]+$', 'Lowercase letters, numbers and hyphens only'] }
-      - { label: Title (Hindi), name: title_hi, widget: string }
+      - { label: State, name: state, widget: select, default: 'All India', options: ['All India', Andhra Pradesh, Assam, Bihar, Chhattisgarh, Delhi, Goa, Gujarat, Haryana, Himachal Pradesh, 'Jammu & Kashmir', Jharkhand, Karnataka, Kerala, Madhya Pradesh, Maharashtra, Odisha, Punjab, Rajasthan, Tamil Nadu, Telangana, Tripura, Uttar Pradesh, Uttarakhand, West Bengal] }
+      - { label: Language of the lyrics, name: language, widget: select, default: Hindi, options: [Hindi, Sanskrit, Marathi, Gujarati, Bengali, Assamese, Odia, Punjabi, Tamil, Telugu, Kannada, Malayalam], hint: 'Use the state''s own language and script, e.g. Marathi for Maharashtra, Gujarati for Gujarat, Tamil for Tamil Nadu.' }
+      - { label: Title (in that language), name: title_hi, widget: string }
       - { label: Title (English), name: title, widget: string }
       - { label: Deity, name: deity, widget: select, options: [Shiva, Krishna, Ram, Devi Maa, Hanuman, Ganesh, Sai Baba, Vishnu, Other] }
       - { label: Short summary (English), name: summary, widget: text }
-      - { label: Short summary (Hindi), name: summary_hi, widget: text, required: false }
+      - { label: Short summary (in that language), name: summary_hi, widget: text, required: false }
       - { label: Author / origin, name: author, widget: string, required: false, hint: 'e.g. Traditional. Only add aartis that are traditional or that you have permission to publish.' }
-      - { label: Lyrics (Hindi, Devanagari), name: body_hi, widget: markdown, hint: 'End each line with two spaces to keep line breaks.' }
+      - { label: Lyrics (in that language and script), name: body_hi, widget: markdown, hint: 'Shown on one side; English on the other. End each line with two spaces to keep line breaks.' }
       - { label: Transliteration and meaning (English), name: body, widget: markdown }
       - { label: Linked temple, name: temple, widget: relation, collection: temples, search_fields: [name], value_field: '{{slug}}', display_fields: [name], required: false }
       - { label: Published, name: published, widget: boolean, default: true }

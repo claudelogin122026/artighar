@@ -1,18 +1,21 @@
 ---
-// Two columns: हिंदी | English. Hindi text is real page text with lang="hi" so search engines index it.
+// Two columns: regional language (default Hindi) | English. The regional text is real page text with the right
+// lang attribute and script font, so search engines index it in that language.
 import { marked } from 'marked';
-const { hi, hiTitle, enTitle, id = 'text' } = Astro.props;
-const hiHtml = hi ? marked.parse(hi) : '';
+import { lang } from '../lib/languages';
+const { hi, hiTitle, enTitle, id = 'text', language = 'Hindi' } = Astro.props;
+const L = lang(language);
+const html = hi ? marked.parse(hi) : '';
 ---
-{hiHtml ? (
+{html ? (
   <div class="bilingual">
     <nav class="lang-switch" aria-label="Language">
-      <a href={`#${id}-hi`} lang="hi">हिंदी</a><a href={`#${id}-en`}>English</a>
+      <a href={`#${id}-local`} lang={L.code} style={`font-family:${L.family}`}>{L.native}</a><a href={`#${id}-en`}>English</a>
     </nav>
-    <section id={`${id}-hi`} class="lang-col" lang="hi">
-      <p class="lang-label">हिंदी</p>
-      {hiTitle && <h2 class="lang-title hi-font">{hiTitle}</h2>}
-      <div class="prose prose-hi" set:html={hiHtml} />
+    <section id={`${id}-local`} class="lang-col lang-local" lang={L.code}>
+      <p class="lang-label" style={`font-family:${L.family};letter-spacing:0`}>{L.native}{language !== 'Hindi' && ` · ${language}`}</p>
+      {hiTitle && <h2 class="lang-title" style={`font-family:${L.family};font-weight:500`}>{hiTitle}</h2>}
+      <div class="prose prose-hi" style={`font-family:${L.family}`} set:html={html} />
     </section>
     <section id={`${id}-en`} class="lang-col" lang="en">
       <p class="lang-label">English</p>

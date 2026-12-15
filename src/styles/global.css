@@ -101,7 +101,7 @@ h1, h2, h3 { font-family: var(--font-head); font-weight: 600; line-height: 1.2; 
 .bilingual { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; border: 1px solid var(--line); border-radius: 18px; background: var(--bg); overflow: hidden; }
 .lang-col { padding: 28px 32px; min-width: 0; scroll-margin-top: 16px; }
 .lang-col + .lang-col { border-left: 1px solid var(--line); }
-.lang-col[lang="hi"] { background: #FBFDFC; }
+.lang-local { background: #FBFDFC; }
 .lang-label { margin: 0 0 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
 .lang-title { font-size: 22px; margin-bottom: 14px; }
 .hi-font, .prose-hi { font-family: var(--font-hi); }

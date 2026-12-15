@@ -1,30 +1,32 @@
 ---
 import Base from '../../layouts/Base.astro';
+import LyricCard from '../../components/LyricCard.astro';
 import { getCollection } from 'astro:content';
+import { stateSlug, fontHref, lang } from '../../lib/languages';
 const all = (await getCollection('lyrics', ({ data }) => data.published)).sort((a, b) => a.data.title.localeCompare(b.data.title));
+const states = [...new Set(all.map((l) => l.data.state))].sort((a, b) => (a === 'All India' ? -1 : b === 'All India' ? 1 : a.localeCompare(b)));
 const deities = [...new Set(all.map((l) => l.data.deity))];
+const fonts = [...new Set(all.map((l) => fontHref(l.data.language)).filter(Boolean))];
 ---
-<Base title="Aarti Lyrics in Hindi & English | आरती संग्रह" description="Lyrics of popular aartis in Hindi with English transliteration and meaning: Om Jai Jagdish Hare, Jai Ganesh Deva, Hanuman Aarti and more." active="lyrics">
+<Base title="Aarti Lyrics by State & Deity | आरती संग्रह" description="Aarti lyrics from every state of India in their own language, with English transliteration and meaning." active="lyrics">
+  {fonts.map((f) => <link slot="head" href={f} rel="stylesheet" />)}
   <section style="background:var(--soft)">
     <div class="wrap" style="padding-top:36px;padding-bottom:28px">
       <h1 style="font-size:clamp(30px,4vw,40px)">Aarti Lyrics</h1>
       <p class="hi" lang="hi" style="margin:4px 0 8px;font-size:24px">आरती संग्रह</p>
-      <p class="muted" style="margin:0;max-width:720px">Sing along in Hindi, with English transliteration and meaning beside every aarti.</p>
+      <p class="muted" style="margin:0 0 18px;max-width:760px">Aartis from every state, in that state's own language, with English transliteration and meaning beside each one.</p>
+      <p class="small" style="margin:0 0 8px;font-weight:600">By state · राज्य अनुसार</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px">
+        {states.map((s) => <a class="chip" href={`/aarti-lyrics/state/${stateSlug(s)}/`}>{s} <span class="small muted" style="margin-left:6px">{all.filter((l) => l.data.state === s).length}</span></a>)}
+      </div>
     </div>
   </section>
   <div class="wrap section">
+    <h2 style="font-size:26px;margin-bottom:6px">By deity · देवता अनुसार</h2>
     {deities.map((d) => (
-      <section style="margin-bottom:36px">
-        <h2 style="font-size:24px;margin-bottom:14px">{d}</h2>
-        <div class="grid">
-          {all.filter((l) => l.data.deity === d).map((l) => (
-            <a href={`/aarti-lyrics/${l.id}/`} class="card" style="padding:20px;color:var(--text);display:block">
-              <p class="hi" lang="hi" style="margin:0;font-size:22px;color:var(--text)">{l.data.title_hi}</p>
-              <p style="margin:2px 0 8px;font-weight:600">{l.data.title}</p>
-              <p class="small muted" style="margin:0">{l.data.summary}</p>
-            </a>
-          ))}
-        </div>
+      <section style="margin:20px 0 32px">
+        <h3 style="font-size:20px;margin-bottom:12px">{d}</h3>
+        <div class="grid">{all.filter((l) => l.data.deity === d).map((l) => <LyricCard l={l} />)}</div>
       </section>
     ))}
   </div>

@@ -2,6 +2,8 @@
 page_address: jai-ganesh-deva
 title: Jai Ganesh Jai Ganesh Deva
 title_hi: जय गणेश जय गणेश देवा
+state: All India
+language: Hindi
 deity: Ganesh
 summary: The traditional aarti of Lord Ganesha, sung at the start of every puja and on Ganesh Chaturthi.
 summary_hi: भगवान गणेश की पारंपरिक आरती, जो हर पूजा के आरंभ में और गणेश चतुर्थी पर गाई जाती है।
