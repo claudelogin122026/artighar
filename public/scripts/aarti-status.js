@@ -72,3 +72,19 @@
   update();
   setInterval(update, 60000);
 })();
+
+// Live players: ask /api/live for the channel's current live video
+(function () {
+  document.querySelectorAll('.player[data-channel]').forEach(function (p) {
+    var frame = p.querySelector('iframe'), off = p.querySelector('.player-off'), msg = p.querySelector('[data-msg]'), badge = p.querySelector('[data-badge]');
+    fetch('/api/live?channel=' + encodeURIComponent(p.dataset.channel))
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (!j.videoId) { if (msg) msg.textContent = 'Not live right now. Please check back at the next aarti.'; return; }
+        frame.src = 'https://www.youtube-nocookie.com/embed/' + j.videoId + '?' + p.dataset.params;
+        frame.hidden = false; off.hidden = true;
+        if (!j.live && badge) badge.textContent = 'RECENT DARSHAN';
+      })
+      .catch(function () { if (msg) msg.textContent = 'Live darshan could not load. Use the button below.'; });
+  });
+})();

@@ -1,28 +1,26 @@
 ---
-// Shows a temple's live darshan: YouTube embed if set, else a link to the temple's official stream.
+// Live darshan player.
+// - youtube_channel_id: finds the channel's current live video via /api/live (Netlify function)
+// - youtube_video_id: plays that video
+// - official_live_url: link to the temple's own stream
 const { t, autoplay = false } = Astro.props;
 const d = t.data;
-const q = `autoplay=${autoplay ? 1 : 0}&mute=${autoplay ? 1 : 0}&rel=0&modestbranding=1`;
-const embed = d.youtube_video_id
-  ? `https://www.youtube-nocookie.com/embed/${d.youtube_video_id}?${q}`
-  : d.youtube_channel_id ? `https://www.youtube.com/embed/live_stream?channel=${d.youtube_channel_id}&${q}` : '';
+const params = `autoplay=${autoplay ? 1 : 0}&mute=1&rel=0&playsinline=1`;
+const fixed = d.youtube_video_id ? `https://www.youtube-nocookie.com/embed/${d.youtube_video_id}?${params}` : '';
+const channel = !d.youtube_video_id && d.youtube_channel_id ? d.youtube_channel_id : '';
+const fallbackUrl = d.official_live_url || (channel ? `https://www.youtube.com/channel/${channel}/live` : '');
 ---
-<div class="player">
-  {embed ? (
-    <iframe src={embed} title={`${d.name} live darshan`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-  ) : (
-    <div class="player-off">
-      <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#FBE3CC"/><path d="M26 20l20 12-20 12z" fill="#E39A5A"/></svg>
-      <p class="player-title">{d.name}</p>
-      {d.official_live_url ? (
-        <>
-          <p class="player-sub">Live darshan is streamed on the temple's official website.</p>
-          <a class="btn" href={d.official_live_url} target="_blank" rel="noopener">Watch live darshan ↗</a>
-        </>
-      ) : (
-        <p class="player-sub">Live darshan from this temple is coming soon.</p>
-      )}
-    </div>
+<div class="player" data-channel={channel || undefined} data-params={params}>
+  {(fixed || channel) && (
+    <iframe src={fixed || undefined} title={`${d.name} live darshan`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" hidden={!fixed}></iframe>
   )}
-  <span class="badge-live player-badge">● LIVE DARSHAN</span>
+  <div class="player-off" hidden={!!fixed}>
+    <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#FBE3CC"/><path d="M26 20l20 12-20 12z" fill="#E39A5A"/></svg>
+    <p class="player-title">{d.name}</p>
+    {channel
+      ? <p class="player-sub" data-msg>Connecting to live darshan…</p>
+      : <p class="player-sub">{fallbackUrl ? "Live darshan is streamed on the temple's official website." : 'Live darshan from this temple is coming soon.'}</p>}
+    {fallbackUrl && <a class="btn" href={fallbackUrl} target="_blank" rel="noopener">Watch live darshan ↗</a>}
+  </div>
+  <span class="badge-live player-badge" data-badge>● LIVE DARSHAN</span>
 </div>
