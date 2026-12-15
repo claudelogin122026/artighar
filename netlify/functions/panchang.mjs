@@ -1,4 +1,4 @@
-import { panchang } from './panchang-core.mjs';
+import { panchang } from '../../src/lib/panchang.mjs';
 export default async (req) => {
   const q = new URL(req.url).searchParams.get('date') || '';
   const date = /^\d{4}-\d{2}-\d{2}$/.test(q) ? q : new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10);

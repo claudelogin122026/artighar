@@ -1,6 +1,6 @@
 ---
 // Aaj Ki Tithi: rendered at build time, refreshed in the browser from /api/panchang for today's IST date.
-import { panchang } from '../../netlify/functions/panchang-core.mjs';
+import { panchang } from '../lib/panchang.mjs';
 import fest from '../data/festivals.json';
 const todayIst = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10);
 const p = panchang(todayIst);
