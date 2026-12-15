@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, getEntry, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const stories = await getCollection('stories', ({ data }) => data.published);
+  return stories.map((s) => ({ params: { slug: s.id }, props: { s } }));
+}
+const { s } = Astro.props;
+const { Content } = await render(s);
+const temple = s.data.temple ? await getEntry('temples', s.data.temple) : undefined;
+---
+<Base title={s.data.title} description={s.data.summary} active="stories">
+  <article class="wrap section">
+    <p class="small muted" style="margin:0 0 16px"><a href="/stories/">Stories</a> › {s.data.type}</p>
+    {s.data.source && <p class="eyebrow">{s.data.source}</p>}
+    <h1 style="font-size:clamp(30px,4vw,42px);max-width:760px">{s.data.title}</h1>
+    {s.data.title_hi && <p class="hi" style="margin:6px 0 0;font-size:24px">{s.data.title_hi}</p>}
+    <p class="muted" style="font-size:19px;max-width:720px">{s.data.summary}</p>
+    {s.data.cover && <img src={s.data.cover} alt="" style="width:100%;max-width:900px;aspect-ratio:21/9;object-fit:cover;border-radius:16px;margin:16px 0 24px" />}
+    <div class="prose"><Content /></div>
+    {temple && (
+      <div style="background:var(--soft);border-radius:18px;padding:24px;max-width:720px;margin-top:24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+        <span><strong>Watch {temple.data.name} live</strong><br /><span class="small muted">{temple.data.city}</span></span>
+        <a class="btn" href={`/temples/${temple.id}/`}>Go to darshan</a>
+      </div>
+    )}
+  </article>
+</Base>

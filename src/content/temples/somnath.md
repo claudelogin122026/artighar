@@ -1,0 +1,18 @@
+---
+page_address: somnath
+name: Shri Somnath Jyotirlinga
+name_hi: श्री सोमनाथ ज्योतिर्लिंग
+city: Prabhas Patan
+state: Gujarat
+deity: Shiva
+group: 12 Jyotirlingas
+youtube_channel_id: ""
+aartis:
+  - { name: Pratah Aarti, time: "07:00" }
+  - { name: Madhyan Aarti, time: "12:00" }
+  - { name: Sandhya Aarti, time: "19:00" }
+festivals: [Maha Shivratri, Kartik Purnima]
+story: somnath-chandra
+featured: true
+---
+Somnath, on the shore of the Arabian Sea in Gujarat, is honoured as the first of the twelve Jyotirlingas. The temple has been rebuilt many times through history and stands today as a symbol of faith that endures.

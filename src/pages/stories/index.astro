@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const stories = await getCollection('stories', ({ data }) => data.published);
+const types = [...new Set(stories.map((s) => s.data.type))];
+---
+<Base title="Stories & Vrat Katha" description="Stories behind India's temples, vrat kathas and festival stories, retold simply." active="stories">
+  <section style="background:var(--soft)">
+    <div class="wrap" style="padding-top:36px;padding-bottom:28px">
+      <h1 style="font-size:clamp(30px,4vw,40px)">Stories &amp; Katha</h1>
+      <p class="hi" style="margin:4px 0 0;font-size:22px">कथाएँ</p>
+    </div>
+  </section>
+  <div class="wrap section">
+    {types.map((ty) => (
+      <section style="margin-bottom:40px">
+        <h2 style="font-size:24px;margin-bottom:16px">{ty}</h2>
+        <div class="grid">
+          {stories.filter((s) => s.data.type === ty).map((s) => (
+            <a href={`/stories/${s.id}/`} class="card" style="padding:20px;color:var(--text);display:block">
+              {s.data.source && <p class="eyebrow">{s.data.source}</p>}
+              <h3 style="font-size:20px;margin-bottom:6px">{s.data.title}</h3>
+              <p class="small muted" style="margin:0">{s.data.summary}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</Base>

@@ -1,0 +1,77 @@
+---
+import Base from '../layouts/Base.astro';
+import AartiRow from '../components/AartiRow.astro';
+import TempleCard from '../components/TempleCard.astro';
+import Wave from '../components/Wave.astro';
+import { getEntry, getCollection } from 'astro:content';
+import { allAartis, publishedTemples } from '../lib/aartis';
+import home from '../data/home.json';
+
+const aartis = await allAartis();
+const temples = (await publishedTemples()).filter((t) => t.data.featured).slice(0, 6);
+const story = home.story_of_the_day ? await getEntry('stories', home.story_of_the_day) : undefined;
+const puja = home.featured_puja ? await getEntry('pujas', home.featured_puja) : undefined;
+const deities = [...new Set((await publishedTemples()).map((t) => t.data.deity))];
+const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' });
+---
+<Base>
+  <section style="background:var(--soft)">
+    <div class="wrap" style="padding-top:44px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start">
+      <div style="flex:1 1 340px;min-width:0">
+        <p class="eyebrow" style="text-transform:none;letter-spacing:0"><span id="today">{today}</span>{home.tithi && ` · ${home.tithi}`}</p>
+        <h1 style="font-size:clamp(32px,5vw,46px)">Never miss an aarti again</h1>
+        <p class="hi" style="margin:6px 0 0;font-size:24px">अब कोई आरती न छूटे</p>
+        <p class="muted" style="margin:16px 0 24px;font-size:19px">Every aarti from India's great temples, in one schedule. Tap the bell and we'll remind you before it begins.</p>
+        <div class="card" style="padding:18px;display:flex;gap:14px;align-items:center">
+          <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#FBE3CC"/><text x="20" y="27" text-anchor="middle" font-size="20" fill="#E39A5A" font-family="Tiro Devanagari Hindi, serif">ॐ</text></svg>
+          <div>
+            <p class="small muted" style="margin:0;font-weight:600">Today's mantra · आज का मंत्र</p>
+            <p style="margin:2px 0 0;font-family:var(--font-hi);font-size:22px">{home.mantra}</p>
+            <p class="small muted" style="margin:0">{home.mantra_en}</p>
+          </div>
+        </div>
+      </div>
+      <div class="card" style="flex:1.4 1 480px;min-width:0;padding:22px">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px">
+          <h2 style="font-size:22px">Live &amp; next <span class="hi" style="font-size:18px">· आज की आरती</span></h2>
+          <a href="/schedule/" class="small">Full day →</a>
+        </div>
+        <div data-next="5">
+          {aartis.map((a) => <AartiRow a={a} />)}
+          <p class="none-left muted" hidden>That's all for today. Tomorrow begins with the dawn aartis. <a href="/schedule/">See the schedule</a></p>
+        </div>
+      </div>
+    </div>
+    <Wave />
+  </section>
+
+  <section class="wrap" style="padding-top:28px;padding-bottom:16px">
+    <h2 style="font-size:28px">Choose your deity <span class="hi" style="font-size:22px">· अपने आराध्य चुनें</span></h2>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:16px">
+      {deities.map((d) => <a class="chip" href={`/temples/#${encodeURIComponent(d)}`}>{d}</a>)}
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="grid">{temples.map((t) => <TempleCard t={t} />)}</div>
+  </section>
+
+  <section class="wrap" style="padding-bottom:56px;display:flex;flex-wrap:wrap;gap:24px">
+    {story && (
+      <div style="flex:1.4 1 480px;min-width:0;background:var(--soft);border-radius:20px;padding:28px">
+        <p class="eyebrow">Story of the day · आज की कथा</p>
+        <h3 style="font-size:24px;margin-bottom:10px">{story.data.title}</h3>
+        <p class="muted" style="margin:0 0 14px">{story.data.summary}</p>
+        <a href={`/stories/${story.id}/`} style="font-weight:600">Read the story →</a>
+      </div>
+    )}
+    {puja && (
+      <div class="card" style="flex:1 1 300px;min-width:0;padding:28px;display:flex;flex-direction:column;gap:10px;align-items:flex-start">
+        <p class="eyebrow" style="color:var(--muted);margin:0">Puja in your name</p>
+        <h3 style="font-size:22px">{puja.data.title}</h3>
+        <p class="muted" style="margin:0">{puja.data.summary}</p>
+        <a class="btn ghost" href={`/pujas/${puja.id}/`}>See puja</a>
+      </div>
+    )}
+  </section>
+</Base>

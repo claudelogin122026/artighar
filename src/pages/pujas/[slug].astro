@@ -1,0 +1,30 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, getEntry, render } from 'astro:content';
+import home from '../../data/home.json';
+
+export async function getStaticPaths() {
+  const pujas = await getCollection('pujas', ({ data }) => data.published);
+  return pujas.map((p) => ({ params: { slug: p.id }, props: { p } }));
+}
+const { p } = Astro.props;
+const { Content } = await render(p);
+const temple = await getEntry('temples', p.data.temple);
+const wa = home.whatsapp_number ? `https://wa.me/${home.whatsapp_number.replace(/\D/g, '')}?text=${encodeURIComponent(`Namaste, I would like to book: ${p.data.title}`)}` : '';
+---
+<Base title={p.data.title} description={p.data.summary} active="pujas">
+  <article class="wrap section" style="display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start">
+    <div style="flex:2 1 520px;min-width:0">
+      <p class="small muted" style="margin:0 0 16px"><a href="/pujas/">Puja</a> › {p.data.title}</p>
+      <h1 style="font-size:clamp(28px,4vw,38px)">{p.data.title}</h1>
+      {temple && <p class="muted">At <a href={`/temples/${temple.id}/`}>{temple.data.name}</a>, {temple.data.city}</p>}
+      <div class="prose"><Content /></div>
+    </div>
+    <aside class="card" style="flex:1 1 300px;min-width:0;padding:24px;display:flex;flex-direction:column;gap:12px">
+      <p style="margin:0;font-family:var(--font-head);font-size:28px;font-weight:600">{p.data.price}</p>
+      <p class="muted" style="margin:0">{p.data.summary}</p>
+      {wa ? <a class="btn" href={wa} target="_blank" rel="noopener">Book on WhatsApp</a> : <p class="small muted" style="margin:0">[Add your WhatsApp number in Admin → Homepage settings]</p>}
+      <a href="/refund-policy/" class="small">Refund policy</a>
+    </aside>
+  </article>
+</Base>

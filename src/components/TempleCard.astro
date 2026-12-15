@@ -1,0 +1,13 @@
+---
+const { t } = Astro.props;
+const next = t.data.aartis[0];
+---
+<a href={`/temples/${t.id}/`} class="card" style="color:var(--text);overflow:hidden;display:block">
+  {t.data.cover
+    ? <img src={t.data.cover} alt={t.data.name} style="width:100%;aspect-ratio:16/10;object-fit:cover" loading="lazy" />
+    : <div class="slot" style="aspect-ratio:16/10">{t.data.name}</div>}
+  <div style="padding:16px">
+    <p style="margin:0;font-weight:600">{t.data.name}</p>
+    <p class="small muted" style="margin:2px 0 0">{t.data.city} · {t.data.aartis.length} aartis daily</p>
+  </div>
+</a>

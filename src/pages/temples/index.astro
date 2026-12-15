@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import TempleCard from '../../components/TempleCard.astro';
+import { publishedTemples } from '../../lib/aartis';
+
+const temples = await publishedTemples();
+const byDeity = [...new Set(temples.map((t) => t.data.deity))].map((d) => ({ d, list: temples.filter((t) => t.data.deity === d) }));
+---
+<Base title="Temples" description="Live darshan and aarti timings from India's temples." active="temples">
+  <section style="background:var(--soft)">
+    <div class="wrap" style="padding-top:36px;padding-bottom:28px">
+      <h1 style="font-size:clamp(30px,4vw,40px)">Temples</h1>
+      <p class="hi" style="margin:4px 0 0;font-size:22px">मंदिर · {temples.length} temples</p>
+    </div>
+  </section>
+  <div class="wrap section">
+    {byDeity.map(({ d, list }) => (
+      <section id={d} style="margin-bottom:40px;scroll-margin-top:24px">
+        <h2 style="font-size:24px;margin-bottom:16px">{d}</h2>
+        <div class="grid">{list.map((t) => <TempleCard t={t} />)}</div>
+      </section>
+    ))}
+  </div>
+</Base>

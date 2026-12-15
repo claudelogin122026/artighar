@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+export async function getStaticPaths() {
+  const pages = await getCollection('pages');
+  return pages.map((p) => ({ params: { slug: p.id }, props: { p } }));
+}
+const { p } = Astro.props;
+const { Content } = await render(p);
+---
+<Base title={p.data.title}>
+  <article class="wrap section">
+    <h1 style="font-size:36px;margin-bottom:20px">{p.data.title}</h1>
+    <div class="prose"><Content /></div>
+  </article>
+</Base>

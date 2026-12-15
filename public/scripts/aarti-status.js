@@ -1,0 +1,74 @@
+// Marks each aarti row as live / upcoming / done using India time (IST).
+(function () {
+  var LIVE_MINUTES = 40;
+  function nowIST() {
+    var d = new Date();
+    return (d.getUTCHours() * 60 + d.getUTCMinutes() + 330) % 1440;
+  }
+  function label(mins) {
+    if (mins < 60) return 'in ' + mins + ' min';
+    var h = Math.floor(mins / 60), m = mins % 60;
+    return 'in ' + h + ' hr' + (m ? ' ' + m : '');
+  }
+  function update() {
+    var now = nowIST();
+    document.querySelectorAll('.aarti-row[data-time]').forEach(function (row) {
+      var p = row.dataset.time.split(':');
+      var t = +p[0] * 60 + +p[1];
+      var diff = now - t;
+      var status = row.querySelector('.status');
+      var watch = row.querySelector('.watch');
+      if (diff >= 0 && diff < LIVE_MINUTES) {
+        row.dataset.state = 'live';
+        status.innerHTML = '<span class="badge-live">LIVE</span>';
+        if (watch) watch.hidden = false;
+      } else if (diff < 0) {
+        row.dataset.state = 'up';
+        status.textContent = label(-diff);
+        if (watch) watch.hidden = true;
+      } else {
+        row.dataset.state = 'done';
+        status.textContent = 'done';
+        if (watch) watch.hidden = true;
+      }
+    });
+    // Lists that show only what's live or next
+    document.querySelectorAll('[data-next]').forEach(function (list) {
+      var max = +list.dataset.next, shown = 0;
+      list.querySelectorAll('.aarti-row').forEach(function (row) {
+        var keep = row.dataset.state !== 'done' && shown < max;
+        row.hidden = !keep;
+        if (keep) shown++;
+      });
+      var empty = list.querySelector('.none-left');
+      if (empty) empty.hidden = shown > 0;
+    });
+    applyFilter();
+  }
+  // Deity filter on the schedule page
+  var active = 'All';
+  function applyFilter() {
+    var groups = document.querySelectorAll('[data-filter-target] .day-part');
+    if (!groups.length) return;
+    groups.forEach(function (g) {
+      var any = false;
+      g.querySelectorAll('.aarti-row').forEach(function (row) {
+        var show = active === 'All' || row.dataset.deity === active;
+        row.hidden = !show;
+        if (show) any = true;
+      });
+      g.hidden = !any;
+    });
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-filter]');
+    if (!b) return;
+    active = b.dataset.filter;
+    document.querySelectorAll('[data-filter]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    applyFilter();
+  });
+  var today = document.getElementById('today');
+  if (today) today.textContent = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' });
+  update();
+  setInterval(update, 60000);
+})();

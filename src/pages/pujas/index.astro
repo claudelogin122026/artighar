@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+const pujas = await getCollection('pujas', ({ data }) => data.published);
+---
+<Base title="Puja in your name" description="Have a puja performed at the temple in your name and gotra." active="pujas">
+  <section style="background:var(--soft)">
+    <div class="wrap" style="padding-top:36px;padding-bottom:28px">
+      <h1 style="font-size:clamp(30px,4vw,40px)">Puja in your name</h1>
+      <p class="hi" style="margin:4px 0 0;font-size:22px">आपके नाम से पूजा</p>
+    </div>
+  </section>
+  <div class="wrap section"><div class="grid">
+    {pujas.map((p) => (
+      <a href={`/pujas/${p.id}/`} class="card" style="padding:22px;color:var(--text);display:flex;flex-direction:column;gap:8px">
+        <h2 style="font-size:20px">{p.data.title}</h2>
+        <p class="small muted" style="margin:0">{p.data.summary}</p>
+        <span style="color:var(--accent);font-weight:600">{p.data.price} →</span>
+      </a>
+    ))}
+  </div></div>
+</Base>

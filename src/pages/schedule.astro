@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import AartiRow from '../components/AartiRow.astro';
+import { allAartis, dayParts } from '../lib/aartis';
+import home from '../data/home.json';
+
+const aartis = await allAartis();
+const deities = ['All', ...new Set(aartis.map((a) => a.deity))];
+const parts = dayParts
+  .map((p) => ({ ...p, rows: aartis.filter((a) => a.time >= p.from && a.time <= p.to) }))
+  .filter((p) => p.rows.length);
+const wa = home.whatsapp_number ? `https://wa.me/${home.whatsapp_number.replace(/\D/g, '')}?text=${encodeURIComponent('Please add me to ArtiGhar daily aarti alerts')}` : '';
+---
+<Base title="Today's aarti schedule" description="Every aarti of the day from India's temples, with live status in India time." active="schedule">
+  <section style="background:var(--soft)">
+    <div class="wrap" style="padding-top:36px;padding-bottom:28px">
+      <h1 style="font-size:clamp(30px,4vw,40px)">Today's aarti schedule</h1>
+      <p class="hi" style="margin:4px 0 20px;font-size:22px">आज की आरती, सभी मंदिरों से</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px" role="group" aria-label="Filter by deity">
+        {deities.map((d, i) => <button type="button" class="chip" data-filter={d} aria-pressed={i === 0 ? 'true' : 'false'}>{d}</button>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section" style="display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start">
+    <div style="flex:2 1 560px;min-width:0" data-filter-target>
+      {parts.map((p) => (
+        <div class="day-part" style="margin-bottom:28px">
+          <h2 style="font-size:20px;margin-bottom:6px">{p.title} <span class="hi" style="font-size:17px">· {p.hi}</span></h2>
+          {p.rows.map((a) => <AartiRow a={a} />)}
+        </div>
+      ))}
+      <p class="small muted">Times are in India time (IST). Temples change timings with seasons and festivals.</p>
+    </div>
+    <aside id="alerts" style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:20px">
+      <div style="background:var(--glow);border-radius:18px;padding:22px">
+        <h2 style="font-size:19px;margin-bottom:6px">Never miss your aarti</h2>
+        <p class="muted" style="margin:0 0 14px">Get one gentle WhatsApp message each morning with today's darshan and live aartis.</p>
+        {wa ? <a class="btn" href={wa} target="_blank" rel="noopener">Join on WhatsApp</a> : <p class="small muted" style="margin:0">[Add your WhatsApp number in Admin → Homepage settings]</p>}
+      </div>
+    </aside>
+  </section>
+</Base>

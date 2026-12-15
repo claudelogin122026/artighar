@@ -1,0 +1,96 @@
+---
+import Base from '../../layouts/Base.astro';
+import AartiRow from '../../components/AartiRow.astro';
+import { getCollection, getEntry, render } from 'astro:content';
+import { publishedTemples } from '../../lib/aartis';
+
+export async function getStaticPaths() {
+  const temples = await publishedTemples();
+  return temples.map((t) => ({ params: { slug: t.id }, props: { t } }));
+}
+const { t } = Astro.props;
+const d = t.data;
+const { Content } = await render(t);
+const story = d.story ? await getEntry('stories', d.story) : undefined;
+const pujas = d.offer_pujas ? (await getCollection('pujas', (p) => p.data.published && p.data.temple === t.id)) : [];
+const more = (await publishedTemples()).filter((x) => x.id !== t.id && x.data.deity === d.deity).slice(0, 4);
+const embed = d.youtube_video_id
+  ? `https://www.youtube-nocookie.com/embed/${d.youtube_video_id}`
+  : d.youtube_channel_id ? `https://www.youtube.com/embed/live_stream?channel=${d.youtube_channel_id}` : '';
+const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.city, state: d.state, deity: d.deity }))
+  .sort((a, b) => a.time.localeCompare(b.time));
+---
+<Base title={d.seo_title ?? `${d.name} live darshan & aarti timings`} description={d.seo_description} active="temples">
+  <section style="background:var(--soft)">
+    <div class="wrap" style="padding-top:20px;padding-bottom:40px">
+      <p class="small muted" style="margin:0 0 16px"><a href="/">Home</a> › <a href="/temples/">Temples</a> › {d.name}</p>
+      <div style="display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start">
+        <div style="flex:2 1 540px;min-width:0">
+          {embed
+            ? <div style="position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000"><iframe src={embed} title={`${d.name} live darshan`} style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+            : d.cover
+              ? <img src={d.cover} alt={d.name} style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px" />
+              : <div class="slot" style="aspect-ratio:16/9;border-radius:18px">Live darshan coming soon</div>}
+          <h1 style="font-size:clamp(28px,4vw,38px);margin-top:20px">{d.name}</h1>
+          {d.name_hi && <p class="hi" style="margin:2px 0 6px;font-size:22px">{d.name_hi}</p>}
+          <p class="muted" style="margin:0">{d.city}, {d.state}{d.group && ` · ${d.group}`}</p>
+        </div>
+        <aside class="card" style="flex:1 1 300px;min-width:0;padding:20px">
+          <h2 style="font-size:20px">Aarti timings</h2>
+          <p class="hi" style="margin:0 0 8px">आरती का समय</p>
+          {rows.length ? rows.map((a) => <AartiRow a={a} showTemple={false} />) : <p class="muted">Timings coming soon.</p>}
+          <p class="small muted" style="margin:12px 0 0">India time (IST). Timings can change with season and festivals.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section" style="display:flex;flex-wrap:wrap;gap:32px">
+    <div style="flex:2 1 540px;min-width:0;display:flex;flex-direction:column;gap:28px">
+      <div>
+        <h2 style="font-size:26px;margin-bottom:10px">About the temple <span class="hi" style="font-size:20px">· मंदिर के बारे में</span></h2>
+        <div class="prose"><Content /></div>
+      </div>
+      {story && (
+        <div style="background:var(--soft);border-radius:18px;padding:24px">
+          <p class="eyebrow">The story{story.data.source && ` · ${story.data.source}`}</p>
+          <h3 style="font-size:22px;margin-bottom:8px">{story.data.title}</h3>
+          <p class="muted" style="margin:0 0 10px">{story.data.summary}</p>
+          <a href={`/stories/${story.id}/`} style="font-weight:600">Read the story →</a>
+        </div>
+      )}
+      {d.festivals.length > 0 && (
+        <div>
+          <h2 style="font-size:24px;margin-bottom:12px">Festivals here</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:10px">{d.festivals.map((f) => <span class="chip" style="cursor:default">{f}</span>)}</div>
+        </div>
+      )}
+    </div>
+    <div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:20px">
+      {pujas.length > 0 && (
+        <div class="card" style="padding:22px">
+          <p class="eyebrow" style="color:var(--muted)">Puja in your name</p>
+          {pujas.map((p) => <a href={`/pujas/${p.id}/`} style="display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-top:1px solid var(--line-2);color:var(--text)"><span>{p.data.title}</span><span style="color:var(--accent);font-weight:600">{p.data.price} →</span></a>)}
+        </div>
+      )}
+      {(d.opening_hours || d.how_to_reach) && (
+        <div style="background:var(--soft);border-radius:18px;padding:22px">
+          <h3 style="font-size:20px;margin-bottom:10px">Plan a visit</h3>
+          {d.opening_hours && <p style="margin:0 0 6px"><strong>Open:</strong> {d.opening_hours}</p>}
+          {d.how_to_reach && <p style="margin:0"><strong>How to reach:</strong> {d.how_to_reach}</p>}
+        </div>
+      )}
+    </div>
+  </section>
+
+  {more.length > 0 && (
+    <section style="background:var(--soft-2)">
+      <div class="wrap section">
+        <h2 style="font-size:24px;margin-bottom:16px">More {d.deity} darshan</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px">
+          {more.map((m) => <a href={`/temples/${m.id}/`} style="background:var(--bg);border-radius:14px;padding:16px;color:var(--text)"><strong>{m.data.name}</strong><br /><span class="small muted">{m.data.city}</span></a>)}
+        </div>
+      </div>
+    </section>
+  )}
+</Base>

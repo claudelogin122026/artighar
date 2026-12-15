@@ -1,0 +1,124 @@
+# ArtiGhar admin (Decap CMS)
+# 1. Replace YOUR-GITHUB-USERNAME below with your GitHub user or organisation.
+# 2. See README.md, "Turn on the admin login", to connect sign-in.
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/artighar
+  branch: main
+  commit_messages:
+    create: 'Add {{collection}} "{{slug}}"'
+    update: 'Update {{collection}} "{{slug}}"'
+    delete: 'Delete {{collection}} "{{slug}}"'
+
+# Lets you use the admin on your own computer with `npm run cms` + `npm run dev`
+local_backend: true
+
+# Drafts → Review → Ready → Publish
+publish_mode: editorial_workflow
+
+site_url: https://artighar.com
+locale: en
+media_folder: public/uploads
+public_folder: /uploads
+
+collections:
+  - name: temples
+    label: Temples
+    label_singular: Temple
+    description: Each temple gets its own page, appears in the schedule, and sends aarti reminders.
+    folder: src/content/temples
+    create: true
+    slug: '{{fields.page_address}}'
+    identifier_field: name
+    summary: '{{name}} · {{city}}'
+    sortable_fields: [name, city, deity]
+    fields:
+      - { label: Page address, name: page_address, widget: string, hint: 'Short, lowercase, hyphens only. Becomes artighar.com/temples/<this>. Example: mahakaleshwar. Do not change after publishing.', pattern: ['^[a-z0-9-]+$', 'Lowercase letters, numbers and hyphens only'] }
+      - { label: Name (English), name: name, widget: string }
+      - { label: Name (Hindi), name: name_hi, widget: string, required: false }
+      - { label: City, name: city, widget: string }
+      - { label: State, name: state, widget: string }
+      - { label: Deity, name: deity, widget: select, options: [Shiva, Krishna, Ram, Devi Maa, Hanuman, Ganesh, Sai Baba, Vishnu, Other] }
+      - { label: Group, name: group, widget: string, required: false, hint: 'e.g. 12 Jyotirlingas, Char Dham, Shaktipeeth' }
+      - { label: YouTube channel ID (for 24x7 live), name: youtube_channel_id, widget: string, required: false, hint: 'Starts with UC… Find it on the channel page under About → Share → Copy channel ID.' }
+      - { label: YouTube video ID (one live video), name: youtube_video_id, widget: string, required: false, hint: 'The part after watch?v= in the YouTube link.' }
+      - { label: Temple has allowed embedding, name: stream_permission, widget: boolean, default: false }
+      - label: Aarti timings
+        name: aartis
+        widget: list
+        summary: '{{fields.time}} · {{fields.name}}'
+        add_to_top: false
+        fields:
+          - { label: Aarti name, name: name, widget: string }
+          - { label: Time (24-hour, India time), name: time, widget: string, hint: 'Example: 04:00 or 19:30', pattern: ['^[0-2][0-9]:[0-5][0-9]$', 'Use 24-hour HH:MM, e.g. 19:30'] }
+      - { label: Festivals, name: festivals, widget: list, required: false }
+      - { label: Opening hours, name: opening_hours, widget: string, required: false }
+      - { label: How to reach, name: how_to_reach, widget: string, required: false }
+      - { label: Cover photo, name: cover, widget: image, required: false }
+      - { label: Linked story, name: story, widget: relation, collection: stories, search_fields: [title], value_field: '{{slug}}', display_fields: [title], required: false }
+      - { label: Offer pujas at this temple, name: offer_pujas, widget: boolean, default: false }
+      - { label: Show on homepage, name: featured, widget: boolean, default: false }
+      - { label: Published, name: published, widget: boolean, default: true }
+      - { label: Google search title, name: seo_title, widget: string, required: false }
+      - { label: Google search description, name: seo_description, widget: text, required: false }
+      - { label: About the temple, name: body, widget: markdown }
+
+  - name: stories
+    label: Stories & Katha
+    label_singular: Story
+    folder: src/content/stories
+    create: true
+    slug: '{{fields.page_address}}'
+    identifier_field: title
+    summary: '{{title}} · {{type}}'
+    fields:
+      - { label: Page address, name: page_address, widget: string, hint: 'Lowercase with hyphens, e.g. somvar-vrat-katha', pattern: ['^[a-z0-9-]+$', 'Lowercase letters, numbers and hyphens only'] }
+      - { label: Title (English), name: title, widget: string }
+      - { label: Title (Hindi), name: title_hi, widget: string, required: false }
+      - { label: Short summary, name: summary, widget: text }
+      - { label: Type, name: type, widget: select, options: [Temple story, Vrat katha, Festival story, Deity story] }
+      - { label: Deity, name: deity, widget: select, required: false, options: [Shiva, Krishna, Ram, Devi Maa, Hanuman, Ganesh, Sai Baba, Vishnu, Other] }
+      - { label: Linked temple, name: temple, widget: relation, collection: temples, search_fields: [name], value_field: '{{slug}}', display_fields: [name], required: false }
+      - { label: Source, name: source, widget: string, required: false, hint: 'e.g. Shiva Purana, Ramayana' }
+      - { label: Cover image, name: cover, widget: image, required: false }
+      - { label: Published, name: published, widget: boolean, default: true }
+      - { label: Story, name: body, widget: markdown, hint: 'Write in your own words. Do not copy from books or other websites.' }
+
+  - name: pujas
+    label: Pujas
+    label_singular: Puja
+    folder: src/content/pujas
+    create: true
+    slug: '{{fields.page_address}}'
+    identifier_field: title
+    fields:
+      - { label: Page address, name: page_address, widget: string, pattern: ['^[a-z0-9-]+$', 'Lowercase letters, numbers and hyphens only'] }
+      - { label: Puja name, name: title, widget: string }
+      - { label: Temple, name: temple, widget: relation, collection: temples, search_fields: [name], value_field: '{{slug}}', display_fields: [name] }
+      - { label: Price, name: price, widget: string, hint: 'e.g. ₹2,100' }
+      - { label: Short summary, name: summary, widget: text }
+      - { label: Published, name: published, widget: boolean, default: true }
+      - { label: Details, name: body, widget: markdown }
+
+  - name: settings
+    label: Homepage & settings
+    files:
+      - name: home
+        label: Homepage
+        file: src/data/home.json
+        fields:
+          - { label: Today's tithi (optional), name: tithi, widget: string, required: false }
+          - { label: Mantra (Hindi), name: mantra, widget: string }
+          - { label: Mantra (English line), name: mantra_en, widget: string }
+          - { label: Story of the day, name: story_of_the_day, widget: relation, collection: stories, search_fields: [title], value_field: '{{slug}}', display_fields: [title] }
+          - { label: Featured puja, name: featured_puja, widget: relation, collection: pujas, search_fields: [title], value_field: '{{slug}}', display_fields: [title], required: false }
+          - { label: WhatsApp number (with country code), name: whatsapp_number, widget: string, required: false, hint: 'e.g. 919876543210' }
+          - { label: Festival banner text, name: festival_banner, widget: string, required: false }
+
+  - name: pages
+    label: Info pages
+    folder: src/content/pages
+    create: false
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Content, name: body, widget: markdown }

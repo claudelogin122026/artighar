@@ -1,0 +1,52 @@
+---
+import '../styles/global.css';
+import Logo from '../components/Logo.astro';
+
+interface Props { title?: string; description?: string; active?: string; }
+const { title, description, active = '' } = Astro.props;
+const fullTitle = title ? `${title} | ArtiGhar` : 'ArtiGhar · Live Aarti, Darshan & Puja';
+const desc = description ?? 'Watch live aarti from India\'s temples, follow today\'s aarti schedule and read the stories behind each temple.';
+const nav = [
+  ['/schedule/', "Today's Aarti", 'schedule'],
+  ['/temples/', 'Temples', 'temples'],
+  ['/stories/', 'Stories', 'stories'],
+  ['/pujas/', 'Puja', 'pujas'],
+];
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{fullTitle}</title>
+  <meta name="description" content={desc} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+  <meta property="og:title" content={fullTitle} />
+  <meta property="og:description" content={desc} />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Hind:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a href="/" class="logo"><Logo size={34} /><span><b>ArtiGhar</b><span>आरती घर</span></span></a>
+      <nav class="nav" aria-label="Main">
+        {nav.map(([href, label, key]) => <a href={href} aria-current={active === key ? 'page' : undefined}>{label}</a>)}
+      </nav>
+      <a href="/schedule/#alerts" class="btn">Get aarti alerts</a>
+    </div>
+  </header>
+  <main><slot /></main>
+  <footer class="footer">
+    <div class="wrap">
+      <span>ArtiGhar · आरती घर · Live aarti and darshan from India's temples</span>
+      <nav aria-label="Footer">
+        <a href="/about/">About</a><a href="/contact/">Contact</a><a href="/refund-policy/">Refund policy</a><a href="/privacy/">Privacy</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="/scripts/aarti-status.js" is:inline defer></script>
+</body>
+</html>

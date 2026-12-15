@@ -1,0 +1,67 @@
+import { defineCollection, z } from 'astro:content';
+import { glob } from 'astro/loaders';
+
+const deities = ['Shiva', 'Krishna', 'Ram', 'Devi Maa', 'Hanuman', 'Ganesh', 'Sai Baba', 'Vishnu', 'Other'] as const;
+
+const temples = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/temples' }),
+  schema: z.object({
+    name: z.string(),
+    name_hi: z.string().optional(),
+    city: z.string(),
+    state: z.string(),
+    deity: z.enum(deities),
+    group: z.string().optional(),
+    youtube_channel_id: z.string().optional(),
+    youtube_video_id: z.string().optional(),
+    stream_permission: z.boolean().default(false),
+    aartis: z.array(z.object({
+      name: z.string(),
+      time: z.string().regex(/^\d{2}:\d{2}$/, 'Use 24-hour HH:MM'),
+    })).default([]),
+    festivals: z.array(z.string()).default([]),
+    opening_hours: z.string().optional(),
+    how_to_reach: z.string().optional(),
+    cover: z.string().optional(),
+    story: z.string().optional(),
+    offer_pujas: z.boolean().default(false),
+    featured: z.boolean().default(false),
+    published: z.boolean().default(true),
+    seo_title: z.string().optional(),
+    seo_description: z.string().optional(),
+  }),
+});
+
+const stories = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/stories' }),
+  schema: z.object({
+    title: z.string(),
+    title_hi: z.string().optional(),
+    summary: z.string(),
+    type: z.enum(['Temple story', 'Vrat katha', 'Festival story', 'Deity story']),
+    deity: z.enum(deities).optional(),
+    temple: z.string().optional(),
+    source: z.string().optional(),
+    cover: z.string().optional(),
+    published: z.boolean().default(true),
+    date: z.coerce.date().optional(),
+  }),
+});
+
+const pujas = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/pujas' }),
+  schema: z.object({
+    title: z.string(),
+    temple: z.string(),
+    price: z.string(),
+    summary: z.string(),
+    published: z.boolean().default(true),
+  }),
+});
+
+const pages = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/pages' }),
+  schema: z.object({ title: z.string() }),
+});
+
+export const collections = { temples, stories, pujas, pages };
