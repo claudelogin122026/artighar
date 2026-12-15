@@ -7,6 +7,7 @@ state: Gujarat
 deity: Shiva
 group: 12 Jyotirlingas
 youtube_channel_id: ""
+official_live_url: https://somnath.org/Home/Live-Darshan
 aartis:
   - { name: Pratah Aarti, time: "07:00" }
   - { name: Madhyan Aarti, time: "12:00" }

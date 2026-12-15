@@ -37,6 +37,7 @@ collections:
       - { label: YouTube channel ID (for 24x7 live), name: youtube_channel_id, widget: string, required: false, hint: 'Starts with UC… Find it on the channel page under About → Share → Copy channel ID.' }
       - { label: YouTube video ID (one live video), name: youtube_video_id, widget: string, required: false, hint: 'The part after watch?v= in the YouTube link.' }
       - { label: Temple has allowed embedding, name: stream_permission, widget: boolean, default: false }
+      - { label: Official live darshan page (if not on YouTube), name: official_live_url, widget: string, required: false, hint: 'Link to the temple website live darshan page. Used when no YouTube ID is set.' }
       - label: Aarti timings
         name: aartis
         widget: list
@@ -105,6 +106,7 @@ collections:
           - { label: Mantra (Hindi), name: mantra, widget: string }
           - { label: Mantra (English line), name: mantra_en, widget: string }
           - { label: Story of the day, name: story_of_the_day, widget: relation, collection: stories, search_fields: [title], value_field: '{{slug}}', display_fields: [title] }
+          - { label: Live darshan on homepage, name: featured_live, widget: relation, collection: temples, search_fields: [name], value_field: '{{slug}}', display_fields: [name], required: false }
           - { label: Featured puja, name: featured_puja, widget: relation, collection: pujas, search_fields: [title], value_field: '{{slug}}', display_fields: [title], required: false }
           - { label: WhatsApp number (with country code), name: whatsapp_number, widget: string, required: false, hint: 'e.g. 919876543210' }
           - { label: Festival banner text, name: festival_banner, widget: string, required: false }

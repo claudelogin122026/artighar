@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import AartiRow from '../components/AartiRow.astro';
 import TempleCard from '../components/TempleCard.astro';
 import Wave from '../components/Wave.astro';
+import LivePlayer from '../components/LivePlayer.astro';
 import { getEntry, getCollection } from 'astro:content';
 import { allAartis, publishedTemples } from '../lib/aartis';
 import home from '../data/home.json';
@@ -10,6 +11,8 @@ import home from '../data/home.json';
 const aartis = await allAartis();
 const temples = (await publishedTemples()).filter((t) => t.data.featured).slice(0, 6);
 const story = home.story_of_the_day ? await getEntry('stories', home.story_of_the_day) : undefined;
+const liveTemple = home.featured_live ? await getEntry('temples', home.featured_live) : undefined;
+const liveOthers = (await publishedTemples()).filter((t) => t.id !== home.featured_live && (t.data.youtube_channel_id || t.data.youtube_video_id || t.data.official_live_url)).slice(0, 4);
 const puja = home.featured_puja ? await getEntry('pujas', home.featured_puja) : undefined;
 const deities = [...new Set((await publishedTemples()).map((t) => t.data.deity))];
 const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' });
@@ -44,6 +47,24 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
     </div>
     <Wave />
   </section>
+
+  {liveTemple && (
+    <section class="wrap" style="padding-top:28px;padding-bottom:8px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px">
+        <h2 style="font-size:28px">Live darshan <span class="hi" style="font-size:22px">· लाइव दर्शन</span></h2>
+        <a href={`/temples/${liveTemple.id}/`} style="font-weight:600">{liveTemple.data.name} →</a>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start">
+        <div style="flex:2 1 560px;min-width:0"><LivePlayer t={liveTemple} /></div>
+        {liveOthers.length > 0 && (
+          <div style="flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:10px">
+            <p class="small muted" style="margin:0;font-weight:600">More live darshan</p>
+            {liveOthers.map((o) => <a href={`/temples/${o.id}/`} class="card" style="padding:14px 16px;color:var(--text);display:flex;justify-content:space-between;gap:10px"><span><strong>{o.data.name}</strong><br /><span class="small muted">{o.data.city}</span></span><span class="badge-live" style="align-self:center">LIVE</span></a>)}
+          </div>
+        )}
+      </div>
+    </section>
+  )}
 
   <section class="wrap" style="padding-top:28px;padding-bottom:16px">
     <h2 style="font-size:28px">Choose your deity <span class="hi" style="font-size:22px">· अपने आराध्य चुनें</span></h2>

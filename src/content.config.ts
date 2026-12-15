@@ -15,6 +15,7 @@ const temples = defineCollection({
     youtube_channel_id: z.string().optional(),
     youtube_video_id: z.string().optional(),
     stream_permission: z.boolean().default(false),
+    official_live_url: z.string().url().optional(),
     aartis: z.array(z.object({
       name: z.string(),
       time: z.string().regex(/^\d{2}:\d{2}$/, 'Use 24-hour HH:MM'),
