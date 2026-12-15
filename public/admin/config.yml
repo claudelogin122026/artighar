@@ -3,7 +3,7 @@
 # 2. See README.md, "Turn on the admin login", to connect sign-in.
 backend:
   name: github
-  repo: YOUR-GITHUB-USERNAME/artighar
+  repo: claudelogin122026/artighar
   branch: main
   commit_messages:
     create: 'Add {{collection}} "{{slug}}"'

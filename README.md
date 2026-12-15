@@ -16,7 +16,7 @@ Each save is stored in this GitHub repository, and the site rebuilds automatical
 
 **Or with git**
 ```bash
-git remote add origin https://github.com/YOUR-GITHUB-USERNAME/artighar.git
+git remote add origin https://github.com/claudelogin122026/artighar.git
 git push -u origin main
 ```
 
@@ -26,7 +26,7 @@ git push -u origin main
 3. **Domain management** → add `artighar.com` and follow Netlify's DNS steps.
 
 ## 3. Turn on the admin login
-1. In `public/admin/config.yml`, replace `YOUR-GITHUB-USERNAME` with your GitHub user or organisation, and commit.
+1. `public/admin/config.yml` already points to `claudelogin122026/artighar`.
 2. GitHub → **Settings → Developer settings → OAuth Apps → New OAuth App**
    - Homepage URL: `https://artighar.com`
    - Authorization callback URL: `https://api.netlify.com/auth/done`
