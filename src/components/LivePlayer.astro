@@ -15,7 +15,7 @@ const fallbackUrl = d.official_live_url || (channel ? `https://www.youtube.com/c
     <iframe src={fixed || undefined} title={`${d.name} live darshan`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" hidden={!fixed}></iframe>
   )}
   <div class="player-off" hidden={!!fixed}>
-    <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#FBE3CC"/><path d="M26 20l20 12-20 12z" fill="#E39A5A"/></svg>
+    <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="var(--glow)"/><path d="M26 20l20 12-20 12z" fill="var(--flame)"/></svg>
     <p class="player-title">{d.name}</p>
     {channel
       ? <p class="player-sub" data-msg>Connecting to live darshan…</p>

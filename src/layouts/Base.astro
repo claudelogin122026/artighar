@@ -1,6 +1,9 @@
 ---
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
+import Diya from '../components/Diya.astro';
+import home from '../data/home.json';
+const defaultTheme = home.theme === 'saffron' ? 'saffron' : 'ganga';
 
 interface Props { title?: string; description?: string; active?: string; }
 const { title, description, active = '' } = Astro.props;
@@ -15,7 +18,7 @@ const nav = [
 ];
 ---
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme={defaultTheme}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -27,6 +30,11 @@ const nav = [
   <meta property="og:description" content={desc} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <script is:inline define:vars={{ defaultTheme }}>
+    (function () { var t = new URLSearchParams(location.search).get('theme'), d = document.documentElement;
+      try { if (t === 'saffron' || t === 'ganga') localStorage.setItem('ag-theme', t); t = localStorage.getItem('ag-theme') || defaultTheme; } catch (e) { t = t || defaultTheme; }
+      d.dataset.theme = t; })();
+  </script>
   <slot name="head" />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Hind:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
 </head>
@@ -37,11 +45,19 @@ const nav = [
       <nav class="nav" aria-label="Main">
         {nav.map(([href, label, key]) => <a href={href} aria-current={active === key ? 'page' : undefined}>{label}</a>)}
       </nav>
-      <a href="/schedule/#alerts" class="btn">Get aarti alerts</a>
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+        <div class="theme-switch" role="group" aria-label="Colour theme">
+          <button type="button" data-set-theme="ganga"><i style="background:#2F6E8E"></i>Ganga</button>
+          <button type="button" data-set-theme="saffron"><i style="background:#E8821C"></i>Kesari</button>
+        </div>
+        <a href="/schedule/#alerts" class="btn">Get aarti alerts</a>
+      </div>
     </div>
   </header>
+  <div class="toran deco" aria-hidden="true"></div>
   <main><slot /></main>
   <footer class="footer">
+    <div class="deco" style="text-align:center;padding-top:14px"><Diya size={44} class="footer-diya" /></div>
     <div class="wrap">
       <span>ArtiGhar · आरती घर · Live aarti and darshan from India's temples</span>
       <nav aria-label="Footer">
@@ -50,5 +66,11 @@ const nav = [
     </div>
   </footer>
   <script src="/scripts/aarti-status.js" is:inline defer></script>
+  <script is:inline>
+    (function () { var d = document.documentElement, b = document.querySelectorAll('[data-set-theme]');
+      function sync() { b.forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.setTheme === d.dataset.theme)); }); }
+      b.forEach(function (x) { x.addEventListener('click', function () { d.dataset.theme = x.dataset.setTheme; try { localStorage.setItem('ag-theme', x.dataset.setTheme); } catch (e) {} sync(); }); });
+      sync(); })();
+  </script>
 </body>
 </html>

@@ -124,10 +124,22 @@ collections:
   - name: settings
     label: Homepage & settings
     files:
+      - name: festivals
+        label: Festivals calendar (Aaj Ki Tithi box)
+        file: src/data/festivals.json
+        fields:
+          - label: Days
+            name: days
+            widget: list
+            summary: "{{date}}"
+            fields:
+              - { label: Date, name: date, widget: datetime, type: date, format: YYYY-MM-DD }
+              - { label: "Festivals / vrat (Hindi)", name: festivals, widget: list, field: { label: Name, name: name, widget: string } }
       - name: home
         label: Homepage
         file: src/data/home.json
         fields:
+          - { label: "Default colour theme", name: theme, widget: select, options: [{ label: "Ganga Prabhat (blue)", value: ganga }, { label: "Kesari (saffron, gold, copper)", value: saffron }], default: ganga }
           - { label: Today's tithi (optional), name: tithi, widget: string, required: false }
           - { label: Mantra (Hindi), name: mantra, widget: string }
           - { label: Mantra (English line), name: mantra_en, widget: string }
