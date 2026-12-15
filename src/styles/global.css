@@ -115,3 +115,10 @@ h1, h2, h3 { font-family: var(--font-head); font-weight: 600; line-height: 1.2; 
   .lang-switch { display: flex; gap: 8px; padding: 12px 18px 0; }
   .lang-switch a { flex: 1; text-align: center; padding: 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--text); font-weight: 600; min-height: 44px; }
 }
+
+/* Homepage hero: schedule left, player right; player first on phones */
+.compact .aarti-row { padding: 10px 10px; gap: 12px; }
+.compact .aarti-row .time { width: 76px; font-size: 16px; }
+.compact .aarti-row .what .small { display: none; }
+.player-off { padding-top: 52px; }
+@media (max-width: 960px) { .hero-right { order: -1; } }

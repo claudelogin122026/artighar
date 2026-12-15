@@ -68,4 +68,19 @@ const pages = defineCollection({
   schema: z.object({ title: z.string() }),
 });
 
-export const collections = { temples, stories, pujas, pages };
+const lyrics = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/lyrics' }),
+  schema: z.object({
+    title: z.string(),
+    title_hi: z.string(),
+    deity: z.enum(deities),
+    summary: z.string(),
+    summary_hi: z.string().optional(),
+    author: z.string().optional(),
+    body_hi: z.string(),
+    temple: z.string().optional(),
+    published: z.boolean().default(true),
+  }),
+});
+
+export const collections = { temples, stories, pujas, pages, lyrics };

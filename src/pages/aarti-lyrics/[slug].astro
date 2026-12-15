@@ -1,0 +1,40 @@
+---
+import Base from '../../layouts/Base.astro';
+import Bilingual from '../../components/Bilingual.astro';
+import { getCollection, getEntry, render } from 'astro:content';
+export async function getStaticPaths() {
+  const all = await getCollection('lyrics', ({ data }) => data.published);
+  return all.map((l) => ({ params: { slug: l.id }, props: { l } }));
+}
+const { l } = Astro.props;
+const d = l.data;
+const { Content } = await render(l);
+const temple = d.temple ? await getEntry('temples', d.temple) : undefined;
+const more = (await getCollection('lyrics', (x) => x.data.published && x.id !== l.id)).slice(0, 4);
+---
+<Base title={`${d.title} Aarti Lyrics | ${d.title_hi} आरती`} description={`${d.summary} ${d.summary_hi ?? ''}`} active="lyrics">
+  <article class="wrap section" style="max-width:1200px">
+    <p class="small muted" style="margin:0 0 16px"><a href="/aarti-lyrics/">Aarti Lyrics</a> › {d.deity}</p>
+    <h1 class="hi" lang="hi" style="font-size:clamp(32px,5vw,46px);color:var(--text)">{d.title_hi}</h1>
+    <p style="margin:4px 0 8px;font-family:var(--font-head);font-weight:600;font-size:24px">{d.title} · Aarti Lyrics</p>
+    <p class="muted" style="max-width:900px;margin:0">{d.summary}</p>
+    {d.summary_hi && <p class="hi" lang="hi" style="max-width:900px;margin:4px 0 0;font-size:18px">{d.summary_hi}</p>}
+    {d.author && <p class="small muted" style="margin:10px 0 0">{d.author}</p>}
+    <div style="margin-top:24px">
+      <Bilingual id="lyrics" hi={d.body_hi} hiTitle="आरती (हिंदी)" enTitle="Transliteration & meaning"><Content /></Bilingual>
+    </div>
+    <p class="small muted" style="margin-top:12px">Words of traditional aartis vary slightly between families and regions.</p>
+    {temple && (
+      <div style="background:var(--soft);border-radius:18px;padding:24px;margin-top:20px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+        <span><strong>Sing along with the aarti live</strong><br /><span class="small muted">{temple.data.name}</span></span>
+        <a class="btn" href={`/temples/${temple.id}/`}>Go to darshan</a>
+      </div>
+    )}
+    {more.length > 0 && (
+      <section style="margin-top:40px">
+        <h2 style="font-size:22px;margin-bottom:14px">More aartis · और आरतियाँ</h2>
+        <div class="grid">{more.map((m) => <a href={`/aarti-lyrics/${m.id}/`} class="card" style="padding:16px;color:var(--text)"><span class="hi" lang="hi" style="font-size:19px;color:var(--text)">{m.data.title_hi}</span><br /><span class="small muted">{m.data.title}</span></a>)}</div>
+      </section>
+    )}
+  </article>
+</Base>

@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+const all = (await getCollection('lyrics', ({ data }) => data.published)).sort((a, b) => a.data.title.localeCompare(b.data.title));
+const deities = [...new Set(all.map((l) => l.data.deity))];
+---
+<Base title="Aarti Lyrics in Hindi & English | आरती संग्रह" description="Lyrics of popular aartis in Hindi with English transliteration and meaning: Om Jai Jagdish Hare, Jai Ganesh Deva, Hanuman Aarti and more." active="lyrics">
+  <section style="background:var(--soft)">
+    <div class="wrap" style="padding-top:36px;padding-bottom:28px">
+      <h1 style="font-size:clamp(30px,4vw,40px)">Aarti Lyrics</h1>
+      <p class="hi" lang="hi" style="margin:4px 0 8px;font-size:24px">आरती संग्रह</p>
+      <p class="muted" style="margin:0;max-width:720px">Sing along in Hindi, with English transliteration and meaning beside every aarti.</p>
+    </div>
+  </section>
+  <div class="wrap section">
+    {deities.map((d) => (
+      <section style="margin-bottom:36px">
+        <h2 style="font-size:24px;margin-bottom:14px">{d}</h2>
+        <div class="grid">
+          {all.filter((l) => l.data.deity === d).map((l) => (
+            <a href={`/aarti-lyrics/${l.id}/`} class="card" style="padding:20px;color:var(--text);display:block">
+              <p class="hi" lang="hi" style="margin:0;font-size:22px;color:var(--text)">{l.data.title_hi}</p>
+              <p style="margin:2px 0 8px;font-weight:600">{l.data.title}</p>
+              <p class="small muted" style="margin:0">{l.data.summary}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</Base>
