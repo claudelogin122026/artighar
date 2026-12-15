@@ -25,16 +25,15 @@ git push -u origin main
 2. The build settings come from `netlify.toml`, so click **Deploy**.
 3. **Domain management** → add `artighar.com` and follow Netlify's DNS steps.
 
-## 3. Turn on the admin login
-1. `public/admin/config.yml` already points to `claudelogin122026/artighar`.
-2. GitHub → **Settings → Developer settings → OAuth Apps → New OAuth App**
-   - Homepage URL: `https://artighar.com`
-   - Authorization callback URL: `https://api.netlify.com/auth/done`
-3. Netlify → your site → **Site configuration → Access & security → OAuth → Install provider → GitHub** → paste the Client ID and Client Secret.
-4. Open `https://artighar.com/admin/` and **Login with GitHub**.
+## 3. Sign in to the admin
+The admin is **Sveltia CMS** (works with the same settings as Decap CMS).
 
-Everyone who edits needs a GitHub account with write access to the repository
-(GitHub → repo → **Settings → Collaborators**).
+1. On GitHub: **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
+   - Repository access: **Only select repositories → artighar**
+   - Permissions: **Contents → Read and write**
+   - Expiry: your choice (e.g. 1 year). Copy the token.
+2. Open `https://artighar.com/admin/`, choose **Sign in with Token**, and paste it.
+   The token stays in that browser only. Each editor makes their own token.
 
 ## 4. Using the admin
 | Section | What you do there |
@@ -45,7 +44,7 @@ Everyone who edits needs a GitHub account with write access to the repository
 | Homepage & settings | Story of the day, mantra, featured puja, WhatsApp number |
 | Info pages | About, Contact, Privacy, Refund policy |
 
-New entries go through **Drafts → In review → Ready**, then **Publish**. Publishing rebuilds the site in about a minute.
+Saving an entry commits it to GitHub, and Netlify rebuilds the site in about a minute.
 
 **Live streams:** use only official temple channels, and confirm the temple allows embedding.
 For a 24x7 channel, paste its **channel ID** (starts with `UC`). For a single live video, paste the **video ID**.
@@ -60,7 +59,6 @@ For a 24x7 channel, paste its **channel ID** (starts with `UC`). For a single li
 ```bash
 npm install
 npm run dev          # site at http://localhost:4321
-npm run cms          # in a second terminal: local admin at http://localhost:4321/admin/
 npm run build        # production build into dist/
 ```
 

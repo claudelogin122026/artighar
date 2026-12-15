@@ -1,6 +1,6 @@
 # ArtiGhar admin (Decap CMS)
 # 1. Replace YOUR-GITHUB-USERNAME below with your GitHub user or organisation.
-# 2. See README.md, "Turn on the admin login", to connect sign-in.
+# 2. Sign in at /admin with "Sign in with Token" (see README.md).
 backend:
   name: github
   repo: claudelogin122026/artighar
@@ -9,12 +9,6 @@ backend:
     create: 'Add {{collection}} "{{slug}}"'
     update: 'Update {{collection}} "{{slug}}"'
     delete: 'Delete {{collection}} "{{slug}}"'
-
-# Lets you use the admin on your own computer with `npm run cms` + `npm run dev`
-local_backend: true
-
-# Drafts → Review → Ready → Publish
-publish_mode: editorial_workflow
 
 site_url: https://artighar.com
 locale: en
