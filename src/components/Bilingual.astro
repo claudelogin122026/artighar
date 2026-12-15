@@ -1,0 +1,25 @@
+---
+// Two columns: हिंदी | English. Hindi text is real page text with lang="hi" so search engines index it.
+import { marked } from 'marked';
+const { hi, hiTitle, enTitle, id = 'text' } = Astro.props;
+const hiHtml = hi ? marked.parse(hi) : '';
+---
+{hiHtml ? (
+  <div class="bilingual">
+    <nav class="lang-switch" aria-label="Language">
+      <a href={`#${id}-hi`} lang="hi">हिंदी</a><a href={`#${id}-en`}>English</a>
+    </nav>
+    <section id={`${id}-hi`} class="lang-col" lang="hi">
+      <p class="lang-label">हिंदी</p>
+      {hiTitle && <h2 class="lang-title hi-font">{hiTitle}</h2>}
+      <div class="prose prose-hi" set:html={hiHtml} />
+    </section>
+    <section id={`${id}-en`} class="lang-col" lang="en">
+      <p class="lang-label">English</p>
+      {enTitle && <h2 class="lang-title">{enTitle}</h2>}
+      <div class="prose"><slot /></div>
+    </section>
+  </div>
+) : (
+  <div class="prose"><slot /></div>
+)}

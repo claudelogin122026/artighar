@@ -56,7 +56,8 @@ collections:
       - { label: Published, name: published, widget: boolean, default: true }
       - { label: Google search title, name: seo_title, widget: string, required: false }
       - { label: Google search description, name: seo_description, widget: text, required: false }
-      - { label: About the temple, name: body, widget: markdown }
+      - { label: About the temple (English), name: body, widget: markdown }
+      - { label: About the temple (Hindi), name: about_hi, widget: markdown, required: false, hint: 'Shown beside the English text. Write in Hindi (Devanagari).' }
 
   - name: stories
     label: Stories & Katha
@@ -71,13 +72,15 @@ collections:
       - { label: Title (English), name: title, widget: string }
       - { label: Title (Hindi), name: title_hi, widget: string, required: false }
       - { label: Short summary, name: summary, widget: text }
+      - { label: Short summary (Hindi), name: summary_hi, widget: text, required: false }
       - { label: Type, name: type, widget: select, options: [Temple story, Vrat katha, Festival story, Deity story] }
       - { label: Deity, name: deity, widget: select, required: false, options: [Shiva, Krishna, Ram, Devi Maa, Hanuman, Ganesh, Sai Baba, Vishnu, Other] }
       - { label: Linked temple, name: temple, widget: relation, collection: temples, search_fields: [name], value_field: '{{slug}}', display_fields: [name], required: false }
       - { label: Source, name: source, widget: string, required: false, hint: 'e.g. Shiva Purana, Ramayana' }
       - { label: Cover image, name: cover, widget: image, required: false }
       - { label: Published, name: published, widget: boolean, default: true }
-      - { label: Story, name: body, widget: markdown, hint: 'Write in your own words. Do not copy from books or other websites.' }
+      - { label: Story (English), name: body, widget: markdown, hint: 'Write in your own words. Do not copy from books or other websites.' }
+      - { label: Story (Hindi), name: body_hi, widget: markdown, required: false, hint: 'Shown beside the English story, for Hindi readers and Hindi search.' }
 
   - name: pujas
     label: Pujas

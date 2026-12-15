@@ -15,5 +15,6 @@ aartis:
 festivals: [Maha Shivratri, Kartik Purnima]
 story: somnath-chandra
 featured: true
+about_hi: "अरब सागर के तट पर गुजरात में स्थित सोमनाथ को बारह ज्योतिर्लिंगों में प्रथम माना जाता है। इतिहास में इस मंदिर का कई बार पुनर्निर्माण हुआ, और आज यह अटूट आस्था का प्रतीक है।"
 ---
 Somnath, on the shore of the Arabian Sea in Gujarat, is honoured as the first of the twelve Jyotirlingas. The temple has been rebuilt many times through history and stands today as a symbol of faith that endures.

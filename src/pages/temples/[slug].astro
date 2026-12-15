@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import AartiRow from '../../components/AartiRow.astro';
 import LivePlayer from '../../components/LivePlayer.astro';
+import Bilingual from '../../components/Bilingual.astro';
 import { getCollection, getEntry, render } from 'astro:content';
 import { publishedTemples } from '../../lib/aartis';
 
@@ -43,12 +44,13 @@ const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.ci
     <div style="flex:2 1 540px;min-width:0;display:flex;flex-direction:column;gap:28px">
       <div>
         <h2 style="font-size:26px;margin-bottom:10px">About the temple <span class="hi" style="font-size:20px">· मंदिर के बारे में</span></h2>
-        <div class="prose"><Content /></div>
+        <Bilingual id="about" hi={d.about_hi}><Content /></Bilingual>
       </div>
       {story && (
         <div style="background:var(--soft);border-radius:18px;padding:24px">
           <p class="eyebrow">The story{story.data.source && ` · ${story.data.source}`}</p>
-          <h3 style="font-size:22px;margin-bottom:8px">{story.data.title}</h3>
+          <h3 style="font-size:22px;margin-bottom:4px">{story.data.title}</h3>
+          {story.data.title_hi && <p class="hi" lang="hi" style="margin:0 0 8px;font-size:19px">{story.data.title_hi}</p>}
           <p class="muted" style="margin:0 0 10px">{story.data.summary}</p>
           <a href={`/stories/${story.id}/`} style="font-weight:600">Read the story →</a>
         </div>

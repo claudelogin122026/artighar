@@ -16,6 +16,7 @@ const temples = defineCollection({
     youtube_video_id: z.string().optional(),
     stream_permission: z.boolean().default(false),
     official_live_url: z.string().url().optional(),
+    about_hi: z.string().optional(),
     aartis: z.array(z.object({
       name: z.string(),
       time: z.string().regex(/^\d{2}:\d{2}$/, 'Use 24-hour HH:MM'),
@@ -39,6 +40,8 @@ const stories = defineCollection({
     title: z.string(),
     title_hi: z.string().optional(),
     summary: z.string(),
+    summary_hi: z.string().optional(),
+    body_hi: z.string().optional(),
     type: z.enum(['Temple story', 'Vrat katha', 'Festival story', 'Deity story']),
     deity: z.enum(deities).optional(),
     temple: z.string().optional(),

@@ -23,5 +23,6 @@ offer_pujas: true
 featured: true
 seo_title: Mahakaleshwar Live Darshan & Aarti Timings | ArtiGhar
 seo_description: Watch Mahakal live darshan and Bhasma Aarti from Ujjain. Today's aarti timings, story and festivals.
+about_hi: "महाकालेश्वर एकमात्र दक्षिणमुखी ज्योतिर्लिंग है, और यहाँ का शिवलिंग स्वयंभू माना जाता है। यह मंदिर उज्जैन में शिप्रा नदी के तट पर स्थित है। भोर से पहले होने वाली भस्म आरती भारत के सबसे प्रतीक्षित दर्शनों में से एक है।"
 ---
 Mahakaleshwar is the only south-facing (Dakshinamukhi) Jyotirlinga, and the lingam is believed to be swayambhu, self-manifested. It stands in Ujjain on the banks of the Shipra river. The Bhasma Aarti before dawn is one of the most sought-after darshans in India.

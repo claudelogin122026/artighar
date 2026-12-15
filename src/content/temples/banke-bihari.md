@@ -12,5 +12,6 @@ aartis:
   - { name: Shayan Aarti, time: "20:30" }
 festivals: [Janmashtami, Holi, Sharad Purnima]
 featured: true
+about_hi: "बांके बिहारी जी वृंदावन में श्रीकृष्ण का अत्यंत प्रिय स्वरूप हैं। यहाँ दर्शन क्षण-क्षण में होते हैं; परदा बार-बार डाला जाता है, ताकि भक्तों के मन में एक और झलक की लालसा बनी रहे।"
 ---
 Banke Bihari Ji is the beloved form of Krishna in Vrindavan. Darshan here is given in short glimpses, with curtains drawn again and again, so that devotees long for one more look.
