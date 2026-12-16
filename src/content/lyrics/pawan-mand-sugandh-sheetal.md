@@ -31,22 +31,22 @@ body_hi: |
   कोटि तीर्थ भवेत पुण्य, प्राप्यते फलदायकम्॥
 ---
 Pavan manda sugandh shital, hem mandir shobhitam  
-Nikat ganga bahat nirmal, shri badrinath vishvambharam
+Nikat ganga bahat nirmal, shri badrinath vishwambharam
 
-Shesh sumiran karat nishadin, dharat dhyan maheshvaram  
-Ved brahma karat stuti, shri badrinath vishvambharam
+Shesh sumiran karat nishadin, dharat dhyan maheshwaram  
+Ved brahma karat stuti, shri badrinath vishwambharam
 
 Shakti gauri ganesh sharad, narad muni uchcharanam  
-Jog dhyan apar lila, shri badrinath vishvambharam
+Jog dhyan apar lila, shri badrinath vishwambharam
 
 Indra chandra kuber dhuni kar, dhup dip prakashitam  
-Siddh munijan karat jai jai, badrinath vishvambharam
+Siddh munijan karat jai jai, badrinath vishwambharam
 
 Yaksha kinnar karat kautuk, jnan gandharva prakashitam  
-Shri lakshmi kamala chanvaradol, shri badrinath vishvambharam
+Shri lakshmi kamala chanvaradol, shri badrinath vishwambharam
 
-Kailash men ek dev niranjan, shail shikhar maheshvaram  
-Rajayudhishthir karat stuti, shri badrinath vishvambharam
+Kailash men ek dev niranjan, shail shikhar maheshwaram  
+Rajayudhishthir karat stuti, shri badrinath vishwambharam
 
 Shri badraji ke pancha ratna, par̤hat pap vinashanam  
 Koti tirth bhavet punya, prapyate phaladayakam

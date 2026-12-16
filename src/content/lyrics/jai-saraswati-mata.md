@@ -57,7 +57,7 @@ Vidya jnan pradayini, jnan prakash bharo
 Moh ajnan aur timir ka, jag se nash karo  
 *Jai jai sarasvati mata*
 
-Dhup dip phal meva, ma~ svikar karo  
+Dhup dip phal meva, ma~ swikar karo  
 Jnanachakshu de mata, jag nistar karo  
 *Jai jai sarasvati mata*
 

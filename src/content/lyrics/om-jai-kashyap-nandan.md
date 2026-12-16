@@ -41,7 +41,7 @@ Om jai kashyap nandan, prabhu jai aditi nandan
 Tribhuvan timir nikandan, bhakta hriday chandan  
 *Om jai kashyap nandan*
 
-Sapta ashvarath rajit, ek chakradhari  
+Sapta ashwarath rajit, ek chakradhari  
 Duhkhahari, sukhakari, manas malahari  
 *Om jai kashyap nandan*
 
@@ -50,7 +50,7 @@ Agha-dala-dalan divakar, divya kiran mali
 *Om jai kashyap nandan*
 
 Sakal sukarma prasavita, savita shubhakari  
-Vishva vilochan mochan, bhava-bandhan bhari  
+Vishwa vilochan mochan, bhava-bandhan bhari  
 *Om jai kashyap nandan*
 
 Kamal samuh vikasak, nashak tray tapa  

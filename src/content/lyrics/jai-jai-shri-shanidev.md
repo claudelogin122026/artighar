@@ -46,7 +46,7 @@ Loha til tel ur̤ad mahishi ati pyari
 *Jai jai shri shanidev*
 
 Dev danuj rishi muni sumirat nar nari  
-Vishvanath dharat dhyan sharan hain tumhari  
+Vishwanath dharat dhyan sharan hain tumhari  
 *Jai jai shri shanidev*
 
 ### Meaning

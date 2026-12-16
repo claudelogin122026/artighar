@@ -89,11 +89,11 @@ Jai adya shakti, ma jai adya shakti,
 Akhanda brahmanda nipajavyan, padave pragatyan ma.  
 *Om jayo jayo Ma Jagdambe*
 
-Dvitiya beu svarup, shivashakti janun, ma shivashakti janun,  
+Dwitiya beu swarup, shivashakti janun, ma shivashakti janun,  
 Brahma ganapati gaye, har gaye har ma.  
 *Om jayo jayo Ma Jagdambe*
 
-Tritiya tran svarup, tribhuvanaman bethan, ma tribhuvanaman bethan,  
+Tritiya tran swarup, tribhuvanaman bethan, ma tribhuvanaman bethan,  
 Traya thaki taraveni, tun taraveni ma.  
 *Om jayo jayo Ma Jagdambe*
 
@@ -154,7 +154,7 @@ Soḻ sahastra tyan sohiye, kshama karo gauri, ma daya karo gauri.
 *Om jayo jayo Ma Jagdambe*
 
 Shivashaktini arati, je koi gashe, ma je bhave gashe,  
-Bhane shivananda svami, sukh sampatti thashe, har kailase jashe, ma amba duhkh harashe.  
+Bhane shivananda swami, sukh sampatti thashe, har kailase jashe, ma amba duhkh harashe.  
 *Om jayo jayo Ma Jagdambe*
 
 Bhav na janun, bhakti na janun, nav janun seva, ma nav janun seva,  

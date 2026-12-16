@@ -41,7 +41,7 @@ body_hi: |
   कहत शिवानंद स्वामी सुख संपति पावे॥  
   *ॐ जय शिव ओंकारा॥*
 ---
-Om jai shiv omkara, svami jai shiv omkara  
+Om jai shiv omkara, swami jai shiv omkara  
 Brahma, vishnu, sadashiv, arddhangi dhara
 
 Ekanan chaturanan panchanan raje  
@@ -56,7 +56,7 @@ Akshamala vanamala mundamala dhari
 Chandan mrigamad sohai, bhale shashidhari  
 *Om jai shiv omkara*
 
-Shvetambar pitambar baghambar ange  
+Shwetambar pitambar baghambar ange  
 Sanakadik garunadik bhutadik sange  
 *Om jai shiv omkara*
 
@@ -68,8 +68,8 @@ Brahma vishnu sadashiv janat aviveka
 Pranavakshar men shobhit ye tinon eka  
 *Om jai shiv omkara*
 
-Trigunasvami ji ki arati jo koi nar gave  
-Kahat shivananda svami sukh sampati pave  
+Trigunaswami ji ki arati jo koi nar gave  
+Kahat shivananda swami sukh sampati pave  
 *Om jai shiv omkara*
 
 ### Meaning

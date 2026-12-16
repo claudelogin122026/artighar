@@ -110,7 +110,7 @@ Shrimalaketu men rajat, koti ratan jyoti
 *Om jai ambe gauri*
 
 Shri ambeji ki arati, jo koi nar gave  
-Kahat shivananda svami, sukha-sampati pave  
+Kahat shivananda swami, sukha-sampati pave  
 *Om jai ambe gauri*
 
 ### Meaning

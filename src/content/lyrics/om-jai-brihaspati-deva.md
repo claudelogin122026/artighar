@@ -42,7 +42,7 @@ Chhin chhin bhog lagau~, kadali phal meva
 *Om jai brihaspati deva*
 
 Tum puran paramatma, tum antaryami  
-Jagatapita jagadishvar, tum sabake svami  
+Jagatapita jagadishwar, tum sabake swami  
 *Om jai brihaspati deva*
 
 Charanamrit nij nirmal, sab patak harta  
@@ -50,7 +50,7 @@ Sakal manorath dayak, kripa karo bharta
 *Om jai brihaspati deva*
 
 Tan, man, dhan arpan kar, jo jan sharan par̤e  
-Prabhu prakat tab hokar, akar dvar khar̤e  
+Prabhu prakat tab hokar, akar dwar khar̤e  
 *Om jai brihaspati deva*
 
 Dinadayal dayanidhi, bhaktan hitakari  

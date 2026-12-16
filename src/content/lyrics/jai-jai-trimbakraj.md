@@ -42,22 +42,22 @@ Vibhutimala jata sundar gajacharmambaradhara ho dhru.
 Padalen gohatyechen patak gautamarishichya shirin ho  
 Tyanen tap mandilen dhyana anuni tuj antarin ho  
 Prasanna houni tyaten snana didhali godavari ho  
-Audumbaramuḻin pragate pavan trailokyaten kari ho jai1
+Audumbaramuḻin pragate pavan trailokyaten kari ho jai
 
 Dhanya kushavartacha mahima vache varnun kiti ho  
-Anikahi bahu tirthen gangadvaradik parvatin ho  
+Anikahi bahu tirthen gangadwaradik parvatin ho  
 Vandan marjan kariti tyanche mahadosh nasati ho  
-Tujhiya darshanamatren prani muktiten pavati ho jai2
+Tujhiya darshanamatren prani muktiten pavati ho jai
 
 Brahmagirichi bhaven jyala pradakshina jari ghade ho  
 Tain tain kaya kashte janva janva charanin rupati khade ho  
 Tanva tanva punya vishesh kilmish avaghen tyanchen jhade ho  
-Kevaḻ to shivarup kaḻ tyachya payan pade ho jai3
+Kevaḻ to shivarup kaḻ tyachya payan pade ho jai
 
 Lavuniyan nijabhajanin sakaḻahi puravisi manakamana ho  
 Santati sampati desi antin chukavisi yamayatana ho  
 Shiv shiv nam japatan vate ananda majhya mana ho  
-Gosavinandan visare sansarayatana ho jai jai4
+Gosavinandan visare sansarayatana ho jai jai
 
 ### Meaning
 Glory to Trimbakraj, lord of Girija, bearer of the Ganga, holder of the trident, blue-throated, crowned with the moon, riding the bull, adorned with serpents, ash and matted hair. When the sage Gautam bore the sin of killing a cow, he meditated on Shiva, who was pleased and gave him the Godavari to bathe in; it emerged at the root of an udumbar tree and purifies the three worlds. Blessed is Kushavarta; whoever bows there and sees the Lord is freed. Walking around Brahmagiri with devotion, every stone that hurts the feet washes away sin. Shiva fulfils all wishes, gives children and wealth and saves from Yama; chanting his name, says Gosavinandan, the pain of the world is forgotten.

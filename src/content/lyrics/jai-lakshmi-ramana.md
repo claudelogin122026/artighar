@@ -45,15 +45,15 @@ body_hi: |
   ऋद्धि-सिद्धि सुख-संपत्ति, सहज रूप पावे॥  
   *ॐ जय लक्ष्मी रमणा॥*
 ---
-Jai lakshmi ramana, svami jai lakshmi ramana  
-Satyanarayan svami, jan patak harana  
+Jai lakshmi ramana, swami jai lakshmi ramana  
+Satyanarayan swami, jan patak harana  
 *Om jai lakshmi ramana*
 
 Ratna jar̤it sinhasan, adbhut chhavi rajai  
 Narad karat nirajan, ghanta dhvani bajai  
 *Om jai lakshmi ramana*
 
-Prakat bhaye kali karan, dvij ko darsha diyo  
+Prakat bhaye kali karan, dwij ko darsha diyo  
 Bur̤ha brahman banakar, kanchan mahal kiyo  
 *Om jai lakshmi ramana*
 

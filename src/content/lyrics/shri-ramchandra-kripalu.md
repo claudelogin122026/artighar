@@ -25,19 +25,19 @@ body_hi: |
   मम हृदय कंज निवास कुरु, कामादि खलदल गंजनं॥५॥
 ---
 Shri ramachandra kripalu bhaju man, haran bhavabhay darunam  
-Nav kanja lochan kanja mukh, kar kanja pad kanjarunam1
+Nav kanja lochan kanja mukh, kar kanja pad kanjarunam
 
 Kandarpa aganit amit chhavi, nav nil nirad sundaram  
-Patapit manahu~ tar̤it ruchi shuchi, naumi janak sutavaram2
+Patapit manahu~ tar̤it ruchi shuchi, naumi janak sutavaram
 
 Bhaju dinabandhu dinesh danav, daitya vansha nikandanam  
-Raghunanda ananda kanda koshal, chanda dasharath nandanam3
+Raghunanda ananda kanda koshal, chanda dasharath nandanam
 
 Shir mukut kundal tilak, charu udaru anga vibhushanam  
-Ajanu bhuj shar chap dhar, sangram jit kharadushanam4
+Ajanu bhuj shar chap dhar, sangram jit kharadushanam
 
 Iti vadati tulasidas shankar, shesh muni man ranjanam  
-Mam hriday kanja nivas kuru, kamadi khaladal ganjanam5
+Mam hriday kanja nivas kuru, kamadi khaladal ganjanam
 
 ### Meaning
 O mind, worship the compassionate Shri Ramchandra, who removes the terrible fear of worldly existence. His eyes, face, hands and feet are like fresh red lotuses; his beauty surpasses countless Kamadevas and he is dark like a new rain cloud, his yellow garment shining like lightning. Worship the friend of the humble, the sun that destroys the demon clans, the joy of the Raghu line, son of Dasharath. Tulsidas prays: O delight of Shiva, Shesha and the sages, dwell in the lotus of my heart and destroy desire and all its evils.
