@@ -139,7 +139,7 @@ collections:
         label: Homepage
         file: src/data/home.json
         fields:
-          - { label: "Default colour theme", name: theme, widget: select, options: [{ label: "Ganga Prabhat (blue)", value: ganga }, { label: "Kesari (saffron, gold, copper)", value: saffron }], default: ganga }
+          - { label: "Default colour theme", name: theme, widget: select, options: [{ label: "Ganga Prabhat (blue)", value: ganga }, { label: "Kesari (saffron, gold, copper)", value: saffron }], default: saffron }
           - { label: Today's tithi (optional), name: tithi, widget: string, required: false }
           - { label: Mantra (Hindi), name: mantra, widget: string }
           - { label: Mantra (English line), name: mantra_en, widget: string }
