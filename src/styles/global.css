@@ -169,3 +169,6 @@ html[data-theme="saffron"] .footer { border-top: 3px solid transparent; border-i
 .theme-switch button { border: 0; background: transparent; font: inherit; font-size: 14px; font-weight: 600; padding: 6px 12px; min-height: 36px; border-radius: 999px; cursor: pointer; color: var(--muted); display: inline-flex; align-items: center; gap: 6px; }
 .theme-switch button[aria-pressed="true"] { background: var(--accent); color: #FFFDF8; }
 .theme-switch i { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+
+/* Hero: both columns end on the same line */
+@media (min-width: 961px) { .hero-left > .hero-fill, .hero-right > .hero-fill { flex: 1 1 auto; } }

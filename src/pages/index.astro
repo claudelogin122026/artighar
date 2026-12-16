@@ -24,7 +24,7 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
 <Base>
   <section class="hero-bg" style="background:var(--soft);position:relative">
     <div class="deco"><Diya size={66} class="hero-diya l" /><Diya size={66} class="hero-diya r" /></div>
-    <div class="wrap hero" style="padding-top:36px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start">
+    <div class="wrap hero" style="padding-top:36px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:32px;align-items:stretch">
       <!-- Left: words, mantra and today's schedule -->
       <div class="hero-left" style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:18px">
         <div>
@@ -40,12 +40,12 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
             <p style="margin:0;font-family:var(--font-hi);font-size:20px">{home.mantra} <span class="small muted" style="font-family:var(--font-body)">· {home.mantra_en}</span></p>
           </div>
         </div>
-        <div class="card" style="padding:18px">
+        <div class="card hero-fill" style="padding:18px">
           <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px">
             <h2 style="font-size:20px">Live &amp; next <span class="hi" style="font-size:17px">· आज की आरती</span></h2>
             <a href="/schedule/" class="small">Full day →</a>
           </div>
-          <div data-next="4" class="compact">
+          <div data-next="6" class="compact">
             {aartis.map((a) => <AartiRow a={a} />)}
             <p class="none-left muted" hidden>That's all for today. Tomorrow begins with the dawn aartis. <a href="/schedule/">See the schedule</a></p>
           </div>
