@@ -8,6 +8,7 @@ deity: Hanuman
 summary: "The aarti of Shri Balaji of Mehandipur, sung on Tuesdays, Saturdays and Hanuman Jayanti."
 summary_hi: "मेहंदीपुर के श्री बालाजी की आरती, जो मंगलवार, शनिवार और हनुमान जयंती पर गाई जाती है।"
 author: "Traditional"
+temple: mehandipur-balaji
 body_hi: |
   ॐ जय हनुमत वीरा, स्वामी जय हनुमत वीरा।  
   संकट मोचन स्वामी, तुम हो रणधीरा॥

@@ -1,13 +1,23 @@
 ---
+// Temple card: cover photo if set, otherwise a designed tile with the Hindi name.
 const { t } = Astro.props;
-const next = t.data.aartis[0];
+const d = t.data;
+const live = !!(d.youtube_channel_id || d.youtube_video_id || d.official_live_url);
 ---
-<a href={`/temples/${t.id}/`} class="card" style="color:var(--text);overflow:hidden;display:block">
-  {t.data.cover
-    ? <img src={t.data.cover} alt={t.data.name} style="width:100%;aspect-ratio:16/10;object-fit:cover" loading="lazy" />
-    : <div class="slot" style="aspect-ratio:16/10">{t.data.name}</div>}
-  <div style="padding:16px">
-    <p style="margin:0;font-weight:600">{t.data.name}</p>
-    <p class="small muted" style="margin:2px 0 0">{t.data.city} · {t.data.aartis.length} aartis daily</p>
+<a href={`/temples/${t.id}/`} class="card temple-card" data-state={d.state} data-deity={d.deity}>
+  {d.cover
+    ? <img src={d.cover} alt={d.name} style="width:100%;aspect-ratio:16/9;object-fit:cover" loading="lazy" />
+    : <div class="temple-tile" aria-hidden="true">
+        <svg class="tile-diya" viewBox="0 0 40 40" width="34" height="34"><path d="M20 4c3 5 4.5 8 2.2 11.2a2.8 2.8 0 0 1-4.4 0C15.5 12 17 9 20 4z" fill="var(--flame)"/><path d="M3 21c5 2 11 2.6 17 2.6S32 23 37 21c-1.4 7-7.6 12-17 12S4.4 28 3 21z" fill="var(--accent)"/></svg>
+        <span class="tile-hi" lang="hi">{d.name_hi ?? d.name}</span>
+      </div>}
+  <div style="padding:14px 16px 16px">
+    <p style="margin:0;font-weight:600;line-height:1.3">{d.name}</p>
+    <p class="small muted" style="margin:4px 0 0">{d.city}, {d.state}</p>
+    <p class="small" style="margin:8px 0 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+      <span class="tag">{d.deity}</span>
+      {d.aartis.length > 0 && <span class="muted">{d.aartis.length} aartis daily</span>}
+      {live && <span class="badge-live" style="font-size:11px;padding:2px 8px">LIVE</span>}
+    </p>
   </div>
 </a>

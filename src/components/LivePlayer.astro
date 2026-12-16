@@ -22,5 +22,5 @@ const fallbackUrl = d.official_live_url || (channel ? `https://www.youtube.com/c
       : <p class="player-sub">{fallbackUrl ? "Live darshan is streamed on the temple's official website." : 'Live darshan from this temple is coming soon.'}</p>}
     {fallbackUrl && <a class="btn" href={fallbackUrl} target="_blank" rel="noopener">Watch live darshan ↗</a>}
   </div>
-  <span class="badge-live player-badge" data-badge>● LIVE DARSHAN</span>
+  {(fixed || channel) && <span class="badge-live player-badge" data-badge>● LIVE DARSHAN</span>}
 </div>
