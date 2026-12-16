@@ -174,3 +174,7 @@ html[data-theme="saffron"] .footer { border-top: 3px solid transparent; border-i
 @media (min-width: 961px) { .hero-left > .hero-fill, .hero-right > .hero-fill { flex: 1 1 auto; } }
 .hero-title { font-size: clamp(24px, 6.4vw, 30px); line-height: 1.2; }
 @media (min-width: 961px) { .hero-title { font-size: clamp(24px, 2.1vw, 30px); white-space: nowrap; } }
+.live-more { display: flex; flex-wrap: nowrap; gap: 8px; align-items: center; overflow-x: auto; scrollbar-width: none; }
+.live-more::-webkit-scrollbar { display: none; }
+.live-more > * { flex: none; white-space: nowrap; }
+.live-more .chip { padding: 6px 14px 6px 8px; font-size: 15px; min-height: 40px; }

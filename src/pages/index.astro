@@ -61,8 +61,8 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
           </div>
           <LivePlayer t={liveTemple} />
           {liveOthers.length > 0 && (
-            <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
-              <span class="small muted" style="font-weight:600">More live darshan:</span>
+            <div class="live-more">
+              <span class="small muted" style="font-weight:600">More live:</span>
               {liveOthers.map((o) => <a href={`/temples/${o.id}/`} class="chip" style="gap:8px"><span class="badge-live" style="font-size:11px;padding:2px 8px">LIVE</span>{o.data.name.replace(/^Shri |^Shree /, '')}</a>)}
             </div>
           )}
