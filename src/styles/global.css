@@ -172,3 +172,5 @@ html[data-theme="saffron"] .footer { border-top: 3px solid transparent; border-i
 
 /* Hero: both columns end on the same line */
 @media (min-width: 961px) { .hero-left > .hero-fill, .hero-right > .hero-fill { flex: 1 1 auto; } }
+.hero-title { font-size: clamp(24px, 6.4vw, 30px); line-height: 1.2; }
+@media (min-width: 961px) { .hero-title { font-size: clamp(24px, 2.1vw, 30px); white-space: nowrap; } }
