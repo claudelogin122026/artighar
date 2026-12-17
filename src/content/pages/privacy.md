@@ -1,4 +1,5 @@
 ---
+description: "ArtiGhar privacy policy: what personal data we collect, why, who we share it with and your rights under India's DPDP Act, 2023."
 title: Privacy policy
 ---
 *Last updated: 16 December 2026*

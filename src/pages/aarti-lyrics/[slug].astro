@@ -15,7 +15,7 @@ const font = fontHref(d.language);
 const temple = d.temple ? await getEntry('temples', d.temple) : undefined;
 const more = (await getCollection('lyrics', (x) => x.data.published && x.id !== l.id)).slice(0, 4);
 ---
-<Base title={`${d.title} Aarti Lyrics${d.language !== 'Hindi' ? ` in ${d.language}` : ''} | ${d.title_hi}`} description={`${d.summary} ${d.summary_hi ?? ''}`} active="lyrics">
+<Base title={(() => { const en = `${d.title} Aarti Lyrics${d.language !== 'Hindi' ? ` in ${d.language}` : ''}`; return d.title_hi && (en.length + d.title_hi.length) < 56 ? `${en} | ${d.title_hi}` : en; })()} description={`${d.summary} ${d.summary_hi ?? ''}`} active="lyrics">
   {font && <link slot="head" href={font} rel="stylesheet" />}
   <article class="wrap section" style="max-width:1200px">
     <p class="small muted" style="margin:0 0 16px"><a href="/aarti-lyrics/">Aarti Lyrics</a> › <a href={`/aarti-lyrics/state/${stateSlug(d.state)}/`}>{d.state}</a> › {d.deity}</p>

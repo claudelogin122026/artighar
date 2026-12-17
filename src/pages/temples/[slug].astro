@@ -28,9 +28,10 @@ const autoFaqs = [
   { q: `Which deity is worshipped at ${d.name}?`, a: `${d.name} in ${d.city}, ${d.state} is a ${d.deity === 'Other' ? 'Hindu' : d.deity} temple${d.group ? ` and one of the ${d.group}` : ''}.` },
 ];
 const faqs = [...d.faqs, ...autoFaqs.filter((f) => !d.faqs.some((x) => x.q.toLowerCase() === f.q.toLowerCase()))];
+const autoDesc = `${d.name}, ${d.city} (${d.state}): live darshan, aarti timings, history${d.festivals.length ? `, ${d.festivals.slice(0, 2).join(' & ')}` : ''}, how to reach and FAQs.`;
 const kw = [...d.keywords, `${d.name} live darshan`, `${d.name} aarti timings`, `${d.name} history`, `${d.city} temple`, d.name_hi && `${d.name_hi} दर्शन`, d.group].filter(Boolean);
 const ld = [
-  { '@context': 'https://schema.org', '@type': 'HinduTemple', name: d.name, alternateName: d.name_hi, description: d.seo_description, image: d.cover, url: new URL(Astro.url.pathname, Astro.site).href,
+  { '@context': 'https://schema.org', '@type': 'HinduTemple', name: d.name, alternateName: d.name_hi, description: d.seo_description ?? autoDesc, image: d.cover, url: new URL(Astro.url.pathname, Astro.site).href,
     address: { '@type': 'PostalAddress', addressLocality: d.city, addressRegion: d.state, addressCountry: 'IN' }, keywords: kw.join(', ') },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -41,7 +42,7 @@ const ld = [
 const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.city, state: d.state, deity: d.deity }))
   .sort((a, b) => a.time.localeCompare(b.time));
 ---
-<Base title={d.seo_title ?? `${d.name} live darshan & aarti timings`} description={d.seo_description} active="temples" image={d.cover} keywords={kw.join(', ')}>
+<Base title={d.seo_title ?? `${d.name} live darshan & aarti timings`} description={d.seo_description ?? autoDesc} active="temples" image={d.cover} keywords={kw.join(', ')}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <section style="background:var(--soft)">
     <div class="wrap" style="padding-top:20px;padding-bottom:40px">

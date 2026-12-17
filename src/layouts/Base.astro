@@ -7,8 +7,9 @@ const defaultTheme = home.theme === 'saffron' ? 'saffron' : 'ganga';
 
 interface Props { title?: string; description?: string; active?: string; image?: string; keywords?: string; }
 const { title, description, active = '', image, keywords } = Astro.props;
-const fullTitle = title ? `${title} | ArtiGhar` : 'ArtiGhar · Live Aarti, Darshan & Puja';
-const desc = description ?? 'Watch live aarti from India\'s temples, follow today\'s aarti schedule and read the stories behind each temple.';
+const fullTitle = title ? (title.length > 56 ? title : `${title} | ArtiGhar`) : 'ArtiGhar · Live Aarti, Darshan & Puja';
+const rawDesc = description ?? 'Watch live aarti from India\'s temples, follow today\'s aarti schedule and read the stories behind each temple.';
+const desc = rawDesc.length > 160 ? rawDesc.slice(0, 157).replace(/\s+\S*$/, '') + '…' : rawDesc;
 const nav = [
   ['/schedule/', "Today's Aarti", 'schedule'],
   ['/aarti-lyrics/', 'Aarti Lyrics', 'lyrics'],
