@@ -52,7 +52,7 @@ const slides = temples.map((t) => ({
     slides.forEach(function (s) {
       if (s.dataset.video || !s.dataset.channel) return;
       fetch('/api/live?channel=' + s.dataset.channel + '&t=' + bucket).then(function (r) { return r.json(); }).then(function (j) {
-        if (j && j.videoId) { s.dataset.video = j.videoId; s.querySelector('.lc-thumb').src = 'https://i.ytimg.com/vi/' + j.videoId + '/hqdefault_live.jpg'; if (!j.live) s.querySelector('.lc-badge').textContent = 'RECENT DARSHAN'; else { s.dataset.live = '1'; if (!touched && !playing && !slides[cur].dataset.live) show(+s.dataset.i); } }
+        if (j && j.videoId) { s.dataset.video = j.videoId; if (j.embed === false) s.dataset.noembed = '1'; s.querySelector('.lc-thumb').src = 'https://i.ytimg.com/vi/' + j.videoId + '/hqdefault_live.jpg'; if (!j.live) s.querySelector('.lc-badge').textContent = 'RECENT DARSHAN'; else { s.dataset.live = '1'; if (!touched && !playing && !slides[cur].dataset.live) show(+s.dataset.i); } }
         else hide(s);
       }).catch(function () { hide(s); });
     });
@@ -77,6 +77,7 @@ const slides = temples.map((t) => ({
 
     function play(s) {
       if (!s.dataset.video) return;
+      if (s.dataset.noembed) { window.open('https://www.youtube.com/watch?v=' + s.dataset.video, '_blank', 'noopener'); return; }
       playing = true; clearTimeout(timer); restartBar();
       var f = document.createElement('iframe');
       f.src = 'https://www.youtube-nocookie.com/embed/' + s.dataset.video + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';

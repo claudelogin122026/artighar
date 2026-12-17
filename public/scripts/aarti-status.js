@@ -84,6 +84,12 @@
       .then(function (r) { return r.json(); })
       .then(function (j) {
         if (!j.videoId) { if (msg) msg.textContent = 'Not live right now. Please check back at the next aarti.'; return; }
+        if (j.embed === false) {
+          if (msg) msg.textContent = (j.live ? 'Live now' : 'Latest darshan') + ' — the temple allows this video to be watched on YouTube only.';
+          var a = document.createElement('a'); a.className = 'btn'; a.href = 'https://www.youtube.com/watch?v=' + j.videoId; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Watch on YouTube ↗';
+          if (msg && !off.querySelector('a.btn')) msg.after(a);
+          return;
+        }
         frame.src = 'https://www.youtube-nocookie.com/embed/' + j.videoId + '?' + p.dataset.params;
         frame.hidden = false; off.hidden = true;
         if (!j.live && badge) badge.textContent = 'RECENT DARSHAN';

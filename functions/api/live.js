@@ -41,14 +41,18 @@ async function latest(channel) {
   return pick ? { videoId: pick.id, live: false, title: pick.title } : null;
 }
 
+async function embeddable(id) {
+  try { const r = await fetch(`https://www.youtube.com/oembed?format=json&url=${encodeURIComponent('https://www.youtube.com/watch?v=' + id)}`, { cf: { cacheTtl: 3600 } }); return r.ok; } catch { return true; }
+}
+
 export async function onRequestGet({ request }) {
   const channel = new URL(request.url).searchParams.get('channel') || '';
   if (!/^UC[\w-]{22}$/.test(channel)) return Response.json({ error: 'bad channel' }, { status: 400 });
   try {
     const now = await liveNow(channel);
-    if (now) return Response.json(now, { headers: { 'cache-control': 'public, max-age=60, s-maxage=120' } });
+    if (now) { now.embed = await embeddable(now.videoId); return Response.json(now, { headers: { 'cache-control': 'public, max-age=60, s-maxage=120' } }); }
     const last = await latest(channel);
-    if (last) return Response.json(last, { headers: { 'cache-control': 'public, max-age=120, s-maxage=300' } });
+    if (last) { last.embed = await embeddable(last.videoId); return Response.json(last, { headers: { 'cache-control': 'public, max-age=120, s-maxage=300' } }); }
     return Response.json({ videoId: null, live: false, title: '' }, { headers: { 'cache-control': 'no-store' } });
   } catch {
     return Response.json({ videoId: null, live: false }, { headers: { 'cache-control': 'no-store' } });
