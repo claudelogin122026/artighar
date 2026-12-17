@@ -534,3 +534,12 @@ html .site-header, html[data-theme] .site-header { background: var(--maroon) var
 .menu-sheet hr, .menu-sheet .theme-switch { grid-column: 1 / -1; }
 .menu-sheet hr { margin: 4px; }
 @media (max-width: 400px) { .menu-sheet { width: calc(100vw - 24px); right: -8px; } }
+
+/* ---- Dark mode: keep the hero and cards in the same dark family (no light patches) ---- */
+html[data-mode="dark"] .hero-bg, html[data-mode="dark"][data-theme] .hero-bg {
+  background: radial-gradient(circle at 12% 0%, rgba(110,36,16,.55) 0, rgba(110,36,16,0) 45%), radial-gradient(circle at 100% 100%, rgba(87,25,8,.5) 0, rgba(87,25,8,0) 42%), var(--bg) !important; }
+html[data-mode="dark"] .page-hero { background: radial-gradient(circle at 10% 0%, rgba(110,36,16,.45) 0, rgba(110,36,16,0) 50%), var(--soft); }
+html[data-mode="dark"] .tithi, html[data-mode="dark"][data-theme] .tithi { background: linear-gradient(180deg, #2C1A10, var(--soft) 70%); }
+html[data-mode="dark"] h1, html[data-mode="dark"][data-theme] h1 { color: #FBE3C6; }
+html[data-mode="dark"] .site-header { border-bottom-color: rgba(243,198,119,.45); }
+html[data-mode="dark"] .page-hero::before, html[data-mode="dark"] .hero-bg::before { opacity: .07; }
