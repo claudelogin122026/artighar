@@ -1,0 +1,16 @@
+---
+page_address: sankat-mochan-varanasi
+name: "Sankat Mochan Hanuman Temple"
+name_hi: "संकट मोचन हनुमान मंदिर"
+city: "Varanasi"
+state: Uttar Pradesh
+deity: Hanuman
+festivals: ["Hanuman Jayanti", "Sankat Mochan Sangeet Samaroh", "Every Tuesday and Saturday"]
+opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
+how_to_reach: "Near Banaras Hindu University on Durgakund Road, about 6 km from Varanasi Junction."
+about_hi: "वाराणसी का संकट मोचन मंदिर गोस्वामी तुलसीदास से जुड़ा है, जिन्हें यहीं हनुमान जी के दर्शन हुए माने जाते हैं। मंगलवार और शनिवार को यहाँ हनुमान चालीसा और सुंदरकांड का पाठ होता है, और बेसन के लड्डू का प्रसाद चढ़ता है।"
+seo_title: "Sankat Mochan Hanuman Temple \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+---
+Sankat Mochan, "the reliever of troubles", is one of the most loved Hanuman temples in Varanasi. Its founding is linked to Goswami Tulsidas, author of the Ramcharitmanas, who is believed to have had a vision of Hanuman here.
+
+Devotees offer besan laddus, and every year the temple hosts the Sankat Mochan Sangeet Samaroh, a festival of classical music held around Hanuman Jayanti.

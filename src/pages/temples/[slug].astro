@@ -33,7 +33,7 @@ const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.ci
         <aside class="card" style="flex:1 1 300px;min-width:0;padding:20px">
           <h2 style="font-size:20px">Aarti timings</h2>
           <p class="hi" style="margin:0 0 8px">आरती का समय</p>
-          {rows.length ? rows.map((a) => <AartiRow a={a} showTemple={false} />) : <p class="muted">Timings coming soon.</p>}
+          {rows.length ? rows.map((a) => <AartiRow a={a} showTemple={false} />) : <><p style="margin:0 0 8px">{d.opening_hours ?? "Timings coming soon."}</p><p class="small muted" style="margin:0">Exact aarti times to be confirmed with the temple.</p></>}
           <p class="small muted" style="margin:12px 0 0">India time (IST). Timings can change with season and festivals.</p>
         </aside>
       </div>

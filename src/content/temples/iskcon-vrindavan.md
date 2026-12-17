@@ -1,0 +1,22 @@
+---
+page_address: iskcon-vrindavan
+name: "ISKCON Krishna Balaram Mandir"
+name_hi: "इस्कॉन कृष्ण बलराम मंदिर"
+city: "Vrindavan"
+state: Uttar Pradesh
+deity: Krishna
+aartis:
+  - { name: "Mangla Aarti", time: "04:30" }
+  - { name: "Shringar Darshan", time: "07:15" }
+  - { name: "Raj Bhog Aarti", time: "12:00" }
+  - { name: "Sandhya Aarti", time: "18:30" }
+  - { name: "Shayan Aarti", time: "20:30" }
+festivals: ["Janmashtami", "Radhashtami", "Gaura Purnima", "Kartik (Damodar) month"]
+opening_hours: "About 4:10 AM to 1:00 PM and 4:00 PM to 8:45 PM. Aarti times can shift slightly with the season."
+how_to_reach: "On Bhaktivedanta Swami Marg, Raman Reti, Vrindavan, about 12 km from Mathura Junction."
+about_hi: "वृंदावन का इस्कॉन कृष्ण बलराम मंदिर 1975 में श्रील प्रभुपाद ने स्थापित किया। यहाँ कृष्ण-बलराम, राधा-श्यामसुंदर और गौर-निताई के विग्रह हैं। दिन भर हरे कृष्ण कीर्तन चलता रहता है।"
+seo_title: "ISKCON Krishna Balaram Mandir \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+---
+The Krishna Balaram Mandir was opened in 1975 by A.C. Bhaktivedanta Swami Prabhupada, founder of ISKCON, at Raman Reti in Vrindavan. Its three altars hold Krishna and Balaram, Radha-Shyamasundar, and Gaura-Nitai.
+
+The Hare Krishna kirtan runs through the day, and the temple draws devotees from all over the world, especially during Kartik month.
