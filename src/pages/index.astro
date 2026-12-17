@@ -28,7 +28,7 @@ const liveAll = (await publishedTemples()).filter((t) => t.data.youtube_channel_
 const puja = home.featured_puja ? await getEntry('pujas', home.featured_puja) : undefined;
 const deities = ['Shiva', 'Vishnu', 'Devi Maa', 'Krishna', 'Ram', 'Hanuman', 'Ganesh', 'Sai Baba'];
 const buildDay = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10);
-const upcoming = events.filter((e) => e.date >= buildDay && e.type !== 'vrat').slice(0, 30);
+const upcoming = events.filter((e) => e.date >= buildDay && e.type !== 'vrat').slice(0, 16);
 const bigNext = events.filter((e) => e.date >= buildDay && (e.type === 'festival' || e.type === 'ekadashi')).slice(0, 12);
 const quick = [['/live/', 'Live Darshan', 'live'], ['/calendar/', 'Calendar', 'calendar'], ['/schedule/', "Today's Aarti", 'aarti'], ['/aarti-lyrics/', 'Aarti Lyrics', 'book'], ['/sanatan/mantras/', 'Mantra & Chalisa', 'mantra'], ['/temples/', 'Temples', 'temple'], ['/yatra/12-jyotirlinga/', 'Tirth Yatra', 'yatra'], ['/sanatan/', 'Sanatan', 'om']];
 const totalTemples = (await publishedTemples()).length;
