@@ -2,6 +2,9 @@
 import Base from '../../layouts/Base.astro';
 import TempleCard from '../../components/TempleCard.astro';
 import { publishedTemples } from '../../lib/aartis';
+import yatras from '../../data/yatras.json';
+import deityPages from '../../data/deities.json';
+const sslug = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 const temples = await publishedTemples();
 const states = [...new Set(temples.map((t) => t.data.state))]
@@ -15,6 +18,8 @@ const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
     <div class="wrap" style="padding-top:36px;padding-bottom:28px">
       <h1 style="font-size:clamp(30px,4vw,40px)">Temples</h1>
       <p class="hi" style="margin:4px 0 16px;font-size:22px">मंदिर · {temples.length} temples</p>
+      <p class="small" style="margin:0 0 8px;font-weight:600">Pilgrimage circuits · तीर्थ यात्रा</p>
+      <div class="chips" style="margin-bottom:14px">{yatras.map((y) => <a class="chip" href={`/yatra/${y.slug}/`}>{y.h1.replace(/^The /, '')}</a>)}{Object.values(deityPages).map((d) => <a class="chip" href={`/temples/of/${d.slug}/`}>{d.h1}</a>)}</div>
       <p class="small" style="margin:0 0 8px;font-weight:600">By state · राज्य अनुसार</p>
       <div class="chips" data-tfilter="state">
         <button type="button" class="chip" aria-pressed="true" data-v="">All</button>
@@ -30,7 +35,7 @@ const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
   <div class="wrap section">
     {states.map(({ s, list }) => (
       <section class="state-group" data-group={s} id={slug(s)} style="margin-bottom:40px;scroll-margin-top:24px">
-        <h2 style="font-size:24px;margin-bottom:16px">{s} <span class="muted" style="font-size:16px;font-weight:500">· {list.length}</span></h2>
+        <h2 style="font-size:24px;margin-bottom:16px"><a href={`/temples/in/${sslug(s)}/`} style="color:inherit">Temples in {s}</a> <span class="muted" style="font-size:16px;font-weight:500">· {list.length}</span></h2>
         <div class="grid">{list.map((t) => <TempleCard t={t} />)}</div>
       </section>
     ))}

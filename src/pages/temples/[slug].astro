@@ -4,6 +4,8 @@ import AartiRow from '../../components/AartiRow.astro';
 import LivePlayer from '../../components/LivePlayer.astro';
 import Bilingual from '../../components/Bilingual.astro';
 import TemplePhoto from '../../components/TemplePhoto.astro';
+import yatras from '../../data/yatras.json';
+import deityPages from '../../data/deities.json';
 import { getCollection, getEntry, render } from 'astro:content';
 import { publishedTemples } from '../../lib/aartis';
 
@@ -17,6 +19,10 @@ const { Content } = await render(t);
 const story = d.story ? await getEntry('stories', d.story) : undefined;
 const pujas = d.offer_pujas ? (await getCollection('pujas', (p) => p.data.published && p.data.temple === t.id)) : [];
 const more = (await publishedTemples()).filter((x) => x.id !== t.id && x.data.deity === d.deity).slice(0, 4);
+const sslug = (x) => x.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const stateUrl = `/temples/in/${sslug(d.state)}/`;
+const circuits = yatras.filter((y) => y.temples.includes(t.id));
+const deityPage = deityPages[d.deity];
 const hasLive = !!(d.youtube_video_id || d.youtube_channel_id);
 const fmt = (hm) => { const [h, m] = hm.split(':').map(Number); return `${((h + 11) % 12) + 1}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
 const sortedA = [...d.aartis].sort((a, b) => a.time.localeCompare(b.time));
@@ -37,7 +43,8 @@ const ld = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: new URL('/', Astro.site).href },
     { '@type': 'ListItem', position: 2, name: 'Temples', item: new URL('/temples/', Astro.site).href },
-    { '@type': 'ListItem', position: 3, name: d.name } ] },
+    { '@type': 'ListItem', position: 3, name: d.state, item: new URL(stateUrl, Astro.site).href },
+    { '@type': 'ListItem', position: 4, name: d.name } ] },
 ];
 const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.city, state: d.state, deity: d.deity }))
   .sort((a, b) => a.time.localeCompare(b.time));
@@ -46,7 +53,7 @@ const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.ci
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <section style="background:var(--soft)">
     <div class="wrap" style="padding-top:20px;padding-bottom:40px">
-      <p class="small muted" style="margin:0 0 16px"><a href="/">Home</a> › <a href="/temples/">Temples</a> › {d.name}</p>
+      <p class="small muted" style="margin:0 0 16px"><a href="/">Home</a> › <a href="/temples/">Temples</a> › <a href={stateUrl}>{d.state}</a> › {d.name}</p>
       <div style="display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start">
         <div style="flex:2 1 540px;min-width:0">
           {hasLive || !d.cover ? <LivePlayer t={t} autoplay={true} /> : <>
@@ -55,7 +62,8 @@ const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.ci
           </>}
           <h1 style="font-size:clamp(28px,4vw,38px);margin-top:20px">{d.name}</h1>
           {d.name_hi && <p class="hi" style="margin:2px 0 6px;font-size:22px">{d.name_hi}</p>}
-          <p class="muted" style="margin:0">{d.city}, {d.state}{d.group && ` · ${d.group}`}</p>
+          <p class="muted" style="margin:0">{d.city}, <a href={stateUrl} style="color:inherit">{d.state}</a>{d.group && ` · ${d.group}`}</p>
+          {(circuits.length > 0 || deityPage) && <div class="chips" style="margin-top:10px">{circuits.map((y) => <a class="chip" href={`/yatra/${y.slug}/`}>{y.h1.replace(/^The /, '')}</a>)}{deityPage && <a class="chip" href={`/temples/of/${deityPage.slug}/`}>More {deityPage.h1}</a>}</div>}
         </div>
         <aside class="card" style="flex:1 1 300px;min-width:0;padding:20px">
           <h2 style="font-size:20px">Aarti timings</h2>

@@ -1,0 +1,22 @@
+---
+import Landing from '../../../components/Landing.astro';
+import deities from '../../../data/deities.json';
+import { publishedTemples } from '../../../lib/aartis';
+export async function getStaticPaths() {
+  return Object.entries(deities).map(([name, d]) => ({ params: { deity: d.slug }, props: { name, d } }));
+}
+const { name, d } = Astro.props;
+const temples = (await publishedTemples()).filter((t) => t.data.deity === name)
+  .sort((a, b) => Number(!!b.data.featured) - Number(!!a.data.featured) || a.data.name.localeCompare(b.data.name));
+const states = [...new Set(temples.map((t) => t.data.state))];
+const faqs = [
+  { q: `How many ${name} temples are listed on ArtiGhar?`, a: `ArtiGhar lists ${temples.length} ${name} temples across ${states.length} states and union territories, including ${temples.slice(0, 4).map((t) => t.data.name).join(', ')}.` },
+  { q: `Which ${name} temples have live darshan online?`, a: (() => { const l = temples.filter((t) => t.data.youtube_channel_id || t.data.youtube_video_id || t.data.official_live_url); return l.length ? `Live darshan is available for ${l.map((t) => t.data.name).join(', ')}.` : `Live darshan for these temples will be added as the temples start official streams.`; })() },
+];
+---
+<Landing title={d.title} description={`${d.intro.slice(0, 120)}… ${temples.length} temples with live darshan, aarti timings and stories.`} h1={d.h1} h1_hi={d.hi} intro={d.intro} intro_hi={d.intro_hi} temples={temples} faqs={faqs} crumbs={[{ name: 'Temples', url: '/temples/' }]}>
+  <div style="margin-top:36px">
+    <h2 style="font-size:22px;margin-bottom:12px">Temples by deity</h2>
+    <div class="chips">{Object.entries(deities).filter(([n]) => n !== name).map(([n, x]) => <a class="chip" href={`/temples/of/${x.slug}/`}>{x.h1}</a>)}</div>
+  </div>
+</Landing>

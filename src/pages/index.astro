@@ -23,6 +23,10 @@ const deities = [...new Set((await publishedTemples()).map((t) => t.data.deity))
 const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' });
 ---
 <Base>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify([
+    { '@context': 'https://schema.org', '@type': 'WebSite', name: 'ArtiGhar', alternateName: ['आरती घर', 'Arti Ghar'], url: 'https://artighar.com/', inLanguage: ['en-IN', 'hi-IN'] },
+    { '@context': 'https://schema.org', '@type': 'Organization', name: 'ArtiGhar', url: 'https://artighar.com/', logo: 'https://artighar.com/og-default.png' },
+  ])} />
   <section class="hero-bg" style="background:var(--soft);position:relative">
     <div class="deco"><Diya size={66} class="hero-diya l" /><Diya size={66} class="hero-diya r" /></div>
     <div class="wrap hero" style="padding-top:36px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:32px;align-items:stretch">

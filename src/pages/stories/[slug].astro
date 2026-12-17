@@ -10,8 +10,12 @@ export async function getStaticPaths() {
 const { s } = Astro.props;
 const { Content } = await render(s);
 const temple = s.data.temple ? await getEntry('temples', s.data.temple) : undefined;
+const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: s.data.title, alternativeHeadline: s.data.title_hi, description: s.data.summary, url: new URL(Astro.url.pathname, Astro.site).href,
+  image: temple?.data.cover ?? new URL('/og-default.png', Astro.site).href, author: { '@type': 'Organization', name: 'ArtiGhar' },
+  publisher: { '@type': 'Organization', name: 'ArtiGhar', logo: { '@type': 'ImageObject', url: new URL('/og-default.png', Astro.site).href } } };
 ---
-<Base title={s.data.title_hi && (s.data.title.length + s.data.title_hi.length) < 56 ? `${s.data.title} | ${s.data.title_hi}` : s.data.title} description={s.data.summary_hi ? `${s.data.summary} ${s.data.summary_hi}` : s.data.summary} active="stories">
+<Base title={s.data.title_hi && (s.data.title.length + s.data.title_hi.length) < 56 ? `${s.data.title} | ${s.data.title_hi}` : s.data.title} description={s.data.summary_hi ? `${s.data.summary} ${s.data.summary_hi}` : s.data.summary} active="stories" image={temple?.data.cover}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <article class="wrap section" style="max-width:1200px">
     <p class="small muted" style="margin:0 0 16px"><a href="/stories/">Stories</a> › {s.data.type}</p>
     {s.data.source && <p class="eyebrow">{s.data.source}</p>}

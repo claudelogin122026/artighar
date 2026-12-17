@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "12-jyotirlinga",
+    "title": "12 Jyotirlinga – List, Places, Stories & Live Darshan",
+    "h1": "The 12 Jyotirlingas of Lord Shiva",
+    "h1_hi": "द्वादश ज्योतिर्लिंग",
+    "description": "List of the 12 Jyotirlingas of Lord Shiva with their places, Shiva Purana stories, live darshan, aarti timings and a suggested Jyotirlinga yatra route.",
+    "intro": "The Shiva Purana tells that when Brahma and Vishnu argued over who was greater, Lord Shiva appeared between them as an endless pillar of light, a jyotirlinga. The twelve shrines where Shiva is worshipped in this form are the holiest Shiva temples in India, and the Dwadasha Jyotirlinga Stotram names them in order, from Somnath in Saurashtra to Grishneshwar near Ellora. Reciting their names morning and evening is believed to wash away the sins of seven lives.",
+    "intro_hi": "शिव पुराण के अनुसार जब ब्रह्मा और विष्णु में श्रेष्ठता का विवाद हुआ, तब भगवान शिव अनन्त ज्योति-स्तम्भ के रूप में प्रकट हुए। जिन बारह स्थानों पर शिवजी इस ज्योति रूप में पूजे जाते हैं, वे द्वादश ज्योतिर्लिंग कहलाते हैं। 'सौराष्ट्रे सोमनाथं च श्रीशैले मल्लिकार्जुनम्…' — प्रातः और सायं इनका स्मरण सात जन्मों के पाप नष्ट करता है।",
+    "temples": ["somnath", "srisailam-mallikarjuna", "mahakaleshwar", "omkareshwar", "kedarnath", "bhimashankar", "kashi-vishwanath", "trimbakeshwar", "baidyanath-deoghar", "nageshwar-jyotirlinga", "ramanathaswamy-rameswaram", "grishneshwar"],
+    "ordered": true,
+    "faqs": [
+      {"q": "What are the 12 Jyotirlingas?", "a": "Somnath (Gujarat), Mallikarjuna at Srisailam (Andhra Pradesh), Mahakaleshwar at Ujjain and Omkareshwar (Madhya Pradesh), Kedarnath (Uttarakhand), Bhimashankar (Maharashtra), Kashi Vishwanath at Varanasi (Uttar Pradesh), Trimbakeshwar (Maharashtra), Baidyanath at Deoghar (Jharkhand), Nageshwar near Dwarka (Gujarat), Ramanathaswamy at Rameswaram (Tamil Nadu) and Grishneshwar near Ellora (Maharashtra)."},
+      {"q": "Which state has the most Jyotirlingas?", "a": "Maharashtra has three: Bhimashankar, Trimbakeshwar and Grishneshwar. Gujarat and Madhya Pradesh have two each."},
+      {"q": "Which is the first Jyotirlinga?", "a": "Somnath in Gujarat is the first in the Dwadasha Jyotirlinga Stotram, and Grishneshwar is the twelfth."},
+      {"q": "How long does a full 12 Jyotirlinga yatra take?", "a": "Visiting all twelve usually takes two to three weeks by train and road, or about 10 to 12 days with some flights. Many devotees complete them in parts, region by region."}
+    ]
+  },
+  {
+    "slug": "char-dham",
+    "title": "Char Dham – Badrinath, Dwarka, Puri, Rameswaram",
+    "h1": "The Char Dham of India",
+    "h1_hi": "चार धाम",
+    "description": "The four Char Dham of India set out by Adi Shankaracharya: Badrinath, Dwarka, Jagannath Puri and Rameswaram. Stories, live darshan, aarti timings and yatra guide.",
+    "intro": "The Char Dham, the four abodes, mark the four corners of India: Badrinath in the north, Dwarka in the west, Jagannath Puri in the east and Rameswaram in the south. Adi Shankaracharya is credited with bringing them together as one pilgrimage in the 8th century, and he set up a matha near three of them. Three are temples of Lord Vishnu and Rameswaram is a Shiva Jyotirlinga, worshipped by Lord Rama himself. Completing the Char Dham in one lifetime is a cherished goal for many Hindu families.",
+    "intro_hi": "चार धाम भारत की चारों दिशाओं में स्थित हैं — उत्तर में बद्रीनाथ, पश्चिम में द्वारका, पूर्व में जगन्नाथ पुरी और दक्षिण में रामेश्वरम। आदि शंकराचार्य ने इन्हें एक तीर्थयात्रा के रूप में जोड़ा। तीन धाम भगवान विष्णु के हैं और रामेश्वरम भगवान राम द्वारा स्थापित शिव ज्योतिर्लिंग है।",
+    "temples": ["badrinath", "dwarkadhish-dwarka", "jagannath-puri", "ramanathaswamy-rameswaram"],
+    "related": "chota-char-dham",
+    "faqs": [
+      {"q": "What is the difference between Char Dham and Chota Char Dham?", "a": "The Char Dham are Badrinath, Dwarka, Puri and Rameswaram, at the four corners of India. The Chota Char Dham are four Himalayan shrines in Uttarakhand: Yamunotri, Gangotri, Kedarnath and Badrinath."},
+      {"q": "In which order should the Char Dham be visited?", "a": "Traditionally pilgrims travel clockwise: Puri in the east, Rameswaram in the south, Dwarka in the west and Badrinath in the north. Badrinath is open only from about May to November."}
+    ]
+  },
+  {
+    "slug": "chota-char-dham",
+    "title": "Chota Char Dham Yatra – Yamunotri, Gangotri, Kedarnath, Badrinath",
+    "h1": "Chota Char Dham of Uttarakhand",
+    "h1_hi": "उत्तराखण्ड चार धाम",
+    "description": "Chota Char Dham yatra of Uttarakhand: Yamunotri, Gangotri, Kedarnath and Badrinath. Opening dates, stories, live darshan, registration and route.",
+    "intro": "High in the Garhwal Himalaya, four shrines make up the Chota Char Dham of Uttarakhand: Yamunotri, source of the Yamuna; Gangotri, seat of Maa Ganga; Kedarnath, the highest Jyotirlinga; and Badrinath, abode of Lord Vishnu as Badri Narayan. The yatra traditionally runs from west to east in that order. The shrines open around Akshaya Tritiya in April or May and close after Diwali, when the deities move to their winter homes lower in the valleys.",
+    "intro_hi": "गढ़वाल हिमालय में स्थित यमुनोत्री, गंगोत्री, केदारनाथ और बद्रीनाथ उत्तराखण्ड के चार धाम कहलाते हैं। यात्रा पश्चिम से पूर्व इसी क्रम में होती है। कपाट अक्षय तृतीया के आसपास खुलते हैं और दीवाली के बाद बन्द होते हैं, जब देवता शीतकालीन गद्दी स्थल पर विराजते हैं।",
+    "temples": ["yamunotri", "gangotri", "kedarnath", "badrinath"],
+    "ordered": true,
+    "related": "char-dham",
+    "faqs": [
+      {"q": "When does the Char Dham yatra start?", "a": "The shrines open around Akshaya Tritiya (late April or May): Yamunotri and Gangotri on Akshaya Tritiya, Kedarnath and Badrinath a few days later. They close between Dussehra and Bhai Dooj."},
+      {"q": "Is registration compulsory for the Char Dham yatra?", "a": "Yes. Every pilgrim must register with the Uttarakhand Tourism Development Board, online or at registration counters, before starting the yatra."}
+    ]
+  },
+  {
+    "slug": "shakti-peeth",
+    "title": "Shakti Peeth Temples – Stories & Live Darshan",
+    "h1": "Shakti Peethas of the Goddess",
+    "h1_hi": "शक्तिपीठ",
+    "description": "Shakti Peeth temples where parts of Sati fell: Kamakhya, Kalighat, Ambaji, Jwala Ji, Naina Devi, Srisailam and more. Stories, live darshan and aarti timings.",
+    "intro": "When Sati gave up her life at her father Daksha's yagna, Lord Shiva carried her body across the universe in grief. To restore balance, Lord Vishnu divided it with his Sudarshan Chakra, and wherever a part of her body or ornaments fell, a Shakti Peetha arose. Different texts count 51, 52, 64 or 108 Peethas; at each the Goddess is worshipped with a Bhairava, a form of Shiva, as her guardian. Below are the Shakti Peethas and major Devi shrines on ArtiGhar.",
+    "intro_hi": "दक्ष के यज्ञ में सती के देह-त्याग के बाद शोकाकुल शिवजी उनका शरीर लेकर ब्रह्माण्ड में घूमने लगे। भगवान विष्णु ने सुदर्शन चक्र से शरीर के खण्ड किए; जहाँ-जहाँ अंग या आभूषण गिरे, वहाँ शक्तिपीठ बने। विभिन्न ग्रन्थ 51, 52, 64 या 108 पीठ गिनते हैं, और हर पीठ पर देवी के साथ भैरव विराजते हैं।",
+    "temples": ["kamakhya-guwahati", "kalighat-kolkata", "ambaji", "jwala-ji", "naina-devi-bilaspur", "chintpurni", "srisailam-mallikarjuna", "mahalakshmi-kolhapur", "harsiddhi-ujjain", "baidyanath-deoghar", "tripura-sundari-udaipur", "nartiang-durga", "tarapith", "kanchi-kamakshi", "vaishno-devi"],
+    "note": "Lists of Shakti Peethas differ between texts and regions; some temples here are counted in some traditions and not others.",
+    "faqs": [
+      {"q": "How many Shakti Peethas are there?", "a": "The number varies by text: the Peetha Nirnaya (Mahapeetha Nirupana) lists 51, the Devi Bhagavata Purana mentions 108 seats of the Goddess, and the Adi Shankaracharya tradition speaks of 18 Maha Shakti Peethas."},
+      {"q": "Which is the most important Shakti Peetha?", "a": "Kamakhya in Guwahati, where Sati's yoni is believed to have fallen, is regarded as the most important, especially in the tantric tradition."}
+    ]
+  },
+  {
+    "slug": "divya-desam",
+    "title": "Divya Desam Temples of Lord Vishnu – Live Darshan",
+    "h1": "Divya Desams of Lord Vishnu",
+    "h1_hi": "दिव्य देशम",
+    "description": "Divya Desam temples of Lord Vishnu praised by the Alvar saints: Srirangam, Tirumala, Padmanabhaswamy, Badrinath, Dwarka, Puri, Ayodhya and Mathura. Stories and live darshan.",
+    "intro": "The 108 Divya Desams are the temples of Lord Vishnu praised in the Tamil hymns of the twelve Alvar saints, collected in the Naalayira Divya Prabandham. Most are in Tamil Nadu and Kerala, but some, such as Badrinath, Ayodhya, Mathura, Dwarka and Puri, are in the north. The last two, Thirupparkadal (the ocean of milk) and Paramapadam (Vaikuntha), are not on earth. Srirangam is honoured as the first and greatest of them.",
+    "intro_hi": "108 दिव्य देशम भगवान विष्णु के वे मन्दिर हैं जिनका गुणगान बारह आलवार सन्तों ने नालायिर दिव्य प्रबन्धम् में किया। अधिकांश तमिलनाडु और केरल में हैं, पर बद्रीनाथ, अयोध्या, मथुरा, द्वारका और पुरी भी इनमें हैं। अन्तिम दो — क्षीरसागर और वैकुण्ठ — पृथ्वी पर नहीं हैं।",
+    "temples": ["srirangam-ranganathaswamy", "tirumala-venkateswara", "padmanabhaswamy-thiruvananthapuram", "badrinath", "dwarkadhish-dwarka", "jagannath-puri", "ram-mandir-ayodhya", "krishna-janmabhoomi-mathura"],
+    "faqs": [
+      {"q": "Which is the first Divya Desam?", "a": "Sri Ranganathaswamy temple at Srirangam is counted first and is called Bhooloka Vaikuntham, Vaikuntha on earth."}
+    ]
+  }
+]

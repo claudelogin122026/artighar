@@ -10,6 +10,7 @@
     "bundle:panchang": "esbuild scripts/panchang-fn.mjs --bundle --platform=node --format=esm --minify --outfile=netlify/functions/panchang.mjs"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.8",
     "astro": "^5.0.0",
     "astronomy-engine": "^2.1.19",
     "marked": "^18.4.2"

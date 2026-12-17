@@ -1,0 +1,44 @@
+---
+import Landing from '../../../components/Landing.astro';
+import { getCollection } from 'astro:content';
+import { publishedTemples } from '../../../lib/aartis';
+const slug = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+export async function getStaticPaths() {
+  const slug = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const states = [...new Set((await publishedTemples()).map((t) => t.data.state))];
+  return states.map((s) => ({ params: { state: slug(s) }, props: { state: s } }));
+}
+const { state } = Astro.props;
+const all = await publishedTemples();
+const temples = all.filter((t) => t.data.state === state)
+  .sort((a, b) => Number(!!b.data.featured) - Number(!!a.data.featured) || a.data.name.localeCompare(b.data.name));
+const cities = [...new Set(temples.map((t) => t.data.city))];
+const byDeity = Object.entries(temples.reduce((m, t) => ((m[t.data.deity] = (m[t.data.deity] || 0) + 1), m), {})).sort((a, b) => b[1] - a[1]);
+const live = temples.filter((t) => t.data.youtube_channel_id || t.data.youtube_video_id || t.data.official_live_url);
+const groups = [...new Set(temples.map((t) => t.data.group).filter(Boolean))];
+const lyrics = (await getCollection('lyrics', (l) => l.data.published && l.data.state === state));
+const names = temples.slice(0, 5).map((t) => t.data.name);
+const intro = `${state} is home to ${temples.length === 1 ? 'the' : temples.length} famous temple${temples.length === 1 ? '' : 's'} on ArtiGhar${names.length ? `, including ${names.join(', ')}` : ''}. ` +
+  `${cities.length > 1 ? `They are spread across ${cities.slice(0, 6).join(', ')}${cities.length > 6 ? ' and more' : ''}. ` : ''}` +
+  `${groups.length ? `Among them are temples of the ${groups.join(' and ')}. ` : ''}` +
+  `${live.length ? `You can watch live darshan from ${live.map((t) => t.data.name).join(', ')}. ` : ''}` +
+  `Each temple page has aarti timings, how to reach, festivals and the temple's history.`;
+const faqs = [
+  { q: `Which are the famous temples in ${state}?`, a: `Famous temples in ${state} include ${temples.map((t) => `${t.data.name} (${t.data.city})`).join(', ')}.` },
+  { q: `Which deities are worshipped in ${state}'s major temples?`, a: `Of the ${state} temples on ArtiGhar, ${byDeity.map(([d, n]) => `${n} ${d === 'Other' ? 'are of other deities' : `are ${d} temples`}`).join(', ')}.` },
+  ...(live.length ? [{ q: `Can I watch live darshan of ${state} temples?`, a: `Yes. ArtiGhar shows live darshan from the official streams of ${live.map((t) => t.data.name).join(', ')}.` }] : []),
+];
+const states = [...new Set(all.map((t) => t.data.state))].filter((s) => s !== state).sort();
+---
+<Landing title={`Famous Temples in ${state} – Live Darshan & Aarti`} description={`Famous temples in ${state}: ${names.slice(0, 3).join(', ')}${temples.length > 3 ? ` and ${temples.length - 3} more` : ''}. Live darshan, aarti timings, history, festivals and how to reach.`} h1={`Temples in ${state}`} intro={intro} temples={temples} faqs={faqs} crumbs={[{ name: 'Temples', url: '/temples/' }]}>
+  {lyrics.length > 0 && (
+    <div style="margin-top:36px">
+      <h2 style="font-size:22px;margin-bottom:12px">Aartis from {state}</h2>
+      <div class="chips">{lyrics.map((l) => <a class="chip" href={`/aarti-lyrics/${l.id}/`}>{l.data.title}</a>)}</div>
+    </div>
+  )}
+  <div style="margin-top:36px">
+    <h2 style="font-size:22px;margin-bottom:12px">Temples in other states</h2>
+    <div class="chips">{states.map((s) => <a class="chip" href={`/temples/in/${slug(s)}/`}>{s}</a>)}</div>
+  </div>
+</Landing>

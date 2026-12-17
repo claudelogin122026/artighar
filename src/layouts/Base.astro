@@ -29,8 +29,12 @@ const nav = [
   <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={desc} />
-  {image && <meta property="og:image" content={image} />}
-  {image && <meta name="twitter:card" content="summary_large_image" />}
+  <meta property="og:image" content={image ?? new URL('/og-default.png', Astro.site).href} />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
+  <meta property="og:site_name" content="ArtiGhar" />
+  <meta property="og:locale" content="en_IN" />
+  <meta name="twitter:card" content="summary_large_image" />
   {keywords && <meta name="keywords" content={keywords} />}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -65,6 +69,9 @@ const nav = [
     <div class="wrap">
       <span>ArtiGhar · आरती घर · Live aarti and darshan from India's temples</span>
       <nav aria-label="Footer">
+        <a href="/yatra/12-jyotirlinga/">12 Jyotirlinga</a><a href="/yatra/char-dham/">Char Dham</a><a href="/yatra/chota-char-dham/">Uttarakhand Char Dham</a><a href="/yatra/shakti-peeth/">Shakti Peeth</a><a href="/yatra/divya-desam/">Divya Desam</a><a href="/temples/of/shiva/">Shiva temples</a><a href="/temples/of/krishna/">Krishna temples</a><a href="/temples/of/hanuman/">Hanuman temples</a><a href="/temples/in/rajasthan/">Rajasthan temples</a>
+      </nav>
+      <nav aria-label="Site">
         <a href="/about/">About</a><a href="/contact/">Contact</a><a href="/refund-policy/">Refund policy</a><a href="/privacy/">Privacy policy</a><a href="/photo-credits/">Photo credits</a>
       </nav>
     </div>

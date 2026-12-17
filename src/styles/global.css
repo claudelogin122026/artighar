@@ -203,3 +203,7 @@ html[data-theme="saffron"] .footer { border-top: 3px solid transparent; border-i
 .faq summary::after{content:'+';float:right;color:var(--accent);font-weight:700}
 .faq[open] summary::after{content:'–'}
 .faq p{margin:8px 0 0}
+.landing-ol{list-style:none;padding:0;margin:0;counter-reset:jl}
+.landing-ol>li{counter-increment:jl;position:relative}
+.landing-ol>li::before{content:counter(jl);position:absolute;top:10px;left:10px;z-index:2;background:var(--accent);color:#fff;font-weight:700;border-radius:999px;width:30px;height:30px;display:grid;place-items:center;font-size:14px}
+.landing-ol .temple-card{height:100%}

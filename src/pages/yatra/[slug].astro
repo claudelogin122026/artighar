@@ -1,0 +1,20 @@
+---
+import Landing from '../../components/Landing.astro';
+import yatras from '../../data/yatras.json';
+import { publishedTemples } from '../../lib/aartis';
+export async function getStaticPaths() {
+  return yatras.map((y) => ({ params: { slug: y.slug }, props: { y } }));
+}
+const { y } = Astro.props;
+const all = await publishedTemples();
+const temples = y.temples.map((s) => all.find((t) => t.id === s)).filter(Boolean);
+const rel = y.related ? yatras.find((x) => x.slug === y.related) : null;
+const others = yatras.filter((x) => x.slug !== y.slug);
+---
+<Landing title={y.title} description={y.description} h1={y.h1} h1_hi={y.h1_hi} intro={y.intro} intro_hi={y.intro_hi} temples={temples} faqs={y.faqs} note={y.note} ordered={y.ordered} crumbs={[{ name: 'Temples', url: '/temples/' }]}>
+  <div style="margin-top:36px">
+    <h2 style="font-size:22px;margin-bottom:12px">More pilgrimage circuits</h2>
+    <div class="chips">{others.map((x) => <a class="chip" href={`/yatra/${x.slug}/`}>{x.h1}</a>)}</div>
+    {rel && <p class="small muted" style="margin-top:10px">Not to be confused with the <a href={`/yatra/${rel.slug}/`}>{rel.h1}</a>.</p>}
+  </div>
+</Landing>
