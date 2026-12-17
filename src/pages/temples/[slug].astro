@@ -1,4 +1,5 @@
 ---
+import StoryCard from '../../components/StoryCard.astro';
 import Base from '../../layouts/Base.astro';
 import AartiRow from '../../components/AartiRow.astro';
 import LivePlayer from '../../components/LivePlayer.astro';
@@ -23,6 +24,7 @@ const sslug = (x) => x.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g,
 const stateUrl = `/temples/in/${sslug(d.state)}/`;
 const circuits = yatras.filter((y) => y.temples.includes(t.id));
 const deityPage = deityPages[d.deity];
+const related = (await getCollection('stories', ({ data }) => data.published)).filter((x) => x.id !== story?.id && (x.data.temple === t.id || x.data.deity === d.deity)).sort((a, b) => (b.data.temple === t.id ? 1 : 0) - (a.data.temple === t.id ? 1 : 0)).slice(0, 3);
 const hasLive = !!(d.youtube_video_id || d.youtube_channel_id);
 const fmt = (hm) => { const [h, m] = hm.split(':').map(Number); return `${((h + 11) % 12) + 1}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
 const sortedA = [...d.aartis].sort((a, b) => a.time.localeCompare(b.time));
@@ -103,6 +105,12 @@ const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.ci
           {story.data.title_hi && <p class="hi" lang="hi" style="margin:0 0 8px;font-size:19px">{story.data.title_hi}</p>}
           <p class="muted" style="margin:0 0 10px">{story.data.summary}</p>
           <a href={`/stories/${story.id}/`} style="font-weight:600">Read the story →</a>
+        </div>
+      )}
+      {related.length > 0 && (
+        <div>
+          <h2 style="font-size:24px;margin-bottom:12px">More stories <span class="hi" style="font-size:19px">· और कथाएँ</span></h2>
+          <div class="story-grid">{related.map((x) => <StoryCard s={x} compact />)}</div>
         </div>
       )}
       {(d.festivals.length > 0 || d.celebrations.length > 0) && (

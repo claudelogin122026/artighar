@@ -1,31 +1,34 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
+import StoryCard from '../../components/StoryCard.astro';
 
 const stories = await getCollection('stories', ({ data }) => data.published);
-const types = [...new Set(stories.map((s) => s.data.type))];
+const multi = stories.filter((s) => s.data.versions.length);
+const rest = stories.filter((s) => !s.data.versions.length);
+const types = [...new Set(rest.map((s) => s.data.type))];
 ---
 <Base title="Stories & Vrat Katha" description="Stories behind India's temples, vrat kathas and festival stories, retold simply." active="stories">
   <section class="page-hero">
     <div class="wrap" >
       <p class="eyebrow">Katha · कथा</p>
       <h1>Stories &amp; Katha</h1>
-      <p class="hi" style="margin:4px 0 0;font-size:22px">कथाएँ</p>
+      <p class="hi" style="margin:4px 0 0;font-size:22px">कथाएँ · एक कथा, अनेक रूप</p>
+      <p class="muted" style="max-width:760px;margin-top:10px">The stories behind India's temples and festivals. Many are told differently in different Puranas, the epics, Jain texts and village tradition, and we show those tellings side by side.</p>
     </div>
   </section>
   <div class="wrap section">
+    {multi.length > 0 && (
+      <section style="margin-bottom:44px">
+        <h2 style="font-size:26px;margin-bottom:6px">One story, many tellings <span class="hi" style="font-size:20px">· एक कथा, अनेक रूप</span></h2>
+        <p class="muted" style="margin:0 0 18px">Each story with every version we know, from the Puranas to folk tradition, compared side by side.</p>
+        <div class="story-grid">{multi.map((s) => <StoryCard s={s} />)}</div>
+      </section>
+    )}
     {types.map((ty) => (
       <section style="margin-bottom:40px">
-        <h2 style="font-size:24px;margin-bottom:16px">{ty}</h2>
-        <div class="grid">
-          {stories.filter((s) => s.data.type === ty).map((s) => (
-            <a href={`/stories/${s.id}/`} class="card" style="padding:20px;color:var(--text);display:block">
-              {s.data.source && <p class="eyebrow">{s.data.source}</p>}
-              <h3 style="font-size:20px;margin-bottom:6px">{s.data.title}</h3>
-              <p class="small muted" style="margin:0">{s.data.summary}</p>
-            </a>
-          ))}
-        </div>
+        <h2 style="font-size:24px;margin-bottom:16px">{ty === 'Temple story' ? 'Temple stories' : ty}</h2>
+        <div class="story-grid">{rest.filter((s) => s.data.type === ty).map((s) => <StoryCard s={s} />)}</div>
       </section>
     ))}
   </div>

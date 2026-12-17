@@ -1,0 +1,13 @@
+---
+// Story card: title (English + Hindi), summary, and the sources it is told in.
+const { s, compact = false } = Astro.props;
+const V = s.data.versions ?? [];
+---
+<a href={`/stories/${s.id}/`} class={`story-card${V.length ? ' has-tellings' : ''}`}>
+  {V.length > 0 ? <span class="sc-badge">{V.length} tellings · <span lang="hi">{V.length} रूप</span></span> : <span class="sc-badge plain">{s.data.type}</span>}
+  <h3>{s.data.title}</h3>
+  {s.data.title_hi && <p class="sc-hi" lang="hi">{s.data.title_hi}</p>}
+  {!compact && <p class="sc-sum">{s.data.summary.split('. Then')[0].replace(/\.?$/, '.')}</p>}
+  {V.length > 0 && <ul class="sc-src">{V.map((v) => <li>{v.source}</li>)}</ul>}
+  <span class="sc-go">Read the story →</span>
+</a>

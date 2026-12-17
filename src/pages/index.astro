@@ -1,4 +1,5 @@
 ---
+import StoryCard from '../components/StoryCard.astro';
 import Base from '../layouts/Base.astro';
 import AartiRow from '../components/AartiRow.astro';
 import TempleCard from '../components/TempleCard.astro';
@@ -22,6 +23,7 @@ const aartis = await allAartis();
 const homePicks = ['kashi-vishwanath', 'tirumala-venkateswara', 'vaishno-devi', 'banke-bihari', 'ram-mandir-ayodhya', 'salasar-balaji', 'siddhivinayak', 'shirdi-sai-baba'];
 const allPublished = await publishedTemples();
 const temples = homePicks.map((id) => allPublished.find((t) => t.id === id)).filter(Boolean);
+const allStories = (await getCollection('stories', ({ data }) => data.published)).sort((a, b) => b.data.versions.length - a.data.versions.length).slice(0, 3);
 const story = home.story_of_the_day ? await getEntry('stories', home.story_of_the_day) : undefined;
 const liveTemple = home.featured_live ? await getEntry('temples', home.featured_live) : undefined;
 const liveAll = (await publishedTemples()).filter((t) => t.data.youtube_channel_id || t.data.youtube_video_id)
@@ -146,6 +148,13 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
     </section>
   )}
 
+  <section class="wrap" style="padding-bottom:36px">
+    <div class="mini-head" style="margin-bottom:16px">
+      <h2 style="font-size:26px">Katha · one story, many tellings <span class="hi" style="font-size:19px">· कथाएँ</span></h2>
+      <a href="/stories/">All stories →</a>
+    </div>
+    <div class="story-grid">{allStories.map((s) => <StoryCard s={s} />)}</div>
+  </section>
   <section class="wrap" style="padding-bottom:56px;display:flex;flex-wrap:wrap;gap:24px">
     {story && (
       <div style="flex:1.4 1 480px;min-width:0;background:var(--soft);border-radius:20px;padding:28px">
