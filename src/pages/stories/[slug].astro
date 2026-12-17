@@ -44,18 +44,25 @@ const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: s.d
         {V.map((v, n) => (
           <article class="tl-panel" id={`v-${v.id}`} role="tabpanel" aria-labelledby={`tab-${v.id}`} data-tl-panel={v.id}>
             <p class="tl-src"><span class={`tl-kind k-${v.kind.toLowerCase().replace(/\s+/g, '-')}`}>{v.kind}</span> {v.source}{v.where && <span class="muted"> · {v.where}</span>}</p>
-            <h3>{v.title}</h3>
-            {v.gist_hi && <p class="tl-gist" lang="hi">{v.gist_hi}</p>}
-            {mdP(v.body).map((p) => <p>{p}</p>)}
-            <p class="tl-diff"><b>What's different:</b> {v.differs}</p>
+            {v.body_hi ? (
+              <Bilingual id={`v-${v.id}`} hi={v.body_hi} hiTitle={v.title_hi} enTitle={v.title}>{mdP(v.body).map((p) => <p>{p}</p>)}</Bilingual>
+            ) : (<>
+              <h3>{v.title}</h3>
+              {v.gist_hi && <p class="tl-gist" lang="hi">{v.gist_hi}</p>}
+              {mdP(v.body).map((p) => <p>{p}</p>)}
+            </>)}
+            <div class="tl-diff">
+              {v.differs_hi && <p lang="hi"><b>क्या अलग है:</b> {v.differs_hi}</p>}
+              <p><b>What's different:</b> {v.differs}</p>
+            </div>
           </article>
         ))}
         {s.data.compare.length > 0 && (
           <div class="tl-compare">
-            <h3>Side by side</h3>
+            <h3>Side by side <span lang="hi" style="font-family:var(--font-hi);font-size:18px;color:var(--accent)">· तुलना</span></h3>
             <div class="tl-scroll"><table>
               <thead><tr><th scope="col"></th>{V.map((v) => <th scope="col">{v.source}</th>)}</tr></thead>
-              <tbody>{s.data.compare.map((r) => <tr><th scope="row">{r.aspect}</th>{r.cells.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+              <tbody>{s.data.compare.map((r) => <tr><th scope="row">{r.aspect_hi && <span class="tl-ahi" lang="hi">{r.aspect_hi}</span>}{r.aspect}</th>{r.cells.map((c) => <td>{c}</td>)}</tr>)}</tbody>
             </table></div>
           </div>
         )}

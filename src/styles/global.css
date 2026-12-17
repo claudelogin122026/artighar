@@ -603,3 +603,12 @@ html[data-mode="dark"] .tl-kind { background: #3A2416; color: #F3C677; }
 .sc-src li { font-size: 12.5px; padding: 3px 9px; border-radius: 999px; background: var(--soft); color: var(--muted-2); }
 .sc-go { margin-top: auto; padding-top: 6px; font-weight: 600; color: var(--accent); }
 html[data-mode="dark"] .story-card { background: #2B1C13; border-color: #4A3324; }
+
+.tl-panel { max-width: none; }
+.tl-panel .bilingual { margin-top: 6px; }
+.tl-panel .lang-title { font-size: 24px; }
+.tl-diff { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 28px; }
+.tl-diff p { margin: 0; font-size: 15.5px; line-height: 1.6; }
+.tl-diff p[lang="hi"] { font-family: var(--font-hi); font-size: 17px; }
+.tl-ahi { display: block; font-family: var(--font-hi); font-size: 16px; color: var(--text); font-weight: 500; }
+@media (max-width: 860px) { .tl-diff { grid-template-columns: 1fr; } }
