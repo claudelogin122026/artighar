@@ -18,10 +18,31 @@ const story = d.story ? await getEntry('stories', d.story) : undefined;
 const pujas = d.offer_pujas ? (await getCollection('pujas', (p) => p.data.published && p.data.temple === t.id)) : [];
 const more = (await publishedTemples()).filter((x) => x.id !== t.id && x.data.deity === d.deity).slice(0, 4);
 const hasLive = !!(d.youtube_video_id || d.youtube_channel_id);
+const fmt = (hm) => { const [h, m] = hm.split(':').map(Number); return `${((h + 11) % 12) + 1}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
+const sortedA = [...d.aartis].sort((a, b) => a.time.localeCompare(b.time));
+const autoFaqs = [
+  { q: `What are the aarti timings at ${d.name}?`, a: sortedA.length ? `The daily aartis at ${d.name}, ${d.city} are: ${sortedA.map((a) => `${a.name} at ${fmt(a.time)}`).join('; ')} (India time). Timings can change on festivals and with the season.` : `${d.opening_hours ?? 'The temple is open daily.'} Exact aarti times change with season and festivals, so please confirm with the temple before you travel.` },
+  { q: `Can I watch ${d.name} live darshan online?`, a: hasLive ? `Yes. ArtiGhar shows the live darshan and aarti of ${d.name} from the temple's official YouTube channel. When the temple is not live, the most recent darshan video plays instead.` : d.official_live_url ? `Yes. ${d.name} streams live darshan on its official website, and ArtiGhar links to it from this page.` : `${d.name} does not have an official live darshan stream yet. ArtiGhar will add it here as soon as the temple starts one.` },
+  ...(d.how_to_reach ? [{ q: `How to reach ${d.name}?`, a: d.how_to_reach }] : []),
+  ...(d.festivals.length ? [{ q: `Which festivals are celebrated at ${d.name}?`, a: `The main festivals at ${d.name} are ${d.festivals.join(', ')}. These days draw the largest crowds, with special shringar, aarti and darshan arrangements.` }] : []),
+  { q: `Which deity is worshipped at ${d.name}?`, a: `${d.name} in ${d.city}, ${d.state} is a ${d.deity === 'Other' ? 'Hindu' : d.deity} temple${d.group ? ` and one of the ${d.group}` : ''}.` },
+];
+const faqs = [...d.faqs, ...autoFaqs.filter((f) => !d.faqs.some((x) => x.q.toLowerCase() === f.q.toLowerCase()))];
+const kw = [...d.keywords, `${d.name} live darshan`, `${d.name} aarti timings`, `${d.name} history`, `${d.city} temple`, d.name_hi && `${d.name_hi} दर्शन`, d.group].filter(Boolean);
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'HinduTemple', name: d.name, alternateName: d.name_hi, description: d.seo_description, image: d.cover, url: new URL(Astro.url.pathname, Astro.site).href,
+    address: { '@type': 'PostalAddress', addressLocality: d.city, addressRegion: d.state, addressCountry: 'IN' }, keywords: kw.join(', ') },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: new URL('/', Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: 'Temples', item: new URL('/temples/', Astro.site).href },
+    { '@type': 'ListItem', position: 3, name: d.name } ] },
+];
 const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.city, state: d.state, deity: d.deity }))
   .sort((a, b) => a.time.localeCompare(b.time));
 ---
-<Base title={d.seo_title ?? `${d.name} live darshan & aarti timings`} description={d.seo_description} active="temples">
+<Base title={d.seo_title ?? `${d.name} live darshan & aarti timings`} description={d.seo_description} active="temples" image={d.cover} keywords={kw.join(', ')}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <section style="background:var(--soft)">
     <div class="wrap" style="padding-top:20px;padding-bottom:40px">
       <p class="small muted" style="margin:0 0 16px"><a href="/">Home</a> › <a href="/temples/">Temples</a> › {d.name}</p>
@@ -52,6 +73,20 @@ const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.ci
         {hasLive && d.cover && <div style="margin:4px 0 18px"><TemplePhoto d={d} /></div>}
         <Bilingual id="about" hi={d.about_hi}><Content /></Bilingual>
       </div>
+      {(d.legend || d.legend_hi) && (
+        <div>
+          <h2 style="font-size:26px;margin-bottom:10px">Origin & Puranic legend <span class="hi" style="font-size:20px">· पौराणिक कथा</span></h2>
+          {d.legend && d.legend.split(/\n\n+/).map((para) => <p>{para}</p>)}
+          {d.legend_hi && <div class="lore-hi" lang="hi">{d.legend_hi.split(/\n\n+/).map((para) => <p>{para}</p>)}</div>}
+          {d.scriptures.length > 0 && <p class="small muted" style="margin-top:10px"><strong>Scripture references:</strong> {d.scriptures.join(' · ')}</p>}
+        </div>
+      )}
+      {d.significance && (
+        <div>
+          <h2 style="font-size:24px;margin-bottom:10px">Why devotees come here</h2>
+          {d.significance.split(/\n\n+/).map((para) => <p>{para}</p>)}
+        </div>
+      )}
       {story && (
         <div style="background:var(--soft);border-radius:18px;padding:24px">
           <p class="eyebrow">The story{story.data.source && ` · ${story.data.source}`}</p>
@@ -61,12 +96,17 @@ const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.ci
           <a href={`/stories/${story.id}/`} style="font-weight:600">Read the story →</a>
         </div>
       )}
-      {d.festivals.length > 0 && (
+      {(d.festivals.length > 0 || d.celebrations.length > 0) && (
         <div>
-          <h2 style="font-size:24px;margin-bottom:12px">Festivals here</h2>
-          <div style="display:flex;flex-wrap:wrap;gap:10px">{d.festivals.map((f) => <span class="chip" style="cursor:default">{f}</span>)}</div>
+          <h2 style="font-size:24px;margin-bottom:12px">Festivals & celebrations <span class="hi" style="font-size:19px">· उत्सव</span></h2>
+          {d.festivals.length > 0 && <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px">{d.festivals.map((f) => <span class="chip" style="cursor:default">{f}</span>)}</div>}
+          {d.celebrations.map((c) => <div class="celebration"><h3>{c.name}{c.when && <span class="small muted"> · {c.when}</span>}</h3><p>{c.text}</p></div>)}
         </div>
       )}
+      <div>
+        <h2 style="font-size:24px;margin-bottom:12px">Frequently asked questions</h2>
+        {faqs.map((f) => <details class="faq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+      </div>
     </div>
     <div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:20px">
       {pujas.length > 0 && (

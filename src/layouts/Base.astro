@@ -5,8 +5,8 @@ import Diya from '../components/Diya.astro';
 import home from '../data/home.json';
 const defaultTheme = home.theme === 'saffron' ? 'saffron' : 'ganga';
 
-interface Props { title?: string; description?: string; active?: string; }
-const { title, description, active = '' } = Astro.props;
+interface Props { title?: string; description?: string; active?: string; image?: string; keywords?: string; }
+const { title, description, active = '', image, keywords } = Astro.props;
 const fullTitle = title ? `${title} | ArtiGhar` : 'ArtiGhar · Live Aarti, Darshan & Puja';
 const desc = description ?? 'Watch live aarti from India\'s temples, follow today\'s aarti schedule and read the stories behind each temple.';
 const nav = [
@@ -28,6 +28,9 @@ const nav = [
   <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={desc} />
+  {image && <meta property="og:image" content={image} />}
+  {image && <meta name="twitter:card" content="summary_large_image" />}
+  {keywords && <meta name="keywords" content={keywords} />}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <script is:inline define:vars={{ defaultTheme }}>

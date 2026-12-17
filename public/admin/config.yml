@@ -50,6 +50,28 @@ collections:
       - { label: Opening hours, name: opening_hours, widget: string, required: false }
       - { label: How to reach, name: how_to_reach, widget: string, required: false }
       - { label: Cover photo, name: cover, widget: image, required: false }
+      - { label: Photo credit, name: cover_credit, widget: string, required: false }
+      - { label: Photo source page, name: cover_source, widget: string, required: false }
+      - { label: Origin & Puranic legend (English), name: legend, widget: text, required: false }
+      - { label: Pauranik katha (Hindi), name: legend_hi, widget: text, required: false }
+      - { label: Scripture references, name: scriptures, widget: list, required: false }
+      - { label: Why devotees come here, name: significance, widget: text, required: false }
+      - label: Celebrations
+        name: celebrations
+        widget: list
+        required: false
+        fields:
+          - { label: Festival, name: name, widget: string }
+          - { label: When, name: when, widget: string, required: false }
+          - { label: Description, name: text, widget: text }
+      - label: FAQs
+        name: faqs
+        widget: list
+        required: false
+        fields:
+          - { label: Question, name: q, widget: string }
+          - { label: Answer, name: a, widget: text }
+      - { label: SEO keywords, name: keywords, widget: list, required: false }
       - { label: Linked story, name: story, widget: relation, collection: stories, search_fields: [title], value_field: '{{slug}}', display_fields: [title], required: false }
       - { label: Offer pujas at this temple, name: offer_pujas, widget: boolean, default: false }
       - { label: Show on homepage, name: featured, widget: boolean, default: false }
