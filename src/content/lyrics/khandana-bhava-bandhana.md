@@ -8,6 +8,7 @@ deity: Other
 summary: "Swami Vivekananda's 1898 Bengali aarti to Sri Ramakrishna, sung every evening in Ramakrishna Math and Mission centres worldwide."
 summary_hi: "स्वामी विवेकानंद द्वारा 1898 में रचित श्री रामकृष्ण की बांग्ला आरती, जो रामकृष्ण मठ और मिशन में प्रतिदिन संध्या को गाई जाती है।"
 author: "Swami Vivekananda (1898)"
+temple: belur-math
 body_hi: |
   খণ্ডন ভব বন্ধন জগবন্দন বন্দি তোমায়।  
   নিরঞ্জন নররূপধর নির্গুণ গুণময়॥

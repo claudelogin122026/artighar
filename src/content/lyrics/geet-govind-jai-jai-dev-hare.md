@@ -8,6 +8,7 @@ deity: Vishnu
 summary: "Jayadeva's Sanskrit hymn from the Gita Govinda, sung as the aarti of Lord Jagannath in Puri."
 summary_hi: "जयदेव कृत गीत गोविंद का संस्कृत स्तवन, जो पुरी में भगवान जगन्नाथ की आरती के रूप में गाया जाता है।"
 author: "Jayadeva, Gita Govinda (12th century)"
+temple: jagannath-puri
 body_hi: |
   श्रितकमलाकुचमण्डल धृतकुण्डल ए।  
   कलितललितवनमाल जय जय देव हरे॥
