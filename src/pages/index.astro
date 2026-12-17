@@ -42,10 +42,8 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
   ])} />
   <section class="hero-bg" style="background:var(--soft);position:relative">
     <div class="deco"><Diya size={66} class="hero-diya l" /><Diya size={66} class="hero-diya r" /></div>
-    <div class="wrap hero" style="padding-top:36px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:32px;align-items:stretch">
-      <!-- Left: words, mantra and today's schedule -->
-      <div class="hero-left" style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:18px">
-        <div>
+    <div class="wrap hero-intro">
+      <div>
           <p class="hero-mantra">॥ ॐ सर्वे भवन्तु सुखिनः ॥</p>
           <a class="pill" href="/calendar/" data-next-pill hidden><b>UPCOMING</b><span data-next-pill-text></span></a>
           <h1 class="hero-title" style="margin-top:14px">Darshan of India's holiest temples, <em>live, every day</em></h1>
@@ -54,6 +52,10 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
         </div>
         <button type="button" class="hero-search" onclick="window.agOpenSearch && agOpenSearch()"><Icon name="search" /><span>Search Mahakal, Hanuman Chalisa, Ekadashi…</span><span class="btn" style="flex:0 0 auto">Search</span></button>
         <div class="trust"><span><Icon name="temple" size={18} /> {totalTemples} temples</span><span><Icon name="book" size={18} /> {totalLyrics} aartis</span><span><Icon name="live" size={18} /> Official live streams</span><span><Icon name="star" size={18} /> Free, no sign-up</span></div>
+    </div>
+    <div class="wrap hero" style="padding-top:22px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:32px;align-items:stretch">
+      <!-- Left: words, mantra and today's schedule -->
+      <div class="hero-left" style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:18px">
         <div class="card mantra-card" style="padding:14px 16px;display:flex;gap:12px;align-items:center">
           <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="var(--glow)"/><text x="20" y="27" text-anchor="middle" font-size="20" fill="var(--flame)" font-family="Tiro Devanagari Hindi, serif">ॐ</text></svg>
           <div>
@@ -186,7 +188,7 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
         }
       }
       var pill = document.querySelector('[data-next-pill]');
-      if (pill && window.agCal) agCal.then(function (l) { var e = l.filter(function (x) { return x.d >= today && (x.t === 'festival' || x.t === 'ekadashi'); })[0]; if (!e) return;
+      if (pill) fetch('/cal.json').then(function (r) { return r.json(); }).then(function (l) { var e = l.filter(function (x) { return x.d >= today && (x.t === 'festival' || x.t === 'ekadashi'); })[0]; if (!e) return;
         var dt = new Date(e.d + 'T00:00:00Z'); pill.querySelector('[data-next-pill-text]').textContent = e.n + ' · ' + dt.getUTCDate() + ' ' + ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][dt.getUTCMonth()]; pill.href = e.u; pill.hidden = false; });
     })();
   </script>
