@@ -9,6 +9,9 @@ festivals: ["Kali Puja", "Snana Yatra (temple foundation day)", "Sri Ramakrishna
 opening_hours: "About 6:00 AM to 12:30 PM and 3:30 PM to 9:00 PM (times shift slightly in summer)."
 how_to_reach: "On the east bank of the Hooghly; Dakshineswar metro and railway stations are close by."
 featured: true
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Dakhineshwar_Temple_beside_the_Hoogly%2C_West_Bengal.JPG/960px-Dakhineshwar_Temple_beside_the_Hoogly%2C_West_Bengal.JPG
+cover_credit: "Photo: Knath, CC BY-SA 3.0, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Dakhineshwar_Temple_beside_the_Hoogly%2C_West_Bengal.JPG
 about_hi: "हुगली नदी के तट पर स्थित दक्षिणेश्वर काली मंदिर 1855 में रानी रासमणि ने बनवाया। यहाँ माँ भवतारिणी (काली) विराजती हैं। श्री रामकृष्ण परमहंस यहाँ पुजारी थे, और स्वामी विवेकानंद ने उनसे यहीं भेंट की।"
 seo_title: "Dakshineswar Kali Temple \u2013 Darshan, Aarti Timings & History"
 ---

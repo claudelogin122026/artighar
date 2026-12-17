@@ -17,6 +17,9 @@ festivals: ["Hanuman Jayanti (Chaitra Purnima)", "Bhadrapada Purnima Mela", "Ash
 opening_hours: "About 5:30 AM to 9:00 PM. Winter and summer timings differ by about 30 minutes; on Tuesdays a Rajbhog Mahaprasad aarti is also held in the late morning."
 how_to_reach: "Salasar is about 170 km from Jaipur and 57 km from Sikar. The nearest railway station is Sujangarh (about 25 km)."
 featured: true
+cover: https://upload.wikimedia.org/wikipedia/commons/f/fc/Salasar_balaji_02.jpg
+cover_credit: "Photo: Dausaanoop, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Salasar_balaji_02.jpg
 about_hi: "सालासर बालाजी में हनुमान जी दाढ़ी-मूँछ वाले अनोखे रूप में विराजते हैं। मान्यता है कि संवत 1811 में आसोटा गाँव के एक किसान को खेत जोतते समय यह मूर्ति मिली, और भक्त मोहनदास जी की प्रार्थना पर बालाजी सालासर पधारे। भक्त यहाँ मनोकामना पूरी होने के लिए नारियल बाँधते हैं।"
 seo_title: "Shri Salasar Balaji Dham \u2013 Live Darshan, Aarti Timings & History"
 ---

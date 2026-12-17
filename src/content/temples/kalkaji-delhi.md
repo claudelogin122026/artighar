@@ -8,6 +8,9 @@ deity: Devi Maa
 festivals: ["Chaitra Navratri", "Sharadiya Navratri"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "Next to Kalkaji Mandir metro station (Violet and Magenta lines)."
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Kalkaji-shrine.jpg/960px-Kalkaji-shrine.jpg
+cover_credit: "Photo: Unknown, Public domain, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Kalkaji-shrine.jpg
 about_hi: "दिल्ली का कालकाजी मंदिर माँ काली (कालिका) को समर्पित प्राचीन मंदिर है। मान्यता है कि यहाँ माँ स्वयं प्रकट हुईं। नवरात्रि में यहाँ दिन-रात भक्तों की भीड़ रहती है।"
 seo_title: "Kalkaji Mandir \u2013 Darshan, Aarti Timings & History"
 ---

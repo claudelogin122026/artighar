@@ -8,6 +8,9 @@ deity: Shiva
 festivals: ["Maha Shivratri", "Ashokashtami (chariot festival)", "Chandan Yatra"]
 opening_hours: "Only Hindus may enter; there is a viewing platform outside for other visitors."
 how_to_reach: "In the Old Town of Bhubaneswar, about 5 km from the railway station."
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Lingaraj_Temple_%2C_Bhubaneswar.jpg/960px-Lingaraj_Temple_%2C_Bhubaneswar.jpg
+cover_credit: "Photo: Satyakam Parthasarathy, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Lingaraj_Temple_%2C_Bhubaneswar.jpg
 about_hi: "भुवनेश्वर का लिंगराज मंदिर 11वीं सदी का कलिंग शैली का मंदिर है, जहाँ भगवान शिव हरिहर (शिव और विष्णु दोनों) रूप में पूजे जाते हैं। पास का बिंदु सागर सरोवर भी पवित्र माना जाता है।"
 seo_title: "Lingaraj Temple \u2013 Darshan, Aarti Timings & History"
 ---

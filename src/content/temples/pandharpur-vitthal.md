@@ -9,6 +9,9 @@ festivals: ["Ashadhi Ekadashi (Wari)", "Kartiki Ekadashi", "Magh and Chaitra Eka
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "Pandharpur railway station is about 1 km away; Solapur is about 70 km."
 featured: true
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Pandharpur_2013_Aashad_-_panoramio_%2810%29_%28cropped%29.jpg/960px-Pandharpur_2013_Aashad_-_panoramio_%2810%29_%28cropped%29.jpg
+cover_credit: "Photo: Udaykumar PR, CC BY 3.0, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Pandharpur_2013_Aashad_-_panoramio_%2810%29_%28cropped%29.jpg
 about_hi: "चंद्रभागा नदी के तट पर पंढरपूर में भगवान विठ्ठल (विठोबा) अपने भक्त पुंडलिक के लिए ईंट पर खड़े हैं। आषाढ़ी एकादशी पर लाखों वारकरी संत ज्ञानेश्वर और तुकाराम की पालकियों के साथ पैदल यहाँ पहुँचते हैं। \"युगे अठ्ठावीस\" आरती यहाँ गाई जाती है।"
 seo_title: "Shri Vitthal Rukmini Mandir, Pandharpur \u2013 Darshan, Aarti Timings & History"
 ---

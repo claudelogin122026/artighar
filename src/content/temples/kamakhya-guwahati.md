@@ -9,6 +9,9 @@ festivals: ["Ambubachi Mela (June)", "Durga Puja", "Manasha Puja"]
 opening_hours: "Usually open from morning to evening with a midday closure. During Ambubachi the temple remains closed for three days."
 how_to_reach: "About 8 km from Guwahati railway station; Guwahati airport is about 20 km."
 featured: true
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Kamakhya_Temple_-_DEV_8829.jpg/960px-Kamakhya_Temple_-_DEV_8829.jpg
+cover_credit: "Photo: Devkmaravi, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Kamakhya_Temple_-_DEV_8829.jpg
 about_hi: "गुवाहाटी की नीलाचल पहाड़ी पर स्थित माँ कामाख्या 51 शक्तिपीठों में सबसे प्रमुख मानी जाती हैं। यहाँ कोई मूर्ति नहीं, बल्कि गर्भगृह में प्राकृतिक शिला-योनि की पूजा होती है। जून का अंबुबाची मेला विश्व प्रसिद्ध है।"
 seo_title: "Maa Kamakhya Temple \u2013 Darshan, Aarti Timings & History"
 ---

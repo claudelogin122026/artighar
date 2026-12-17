@@ -9,6 +9,9 @@ group: "12 Jyotirlingas"
 festivals: ["Maha Shivratri Brahmotsavam", "Ugadi", "Kartika month"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "About 230 km from Hyderabad by road through the Nallamala forest."
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Srisailam-temple-entrance.jpg/960px-Srisailam-temple-entrance.jpg
+cover_credit: "Photo: Chintohere, Public domain, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Srisailam-temple-entrance.jpg
 about_hi: "नल्लमला पहाड़ियों में कृष्णा नदी के किनारे स्थित श्रीशैलम में मल्लिकार्जुन ज्योतिर्लिंग और भ्रमरांबा शक्तिपीठ दोनों हैं। ऐसा दुर्लभ संयोग इसे विशेष बनाता है।"
 seo_title: "Srisailam Mallikarjuna Jyotirlinga \u2013 Darshan, Aarti Timings & History"
 ---

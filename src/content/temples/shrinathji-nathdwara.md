@@ -19,6 +19,9 @@ festivals: ["Annakut (Govardhan Puja)", "Janmashtami", "Holi and Phagotsav", "Di
 opening_hours: "Eight darshans (jhankis) a day, from Mangla in the early morning to Shayan in the evening. Exact times change daily according to the seva of Shrinathji, so check locally on the day."
 how_to_reach: "Nathdwara is about 48 km from Udaipur. The nearest airport is Udaipur; the nearest major railway station is Udaipur City (Nathdwara station on the Mavli line is closer)."
 featured: true
+cover: https://upload.wikimedia.org/wikipedia/commons/3/35/Gateway_To_Temple%2C_Nathdwara.jpg
+cover_credit: "Photo: Papertree at en.wikipedia, Public domain, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Gateway_To_Temple%2C_Nathdwara.jpg
 about_hi: "नाथद्वारा में भगवान श्रीकृष्ण सात वर्ष के बालक के रूप में गोवर्धन पर्वत उठाए हुए श्रीनाथजी के रूप में विराजते हैं। 1672 में यह विग्रह ब्रज से मेवाड़ लाया गया और सिंहाड़ गाँव में रथ का पहिया धँस जाने पर यहीं मंदिर (हवेली) बना। पुष्टिमार्ग की परंपरा में दिन भर में आठ झाँकियों के दर्शन होते हैं।"
 seo_title: "Shrinathji Temple, Nathdwara \u2013 Live Darshan, Aarti Timings & History"
 ---

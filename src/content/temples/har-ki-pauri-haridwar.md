@@ -9,6 +9,9 @@ festivals: ["Kumbh and Ardh Kumbh Mela", "Kanwar Yatra", "Kartik Purnima", "Maka
 opening_hours: "Ganga Aarti is held every morning around sunrise and every evening around sunset, so its time changes through the year (roughly 5:30\u20137:00 PM in the evening)."
 how_to_reach: "About 3 km from Haridwar Junction railway station; Jolly Grant airport, Dehradun, is about 35 km."
 featured: true
+cover: https://upload.wikimedia.org/wikipedia/commons/0/0f/Evening_view_of_Har-ki-Pauri%2C_Haridwar.jpg
+cover_credit: "Photo: Sanatansociety (Peter and Chris), CC BY-SA 2.5, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Evening_view_of_Har-ki-Pauri%2C_Haridwar.jpg
 about_hi: "हरिद्वार की हर की पौड़ी पर हर शाम होने वाली गंगा आरती विश्व प्रसिद्ध है। मान्यता है कि यहाँ भगवान विष्णु के चरण-चिह्न हैं और कुंभ मेले का मुख्य स्नान यहीं होता है। सैकड़ों दीपों और \"ॐ जय गंगे माता\" के स्वर से घाट जगमगा उठता है।"
 seo_title: "Har Ki Pauri (Ganga Aarti) \u2013 Darshan, Aarti Timings & History"
 ---

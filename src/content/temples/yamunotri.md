@@ -9,6 +9,9 @@ group: "Char Dham"
 festivals: ["Akshaya Tritiya (opening)", "Yama Dwitiya (closing)"]
 opening_hours: "Open from Akshaya Tritiya to Bhai Dooj; in winter the goddess is worshipped at Kharsali village."
 how_to_reach: "A trek of about 6 km from Janki Chatti, the road head. The nearest airport is Jolly Grant, Dehradun."
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Yamunotri_temple_and_ashram.jpg/960px-Yamunotri_temple_and_ashram.jpg
+cover_credit: "Photo: Atarax42, CC BY-SA 3.0, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Yamunotri_temple_and_ashram.jpg
 about_hi: "यमुनोत्री चार धाम यात्रा का पहला धाम है, जहाँ माँ यमुना का मंदिर है। पास के सूर्य कुंड के गर्म जल में चावल पकाकर प्रसाद चढ़ाया जाता है।"
 seo_title: "Yamunotri Temple \u2013 Darshan, Aarti Timings & History"
 ---

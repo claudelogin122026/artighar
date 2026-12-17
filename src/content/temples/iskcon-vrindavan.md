@@ -14,6 +14,9 @@ aartis:
 festivals: ["Janmashtami", "Radhashtami", "Gaura Purnima", "Kartik (Damodar) month"]
 opening_hours: "About 4:10 AM to 1:00 PM and 4:00 PM to 8:45 PM. Aarti times can shift slightly with the season."
 how_to_reach: "On Bhaktivedanta Swami Marg, Raman Reti, Vrindavan, about 12 km from Mathura Junction."
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Vrindavan%2C_India_%2821178969102%29.jpg/960px-Vrindavan%2C_India_%2821178969102%29.jpg
+cover_credit: "Photo: Aleksandr Zykov, CC BY-SA 2.0, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Vrindavan%2C_India_%2821178969102%29.jpg
 about_hi: "वृंदावन का इस्कॉन कृष्ण बलराम मंदिर 1975 में श्रील प्रभुपाद ने स्थापित किया। यहाँ कृष्ण-बलराम, राधा-श्यामसुंदर और गौर-निताई के विग्रह हैं। दिन भर हरे कृष्ण कीर्तन चलता रहता है।"
 seo_title: "ISKCON Krishna Balaram Mandir \u2013 Darshan, Aarti Timings & History"
 ---

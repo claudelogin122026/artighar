@@ -9,6 +9,9 @@ group: "Char Dham"
 festivals: ["Akshaya Tritiya (opening)", "Ganga Dussehra", "Diwali (closing)"]
 opening_hours: "Open from Akshaya Tritiya (April\u2013May) to Diwali; in winter Maa Ganga is worshipped at Mukhba village."
 how_to_reach: "About 100 km by road from Uttarkashi. Gaumukh, the glacier source of the Bhagirathi, is a 19 km trek beyond."
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Gangotri_%28ganga_river%29.jpg/960px-Gangotri_%28ganga_river%29.jpg
+cover_credit: "Photo: Dhwani Shree, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Gangotri_%28ganga_river%29.jpg
 about_hi: "गंगोत्री में माँ गंगा का मंदिर उस स्थान पर है जहाँ राजा भगीरथ ने तपस्या की थी। यह चार धाम यात्रा का हिस्सा है। सर्दियों में माँ गंगा की डोली मुखबा गाँव ले जाई जाती है।"
 seo_title: "Gangotri Temple \u2013 Darshan, Aarti Timings & History"
 ---

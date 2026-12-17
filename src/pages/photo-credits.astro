@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { publishedTemples } from '../lib/aartis';
+const temples = (await publishedTemples()).filter((t) => t.data.cover).sort((a, b) => a.data.name.localeCompare(b.data.name));
+---
+<Base title="Photo credits" description="Credits and licences for the temple photographs used on ArtiGhar." active="">
+  <section class="wrap section" style="max-width:860px">
+    <h1>Photo credits</h1>
+    <p class="muted">Temple photographs on ArtiGhar come from Wikimedia Commons and are used under their free licences (Creative Commons, public domain and similar). Each photo belongs to its photographer. Click any line to see the original file, its author and the full licence.</p>
+    <ul style="padding-left:18px;line-height:1.7">
+      {temples.map((t) => <li><a href={`/temples/${t.id}/`}>{t.data.name}</a> — <a href={t.data.cover_source} target="_blank" rel="noopener nofollow">{t.data.cover_credit}</a></li>)}
+    </ul>
+    <p class="small muted">If you are the author of a photo and want it credited differently or removed, write to hello@artighar.com.</p>
+  </section>
+</Base>

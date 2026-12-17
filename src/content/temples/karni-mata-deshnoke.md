@@ -12,6 +12,9 @@ aartis:
 festivals: ["Chaitra Navratri Mela", "Ashwin (Sharad) Navratri Mela"]
 opening_hours: "About 4:00 AM to 10:00 PM. Mangla aarti is performed by the Charan priests at dawn."
 how_to_reach: "Deshnoke is about 30 km south of Bikaner. Deshnok railway station is about 1 km from the temple; the nearest airport is Bikaner (Nal)."
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/20191212_%C5%9Awi%C4%85tynia_Karni_Maty_w_De%C5%9Bnok_1031_8078_DxO.jpg/960px-20191212_%C5%9Awi%C4%85tynia_Karni_Maty_w_De%C5%9Bnok_1031_8078_DxO.jpg
+cover_credit: "Photo: Jakub Hałun, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:20191212_%C5%9Awi%C4%85tynia_Karni_Maty_w_De%C5%9Bnok_1031_8078_DxO.jpg
 about_hi: "बीकानेर के पास देशनोक में करणी माता का यह मंदिर हज़ारों पवित्र चूहों (काबा) के लिए विश्व प्रसिद्ध है, जिन्हें माता के भक्तों का रूप माना जाता है। सफेद काबा के दर्शन विशेष शुभ माने जाते हैं। वर्तमान मंदिर का निर्माण बीसवीं सदी के आरंभ में महाराजा गंगा सिंह ने करवाया।"
 seo_title: "Karni Mata Temple, Deshnoke \u2013 Live Darshan, Aarti Timings & History"
 ---

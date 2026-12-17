@@ -21,6 +21,9 @@ festivals: ["Janmashtami", "Radhashtami", "Holi (Phagotsav)", "Sharad Purnima", 
 opening_hours: "Winter: about 5:00 AM to 12:15 PM and 5:00 PM to 8:45 PM. Summer: about 4:30 AM to 12:00 PM and 5:45 PM to 9:30 PM. Seven jhankis a day; timings shift with the season."
 how_to_reach: "The temple is in the City Palace complex (Jai Niwas Bagh) in the walled city of Jaipur, about 6 km from Jaipur Junction."
 featured: true
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Govind_dev_ji.jpg/960px-Govind_dev_ji.jpg
+cover_credit: "Photo: Sameergoyal, CC BY-SA 3.0, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Govind_dev_ji.jpg
 about_hi: "जयपुर के आराध्य श्री गोविंद देव जी का विग्रह वृंदावन से लाया गया था और सवाई जयसिंह द्वितीय ने इसे सिटी पैलेस परिसर में स्थापित किया। मान्यता है कि यह विग्रह श्रीकृष्ण के मुखारविंद जैसा है। यहाँ दिन में सात झाँकियों के दर्शन होते हैं और जन्माष्टमी व फाग उत्सव बहुत धूमधाम से मनाए जाते हैं।"
 seo_title: "Shri Govind Dev Ji Temple \u2013 Live Darshan, Aarti Timings & History"
 ---

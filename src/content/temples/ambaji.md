@@ -9,6 +9,9 @@ festivals: ["Bhadarvi Poonam Mela", "Navratri", "Chaitra Navratri"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "About 65 km from Palanpur and 45 km from Abu Road railway station."
 featured: true
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/0081323_Arasuri_Ambaji_mandir%2C_Shakti_Peeth%2C_north_Gujarat_037.jpg/960px-0081323_Arasuri_Ambaji_mandir%2C_Shakti_Peeth%2C_north_Gujarat_037.jpg
+cover_credit: "Photo: Ms Sarah Welch, CC0, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:0081323_Arasuri_Ambaji_mandir%2C_Shakti_Peeth%2C_north_Gujarat_037.jpg
 about_hi: "बनासकांठा के अंबाजी में माँ अंबा की पूजा किसी मूर्ति की बजाय पवित्र श्री विसा यंत्र के रूप में होती है। यह प्रमुख शक्तिपीठ है, जहाँ सती का हृदय गिरा माना जाता है। पास में गब्बर पर्वत पर माँ का मूल स्थान है। \"जय आद्या शक्ति\" आरती यहाँ गाई जाती है।"
 seo_title: "Ambaji Temple \u2013 Darshan, Aarti Timings & History"
 ---

@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import AartiRow from '../../components/AartiRow.astro';
 import LivePlayer from '../../components/LivePlayer.astro';
 import Bilingual from '../../components/Bilingual.astro';
+import TemplePhoto from '../../components/TemplePhoto.astro';
 import { getCollection, getEntry, render } from 'astro:content';
 import { publishedTemples } from '../../lib/aartis';
 
@@ -16,6 +17,7 @@ const { Content } = await render(t);
 const story = d.story ? await getEntry('stories', d.story) : undefined;
 const pujas = d.offer_pujas ? (await getCollection('pujas', (p) => p.data.published && p.data.temple === t.id)) : [];
 const more = (await publishedTemples()).filter((x) => x.id !== t.id && x.data.deity === d.deity).slice(0, 4);
+const hasLive = !!(d.youtube_video_id || d.youtube_channel_id);
 const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.city, state: d.state, deity: d.deity }))
   .sort((a, b) => a.time.localeCompare(b.time));
 ---
@@ -25,7 +27,10 @@ const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.ci
       <p class="small muted" style="margin:0 0 16px"><a href="/">Home</a> › <a href="/temples/">Temples</a> › {d.name}</p>
       <div style="display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start">
         <div style="flex:2 1 540px;min-width:0">
-          <LivePlayer t={t} autoplay={true} />
+          {hasLive || !d.cover ? <LivePlayer t={t} autoplay={true} /> : <>
+            <TemplePhoto d={d} eager={true} />
+            {d.official_live_url && <p style="margin:10px 0 0"><a class="btn" href={d.official_live_url} target="_blank" rel="noopener">Watch live darshan ↗</a></p>}
+          </>}
           <h1 style="font-size:clamp(28px,4vw,38px);margin-top:20px">{d.name}</h1>
           {d.name_hi && <p class="hi" style="margin:2px 0 6px;font-size:22px">{d.name_hi}</p>}
           <p class="muted" style="margin:0">{d.city}, {d.state}{d.group && ` · ${d.group}`}</p>
@@ -44,6 +49,7 @@ const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.ci
     <div style="flex:2 1 540px;min-width:0;display:flex;flex-direction:column;gap:28px">
       <div>
         <h2 style="font-size:26px;margin-bottom:10px">About the temple <span class="hi" style="font-size:20px">· मंदिर के बारे में</span></h2>
+        {hasLive && d.cover && <div style="margin:4px 0 18px"><TemplePhoto d={d} /></div>}
         <Bilingual id="about" hi={d.about_hi}><Content /></Bilingual>
       </div>
       {story && (

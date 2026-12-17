@@ -8,6 +8,9 @@ deity: Devi Maa
 festivals: ["Navaratri", "Brahmotsavam (Masi)"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "About 2 km from Kanchipuram railway station; Chennai is about 75 km."
+cover: https://upload.wikimedia.org/wikipedia/commons/9/90/Kanchipuram.in_Kamakshi-Amman_Temple_-_panoramio_-_SINHA_%28cropped%29.jpg
+cover_credit: "Photo: SINHA, CC BY-SA 3.0, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Kanchipuram.in_Kamakshi-Amman_Temple_-_panoramio_-_SINHA_%28cropped%29.jpg
 about_hi: "कांचीपुरम में माँ कामाक्षी पद्मासन में बैठी हुई तपस्या मुद्रा में विराजती हैं। यह शक्तिपीठ आदि शंकराचार्य से जुड़ा है, जिन्होंने यहाँ श्री चक्र की स्थापना की।"
 seo_title: "Sri Kamakshi Amman Temple \u2013 Darshan, Aarti Timings & History"
 ---

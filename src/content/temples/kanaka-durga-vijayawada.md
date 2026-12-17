@@ -8,6 +8,9 @@ deity: Devi Maa
 festivals: ["Dasara (Navratri)", "Bhavani Deeksha"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "On Indrakeeladri hill by the Krishna river, about 3 km from Vijayawada Junction."
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Kanakadurga_Temple_gopuram.jpg/960px-Kanakadurga_Temple_gopuram.jpg
+cover_credit: "Photo: Srikar Kashyap, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Kanakadurga_Temple_gopuram.jpg
 about_hi: "विजयवाड़ा में कृष्णा नदी के किनारे इंद्रकीलाद्रि पहाड़ी पर माँ कनक दुर्गा विराजती हैं। दशहरे में माँ के अलग-अलग अलंकार और नदी पर तेप्पोत्सव (नौका उत्सव) बहुत प्रसिद्ध हैं।"
 seo_title: "Sri Kanaka Durga Temple \u2013 Darshan, Aarti Timings & History"
 ---

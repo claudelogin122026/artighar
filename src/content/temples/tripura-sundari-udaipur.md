@@ -8,6 +8,9 @@ deity: Devi Maa
 festivals: ["Diwali Mela", "Navratri"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "About 55 km from Agartala."
+cover: https://upload.wikimedia.org/wikipedia/commons/b/be/Tripura_Sundari_Temple%2C_Udaipur.jpg
+cover_credit: "Photo: Soman, CC BY-SA 3.0, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Tripura_Sundari_Temple%2C_Udaipur.jpg
 about_hi: "त्रिपुरा के उदयपुर में माताबाड़ी स्थित त्रिपुर सुंदरी मंदिर शक्तिपीठ है। कछुए की पीठ जैसी पहाड़ी पर बने होने से इसे कूर्म पीठ भी कहते हैं। मंदिर 1501 में महाराजा धन्य माणिक्य ने बनवाया।"
 seo_title: "Tripura Sundari Temple \u2013 Darshan, Aarti Timings & History"
 ---

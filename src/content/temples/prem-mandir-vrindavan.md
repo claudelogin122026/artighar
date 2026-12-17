@@ -8,6 +8,9 @@ deity: Krishna
 festivals: ["Janmashtami", "Radhashtami", "Holi"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "About 12 km from Mathura Junction, on the Chhatikara road at the edge of Vrindavan."
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/PremMandirSideViewFromCanteen.jpg/960px-PremMandirSideViewFromCanteen.jpg
+cover_credit: "Photo: KuwarOnline, CC BY-SA 3.0, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:PremMandirSideViewFromCanteen.jpg
 about_hi: "वृंदावन का प्रेम मंदिर सफेद इतालवी संगमरमर से बना है और श्री राधा-कृष्ण व श्री सीता-राम को समर्पित है। इसे जगद्गुरु कृपालु महाराज ने बनवाया और 2012 में खोला गया। शाम को रंग-बिरंगी रोशनी में मंदिर और कृष्ण लीलाओं की झाँकियाँ बहुत सुंदर लगती हैं।"
 seo_title: "Prem Mandir \u2013 Darshan, Aarti Timings & History"
 ---

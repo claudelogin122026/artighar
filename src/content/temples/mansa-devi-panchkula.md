@@ -8,6 +8,9 @@ deity: Devi Maa
 festivals: ["Chaitra Navratri", "Ashwin Navratri"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "About 10 km from Chandigarh, in the Shivalik foothills at Bilaspur village, Panchkula."
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Mansa_Devi_temple_main_shrine.jpg/960px-Mansa_Devi_temple_main_shrine.jpg
+cover_credit: "Photo: Barthateslisa, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Mansa_Devi_temple_main_shrine.jpg
 about_hi: "पंचकूला में शिवालिक की तलहटी पर स्थित माता मनसा देवी मंदिर भक्तों की मनोकामना पूरी करने वाली देवी को समर्पित है। मुख्य मंदिर 1815 में मनी माजरा के राजा गोपाल सिंह ने बनवाया। नवरात्रि में यहाँ विशाल मेला लगता है।"
 seo_title: "Mata Mansa Devi Temple \u2013 Darshan, Aarti Timings & History"
 ---

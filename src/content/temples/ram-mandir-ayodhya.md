@@ -9,6 +9,9 @@ festivals: ["Ram Navami", "Diwali (Deepotsav)", "Vivah Panchami", "Pran Pratisht
 opening_hours: "Darshan from early morning to late evening with a midday break; Mangla, Shringar, Bhog, Sandhya and Shayan aartis are held daily. Aarti passes and current timings are issued by Shri Ram Janmabhoomi Teerth Kshetra."
 how_to_reach: "Ayodhya Dham Junction railway station is about 2 km away and Maharishi Valmiki International Airport, Ayodhya, about 15 km."
 featured: true
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Shri_Ram_Janambhoomi_Mandir%2C_Ayodhya_Dham.jpg/960px-Shri_Ram_Janambhoomi_Mandir%2C_Ayodhya_Dham.jpg
+cover_credit: "Photo: Prime Minister's Office, GODL-India, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Shri_Ram_Janambhoomi_Mandir%2C_Ayodhya_Dham.jpg
 about_hi: "अयोध्या में श्री राम जन्मभूमि पर बना यह भव्य मंदिर भगवान श्रीराम के बाल रूप रामलला को समर्पित है। जनवरी 2024 में रामलला की प्राण प्रतिष्ठा हुई। नागर शैली में बना यह मंदिर आज देश के सबसे बड़े तीर्थों में से एक है।"
 seo_title: "Shri Ram Janmabhoomi Mandir \u2013 Darshan, Aarti Timings & History"
 ---

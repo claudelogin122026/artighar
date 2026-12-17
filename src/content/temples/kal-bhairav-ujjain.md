@@ -8,6 +8,9 @@ deity: Shiva
 festivals: ["Kaal Bhairav Ashtami", "Maha Shivratri"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "About 5 km from the Mahakaleshwar temple, near the Shipra river."
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Kal_Bhairav_temple_Ujjain.jpg/960px-Kal_Bhairav_temple_Ujjain.jpg
+cover_credit: "Photo: Utcursch, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: https://commons.wikimedia.org/wiki/File:Kal_Bhairav_temple_Ujjain.jpg
 about_hi: "उज्जैन के काल भैरव मंदिर में भगवान भैरव को नगर का कोतवाल माना जाता है। यहाँ प्रसाद के रूप में मदिरा का भोग लगने की अनोखी परंपरा है। महाकाल के दर्शन के साथ काल भैरव के दर्शन ज़रूरी माने जाते हैं।"
 seo_title: "Kaal Bhairav Temple, Ujjain \u2013 Darshan, Aarti Timings & History"
 ---

@@ -1,0 +1,12 @@
+---
+// Temple photo with its licence credit (Wikimedia Commons).
+const { d, eager = false, ratio = '16/9' } = Astro.props;
+---
+{d.cover && (
+  <figure class="temple-photo">
+    <img src={d.cover} alt={`${d.name}, ${d.city} – temple photo`} style={`aspect-ratio:${ratio}`} loading={eager ? 'eager' : 'lazy'} decoding="async" referrerpolicy="no-referrer" />
+    {d.cover_credit && (
+      <figcaption>{d.cover_source ? <a href={d.cover_source} target="_blank" rel="noopener nofollow">{d.cover_credit}</a> : d.cover_credit}</figcaption>
+    )}
+  </figure>
+)}
