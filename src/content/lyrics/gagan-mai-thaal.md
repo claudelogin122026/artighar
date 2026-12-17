@@ -8,6 +8,7 @@ deity: Other
 summary: "Guru Nanak's aarti from the Guru Granth Sahib (Ang 663), composed at Jagannath Puri and sung daily in gurdwaras with the evening Sohila."
 summary_hi: "गुरु ग्रंथ साहिब (अंग 663) से गुरु नानक देव जी की आरती, जो जगन्नाथ पुरी में रची गई और गुरुद्वारों में प्रतिदिन गाई जाती है।"
 author: "Guru Nanak Dev Ji (16th century), Guru Granth Sahib, Ang 663"
+temple: harmandir-sahib-amritsar
 body_hi: |
   ਗਗਨ ਮੈ ਥਾਲੁ ਰਵਿ ਚੰਦੁ ਦੀਪਕ ਬਨੇ ਤਾਰਿਕਾ ਮੰਡਲ ਜਨਕ ਮੋਤੀ ॥  
   ਧੂਪੁ ਮਲਆਨਲੋ ਪਵਣੁ ਚਵਰੋ ਕਰੇ ਸਗਲ ਬਨਰਾਇ ਫੂਲੰਤ ਜੋਤੀ ॥੧॥

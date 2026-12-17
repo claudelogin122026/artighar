@@ -8,6 +8,7 @@ deity: Vishnu
 summary: "The aarti of Shri Badrinath, sung at the Badrinath Dham in the Himalayas at the close of each day."
 summary_hi: "श्री बद्रीनाथ जी की आरती, जो हिमालय में बद्रीनाथ धाम में गाई जाती है।"
 author: "Traditional (19th century)"
+temple: badrinath
 body_hi: |
   पवन मंद सुगंध शीतल, हेम मंदिर शोभितम्।  
   निकट गंगा बहत निर्मल, श्री बद्रीनाथ विश्वम्भरम्॥

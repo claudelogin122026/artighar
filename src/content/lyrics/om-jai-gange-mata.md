@@ -8,6 +8,7 @@ deity: Devi Maa
 summary: "The aarti of Mother Ganga, sung at the evening Ganga Aarti on the ghats of Haridwar, Rishikesh and Varanasi."
 summary_hi: "माँ गंगा की आरती, जो हरिद्वार, ऋषिकेश और वाराणसी के घाटों पर संध्या गंगा आरती में गाई जाती है।"
 author: "Traditional"
+temple: har-ki-pauri-haridwar
 body_hi: |
   नमामि गंगे तव पाद पंकजम्, सुरासुरैः वंदित दिव्य रूपम्।  
   भक्तिम् मुक्तिं च ददासि नित्यं, भावानुसारेण सदा नराणाम्॥

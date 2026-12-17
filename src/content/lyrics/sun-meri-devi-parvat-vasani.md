@@ -8,6 +8,7 @@ deity: Devi Maa
 summary: "The folk aarti of the mountain-dwelling Mother, sung for Maa Vindhyavasini at Vindhyachal and for Hinglaj Mata and at Mata ki chowki."
 summary_hi: "पर्वत पर विराजने वाली माता की लोक आरती, जो विंध्याचल की माँ विंध्यवासिनी, हिंगलाज माता और माता की चौकी में गाई जाती है।"
 author: "Traditional (folk)"
+temple: vindhyavasini-vindhyachal
 body_hi: |
   सुन मेरी देवी पर्वतवासनी, कोई तेरा पार ना पाया माँ॥
 

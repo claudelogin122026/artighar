@@ -8,6 +8,7 @@ deity: Devi Maa
 summary: "Gujarat's best-loved aarti of Amba Maa, sung every Navratri night before garba and daily at Ambaji."
 summary_hi: "ગુજરાતની સૌથી પ્રિય અંબે માની આરતી, જે નવરાત્રિમાં દરરોજ રાત્રે ગરબા પહેલાં ગવાય છે."
 author: "Shivanand Swami (traditional)"
+temple: ambaji
 body_hi: |
   જય આદ્યા શક્તિ, મા જય આદ્યા શક્તિ,  
   અખંડ બ્રહ્માંડ નિપજાવ્યાં (૨ વાર), પડવે પ્રગટ્યાં મા.  

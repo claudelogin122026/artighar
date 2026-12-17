@@ -8,6 +8,7 @@ deity: Vishnu
 summary: "Sant Namdev's aarti of Shri Vitthal of Pandharpur, sung in every Varkari home and on Ashadhi and Kartiki Ekadashi."
 summary_hi: "संत नामदेवांची पंढरपूरच्या श्री विठ्ठलाची आरती, जी प्रत्येक वारकरी घरात आणि आषाढी-कार्तिकी एकादशीला गायली जाते."
 author: "Sant Namdev (13th–14th century)"
+temple: pandharpur-vitthal
 body_hi: |
   युगे अठ्ठावीस विटेवरी उभा।  
   वामांगी रखुमाई दिसे दिव्य शोभा॥  

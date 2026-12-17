@@ -8,6 +8,7 @@ deity: Shiva
 summary: "The Marathi aarti of Lord Shiva as Trimbakeshwar, the Jyotirlinga near Nashik at the source of the Godavari."
 summary_hi: "त्र्यंबकेश्वर ज्योतिर्लिंगाची मराठी आरती, जी गोदावरीच्या उगमाजवळ नाशिक येथे गायली जाते."
 author: "Gosavinandan (traditional)"
+temple: trimbakeshwar
 body_hi: |
   जय जय त्र्यंबकराज गिरिजानाथा गंगाधरा हो।  
   त्रिशूलपाणी शंभो नीलग्रीवा शशिशेखरा हो।  
