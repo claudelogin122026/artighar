@@ -1,4 +1,6 @@
 ---
+import { getEntry } from 'astro:content';
+import StoryCard from '../../components/StoryCard.astro';
 import Base from '../../layouts/Base.astro';
 import EventCard from '../../components/EventCard.astro';
 import { events, hasPage, longDate, pageUrl } from '../../lib/calendar';
@@ -11,6 +13,8 @@ const yr = e.date.slice(0, 4);
 const dupYear = events.some((x) => x !== e && x.name === e.name && x.date.slice(0, 4) === yr);
 const label = dupYear ? `${e.name} (${longDate(e.date).split(' ').slice(2).join(' ')})` : `${e.name} ${yr}`;
 const ekaKey = e.type === 'ekadashi' ? e.name.replace(/ Ekadashi$/, '') : null;
+const STORY = { 'Holika Dahan': 'holika-prahlad', 'Holi': 'holika-prahlad', 'Diwali (Lakshmi Puja)': 'why-diwali', 'Dhanteras': 'samudra-manthan', 'Govardhan Puja · Annakut': 'govardhan', 'Krishna Janmashtami': 'krishna-birth', 'Raksha Bandhan': 'raksha-bandhan', 'Ganga Dussehra': 'ganga-descent', 'Hanuman Jayanti': 'hanuman-birth', 'Ganesh Chaturthi': 'ganesha-elephant-head', 'Maha Shivaratri': 'neelkanth', 'Kartik Purnima · Dev Deepawali': 'ganga-descent' };
+const storyEntry = STORY[e.name] ? await getEntry('stories', STORY[e.name]) : undefined;
 const i = info[e.name] ?? (e.type === 'ekadashi' ? { ...info._ekadashi, about: (info._ekadashi_by_name[ekaKey] ? info._ekadashi_by_name[ekaKey] + ' ' : '') + info._ekadashi.about } : null);
 const others = events.filter((x) => x.name === e.name && x.slug !== e.slug);
 const idx = events.indexOf(e);
@@ -46,6 +50,7 @@ const gcal = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=$
       <h2 style="margin-top:28px">How it is observed</h2>
       <ul class="observe">{i.observe.map((o) => <li>{o}</li>)}</ul>
     </>}
+    {storyEntry && <div style="margin-top:24px;max-width:520px"><StoryCard s={storyEntry} /></div>}
     {e.link && <p style="margin-top:20px"><a class="btn" href={e.link}>Related temples & darshan →</a></p>}
     <h2 style="margin-top:32px">Frequently asked questions</h2>
     {faqs.map((f) => <details class="faq" open><summary>{f.q}</summary><p>{f.a}</p></details>)}
