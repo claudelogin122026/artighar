@@ -7,7 +7,7 @@ state: Madhya Pradesh
 deity: Shiva
 group: 12 Jyotirlingas
 youtube_channel_id: ""
-official_live_url: https://www.mahakaleshwar.nic.in/
+official_live_url: https://www.shrimahakaleshwar.mp.gov.in/
 stream_permission: false
 aartis:
   - { name: Bhasma Aarti, time: "04:00" }
