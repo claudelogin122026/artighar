@@ -103,15 +103,19 @@ const tabs = [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 
     {tabs.map(([href, label, icon, key]) => <a href={href} class={key === 'live' ? 'tab-live' : ''} aria-current={(active === key && key) || (!active && key === '' && Astro.url.pathname === '/') ? 'page' : undefined}><span class="tab-ic"><Icon name={icon} /></span><span>{label}</span></a>)}
   </nav>
   <footer class="footer">
-    <div class="deco" style="text-align:center;padding-top:14px"><span class="footer-mark"><Logo size={46} /></span></div>
-    <div class="wrap">
-      <span><b lang="sa" style="font-family:var(--font-hi);font-size:18px">आरतीगृहम्</b> · Live aarti and darshan from India's temples<br /><span class="small">Owned and operated by <a href="https://nexbid.uk/" rel="noopener">NEXBID</a> · <a href="mailto:sales@nexbid.uk">sales@nexbid.uk</a></span></span>
-      <nav aria-label="Footer">
-        <a href="/yatra/12-jyotirlinga/">12 Jyotirlinga</a><a href="/yatra/char-dham/">Char Dham</a><a href="/yatra/chota-char-dham/">Uttarakhand Char Dham</a><a href="/yatra/shakti-peeth/">Shakti Peeth</a><a href="/yatra/divya-desam/">Divya Desam</a><a href="/temples/of/shiva/">Shiva temples</a><a href="/temples/of/krishna/">Krishna temples</a><a href="/temples/of/hanuman/">Hanuman temples</a><a href="/temples/in/rajasthan/">Rajasthan temples</a><a href="/ekadashi/2027/">Ekadashi 2027</a><a href="/festivals/2027/">Festivals 2027</a><a href="/panchang/">Aaj ka Panchang</a><a href="/sanatan/hanuman-chalisa/">Hanuman Chalisa</a>
-      </nav>
-      <nav aria-label="Site">
-        <a href="/about/">About</a><a href="/contact/">Contact</a><a href="/refund-policy/">Refund policy</a><a href="/privacy/">Privacy policy</a><a href="/photo-credits/">Photo credits</a>
-      </nav>
+    <div class="wrap ft-grid">
+      <div class="ft-brand">
+        <a href="/" class="ft-logo" aria-label="ArtiGhar — home"><span class="footer-mark"><Logo size={34} /></span><span><b lang="sa">आरतीगृहम्</b><small lang="sa">तमसो मा ज्योतिर्गमय</small></span></a>
+        <p>Live aarti and darshan from India's temples, with the tithi, festivals and stories behind each shrine.</p>
+        <p class="ft-own">Owned and operated by <a href="https://nexbid.uk/" rel="noopener">NEXBID</a><br /><a href="mailto:sales@nexbid.uk">sales@nexbid.uk</a></p>
+      </div>
+      <nav aria-label="Temples"><h3>Temples</h3><a href="/yatra/12-jyotirlinga/">12 Jyotirlinga</a><a href="/yatra/char-dham/">Char Dham</a><a href="/yatra/chota-char-dham/">Uttarakhand Char Dham</a><a href="/yatra/shakti-peeth/">Shakti Peeth</a><a href="/yatra/divya-desam/">Divya Desam</a><a href="/temples/in/rajasthan/">Rajasthan temples</a></nav>
+      <nav aria-label="By deity"><h3>By deity</h3><a href="/temples/of/shiva/">Shiva temples</a><a href="/temples/of/krishna/">Krishna temples</a><a href="/temples/of/hanuman/">Hanuman temples</a><a href="/live/">Live darshan</a><a href="/aarti-lyrics/">Aarti lyrics</a></nav>
+      <nav aria-label="Calendar and texts"><h3>Calendar &amp; texts</h3><a href="/panchang/">Aaj ka Panchang</a><a href="/ekadashi/2027/">Ekadashi 2027</a><a href="/festivals/2027/">Festivals 2027</a><a href="/sanatan/hanuman-chalisa/">Hanuman Chalisa</a><a href="/sanatan/">Sanatan Dharma</a></nav>
+    </div>
+    <div class="wrap ft-base">
+      <span>© 2026 NEXBID</span>
+      <nav aria-label="Site"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/refund-policy/">Refund policy</a><a href="/privacy/">Privacy policy</a><a href="/photo-credits/">Photo credits</a></nav>
     </div>
   </footer>
   <script src="/scripts/aarti-status.js" is:inline defer></script>
