@@ -8,6 +8,7 @@ deity: Devi Maa
 summary: "Annamacharya's 15th-century harati song to Goddess Lakshmi (Alamelu Manga) of Tirumala, sung to close Varalakshmi Vratam and Lakshmi puja."
 summary_hi: "अन्नमाचार्य का 15वीं सदी का तिरुमला की देवी लक्ष्मी (अलमेलु मंगा) का हारती गीत, जो वरलक्ष्मी व्रत और लक्ष्मी पूजा के अंत में गाया जाता है।"
 author: "Annamacharya (15th century)"
+temple: tirumala-venkateswara
 body_hi: |
   క్షీరాబ్ధి కన్యకకు శ్రీ మహాలక్ష్మికిని  
   నీరజాలయమునకు నీరాజనం

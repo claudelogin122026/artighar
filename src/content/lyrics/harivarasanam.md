@@ -8,6 +8,7 @@ deity: Other
 summary: "The lullaby of Lord Ayyappa, written in 1923 and sung every night at Sabarimala as the temple doors close."
 summary_hi: "भगवान अय्यप्पा की लोरी, जो 1923 में रची गई और सबरीमला में हर रात मंदिर के द्वार बंद होते समय गाई जाती है।"
 author: "Konakathu Janaki Amma (1923)"
+temple: sabarimala-ayyappa
 body_hi: |
   ഹരിവരാസനം വിശ്വമോഹനം  
   ഹരിദധീശ്വരമാരാധ്യപാദുകം।  
