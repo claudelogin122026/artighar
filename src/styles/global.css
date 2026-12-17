@@ -555,3 +555,4 @@ html[data-mode="dark"] footer.footer { border-top: 2px solid var(--maroon-gold);
 html[data-mode="dark"] .card { background: #2B1C13; border-color: #4A3324; }
 html[data-mode="dark"] .card p, html[data-mode="dark"] .muted { color: var(--muted); }
 html[data-mode="dark"] .tithi, html[data-mode="dark"][data-theme] .tithi { background: linear-gradient(180deg, #3A2416, #2B1C13 70%); }
+html[data-mode="dark"] .btn.ghost, html[data-mode="dark"] .btn.outline { color: #FFC56B; border-color: #C98A3E; background: transparent; }
