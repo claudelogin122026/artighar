@@ -2,10 +2,13 @@
 // Aaj Ki Tithi: rendered at build time, refreshed in the browser from /api/panchang for today's IST date.
 import { panchang } from '../lib/panchang.mjs';
 import fest from '../data/festivals.json';
+import { events } from '../lib/calendar';
 const todayIst = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10);
 const p = panchang(todayIst);
 const festMap = Object.fromEntries(fest.days.map((d) => [d.date, d.festivals]));
 const f = festMap[todayIst] || [];
+const next = events.filter((e) => e.date >= todayIst && e.type !== 'vrat').slice(0, 8).map((e) => ({ d: e.date, n: e.name, h: e.hi, t: e.type, u: (e.type === 'festival' || e.type === 'ekadashi') ? `/calendar/${e.slug}/` : '/calendar/' }));
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 ---
 <div class="card tithi hero-fill" id="tithi" lang="hi">
   <div class="tithi-head">
@@ -22,6 +25,11 @@ const f = festMap[todayIst] || [];
     {p.spans.map((s) => <p><b>{s.name}:</b> {s.from} से {s.to}</p>)}
   </div>
   <p class="tithi-meta">नक्षत्र <b data-p="nakshatra">{p.nakshatra}</b> · सूर्योदय <b data-p="sunrise">{p.sunrise}</b> · सूर्यास्त <b data-p="sunset">{p.sunset}</b> <span lang="en">(New Delhi)</span></p>
+  <div class="tithi-next" lang="en">
+    <p class="tithi-next-h"><span>आगामी व्रत-त्योहार · Coming up</span><a href="/calendar/">Calendar →</a></p>
+    <ul data-next-list>{next.slice(0, 4).map((e) => <li data-d={e.d}><a href={e.u}><span class={`tn-date ev-${e.t}`}><b>{Number(e.d.slice(8))}</b>{MON[Number(e.d.slice(5, 7)) - 1]}</span><span class="tn-name">{e.n}<small lang="hi">{e.h}</small></span><span class="tn-when" data-when></span></a></li>)}</ul>
+  </div>
+  <script type="application/json" id="tithi-next" set:html={JSON.stringify(next)} />
   <script type="application/json" id="fest-data" set:html={JSON.stringify(festMap)} />
 </div>
 <script is:inline>
@@ -29,6 +37,15 @@ const f = festMap[todayIst] || [];
   var box = document.getElementById('tithi'); if (!box) return;
   var d = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10);
   var fest = {}; try { fest = JSON.parse(document.getElementById('fest-data').textContent); } catch (e) {}
+  // keep the coming-up list current even if the page was built days ago
+  try {
+    var nx = JSON.parse(document.getElementById('tithi-next').textContent).filter(function (e) { return e.d >= d; }).slice(0, 4);
+    var M = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    box.querySelector('[data-next-list]').innerHTML = nx.map(function (e) {
+      var n = Math.round((Date.parse(e.d) - Date.parse(d)) / 864e5), w = n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : 'in ' + n + ' days';
+      return '<li><a href="' + e.u + '"><span class="tn-date ev-' + e.t + '"><b>' + (+e.d.slice(8)) + '</b>' + M[+e.d.slice(5, 7) - 1] + '</span><span class="tn-name">' + e.n + '<small lang="hi">' + e.h + '</small></span><span class="tn-when">' + w + '</span></a></li>';
+    }).join('');
+  } catch (e) {}
   fetch('/api/panchang?date=' + d).then(function (r) { return r.ok ? r.json() : null; }).then(function (p) {
     if (!p || p.error) return;
     box.querySelectorAll('[data-p]').forEach(function (el) { var k = el.getAttribute('data-p'); if (p[k] != null) el.textContent = p[k]; });
@@ -40,7 +57,7 @@ const f = festMap[todayIst] || [];
 })();
 </script>
 <style>
-  .tithi { padding: 18px 20px; position: relative; overflow: hidden; }
+  .tithi { padding: 18px 20px; position: relative; overflow: hidden; display: flex; flex-direction: column; }
   .tithi-head { display: flex; gap: 14px; align-items: center; }
   .tithi-moon { width: 44px; height: 44px; flex: none; }
   .tithi-label { margin: 0; font-weight: 600; font-size: 14px; color: var(--accent-dark); }
@@ -53,4 +70,15 @@ const f = festMap[todayIst] || [];
   .tithi-spans { border-top: 1px dashed var(--line); padding-top: 8px; }
   .tithi-spans p { margin: 4px 0; font-size: 16px; }
   .tithi-meta { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
+  .tithi-next { margin-top: auto; padding-top: 14px; }
+  .tithi-next-h { display: flex; justify-content: space-between; align-items: baseline; margin: 12px 0 6px; padding-top: 12px; border-top: 1px dashed var(--line); font-size: 14px; font-weight: 600; color: var(--accent-dark); }
+  .tithi-next-h a { font-weight: 600; }
+  .tithi-next ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .tithi-next a { display: flex; align-items: center; gap: 12px; padding: 6px 8px; border-radius: 12px; color: var(--text); }
+  .tithi-next a:hover { background: var(--soft); }
+  .tn-date { flex: none; width: 46px; height: 46px; border-radius: 12px; background: var(--soft); display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 10px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 600; line-height: 1; }
+  .tn-date b { font-family: var(--serif); font-size: 19px; color: var(--accent); margin-bottom: 2px; }
+  .tn-name { flex: 1; min-width: 0; font-weight: 600; font-size: 15.5px; line-height: 1.25; }
+  .tn-name small { display: block; font-family: var(--font-hi); font-weight: 400; font-size: 13.5px; color: var(--muted); }
+  .tn-when { font-size: 12.5px; color: var(--accent); font-weight: 600; white-space: nowrap; }
 </style>
