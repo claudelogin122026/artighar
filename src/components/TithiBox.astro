@@ -46,7 +46,7 @@ const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','
       return '<li><a href="' + e.u + '"><span class="tn-date ev-' + e.t + '"><b>' + (+e.d.slice(8)) + '</b>' + M[+e.d.slice(5, 7) - 1] + '</span><span class="tn-name">' + e.n + '<small lang="hi">' + e.h + '</small></span><span class="tn-when">' + w + '</span></a></li>';
     }).join('');
   } catch (e) {}
-  fetch('/api/panchang?date=' + d).then(function (r) { return r.ok ? r.json() : null; }).then(function (p) {
+  fetch('/api/panchang?v=2&date=' + d).then(function (r) { return r.ok ? r.json() : null; }).then(function (p) {
     if (!p || p.error) return;
     box.querySelectorAll('[data-p]').forEach(function (el) { var k = el.getAttribute('data-p'); if (p[k] != null) el.textContent = p[k]; });
     box.querySelector('[data-spans]').innerHTML = p.spans.map(function (s) { return '<p><b>' + s.name + ':</b> ' + s.from + ' से ' + s.to + '</p>'; }).join('');

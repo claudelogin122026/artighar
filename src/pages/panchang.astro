@@ -72,10 +72,10 @@ const ld = [
       var F = { tithi: function (x) { return [x.paksha + ' ' + x.tithi, x.pakshaEn + ' ' + x.tithiEn]; }, nakshatra: function (x) { return [x.nakshatra, x.nakshatraEn]; }, yoga: function (x) { return [x.yoga, x.yogaEn]; }, karana: function (x) { return [x.karana, x.karanaEn]; },
         month: function (x) { return [x.month + ' (पूर्णिमान्त) · ' + x.amantaMonth + ' (अमान्त)', x.monthEn]; }, samvat: function (x) { return ['विक्रम संवत् ' + x.samvat, 'Vikram Samvat ' + x.samvat]; } };
       function load(d) {
-        fetch('/api/panchang?date=' + d).then(function (r) { return r.json(); }).then(function (p) {
+        fetch('/api/panchang?v=2&date=' + d).then(function (r) { return r.json(); }).then(function (p) {
           if (!p || p.error) return;
           document.querySelectorAll('[data-p]').forEach(function (el) { var k = el.dataset.p; if (p[k] != null) el.textContent = p[k]; });
-          Object.keys(F).forEach(function (k) { var v = F[k](p); var a = document.querySelector('[data-f="' + k + '"]'), b = document.querySelector('[data-fe="' + k + '"]'); if (a) a.textContent = v[0]; if (b) b.textContent = v[1]; });
+          Object.keys(F).forEach(function (k) { if (k !== 'month' && k !== 'samvat' && k !== 'tithi' && p[k] == null) return; var v = F[k](p); var a = document.querySelector('[data-f="' + k + '"]'), b = document.querySelector('[data-fe="' + k + '"]'); if (a) a.textContent = v[0]; if (b) b.textContent = v[1]; });
           document.querySelector('[data-spans]').innerHTML = p.spans.map(function (s) { return '<p><b>' + s.name + '</b> (' + s.nameEn + '): ' + s.from + ' से ' + s.to + '</p>'; }).join('');
         }).catch(function () {});
       }
