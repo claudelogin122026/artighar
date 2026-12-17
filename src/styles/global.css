@@ -612,3 +612,21 @@ html[data-mode="dark"] .story-card { background: #2B1C13; border-color: #4A3324;
 .tl-diff p[lang="hi"] { font-family: var(--font-hi); font-size: 17px; }
 .tl-ahi { display: block; font-family: var(--font-hi); font-size: 16px; color: var(--text); font-weight: 500; }
 @media (max-width: 860px) { .tl-diff { grid-template-columns: 1fr; } }
+
+/* ---- Language switcher ---- */
+.langs { position: relative; }
+.langs > summary { list-style: none; }
+.langs > summary::-webkit-details-marker { display: none; }
+.lang-btn { width: auto !important; padding: 0 10px; gap: 5px; }
+.lang-btn span { font-size: 13px; font-weight: 700; }
+.lang-sheet { position: absolute; right: 0; top: 48px; width: 300px; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 4px; padding: 10px; background: var(--bg); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 18px 40px rgba(60,25,5,.22); z-index: 61; max-height: calc(100dvh - 110px); overflow-y: auto; }
+.lang-sheet button { text-align: left; padding: 7px 10px; border: 0; border-radius: 10px; background: transparent; color: var(--text); font: inherit; font-size: 15.5px; cursor: pointer; }
+.lang-sheet button:hover { background: var(--soft); }
+.lang-sheet button[aria-current="true"] { background: var(--maroon) var(--maroon-pattern); color: #FFE2A6; }
+.lang-head { grid-column: 1 / -1; margin: 2px 6px 6px; font-size: 12.5px; font-weight: 700; color: var(--accent); }
+.lang-note { grid-column: 1 / -1; margin: 6px 6px 2px; font-size: 12px; color: var(--muted); line-height: 1.4; }
+@media (max-width: 400px) { .lang-sheet { width: calc(100vw - 24px); right: -90px; } }
+/* hide Google's own bar and tooltips */
+.goog-te-banner-frame, iframe.skiptranslate, #goog-gt-tt, .goog-te-balloon-frame, .goog-tooltip, .VIpgJd-ZVi9od-ORHb-OEVmcd, .VIpgJd-ZVi9od-aZ2wEe-wOHMyf { display: none !important; }
+body { top: 0 !important; }
+font[style] { background: transparent !important; box-shadow: none !important; }

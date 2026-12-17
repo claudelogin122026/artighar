@@ -42,6 +42,7 @@ ArtiGhar is run by **NEXBID**, Wolverhampton, England ("ArtiGhar", "we", "us").
 ## Live darshan videos and other services we use
 
 - **YouTube.** Live darshan is shown from the temples' own official YouTube channels, using YouTube's privacy-enhanced mode (youtube-nocookie.com). YouTube does not set tracking cookies until you press play. Once you play a video, Google may collect data under the [Google Privacy Policy](https://policies.google.com/privacy).
+- **Google Translate** is loaded only if you choose a language other than English from the language menu. It sets a `googtrans` cookie to remember your choice and sends the page text to Google to translate it, under the [Google Privacy Policy](https://policies.google.com/privacy). Choosing English again removes the cookie.
 - **Google Analytics and Google Tag Manager** measure visits to the website, as described above, under the [Google Privacy Policy](https://policies.google.com/privacy).
 - **Google Fonts.** Our text fonts are loaded from Google's servers, which means Google receives your IP address when a page loads.
 - **Cloudflare** hosts the website and processes the technical data described above.
