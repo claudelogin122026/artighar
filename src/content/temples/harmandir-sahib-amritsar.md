@@ -10,7 +10,7 @@ opening_hours: "Open day and night. Gurbani kirtan runs from the early-morning P
 how_to_reach: "About 2 km from Amritsar Junction railway station; Sri Guru Ram Dass Jee International Airport is about 13 km."
 featured: true
 about_hi: "अमृतसर का श्री हरमंदिर साहिब सिख धर्म का सबसे पवित्र गुरुद्वारा है, जो अमृत सरोवर के बीच स्थित है। गुरु अर्जन देव जी ने इसकी नींव रखवाई। यहाँ दिन-रात गुरबाणी कीर्तन होता है और सबके लिए लंगर चलता है। \"गगन मै थाल\" आरती यहाँ की गुरबाणी का हिस्सा है।"
-seo_title: "Sri Harmandir Sahib (Golden Temple) \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Sri Harmandir Sahib (Golden Temple) \u2013 Darshan, Aarti Timings & History"
 ---
 Sri Harmandir Sahib, the Golden Temple, is the holiest gurdwara of Sikhism, set in the middle of the Amrit Sarovar in Amritsar. Its construction was led by Guru Arjan Dev Ji, who installed the Adi Granth here in 1604.
 

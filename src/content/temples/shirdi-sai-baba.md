@@ -14,7 +14,7 @@ opening_hours: "Darshan from about 4:00 AM to 11:00 PM. Four aartis daily: Kakad
 how_to_reach: "Sainagar Shirdi railway station is about 2 km away and Shirdi airport about 15 km; Nashik is about 90 km."
 featured: true
 about_hi: "शिर्डी में साईं बाबा की समाधि पर बना यह मंदिर देश के सबसे अधिक दर्शन किए जाने वाले तीर्थों में है। साईं बाबा ने \"सबका मालिक एक\" और \"श्रद्धा-सबुरी\" का संदेश दिया और 1918 में यहीं महासमाधि ली। दिन में चार आरतियाँ होती हैं।"
-seo_title: "Shri Saibaba Samadhi Mandir, Shirdi \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Shri Saibaba Samadhi Mandir, Shirdi \u2013 Darshan, Aarti Timings & History"
 ---
 The Samadhi Mandir at Shirdi enshrines the tomb of Sai Baba, who lived in Shirdi for about sixty years and took mahasamadhi here in 1918. His teaching of "Shraddha and Saburi" (faith and patience) and "Sabka Malik Ek" draws pilgrims of every faith.
 

@@ -10,7 +10,7 @@ festivals: ["Maha Shivratri", "Shravan Mondays"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "About 110 km from Pune, in the Sahyadri hills."
 about_hi: "सह्याद्रि पर्वत के घने जंगलों में स्थित भीमाशंकर बारह ज्योतिर्लिंगों में से एक है और भीमा नदी का उद्गम स्थल है। मान्यता है कि भगवान शिव ने यहाँ राक्षस भीम का वध किया।"
-seo_title: "Bhimashankar Jyotirlinga \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Bhimashankar Jyotirlinga \u2013 Darshan, Aarti Timings & History"
 ---
 Bhimashankar, deep in the forests of the Sahyadri hills, is one of the twelve Jyotirlingas and the source of the Bhima river. Tradition says Shiva killed the demon Bhima here.
 

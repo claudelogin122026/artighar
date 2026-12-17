@@ -10,7 +10,7 @@ opening_hours: "About 3:00 AM to 1:30 PM and 4:30 PM to 9:15 PM. Traditional dre
 how_to_reach: "Guruvayur railway station is about 1 km away; Thrissur is about 25 km."
 featured: true
 about_hi: "केरल के गुरुवायूर मंदिर में भगवान श्रीकृष्ण चतुर्भुज बाल रूप गुरुवायूरप्पन के रूप में पूजे जाते हैं। यहाँ बच्चों का अन्नप्राशन (चोरूणु) और तुलाभारम भेंट प्रसिद्ध हैं। मंदिर में पारंपरिक वेशभूषा अनिवार्य है।"
-seo_title: "Guruvayur Sri Krishna Temple \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Guruvayur Sri Krishna Temple \u2013 Darshan, Aarti Timings & History"
 ---
 At Guruvayur, Krishna is worshipped as Guruvayurappan, a four-armed child form of Vishnu. It is one of the most important temples in Kerala, and many families bring their babies here for their first rice feeding (choroonu).
 

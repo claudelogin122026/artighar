@@ -17,7 +17,7 @@ opening_hours: "About 5:30 AM to 12:00 noon and 2:30 PM to 11:00 PM. Bhajan sand
 how_to_reach: "Mandaphiya is on the Chittorgarh\u2013Udaipur highway, about 40 km from Chittorgarh and 70 km from Udaipur airport."
 featured: true
 about_hi: "चित्तौड़गढ़ के मंडफिया में श्री सांवलिया सेठ के रूप में भगवान श्रीकृष्ण का श्याम वर्ण विग्रह विराजमान है। मान्यता है कि भूमि से निकली तीन मूर्तियाँ मंडफिया, भादसोड़ा और छापर में स्थापित हुईं। व्यापारी सांवलिया सेठ को अपने व्यापार में भागीदार मानकर कमाई का हिस्सा चढ़ाते हैं।"
-seo_title: "Shri Sanwaliya Seth Temple \u2013 Live Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Shri Sanwaliya Seth Temple \u2013 Live Darshan, Aarti Timings & History"
 ---
 At Mandaphiya, Krishna is worshipped as Sanwaliya Seth, the dark-complexioned merchant lord. Tradition holds that three black-stone images were found in the earth nearby; one was installed at Mandaphiya, one at Bhadsoda and one at Chapar, and all three became temples.
 

@@ -9,7 +9,7 @@ festivals: ["Bonalu (Ashada month)"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "In Secunderabad, about 1 km from Secunderabad railway station."
 about_hi: "सिकंदराबाद का उज्जैनी महांकाली मंदिर 1815 में बना, जब एक सैनिक ने उज्जैन की महाकाली से प्रार्थना कर मंदिर बनाने का वचन दिया। आषाढ़ में होने वाला बोनालू उत्सव यहाँ सबसे भव्य होता है।"
-seo_title: "Ujjaini Mahankali Temple \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Ujjaini Mahankali Temple \u2013 Darshan, Aarti Timings & History"
 ---
 The Ujjaini Mahankali temple in Secunderabad was founded in 1815 by a soldier who prayed to Mahakali of Ujjain during an epidemic and vowed to build her a temple.
 

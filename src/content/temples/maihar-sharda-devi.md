@@ -9,7 +9,7 @@ festivals: ["Chaitra Navratri", "Sharadiya Navratri"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "On Trikuta hill, about 5 km from Maihar railway station; about 1,000 steps or a ropeway."
 about_hi: "मैहर में त्रिकूट पर्वत पर स्थित माँ शारदा का मंदिर अत्यंत प्रसिद्ध है। एक हज़ार से अधिक सीढ़ियाँ चढ़कर या रोपवे से दर्शन होते हैं। आल्हा-ऊदल की कथा इस मंदिर से जुड़ी है।"
-seo_title: "Maa Sharda Devi Temple, Maihar \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Maa Sharda Devi Temple, Maihar \u2013 Darshan, Aarti Timings & History"
 ---
 Maa Sharda Devi is worshipped on Trikuta hill above Maihar, reached by over a thousand steps or by ropeway. Local legend links the temple to the warriors Alha and Udal, and holds that Alha still comes to worship the goddess before dawn.
 

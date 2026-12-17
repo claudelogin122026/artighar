@@ -9,7 +9,7 @@ festivals: ["Chaitra Navratri", "Sharadiya Navratri"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "Next to Kalkaji Mandir metro station (Violet and Magenta lines)."
 about_hi: "दिल्ली का कालकाजी मंदिर माँ काली (कालिका) को समर्पित प्राचीन मंदिर है। मान्यता है कि यहाँ माँ स्वयं प्रकट हुईं। नवरात्रि में यहाँ दिन-रात भक्तों की भीड़ रहती है।"
-seo_title: "Kalkaji Mandir \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Kalkaji Mandir \u2013 Darshan, Aarti Timings & History"
 ---
 Kalkaji Mandir in south Delhi is one of the city's oldest and most visited temples, dedicated to Maa Kalika. The goddess is believed to be self-manifested (swayambhu) here.
 

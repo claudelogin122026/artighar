@@ -9,7 +9,7 @@ festivals: ["Shravan Ashtami", "Chaitra and Sharadiya Navratri"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "About 70 km from Bilaspur and 20 km from Anandpur Sahib; a ropeway runs up the hill."
 about_hi: "बिलासपुर की पहाड़ी पर स्थित श्री नैना देवी शक्तिपीठ है, जहाँ सती के नेत्र गिरे माने जाते हैं। यहाँ से गोविंद सागर झील का सुंदर दृश्य दिखता है।"
-seo_title: "Shri Naina Devi Temple \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Shri Naina Devi Temple \u2013 Darshan, Aarti Timings & History"
 ---
 Shri Naina Devi crowns a hilltop in Bilaspur district, overlooking the Gobind Sagar lake. It is a Shakti Peetha, where the eyes of Sati are believed to have fallen.
 

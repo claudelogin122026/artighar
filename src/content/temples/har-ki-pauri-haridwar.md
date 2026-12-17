@@ -10,7 +10,7 @@ opening_hours: "Ganga Aarti is held every morning around sunrise and every eveni
 how_to_reach: "About 3 km from Haridwar Junction railway station; Jolly Grant airport, Dehradun, is about 35 km."
 featured: true
 about_hi: "हरिद्वार की हर की पौड़ी पर हर शाम होने वाली गंगा आरती विश्व प्रसिद्ध है। मान्यता है कि यहाँ भगवान विष्णु के चरण-चिह्न हैं और कुंभ मेले का मुख्य स्नान यहीं होता है। सैकड़ों दीपों और \"ॐ जय गंगे माता\" के स्वर से घाट जगमगा उठता है।"
-seo_title: "Har Ki Pauri (Ganga Aarti) \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Har Ki Pauri (Ganga Aarti) \u2013 Darshan, Aarti Timings & History"
 ---
 Har Ki Pauri, the most sacred ghat of Haridwar, is where the Ganga leaves the mountains for the plains. By tradition it bears the footprint of Lord Vishnu, and it is the focus of the Kumbh Mela.
 

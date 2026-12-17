@@ -9,7 +9,7 @@ festivals: ["Alpashi and Panguni Utsavam", "Lakshadeepam (every six years)", "Na
 opening_hours: "Strict dress code: mundu (dhoti) for men; saree or mundu-neriyathu for women. Only Hindus are permitted inside."
 how_to_reach: "In East Fort, Thiruvananthapuram, about 1 km from the central railway station."
 about_hi: "तिरुवनंतपुरम के श्री पद्मनाभस्वामी मंदिर में भगवान विष्णु अनंत शेषनाग पर योगनिद्रा में लेटे हैं; विग्रह को तीन द्वारों से देखा जाता है। त्रावणकोर राजपरिवार स्वयं को \"पद्मनाभदास\" कहता है।"
-seo_title: "Sree Padmanabhaswamy Temple \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Sree Padmanabhaswamy Temple \u2013 Darshan, Aarti Timings & History"
 ---
 Sree Padmanabhaswamy in Thiruvananthapuram enshrines Vishnu reclining on the serpent Anantha in yoga nidra. The huge image is seen through three doors: the face, the navel and the feet.
 

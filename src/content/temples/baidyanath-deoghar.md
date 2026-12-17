@@ -11,7 +11,7 @@ opening_hours: "Darshan timings change with the season and on festival days. Ple
 how_to_reach: "Deoghar railway station and Deoghar airport are close by; Jasidih Junction is about 7 km away."
 featured: true
 about_hi: "देवघर का बाबा बैद्यनाथ धाम बारह ज्योतिर्लिंगों में से एक और शक्तिपीठ भी है। श्रावण में लाखों कांवड़िए सुल्तानगंज से गंगाजल लेकर 105 किमी पैदल चलकर बाबा को जल चढ़ाते हैं।"
-seo_title: "Baba Baidyanath Dham \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Baba Baidyanath Dham \u2013 Darshan, Aarti Timings & History"
 ---
 Baba Baidyanath Dham at Deoghar is revered as one of the twelve Jyotirlingas and also as a Shakti Peetha. In the legend, Ravana was carrying the lingam to Lanka when he was forced to set it down here.
 

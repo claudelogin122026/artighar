@@ -22,7 +22,7 @@ opening_hours: "Winter: about 5:00 AM to 12:15 PM and 5:00 PM to 8:45 PM. Summer
 how_to_reach: "The temple is in the City Palace complex (Jai Niwas Bagh) in the walled city of Jaipur, about 6 km from Jaipur Junction."
 featured: true
 about_hi: "जयपुर के आराध्य श्री गोविंद देव जी का विग्रह वृंदावन से लाया गया था और सवाई जयसिंह द्वितीय ने इसे सिटी पैलेस परिसर में स्थापित किया। मान्यता है कि यह विग्रह श्रीकृष्ण के मुखारविंद जैसा है। यहाँ दिन में सात झाँकियों के दर्शन होते हैं और जन्माष्टमी व फाग उत्सव बहुत धूमधाम से मनाए जाते हैं।"
-seo_title: "Shri Govind Dev Ji Temple \u2013 Live Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Shri Govind Dev Ji Temple \u2013 Live Darshan, Aarti Timings & History"
 ---
 Govind Dev Ji is the presiding deity of Jaipur. The image of Krishna was brought from Vrindavan and installed in the City Palace complex by Sawai Jai Singh II, the founder of Jaipur, and devotees believe it closely resembles the face of Krishna himself.
 

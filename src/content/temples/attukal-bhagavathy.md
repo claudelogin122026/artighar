@@ -9,7 +9,7 @@ festivals: ["Attukal Pongala (Kumbham month)", "Navaratri"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "About 2 km from Thiruvananthapuram Central railway station."
 about_hi: "तिरुवनंतपुरम का अट्टुकाल भगवती मंदिर अट्टुकाल पोंगाला के लिए प्रसिद्ध है, जब लाखों महिलाएँ सड़कों पर मिट्टी के बर्तनों में देवी के लिए पोंगाला (मीठा चावल) पकाती हैं। इसे \"महिलाओं का सबरीमला\" भी कहते हैं।"
-seo_title: "Attukal Bhagavathy Temple \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Attukal Bhagavathy Temple \u2013 Darshan, Aarti Timings & History"
 ---
 Attukal Bhagavathy, identified with Kannagi of the Tamil epic Silappatikaram, is worshipped at this temple in Thiruvananthapuram. It is known as the "Sabarimala of women".
 

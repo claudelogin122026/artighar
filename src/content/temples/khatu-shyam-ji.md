@@ -17,7 +17,7 @@ opening_hours: "Winter: about 5:30 AM to 1:00 PM and 4:30 PM to 9:00 PM. Summer:
 how_to_reach: "Khatu is about 80 km from Jaipur. The nearest railway station is Ringas Junction (about 17 km); the nearest airport is Jaipur."
 featured: true
 about_hi: "खाटू श्याम जी को महाभारत के वीर बर्बरीक का रूप माना जाता है, जिन्होंने युद्ध से पहले भगवान श्रीकृष्ण को अपना शीश दान कर दिया था। श्रीकृष्ण ने उन्हें वरदान दिया कि कलियुग में वे श्याम नाम से पूजे जाएँगे। \"हारे का सहारा\" कहे जाने वाले बाबा श्याम के दर्शन के लिए हर एकादशी और फाल्गुन मेले में लाखों भक्त निशान लेकर पैदल पहुँचते हैं।"
-seo_title: "Shri Khatu Shyam Ji \u2013 Live Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Shri Khatu Shyam Ji \u2013 Live Darshan, Aarti Timings & History"
 ---
 Khatu Shyam Ji is worshipped as Barbarik, the grandson of Bhima, who offered his own head to Shri Krishna before the Mahabharata war. Krishna blessed him to be worshipped in the Kali Yuga under his own name, Shyam. His head is believed to have been found at Khatu, where the temple now stands.
 

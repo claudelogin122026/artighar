@@ -10,7 +10,7 @@ opening_hours: "Darshan timings change with the season and on festival days. Ple
 how_to_reach: "Near Kalighat metro station in south Kolkata."
 featured: true
 about_hi: "कोलकाता का कालीघाट मंदिर 51 शक्तिपीठों में से एक है, जहाँ सती के दाहिने पैर की उंगलियाँ गिरी मानी जाती हैं। माँ काली की लंबी सुनहरी जीभ और तीन बड़ी आँखों वाली मूर्ति अनोखी है। कोलकाता का नाम भी इसी से जुड़ा माना जाता है।"
-seo_title: "Kalighat Kali Temple \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Kalighat Kali Temple \u2013 Darshan, Aarti Timings & History"
 ---
 Kalighat, on the old course of the Hooghly in south Kolkata, is one of the 51 Shakti Peethas, where the toes of Sati's right foot are believed to have fallen. The image of Kali, with three large eyes and a long golden tongue, is unique.
 

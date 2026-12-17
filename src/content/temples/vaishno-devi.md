@@ -10,7 +10,7 @@ opening_hours: "The holy cave (Bhawan) is open round the clock except during the
 how_to_reach: "A 12\u201313 km trek from Katra (SMVD Katra railway station); helicopter service to Sanjhichhat. Jammu airport is about 50 km from Katra."
 featured: true
 about_hi: "त्रिकूट पर्वत पर स्थित माता वैष्णो देवी की पवित्र गुफा में माँ तीन पिंडियों (महाकाली, महालक्ष्मी, महासरस्वती) के रूप में विराजती हैं। कटरा से 13 किलोमीटर की चढ़ाई कर हर साल लाखों भक्त \"जय माता दी\" के जयकारे के साथ दर्शन करते हैं।"
-seo_title: "Mata Vaishno Devi \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Mata Vaishno Devi \u2013 Darshan, Aarti Timings & History"
 ---
 Mata Vaishno Devi is worshipped in a holy cave on the Trikuta mountains, in the form of three natural rock pindis representing Mahakali, Mahalakshmi and Mahasaraswati. Pilgrims walk about 13 km from Katra, calling "Jai Mata Di".
 

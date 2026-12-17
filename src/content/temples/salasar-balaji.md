@@ -18,7 +18,7 @@ opening_hours: "About 5:30 AM to 9:00 PM. Winter and summer timings differ by ab
 how_to_reach: "Salasar is about 170 km from Jaipur and 57 km from Sikar. The nearest railway station is Sujangarh (about 25 km)."
 featured: true
 about_hi: "सालासर बालाजी में हनुमान जी दाढ़ी-मूँछ वाले अनोखे रूप में विराजते हैं। मान्यता है कि संवत 1811 में आसोटा गाँव के एक किसान को खेत जोतते समय यह मूर्ति मिली, और भक्त मोहनदास जी की प्रार्थना पर बालाजी सालासर पधारे। भक्त यहाँ मनोकामना पूरी होने के लिए नारियल बाँधते हैं।"
-seo_title: "Shri Salasar Balaji Dham \u2013 Live Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Shri Salasar Balaji Dham \u2013 Live Darshan, Aarti Timings & History"
 ---
 Salasar Balaji is one of Rajasthan's most visited Hanuman temples, known for its unusual image of Hanuman with a beard and moustache. Tradition holds that the idol was found in 1754 by a farmer ploughing his field at Asota, and came to Salasar in answer to the prayers of the devotee Mohandas Ji.
 

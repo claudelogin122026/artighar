@@ -9,7 +9,7 @@ festivals: ["Ram Navami", "Vivah Panchami"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "About 16 km from Jhansi."
 about_hi: "ओरछा में भगवान राम की पूजा राजा के रूप में होती है, और रोज़ पुलिस द्वारा उन्हें गार्ड ऑफ ऑनर दिया जाता है। कथा है कि रानी कुंवर गणेश अयोध्या से राम जी को लाईं और वे रानी के महल में ही विराज गए।"
-seo_title: "Shri Ram Raja Temple, Orchha \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Shri Ram Raja Temple, Orchha \u2013 Darshan, Aarti Timings & History"
 ---
 Orchha is the only place where Ram is worshipped as a king, and the state police give him a guard of honour every day. Tradition tells that Queen Kunwar Ganesh brought Ram from Ayodhya, and the deity, once set down in her palace, refused to move, so the palace became the temple.
 

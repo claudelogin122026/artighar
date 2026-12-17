@@ -11,7 +11,7 @@ opening_hours: "Morning darshan from about 6:30 AM to 1:00 PM and evening darsha
 how_to_reach: "Dwarka railway station is about 2 km away; the nearest airport is Jamnagar (about 140 km)."
 featured: true
 about_hi: "गोमती नदी के तट पर स्थित द्वारकाधीश मंदिर भगवान श्रीकृष्ण के द्वारका के राजा रूप को समर्पित है और चार धामों में से एक है। इसे जगत मंदिर भी कहते हैं। मंदिर के शिखर पर दिन में पाँच बार नई ध्वजा चढ़ाई जाती है।"
-seo_title: "Shri Dwarkadhish Temple \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Shri Dwarkadhish Temple \u2013 Darshan, Aarti Timings & History"
 ---
 Shri Dwarkadhish, Krishna as king of Dwarka, is worshipped in the five-storeyed Jagat Mandir on the banks of the Gomti, where it meets the Arabian Sea. Dwarka is one of the four Char Dhams of India and one of the seven sacred cities (Sapta Puri).
 

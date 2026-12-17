@@ -9,7 +9,7 @@ festivals: ["Navaratri", "Brahmotsavam (Masi)"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "About 2 km from Kanchipuram railway station; Chennai is about 75 km."
 about_hi: "कांचीपुरम में माँ कामाक्षी पद्मासन में बैठी हुई तपस्या मुद्रा में विराजती हैं। यह शक्तिपीठ आदि शंकराचार्य से जुड़ा है, जिन्होंने यहाँ श्री चक्र की स्थापना की।"
-seo_title: "Sri Kamakshi Amman Temple \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Sri Kamakshi Amman Temple \u2013 Darshan, Aarti Timings & History"
 ---
 Goddess Kamakshi is worshipped at Kanchipuram seated in the lotus posture, in deep meditation. Adi Shankaracharya is credited with installing the Sri Chakra before her, and the temple is closely linked with the Kanchi Kamakoti Peetham.
 

@@ -10,7 +10,7 @@ opening_hours: "Open only during the Mandala\u2013Makaravilakku season (mid-Nove
 how_to_reach: "Trek of about 5 km from Pamba; the nearest railway stations are Chengannur and Kottayam."
 featured: true
 about_hi: "पश्चिमी घाट की पहाड़ियों में स्थित सबरीमला भगवान अय्यप्पा (धर्मशास्ता) का धाम है। भक्त 41 दिन का व्रत रखकर, इरुमुडी सिर पर रखकर \"स्वामिये शरणम अय्यप्पा\" के साथ अठारह पवित्र सीढ़ियाँ चढ़ते हैं। रात में मंदिर बंद होते समय \"हरिवरासनम\" गाया जाता है।"
-seo_title: "Sabarimala Sree Dharma Sastha Temple \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Sabarimala Sree Dharma Sastha Temple \u2013 Darshan, Aarti Timings & History"
 ---
 Sabarimala, in the forested hills of the Western Ghats, is the shrine of Lord Ayyappa, also called Dharma Sastha. Pilgrims observe a 41-day vow, carry the irumudi bundle on their heads and climb the eighteen holy steps chanting "Swamiye Saranam Ayyappa".
 

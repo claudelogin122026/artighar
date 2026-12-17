@@ -20,7 +20,7 @@ opening_hours: "Eight darshans (jhankis) a day, from Mangla in the early morning
 how_to_reach: "Nathdwara is about 48 km from Udaipur. The nearest airport is Udaipur; the nearest major railway station is Udaipur City (Nathdwara station on the Mavli line is closer)."
 featured: true
 about_hi: "नाथद्वारा में भगवान श्रीकृष्ण सात वर्ष के बालक के रूप में गोवर्धन पर्वत उठाए हुए श्रीनाथजी के रूप में विराजते हैं। 1672 में यह विग्रह ब्रज से मेवाड़ लाया गया और सिंहाड़ गाँव में रथ का पहिया धँस जाने पर यहीं मंदिर (हवेली) बना। पुष्टिमार्ग की परंपरा में दिन भर में आठ झाँकियों के दर्शन होते हैं।"
-seo_title: "Shrinathji Temple, Nathdwara \u2013 Live Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Shrinathji Temple, Nathdwara \u2013 Live Darshan, Aarti Timings & History"
 ---
 At Nathdwara, Krishna is worshipped as Shrinathji, a seven-year-old child holding up Govardhan hill. The deity was brought from Braj to Mewar in 1672; when the wheel of the cart carrying him sank into the ground at the village of Sinhad, it was taken as a sign that he wished to stay, and the haveli temple was built there.
 

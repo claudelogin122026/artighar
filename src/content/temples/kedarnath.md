@@ -11,7 +11,7 @@ opening_hours: "Open only from about late April/May to Bhai Dooj (October\u2013N
 how_to_reach: "A 16 km trek from Gaurikund (road head), or by helicopter from Phata, Sitapur or Guptkashi. The nearest airport is Jolly Grant, Dehradun."
 featured: true
 about_hi: "हिमालय में 3,583 मीटर की ऊँचाई पर स्थित केदारनाथ बारह ज्योतिर्लिंगों में से एक और चार धाम यात्रा का हिस्सा है। मान्यता है कि पांडवों ने यहाँ शिव की आराधना की और आदि शंकराचार्य ने मंदिर का जीर्णोद्धार किया। सर्दियों में बाबा केदार की पूजा ऊखीमठ में होती है।"
-seo_title: "Shri Kedarnath Temple \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Shri Kedarnath Temple \u2013 Darshan, Aarti Timings & History"
 ---
 High in the Garhwal Himalaya at about 3,583 metres, Kedarnath is one of the twelve Jyotirlingas and part of the Char Dham yatra. Tradition links the temple to the Pandavas and to Adi Shankaracharya, whose samadhi lies behind it.
 

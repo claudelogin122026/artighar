@@ -9,7 +9,7 @@ festivals: ["Makam Thozhal (Kumbham)", "Navaratri"]
 opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
 how_to_reach: "About 18 km from Ernakulam Junction."
 about_hi: "एर्नाकुलम के पास चोट्टानिक्करा में भगवती को दिन में तीन रूपों (सरस्वती, लक्ष्मी, दुर्गा) में पूजा जाता है। कुंभ मास का मकम तोषल उत्सव प्रसिद्ध है।"
-seo_title: "Chottanikkara Bhagavathy Temple \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Chottanikkara Bhagavathy Temple \u2013 Darshan, Aarti Timings & History"
 ---
 At Chottanikkara near Kochi, the goddess Rajarajeswari is worshipped in three forms through the day: Saraswati in the morning, Lakshmi at noon and Durga in the evening, along with Vishnu.
 

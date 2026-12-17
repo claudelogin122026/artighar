@@ -11,7 +11,7 @@ opening_hours: "Open from about April/May to November; the doors close for winte
 how_to_reach: "By road via Rishikesh and Joshimath (about 300 km from Rishikesh). The nearest airport is Jolly Grant, Dehradun."
 featured: true
 about_hi: "अलकनंदा नदी के तट पर स्थित बद्रीनाथ धाम भगवान विष्णु के बद्रीनारायण रूप को समर्पित है और चार धामों में से एक है। आदि शंकराचार्य ने यहाँ विग्रह की पुनर्स्थापना की। \"पवन मंद सुगंध शीतल\" आरती रोज़ गाई जाती है।"
-seo_title: "Shri Badrinath Temple \u2013 Darshan, Aarti Timings & History | ArtiGhar"
+seo_title: "Shri Badrinath Temple \u2013 Darshan, Aarti Timings & History"
 ---
 Badrinath, on the banks of the Alaknanda, is dedicated to Vishnu as Badrinarayan and is one of the four Char Dhams of India as well as of Uttarakhand. Adi Shankaracharya is credited with re-establishing the black-stone image found in the river.
 
