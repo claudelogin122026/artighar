@@ -510,7 +510,7 @@ footer.footer nav { display: flex; flex-direction: column; gap: 6px; }
 footer.footer nav h3 { margin: 0 0 4px; font-family: var(--font-body); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #F3C677; }
 footer.footer nav a { color: #F6DDBB; text-decoration: none; }
 footer.footer nav a:hover { color: #fff; text-decoration: underline; }
-.ft-base { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 26px; padding: 14px 0 18px; border-top: 1px solid rgba(243,198,119,.2); font-size: 13px; color: #E8C9A2; }
+.ft-base { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 26px; padding: 14px 24px 18px; border-top: 1px solid rgba(243,198,119,.2); font-size: 13px; color: #E8C9A2; }
 footer.footer .ft-base nav { flex-direction: row; flex-wrap: wrap; gap: 18px; }
 @media (max-width: 860px) { .ft-grid { grid-template-columns: 1fr 1fr; } .ft-brand { grid-column: 1 / -1; } }
 @media (max-width: 640px) { footer.footer { padding-bottom: 70px; } }
