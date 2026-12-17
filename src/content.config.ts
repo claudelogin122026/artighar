@@ -60,6 +60,19 @@ const stories = defineCollection({
     cover_source: z.string().optional(),
     published: z.boolean().default(true),
     date: z.coerce.date().optional(),
+    tellings_intro: z.string().optional(),
+    versions: z.array(z.object({
+      id: z.string(),
+      source: z.string(),
+      kind: z.enum(['Purana', 'Itihasa', 'Later Ramayana', 'Folk', 'Regional', 'Jain', 'Buddhist', 'Other']),
+      where: z.string().optional(),
+      title: z.string(),
+      gist_hi: z.string().optional(),
+      body: z.string(),
+      differs: z.string(),
+    })).default([]),
+    compare: z.array(z.object({ aspect: z.string(), cells: z.array(z.string()) })).default([]),
+    sources_note: z.string().optional(),
   }),
 });
 

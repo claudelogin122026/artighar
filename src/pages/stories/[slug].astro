@@ -9,6 +9,8 @@ export async function getStaticPaths() {
 }
 const { s } = Astro.props;
 const { Content } = await render(s);
+const V = s.data.versions;
+const mdP = (t) => t.trim().split(/\n\s*\n/).map((x) => x.trim());
 const temple = s.data.temple ? await getEntry('temples', s.data.temple) : undefined;
 const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: s.data.title, alternativeHeadline: s.data.title_hi, description: s.data.summary, url: new URL(Astro.url.pathname, Astro.site).href,
   image: temple?.data.cover ?? new URL('/og-default.png', Astro.site).href, author: { '@type': 'Organization', name: 'ArtiGhar' },
@@ -29,6 +31,37 @@ const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: s.d
   <article class="wrap section" style="max-width:1200px;padding-top:28px">
     {s.data.cover && <img src={s.data.cover} alt="" style="width:100%;max-width:900px;aspect-ratio:21/9;object-fit:cover;border-radius:16px;margin:16px 0 24px" />}
     <div style="margin-top:24px"><Bilingual id="story" hi={s.data.body_hi} hiTitle={s.data.title_hi} enTitle={s.data.title}><Content /></Bilingual></div>
+    {V.length > 0 && (
+      <section class="tl" id="tellings" aria-labelledby="tl-h">
+        <div class="tl-head">
+          <p class="eyebrow" style="margin:0">One story, many tellings · <span lang="hi">एक कथा, अनेक रूप</span></p>
+          <h2 id="tl-h">{V.length} ways this story is told</h2>
+          {s.data.tellings_intro && <p class="muted">{s.data.tellings_intro}</p>}
+        </div>
+        <div class="tl-tabs" role="tablist" aria-label="Tellings">
+          {V.map((v, n) => <button type="button" role="tab" id={`tab-${v.id}`} aria-controls={`v-${v.id}`} aria-selected={n === 0 ? 'true' : 'false'} data-tl={v.id}><span class={`tl-kind k-${v.kind.toLowerCase().replace(/\s+/g, '-')}`}>{v.kind}</span><b>{v.source}</b></button>)}
+        </div>
+        {V.map((v, n) => (
+          <article class="tl-panel" id={`v-${v.id}`} role="tabpanel" aria-labelledby={`tab-${v.id}`} data-tl-panel={v.id}>
+            <p class="tl-src"><span class={`tl-kind k-${v.kind.toLowerCase().replace(/\s+/g, '-')}`}>{v.kind}</span> {v.source}{v.where && <span class="muted"> · {v.where}</span>}</p>
+            <h3>{v.title}</h3>
+            {v.gist_hi && <p class="tl-gist" lang="hi">{v.gist_hi}</p>}
+            {mdP(v.body).map((p) => <p>{p}</p>)}
+            <p class="tl-diff"><b>What's different:</b> {v.differs}</p>
+          </article>
+        ))}
+        {s.data.compare.length > 0 && (
+          <div class="tl-compare">
+            <h3>Side by side</h3>
+            <div class="tl-scroll"><table>
+              <thead><tr><th scope="col"></th>{V.map((v) => <th scope="col">{v.source}</th>)}</tr></thead>
+              <tbody>{s.data.compare.map((r) => <tr><th scope="row">{r.aspect}</th>{r.cells.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+            </table></div>
+          </div>
+        )}
+        {s.data.sources_note && <p class="tl-note small muted">{s.data.sources_note}</p>}
+      </section>
+    )}
     {temple && (
       <div style="background:var(--soft);border-radius:18px;padding:24px;max-width:1200px;margin-top:24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
         <span><strong>Watch {temple.data.name} live</strong><br /><span class="small muted">{temple.data.city}</span></span>
@@ -36,4 +69,19 @@ const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: s.d
       </div>
     )}
   </article>
+  <script is:inline>
+  (function () {
+    var tabs = document.querySelectorAll('[data-tl]'); if (!tabs.length) return;
+    var panels = document.querySelectorAll('[data-tl-panel]');
+    function show(id, focus) {
+      tabs.forEach(function (t) { var on = t.dataset.tl === id; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; if (on && focus) t.focus(); });
+      panels.forEach(function (p) { p.hidden = p.dataset.tlPanel !== id; });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { show(t.dataset.tl); history.replaceState(null, '', '#' + t.dataset.tl); });
+      t.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { e.preventDefault(); show(tabs[(i + d + tabs.length) % tabs.length].dataset.tl, true); } });
+    });
+    var h = location.hash.slice(1); show([].some.call(tabs, function (t) { return t.dataset.tl === h; }) ? h : tabs[0].dataset.tl);
+  })();
+  </script>
 </Base>

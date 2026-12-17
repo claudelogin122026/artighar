@@ -1,0 +1,89 @@
+---
+title: How Hanuman was born
+title_hi: हनुमान जी का जन्म
+summary: Anjana's prayer, the wind god's gift, and a hungry child who leapt at the sun. Then the same birth as the Shiva Purana, later Ramayanas, Jain texts and local shrines tell it.
+summary_hi: "अंजना की प्रार्थना, पवनदेव का वरदान और सूर्य को फल समझकर उछलता बालक। फिर यही जन्म-कथा शिव पुराण, परवर्ती रामायणों, जैन ग्रंथों और स्थानीय परंपराओं में।"
+type: Deity story
+deity: Hanuman
+temple: sankat-mochan-varanasi
+source: Valmiki Ramayana · Shiva Purana · Ananda Ramayana · Jain Paumachariyam
+tellings_intro: The best-known account is the one Jambavan tells Hanuman in the Valmiki Ramayana. Over the centuries Hanuman's birth was told in many other ways, as Shiva's own avatar, as Rama's brother through a share of sacred payasam, and, in Jain texts, as a prince who was never a monkey at all.
+body_hi: |
+  अंजना स्वर्ग की एक अप्सरा थीं, जिन्हें एक शाप के कारण धरती पर वानरी के रूप में जन्म लेना पड़ा। वे वानरराज केसरी की पत्नी बनीं। एक दिन वे पर्वत पर खड़ी थीं, तभी पवनदेव ने उन्हें देखा और अदृश्य रूप से उनका स्पर्श किया। उन्होंने अंजना को वचन दिया कि उनका पुत्र पवन के समान वेगवान, बलवान और बुद्धिमान होगा।
+
+  जन्म के कुछ समय बाद, भूख से व्याकुल बालक ने उगते हुए लाल सूर्य को पका फल समझ लिया और आकाश में उछल पड़ा। उसे सूर्य की ओर बढ़ता देख इंद्र ने वज्र चलाया, जो बालक की ठोड़ी, यानी हनु, पर लगा। इसी से उनका नाम पड़ा हनुमान।
+
+  अपने पुत्र को घायल देख पवनदेव ने संसार से वायु रोक ली और सब प्राणी व्याकुल हो गए। तब सभी देवता आए, बालक को फिर से स्वस्थ किया और एक-एक कर वरदान दिए: अमरता, अपार बल, और इच्छानुसार रूप बदलने की शक्ति।
+
+  *आरतीगृहम् द्वारा वाल्मीकि रामायण (किष्किन्धा काण्ड) के आधार पर पुनर्कथित। नीचे इसी कथा के अन्य रूप पढ़ें।*
+versions:
+  - id: valmiki
+    source: Valmiki Ramayana
+    kind: Itihasa
+    where: Kishkindha Kanda, told by Jambavan
+    title: Son of the wind
+    gist_hi: "अप्सरा अंजना और पवनदेव के पुत्र; सूर्य की ओर छलांग, इंद्र का वज्र और देवताओं के वरदान।"
+    body: |
+      On the shore of the ocean, with no one able to leap to Lanka, the old bear-king Jambavan reminds Hanuman of who he is. His mother Anjana was an apsara born on earth as a vanara under a curse, and the wife of Kesari. Vayu, the wind, embraced her unseen and promised her a son with his own speed and strength.
+
+      As a baby, Hanuman leapt for the rising sun, taking it for fruit. Indra's thunderbolt struck his jaw. Vayu, grieving, stopped the air from moving until every creature was suffocating. The gods healed the child and gave him boons. Jambavan tells the story so that Hanuman will remember his strength, and he makes the leap.
+    differs: Hanuman is the son of Vayu, and the story is told in the middle of the Ramayana as a reminder of his forgotten power.
+  - id: shiva-purana
+    source: Shiva Purana
+    kind: Purana
+    where: Shatarudra Samhita
+    title: Shiva's own avatar
+    gist_hi: "हनुमान स्वयं शिव के अवतार; सप्तर्षियों ने शिव का तेज अंजना तक पहुँचाया ताकि वे राम की सेवा करें।"
+    body: |
+      The Shiva Purana counts Hanuman among the avatars of Shiva. When Shiva saw Vishnu in his enchanting Mohini form, his seed fell. The Saptarishis gathered it and placed it in Anjana through her ear.
+
+      So the child born to Anjana and Kesari was Shiva himself, come to earth to serve Vishnu in his coming life as Rama. Vayu still has a part, since he carried the seed to her, but the power inside Hanuman is Rudra's.
+    differs: Hanuman is not only Vayu's son but an avatar of Shiva, born so that Shiva could serve Rama.
+  - id: payasam
+    source: Ananda Ramayana and popular tradition
+    kind: Later Ramayana
+    title: A share of Rama's payasam
+    gist_hi: "दशरथ के यज्ञ की खीर का एक अंश चील उठा ले गई और पवन ने उसे तपस्या करती अंजना के हाथों में गिरा दिया।"
+    body: |
+      King Dasharatha performed a great fire-sacrifice for sons, and the fire god handed him a bowl of sacred payasam to share among his queens. As one portion was being carried, a kite swooped down and snatched it.
+
+      Far away, Anjana was praying with her hands cupped for a son. Vayu guided the falling portion straight into her hands. She ate it, and Hanuman was born from the same offering that gave birth to Rama and his brothers.
+    differs: Hanuman and Rama are born from the same sacred offering, which is why many devotees speak of him as Rama's brother.
+  - id: jain
+    source: Paumachariyam of Vimalasuri
+    kind: Jain
+    where: Jain Ramayana, in Prakrit
+    title: The Vidyadhara prince
+    gist_hi: "जैन परंपरा में हनुमान वानर नहीं बल्कि विद्याधर राजकुमार हैं; वानर उनके कुल का ध्वज-चिह्न है।"
+    body: |
+      In the Jain telling, Hanuman is not a monkey at all. He is a prince of the Vidyadharas, a race of people with magical knowledge, and the vanara is only the emblem on his family's banner.
+
+      His mother Anjana Sundari is wrongly accused while her husband Pavananjaya is away. She is driven out and gives birth in a forest cave. As she is later carried away in a flying chariot, the baby falls onto a rock below. The rock shatters and the child is unhurt. Pavananjaya returns, learns the truth, and the family is reunited.
+    differs: No wind god and no monkey. Hanuman is a human Vidyadhara prince, and the miracle is a baby who breaks the rock he falls on.
+  - id: birthplace
+    source: Local shrine traditions
+    kind: Regional
+    where: Maharashtra, Karnataka, Andhra Pradesh, Jharkhand
+    title: Where was he born?
+    gist_hi: "अंजनेरी (नासिक), हम्पी का अंजनाद्रि, तिरुमला का अंजनाद्रि और झारखंड का आँजन, सब हनुमान जन्मस्थान माने जाते हैं।"
+    body: |
+      Several hills each hold that Anjana lived on them and gave birth there. Each has a temple to Anjana and a living tradition of pilgrimage.
+
+      Anjaneri, near Nashik, takes its name from Anjana. Anjanadri hill near Hampi stands across the river from what is remembered as Kishkindha. Anjanadri, one of the seven hills of Tirumala, carries her name in its own. Anjan, in Gumla district of Jharkhand, has a cave shrine to Anjana.
+    differs: The story is the same; what differs is the place. Each region keeps the birth close to home.
+compare:
+  - aspect: Who is Hanuman's father?
+    cells: ["Vayu, the wind (Kesari as foster father)", "Shiva, through Vayu", "Vayu carries the payasam", "Pavananjaya, a Vidyadhara king", "As local tradition holds"]
+  - aspect: What is Hanuman?
+    cells: ["A vanara of divine birth", "An avatar of Shiva", "A vanara, Rama's brother by the offering", "A human Vidyadhara prince", "A vanara"]
+  - aspect: The miracle of the birth
+    cells: ["The leap at the sun", "Shiva's power placed in Anjana", "Payasam falling into Anjana's hands", "The rock that shatters", "Anjana's hill"]
+sources_note: Retold by ArtiGhar in our own words. The Valmiki Ramayana, the Puranas and the Jain Ramayanas exist in several recensions, and the details here follow the commonly told versions. Birthplace claims come from the shrines' own traditions, and we present them side by side without judging between them.
+---
+Anjana was an apsara of heaven who, because of a curse, was born on earth as a vanara. She became the wife of Kesari, a vanara chief. One day, as she stood on a mountain, Vayu, the wind god, saw her and touched her unseen. He promised her a son who would be as swift as the wind, and strong and wise beyond measure.
+
+Soon after he was born, the hungry child saw the rising red sun, took it for a ripe fruit, and leapt into the sky. Seeing him rush towards the sun, Indra hurled his thunderbolt, which struck the child on the jaw, the *hanu*. That is how he came to be called Hanuman.
+
+Seeing his son hurt, Vayu stopped the air from moving and every living being began to suffer. The gods came together, healed the child, and each gave him a gift: long life, immense strength, and the power to take any form he wished.
+
+*Retold by ArtiGhar from the Valmiki Ramayana (Kishkindha Kanda). Read the other tellings of this story below.*

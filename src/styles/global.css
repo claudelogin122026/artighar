@@ -556,3 +556,35 @@ html[data-mode="dark"] .card { background: #2B1C13; border-color: #4A3324; }
 html[data-mode="dark"] .card p, html[data-mode="dark"] .muted { color: var(--muted); }
 html[data-mode="dark"] .tithi, html[data-mode="dark"][data-theme] .tithi { background: linear-gradient(180deg, #3A2416, #2B1C13 70%); }
 html[data-mode="dark"] .btn.ghost, html[data-mode="dark"] .btn.outline { color: #FFC56B; border-color: #C98A3E; background: transparent; }
+
+/* ---- Story tellings ---- */
+.tl { margin-top: 40px; padding: 28px; border-radius: 20px; background: var(--soft); border: 1px solid var(--line-2); }
+.tl-head h2 { margin: 6px 0 8px; font-size: clamp(24px, 3vw, 32px); }
+.tl-head p.muted { max-width: 820px; margin: 0 0 18px; }
+.tl-tabs { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: thin; }
+.tl-tabs button { flex: 0 0 auto; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; text-align: left; padding: 12px 16px; border-radius: 14px; border: 1px solid var(--line); background: var(--bg); color: var(--text); cursor: pointer; font: inherit; min-width: 150px; }
+.tl-tabs button b { font-size: 15px; }
+.tl-tabs button:hover { border-color: var(--accent); }
+.tl-tabs button[aria-selected="true"] { background: var(--maroon) var(--maroon-pattern); border-color: var(--maroon); color: #FFE2A6; }
+.tl-kind { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; background: #F6DFC4; color: #7A2E10; }
+.k-itihasa { background: #FBE0B0; color: #8A4A06; } .k-later-ramayana { background: #F8E6A8; color: #6E5208; }
+.k-folk { background: #DDEFD6; color: #2F6B25; } .k-regional { background: #D9E9F2; color: #1F5470; } .k-jain { background: #E7E0F4; color: #4E3D86; }
+.tl-tabs button[aria-selected="true"] .tl-kind { background: rgba(255,226,166,.18); color: #FFE2A6; }
+.tl-panel { margin-top: 16px; padding: 24px 26px; border-radius: 16px; background: var(--bg); border: 1px solid var(--line-2); max-width: 900px; }
+.tl-panel[hidden] { display: none; }
+.tl-src { margin: 0 0 6px; font-size: 14px; font-weight: 600; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.tl-panel h3 { margin: 4px 0 8px; font-family: var(--serif); font-size: 26px; }
+.tl-gist { font-family: var(--font-hi); color: var(--accent); font-size: 17px; margin: 0 0 14px; }
+.tl-panel > p { font-size: 17px; line-height: 1.75; }
+.tl-diff { margin: 18px 0 0; padding: 14px 16px; border-radius: 12px; background: var(--maroon) var(--maroon-pattern); color: #FBE7C6; font-size: 15.5px !important; line-height: 1.55 !important; }
+.tl-diff b { color: #F3C677; }
+.tl-compare { margin-top: 28px; }
+.tl-compare h3 { font-family: var(--serif); font-size: 22px; margin: 0 0 10px; }
+.tl-scroll { overflow-x: auto; border-radius: 14px; border: 1px solid var(--line); }
+.tl-compare table { width: 100%; border-collapse: collapse; min-width: 720px; background: var(--bg); font-size: 14.5px; }
+.tl-compare th, .tl-compare td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line-2); }
+.tl-compare thead th { background: var(--maroon) var(--maroon-pattern); color: #FFE2A6; font-weight: 600; }
+.tl-compare tbody th { color: var(--accent); font-weight: 600; width: 170px; }
+.tl-note { margin: 18px 0 0; max-width: 900px; }
+@media (max-width: 640px) { .tl { padding: 18px; } .tl-panel { padding: 18px; } }
+html[data-mode="dark"] .tl-kind { background: #3A2416; color: #F3C677; }
