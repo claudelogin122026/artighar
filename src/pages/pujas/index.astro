@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 const pujas = await getCollection('pujas', ({ data }) => data.published);
 ---
-<Base title="Puja in your name" description="Have a puja performed at the temple in your name and gotra." active="pujas">
+<Base title="Puja in your name" description="Have a puja performed at the temple in your name and gotra." active="pujas" noindex>
   <section class="page-hero">
     <div class="wrap" >
       <p class="eyebrow">Seva · सेवा</p>

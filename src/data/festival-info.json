@@ -1,38 +1,300 @@
 {
-  "Makar Sankranti": {"about": "Makar Sankranti marks the sun's entry into Makara (Capricorn) and the start of its northward journey, Uttarayan. It is one of the few Hindu festivals fixed by the solar calendar, so it falls on 14 or 15 January almost every year.", "observe": ["Holy dip in the Ganga or a sacred river, especially at Prayagraj and Gangasagar", "Til (sesame) and jaggery sweets, khichdi and daan of grain and blankets", "Kite flying in Gujarat and Rajasthan; Pongal in Tamil Nadu, Lohri the night before in Punjab, Bihu in Assam"]},
-  "Vasant Panchami": {"about": "Vasant Panchami, on Magha Shukla Panchami, welcomes spring and honours Goddess Saraswati, the goddess of knowledge, music and the arts.", "observe": ["Saraswati Puja with yellow flowers, yellow clothes and yellow sweets", "Children begin writing their first letters (Vidyarambha)", "Books and instruments are placed before the Goddess"]},
-  "Maha Shivaratri": {"about": "Maha Shivaratri, the great night of Shiva, falls on the Krishna Chaturdashi of Magha (Phalgun in the north-Indian calendar). It celebrates Shiva's appearance as the pillar of light and his marriage to Parvati.", "observe": ["Fast through the day and keep vigil at night", "Worship of the Shivling in four prahars with water, milk, bel leaves and dhatura", "Chanting of Om Namah Shivaya; Jyotirlinga temples stay open all night"]},
-  "Holika Dahan": {"about": "Holika Dahan, on Phalgun Purnima, recalls how the devotee Prahlada was saved from the fire while his aunt Holika, who tried to burn him, was consumed. It is the bonfire night before Holi.", "observe": ["A bonfire is lit after sunset, avoiding Bhadra kaal", "Families walk around the fire offering grain, coconut and raw cane", "The ash is considered sacred"]},
-  "Holi": {"about": "Holi, the festival of colours, is played the morning after Holika Dahan, on Chaitra Krishna Pratipada. In Braj it celebrates the play of Radha and Krishna.", "observe": ["Playing with gulal and coloured water", "Gujiya, thandai and visits to family and friends", "Week-long celebrations in Mathura, Vrindavan, Barsana and Nandgaon"]},
-  "Chaitra Navratri begins · Gudi Padwa · Ugadi": {"about": "Chaitra Shukla Pratipada begins the Hindu lunar new year and the Vikram Samvat. It is celebrated as Gudi Padwa in Maharashtra and Ugadi in Karnataka, Andhra Pradesh and Telangana, and the nine days of Chaitra Navratri begin.", "observe": ["Ghatasthapana (kalash sthapana) for Navratri", "A gudi (decorated pole) is raised in Maharashtra", "Ugadi pachadi, a mix of six tastes, in the south"]},
-  "Ram Navami": {"about": "Ram Navami, on Chaitra Shukla Navami, celebrates the birth of Shri Ram at noon in Ayodhya. It ends Chaitra Navratri.", "observe": ["Fast and noon puja at the time of Rama's birth", "Reading of the Ramayana or Ramcharitmanas", "Processions; the Surya Tilak at Ayodhya's Ram Mandir"]},
-  "Hanuman Jayanti": {"about": "Hanuman Jayanti on Chaitra Purnima celebrates the birth of Hanuman. Some regions celebrate it on other dates, such as Kartik Krishna Chaturdashi.", "observe": ["Recitation of the Hanuman Chalisa and Sundarkand", "Sindoor and chola offering to Hanuman", "Bhandaras and visits to Hanuman temples"]},
-  "Akshaya Tritiya": {"about": "Akshaya Tritiya, on Vaishakha Shukla Tritiya, is a self-auspicious day: anything begun on it is said never to diminish. It is also Parashurama Jayanti.", "observe": ["Puja of Lakshmi-Narayana", "Buying gold and starting new ventures", "Daan of water pots, grain and clothes"]},
-  "Buddha Purnima": {"about": "Buddha Purnima, on Vaishakha Purnima, marks the birth, enlightenment and passing of the Buddha.", "observe": ["Prayers and meditation at Bodh Gaya, Sarnath and Kushinagar", "Lighting of lamps and offering of flowers"]},
-  "Ganga Dussehra": {"about": "Ganga Dussehra, on Jyeshtha Shukla Dashami, celebrates the descent of Maa Ganga to earth, brought down by King Bhagiratha.", "observe": ["Holy dip in the Ganga at Haridwar, Varanasi and Prayagraj", "Ganga aarti and daan of ten items"]},
-  "Jagannath Rath Yatra": {"about": "The Rath Yatra at Puri, on Ashadha Shukla Dwitiya, takes Lord Jagannath, Balabhadra and Subhadra on huge wooden chariots to the Gundicha temple.", "observe": ["Lakhs pull the chariots in Puri", "Rath Yatras are held in cities across India and the world"]},
-  "Guru Purnima": {"about": "Guru Purnima, on Ashadha Purnima, honours one's guru and is also Vyasa Purnima, the birthday of Maharshi Veda Vyasa.", "observe": ["Paying respects to one's guru", "Special satsangs at ashrams and Shirdi"]},
-  "Hariyali Teej": {"about": "Hariyali Teej, on Shravana Shukla Tritiya, celebrates the reunion of Shiva and Parvati and the green of the monsoon.", "observe": ["Married women fast and pray for their husbands", "Swings, green clothes, mehendi and songs"]},
-  "Nag Panchami": {"about": "Nag Panchami, on Shravana Shukla Panchami, honours the serpent deities.", "observe": ["Worship of naga images with milk and flowers", "Avoiding digging the earth on this day"]},
-  "Raksha Bandhan": {"about": "Raksha Bandhan, on Shravana Purnima, celebrates the bond of protection between brothers and sisters.", "observe": ["Sisters tie a rakhi on their brothers' wrists, outside Bhadra kaal", "Brothers promise protection and give gifts"]},
-  "Krishna Janmashtami": {"about": "Janmashtami celebrates the birth of Shri Krishna at midnight on Bhadrapada Krishna Ashtami, in Kansa's prison in Mathura.", "observe": ["Fasting through the day", "Midnight abhishek and jhula for Bal Gopal", "Dahi handi the next day, especially in Maharashtra"]},
-  "Ganesh Chaturthi": {"about": "Ganesh Chaturthi, on Bhadrapada Shukla Chaturthi, celebrates the birth of Lord Ganesha and starts the ten-day Ganeshotsav.", "observe": ["Installing a Ganesha idol at midday", "Modaks, aarti morning and evening", "Visarjan on Anant Chaturdashi"]},
-  "Radha Ashtami": {"about": "Radha Ashtami, on Bhadrapada Shukla Ashtami, is the birthday of Shri Radha, celebrated grandly in Barsana and Vrindavan.", "observe": ["Abhishek of Radha Rani at midday", "Kirtans in Braj temples"]},
-  "Anant Chaturdashi": {"about": "Anant Chaturdashi, on Bhadrapada Shukla Chaturdashi, is the day of Lord Vishnu as Anant and the last day of Ganeshotsav.", "observe": ["Tying the anant sutra thread", "Ganesh visarjan processions"]},
-  "Mahalaya Amavasya (Sarva Pitru)": {"about": "Sarva Pitru Amavasya is the last day of Pitru Paksha, the fortnight for honouring ancestors. Shraddha can be done for all ancestors on this day.", "observe": ["Tarpan and shraddha for ancestors", "Pind daan at Gaya, Varanasi and Haridwar", "Feeding Brahmins, cows and crows"]},
-  "Shardiya Navratri begins": {"about": "Shardiya Navratri, from Ashwin Shukla Pratipada, is the main Navratri of the year: nine nights of worship of the nine forms of Durga.", "observe": ["Ghatasthapana on the first day", "Fasting and worship of Navadurga", "Garba and dandiya in Gujarat; Durga Puja in Bengal"]},
-  "Durga Ashtami": {"about": "Durga Ashtami (Maha Ashtami) is the eighth day of Navratri, one of the most important days of Durga Puja.", "observe": ["Kanya pujan: young girls are worshipped as the Goddess", "Sandhi puja at the meeting of Ashtami and Navami"]},
-  "Dussehra (Vijayadashami)": {"about": "Dussehra, on Ashwin Shukla Dashami, celebrates Shri Ram's victory over Ravana and Durga's victory over Mahishasura.", "observe": ["Burning of Ravana effigies after Ramlila", "Shastra puja and Shami puja", "Durga visarjan in Bengal"]},
-  "Sharad Purnima": {"about": "Sharad Purnima, on Ashwin Purnima, is the night the moon is believed to shower amrit; Krishna's Maha Raas is linked to it.", "observe": ["Kheer is kept under the moonlight and eaten next morning", "Lakshmi puja (Kojagiri) in Maharashtra and Bengal"]},
-  "Karwa Chauth": {"about": "Karwa Chauth, on Kartik Krishna Chaturthi (north-Indian calendar), is a fast kept by married women for their husbands' long life.", "observe": ["Fast from sunrise without water", "Evening katha and puja", "Fast is broken after seeing the moon"]},
-  "Dhanteras": {"about": "Dhanteras, on the Trayodashi before Diwali, honours Dhanvantari, the god of Ayurveda, and Lakshmi and Kubera.", "observe": ["Buying metal utensils, gold or silver", "Yama deepdaan: a lamp lit facing south in the evening"]},
-  "Diwali (Lakshmi Puja)": {"about": "Diwali, on the Amavasya of Kartik (Ashwin in the amanta calendar), celebrates Shri Ram's return to Ayodhya. Lakshmi-Ganesh puja is done in the evening pradosh kaal.", "observe": ["Lakshmi-Ganesh puja in the evening", "Lighting diyas throughout the home", "Sweets and visits to family; new account books for traders"]},
-  "Govardhan Puja · Annakut": {"about": "Govardhan Puja, on Kartik Shukla Pratipada, recalls Krishna lifting Govardhan hill to protect Braj from Indra's rains.", "observe": ["A mountain of food (Annakut) is offered to Krishna", "Govardhan parikrama in Braj; Gujarati new year"]},
-  "Bhai Dooj": {"about": "Bhai Dooj, on Kartik Shukla Dwitiya (Yama Dwitiya), celebrates the bond of brother and sister, recalling Yamuna's welcome of her brother Yama.", "observe": ["Sisters apply tilak to their brothers and pray for their long life", "A dip in the Yamuna at Mathura"]},
-  "Chhath Puja": {"about": "Chhath, on Kartik Shukla Shashthi, is the festival of the Sun God and Chhathi Maiya, celebrated in Bihar, Jharkhand and eastern Uttar Pradesh.", "observe": ["Four days of fasting and purity", "Evening and morning arghya to the sun standing in water"]},
-  "Kartik Purnima · Dev Deepawali": {"about": "Kartik Purnima is one of the holiest full moons. In Varanasi it is Dev Deepawali, when the gods descend to the Ganga; it is also Guru Nanak Jayanti.", "observe": ["Ganga snan and deep daan", "Lakhs of diyas on the ghats of Varanasi", "Pushkar Mela"]},
-  "Vivah Panchami": {"about": "Vivah Panchami, on Margashirsha Shukla Panchami, celebrates the wedding of Sita and Shri Ram.", "observe": ["Wedding ceremonies of Sita-Ram in Janakpur and Ayodhya", "Reading of the Ram-Sita vivah from the Ramcharitmanas"]},
-  "Gita Jayanti": {"about": "Gita Jayanti, on Margashirsha Shukla Ekadashi (Mokshada Ekadashi), marks the day Shri Krishna spoke the Bhagavad Gita to Arjuna at Kurukshetra.", "observe": ["Recitation of the Gita", "International Gita Mahotsav at Kurukshetra"]},
-  "Dattatreya Jayanti": {"about": "Dattatreya Jayanti, on Margashirsha Purnima, celebrates the birth of Lord Dattatreya, who unites Brahma, Vishnu and Shiva.", "observe": ["Puja and bhajans at Datta temples", "Reading of the Guru Charitra"]},
-  "_ekadashi": {"about": "Ekadashi, the eleventh lunar day of each fortnight, is sacred to Lord Vishnu. Each of the 24 Ekadashis of the year has its own name and story, told in the Puranas as a conversation between Shri Krishna and Yudhishthira.", "observe": ["Fast from grains and beans, or a full fast, from sunrise", "Vishnu puja, tulsi offering and chanting of His names", "Breaking the fast (parana) on the next morning, within Dwadashi"]}
+ "Makar Sankranti": {
+  "about": "Makar Sankranti marks the sun's entry into Makara (Capricorn) and the start of its northward journey, Uttarayan. It is one of the few Hindu festivals fixed by the solar calendar, so it falls on 14 or 15 January almost every year.",
+  "observe": [
+   "Holy dip in the Ganga or a sacred river, especially at Prayagraj and Gangasagar",
+   "Til (sesame) and jaggery sweets, khichdi and daan of grain and blankets",
+   "Kite flying in Gujarat and Rajasthan; Pongal in Tamil Nadu, Lohri the night before in Punjab, Bihu in Assam"
+  ]
+ },
+ "Vasant Panchami": {
+  "about": "Vasant Panchami, on Magha Shukla Panchami, welcomes spring and honours Goddess Saraswati, the goddess of knowledge, music and the arts.",
+  "observe": [
+   "Saraswati Puja with yellow flowers, yellow clothes and yellow sweets",
+   "Children begin writing their first letters (Vidyarambha)",
+   "Books and instruments are placed before the Goddess"
+  ]
+ },
+ "Maha Shivaratri": {
+  "about": "Maha Shivaratri, the great night of Shiva, falls on the Krishna Chaturdashi of Magha (Phalgun in the north-Indian calendar). It celebrates Shiva's appearance as the pillar of light and his marriage to Parvati.",
+  "observe": [
+   "Fast through the day and keep vigil at night",
+   "Worship of the Shivling in four prahars with water, milk, bel leaves and dhatura",
+   "Chanting of Om Namah Shivaya; Jyotirlinga temples stay open all night"
+  ]
+ },
+ "Holika Dahan": {
+  "about": "Holika Dahan, on Phalgun Purnima, recalls how the devotee Prahlada was saved from the fire while his aunt Holika, who tried to burn him, was consumed. It is the bonfire night before Holi.",
+  "observe": [
+   "A bonfire is lit after sunset, avoiding Bhadra kaal",
+   "Families walk around the fire offering grain, coconut and raw cane",
+   "The ash is considered sacred"
+  ]
+ },
+ "Holi": {
+  "about": "Holi, the festival of colours, is played the morning after Holika Dahan, on Chaitra Krishna Pratipada. In Braj it celebrates the play of Radha and Krishna.",
+  "observe": [
+   "Playing with gulal and coloured water",
+   "Gujiya, thandai and visits to family and friends",
+   "Week-long celebrations in Mathura, Vrindavan, Barsana and Nandgaon"
+  ]
+ },
+ "Chaitra Navratri begins · Gudi Padwa · Ugadi": {
+  "about": "Chaitra Shukla Pratipada begins the Hindu lunar new year and the Vikram Samvat. It is celebrated as Gudi Padwa in Maharashtra and Ugadi in Karnataka, Andhra Pradesh and Telangana, and the nine days of Chaitra Navratri begin.",
+  "observe": [
+   "Ghatasthapana (kalash sthapana) for Navratri",
+   "A gudi (decorated pole) is raised in Maharashtra",
+   "Ugadi pachadi, a mix of six tastes, in the south"
+  ]
+ },
+ "Ram Navami": {
+  "about": "Ram Navami, on Chaitra Shukla Navami, celebrates the birth of Shri Ram at noon in Ayodhya. It ends Chaitra Navratri.",
+  "observe": [
+   "Fast and noon puja at the time of Rama's birth",
+   "Reading of the Ramayana or Ramcharitmanas",
+   "Processions; the Surya Tilak at Ayodhya's Ram Mandir"
+  ]
+ },
+ "Hanuman Jayanti": {
+  "about": "Hanuman Jayanti on Chaitra Purnima celebrates the birth of Hanuman. Some regions celebrate it on other dates, such as Kartik Krishna Chaturdashi.",
+  "observe": [
+   "Recitation of the Hanuman Chalisa and Sundarkand",
+   "Sindoor and chola offering to Hanuman",
+   "Bhandaras and visits to Hanuman temples"
+  ]
+ },
+ "Akshaya Tritiya": {
+  "about": "Akshaya Tritiya, on Vaishakha Shukla Tritiya, is a self-auspicious day: anything begun on it is said never to diminish. It is also Parashurama Jayanti.",
+  "observe": [
+   "Puja of Lakshmi-Narayana",
+   "Buying gold and starting new ventures",
+   "Daan of water pots, grain and clothes"
+  ]
+ },
+ "Buddha Purnima": {
+  "about": "Buddha Purnima, on Vaishakha Purnima, marks the birth, enlightenment and passing of the Buddha.",
+  "observe": [
+   "Prayers and meditation at Bodh Gaya, Sarnath and Kushinagar",
+   "Lighting of lamps and offering of flowers"
+  ]
+ },
+ "Ganga Dussehra": {
+  "about": "Ganga Dussehra, on Jyeshtha Shukla Dashami, celebrates the descent of Maa Ganga to earth, brought down by King Bhagiratha.",
+  "observe": [
+   "Holy dip in the Ganga at Haridwar, Varanasi and Prayagraj",
+   "Ganga aarti and daan of ten items"
+  ]
+ },
+ "Jagannath Rath Yatra": {
+  "about": "The Rath Yatra at Puri, on Ashadha Shukla Dwitiya, takes Lord Jagannath, Balabhadra and Subhadra on huge wooden chariots to the Gundicha temple.",
+  "observe": [
+   "Lakhs pull the chariots in Puri",
+   "Rath Yatras are held in cities across India and the world"
+  ]
+ },
+ "Guru Purnima": {
+  "about": "Guru Purnima, on Ashadha Purnima, honours one's guru and is also Vyasa Purnima, the birthday of Maharshi Veda Vyasa.",
+  "observe": [
+   "Paying respects to one's guru",
+   "Special satsangs at ashrams and Shirdi"
+  ]
+ },
+ "Hariyali Teej": {
+  "about": "Hariyali Teej, on Shravana Shukla Tritiya, celebrates the reunion of Shiva and Parvati and the green of the monsoon.",
+  "observe": [
+   "Married women fast and pray for their husbands",
+   "Swings, green clothes, mehendi and songs"
+  ]
+ },
+ "Nag Panchami": {
+  "about": "Nag Panchami, on Shravana Shukla Panchami, honours the serpent deities.",
+  "observe": [
+   "Worship of naga images with milk and flowers",
+   "Avoiding digging the earth on this day"
+  ]
+ },
+ "Raksha Bandhan": {
+  "about": "Raksha Bandhan, on Shravana Purnima, celebrates the bond of protection between brothers and sisters.",
+  "observe": [
+   "Sisters tie a rakhi on their brothers' wrists, outside Bhadra kaal",
+   "Brothers promise protection and give gifts"
+  ]
+ },
+ "Krishna Janmashtami": {
+  "about": "Janmashtami celebrates the birth of Shri Krishna at midnight on Bhadrapada Krishna Ashtami, in Kansa's prison in Mathura.",
+  "observe": [
+   "Fasting through the day",
+   "Midnight abhishek and jhula for Bal Gopal",
+   "Dahi handi the next day, especially in Maharashtra"
+  ]
+ },
+ "Ganesh Chaturthi": {
+  "about": "Ganesh Chaturthi, on Bhadrapada Shukla Chaturthi, celebrates the birth of Lord Ganesha and starts the ten-day Ganeshotsav.",
+  "observe": [
+   "Installing a Ganesha idol at midday",
+   "Modaks, aarti morning and evening",
+   "Visarjan on Anant Chaturdashi"
+  ]
+ },
+ "Radha Ashtami": {
+  "about": "Radha Ashtami, on Bhadrapada Shukla Ashtami, is the birthday of Shri Radha, celebrated grandly in Barsana and Vrindavan.",
+  "observe": [
+   "Abhishek of Radha Rani at midday",
+   "Kirtans in Braj temples"
+  ]
+ },
+ "Anant Chaturdashi": {
+  "about": "Anant Chaturdashi, on Bhadrapada Shukla Chaturdashi, is the day of Lord Vishnu as Anant and the last day of Ganeshotsav.",
+  "observe": [
+   "Tying the anant sutra thread",
+   "Ganesh visarjan processions"
+  ]
+ },
+ "Mahalaya Amavasya (Sarva Pitru)": {
+  "about": "Sarva Pitru Amavasya is the last day of Pitru Paksha, the fortnight for honouring ancestors. Shraddha can be done for all ancestors on this day.",
+  "observe": [
+   "Tarpan and shraddha for ancestors",
+   "Pind daan at Gaya, Varanasi and Haridwar",
+   "Feeding Brahmins, cows and crows"
+  ]
+ },
+ "Shardiya Navratri begins": {
+  "about": "Shardiya Navratri, from Ashwin Shukla Pratipada, is the main Navratri of the year: nine nights of worship of the nine forms of Durga.",
+  "observe": [
+   "Ghatasthapana on the first day",
+   "Fasting and worship of Navadurga",
+   "Garba and dandiya in Gujarat; Durga Puja in Bengal"
+  ]
+ },
+ "Durga Ashtami": {
+  "about": "Durga Ashtami (Maha Ashtami) is the eighth day of Navratri, one of the most important days of Durga Puja.",
+  "observe": [
+   "Kanya pujan: young girls are worshipped as the Goddess",
+   "Sandhi puja at the meeting of Ashtami and Navami"
+  ]
+ },
+ "Dussehra (Vijayadashami)": {
+  "about": "Dussehra, on Ashwin Shukla Dashami, celebrates Shri Ram's victory over Ravana and Durga's victory over Mahishasura.",
+  "observe": [
+   "Burning of Ravana effigies after Ramlila",
+   "Shastra puja and Shami puja",
+   "Durga visarjan in Bengal"
+  ]
+ },
+ "Sharad Purnima": {
+  "about": "Sharad Purnima, on Ashwin Purnima, is the night the moon is believed to shower amrit; Krishna's Maha Raas is linked to it.",
+  "observe": [
+   "Kheer is kept under the moonlight and eaten next morning",
+   "Lakshmi puja (Kojagiri) in Maharashtra and Bengal"
+  ]
+ },
+ "Karwa Chauth": {
+  "about": "Karwa Chauth, on Kartik Krishna Chaturthi (north-Indian calendar), is a fast kept by married women for their husbands' long life.",
+  "observe": [
+   "Fast from sunrise without water",
+   "Evening katha and puja",
+   "Fast is broken after seeing the moon"
+  ]
+ },
+ "Dhanteras": {
+  "about": "Dhanteras, on the Trayodashi before Diwali, honours Dhanvantari, the god of Ayurveda, and Lakshmi and Kubera.",
+  "observe": [
+   "Buying metal utensils, gold or silver",
+   "Yama deepdaan: a lamp lit facing south in the evening"
+  ]
+ },
+ "Diwali (Lakshmi Puja)": {
+  "about": "Diwali, on the Amavasya of Kartik (Ashwin in the amanta calendar), celebrates Shri Ram's return to Ayodhya. Lakshmi-Ganesh puja is done in the evening pradosh kaal.",
+  "observe": [
+   "Lakshmi-Ganesh puja in the evening",
+   "Lighting diyas throughout the home",
+   "Sweets and visits to family; new account books for traders"
+  ]
+ },
+ "Govardhan Puja · Annakut": {
+  "about": "Govardhan Puja, on Kartik Shukla Pratipada, recalls Krishna lifting Govardhan hill to protect Braj from Indra's rains.",
+  "observe": [
+   "A mountain of food (Annakut) is offered to Krishna",
+   "Govardhan parikrama in Braj; Gujarati new year"
+  ]
+ },
+ "Bhai Dooj": {
+  "about": "Bhai Dooj, on Kartik Shukla Dwitiya (Yama Dwitiya), celebrates the bond of brother and sister, recalling Yamuna's welcome of her brother Yama.",
+  "observe": [
+   "Sisters apply tilak to their brothers and pray for their long life",
+   "A dip in the Yamuna at Mathura"
+  ]
+ },
+ "Chhath Puja": {
+  "about": "Chhath, on Kartik Shukla Shashthi, is the festival of the Sun God and Chhathi Maiya, celebrated in Bihar, Jharkhand and eastern Uttar Pradesh.",
+  "observe": [
+   "Four days of fasting and purity",
+   "Evening and morning arghya to the sun standing in water"
+  ]
+ },
+ "Kartik Purnima · Dev Deepawali": {
+  "about": "Kartik Purnima is one of the holiest full moons. In Varanasi it is Dev Deepawali, when the gods descend to the Ganga; it is also Guru Nanak Jayanti.",
+  "observe": [
+   "Ganga snan and deep daan",
+   "Lakhs of diyas on the ghats of Varanasi",
+   "Pushkar Mela"
+  ]
+ },
+ "Vivah Panchami": {
+  "about": "Vivah Panchami, on Margashirsha Shukla Panchami, celebrates the wedding of Sita and Shri Ram.",
+  "observe": [
+   "Wedding ceremonies of Sita-Ram in Janakpur and Ayodhya",
+   "Reading of the Ram-Sita vivah from the Ramcharitmanas"
+  ]
+ },
+ "Gita Jayanti": {
+  "about": "Gita Jayanti, on Margashirsha Shukla Ekadashi (Mokshada Ekadashi), marks the day Shri Krishna spoke the Bhagavad Gita to Arjuna at Kurukshetra.",
+  "observe": [
+   "Recitation of the Gita",
+   "International Gita Mahotsav at Kurukshetra"
+  ]
+ },
+ "Dattatreya Jayanti": {
+  "about": "Dattatreya Jayanti, on Margashirsha Purnima, celebrates the birth of Lord Dattatreya, who unites Brahma, Vishnu and Shiva.",
+  "observe": [
+   "Puja and bhajans at Datta temples",
+   "Reading of the Guru Charitra"
+  ]
+ },
+ "_ekadashi": {
+  "about": "Ekadashi, the eleventh lunar day of each fortnight, is sacred to Lord Vishnu. Each of the 24 Ekadashis of the year has its own name and story, told in the Puranas as a conversation between Shri Krishna and Yudhishthira.",
+  "observe": [
+   "Fast from grains and beans, or a full fast, from sunrise",
+   "Vishnu puja, tulsi offering and chanting of His names",
+   "Breaking the fast (parana) on the next morning, within Dwadashi"
+  ]
+ },
+ "_ekadashi_by_name": {
+  "Papmochani": "Papmochani Ekadashi falls in the dark fortnight of Chaitra. Its katha tells of the sage Medhavi, whose penance was broken by the apsara Manjughosha; on his father Chyavana's advice both kept this fast and were freed from their faults. Its name means 'the remover of sins'.",
+  "Kamada": "Kamada Ekadashi, the first Ekadashi of the Hindu new year (Chaitra Shukla), is said to fulfil righteous wishes. The katha tells of the gandharva Lalit, cursed to become a demon, whose wife Lalita kept this fast and offered its merit to free him.",
+  "Varuthini": "Varuthini Ekadashi in the dark fortnight of Vaishakha is known as a fast of protection ('varuthini' means armour). Tradition says that kings such as Mandhata gained good fortune by observing it, and that daan given on this day multiplies in merit.",
+  "Mohini": "Mohini Ekadashi, Vaishakha Shukla, recalls Lord Vishnu's Mohini form, in which He distributed the amrit to the gods after the churning of the ocean. Its katha tells of Dhrishtabuddhi, a wayward son who changed his life by keeping this fast.",
+  "Apara": "Apara Ekadashi, in the dark fortnight of Jyeshtha, is said to free one from heavy sins and bring 'apaar' (boundless) merit. Its katha tells of King Mahidhwaj, murdered by his brother, whose restless spirit was freed when a sage kept this fast for him.",
+  "Nirjala": "Nirjala Ekadashi, Jyeshtha Shukla, is the strictest fast of the year — kept without even water from sunrise to the next sunrise. It is also called Bhimseni Ekadashi: Bhima, who could not fast every Ekadashi, was told that keeping this one alone gives the merit of all twenty-four.",
+  "Yogini": "Yogini Ekadashi, in the dark fortnight of Ashadha, is linked with healing. Its katha tells of Hemamali, Kubera's gardener, who was cursed with leprosy for neglecting his duty and was cured by keeping this fast on the sage Markandeya's advice.",
+  "Devshayani": "Devshayani (Padma) Ekadashi, Ashadha Shukla, is when Lord Vishnu begins His four-month yoga-nidra on the serpent Shesha. Chaturmas begins, weddings pause until Devutthana Ekadashi, and the Pandharpur Ashadhi Wari reaches Vitthal on this day.",
+  "Kamika": "Kamika Ekadashi, in the dark fortnight of Shravana, is especially associated with the worship of Lord Vishnu with tulsi leaves and lamps. The Puranas say that offering a single tulsi leaf to Vishnu today brings great merit.",
+  "Shravana Putrada": "Shravana Putrada Ekadashi, Shravana Shukla, is kept by couples praying for a child and for the well-being of their children. Its katha tells of King Mahijit of Mahishmati, who was blessed with a son after his people kept this fast for him.",
+  "Aja": "Aja Ekadashi, in the dark fortnight of Bhadrapada, is linked with King Harishchandra, who lost his kingdom and family for the sake of truth. On the sage Gautama's advice he kept this fast, and his trials came to an end.",
+  "Parivartini": "Parivartini (Parsva) Ekadashi, Bhadrapada Shukla, is the day Lord Vishnu turns onto His side during His four-month sleep. It is also linked with His Vamana avatar and the humbling of King Bali.",
+  "Indira": "Indira Ekadashi falls in Pitru Paksha, the fortnight of the ancestors. Its katha tells of King Indrasena, who kept this fast on the sage Narada's advice and so freed his father from suffering in the afterlife. Many families keep it for their ancestors.",
+  "Papankusha": "Papankusha Ekadashi, Ashwin Shukla, falls just after Dussehra. Its name means 'the goad that controls sin'; Lord Vishnu is worshipped as Padmanabha, and daan given on this day is said to be especially meritorious.",
+  "Rama": "Rama Ekadashi, in the dark fortnight of Kartik a few days before Diwali, is named after Goddess Lakshmi (Rama). Its katha tells of Shobhana, son-in-law of King Muchukunda, who gained a divine kingdom through this fast.",
+  "Devutthana": "Devutthana (Prabodhini) Ekadashi, Kartik Shukla, is when Lord Vishnu wakes from His four-month sleep. Chaturmas ends, the wedding season reopens, and Tulsi Vivah — the marriage of Tulsi with Shaligram — is celebrated from this day.",
+  "Utpanna": "Utpanna Ekadashi, in the dark fortnight of Margashirsha, celebrates the birth ('utpatti') of Ekadashi Devi herself, a power that emerged from Lord Vishnu to slay the demon Mura. Devotees who wish to begin keeping Ekadashi traditionally start with this one.",
+  "Mokshada": "Mokshada Ekadashi, Margashirsha Shukla, is 'the giver of moksha' and the same day as Gita Jayanti. Its katha tells of King Vaikhanasa, who saw his father suffering after death and freed him by keeping this fast.",
+  "Saphala": "Saphala Ekadashi, in the dark fortnight of Paush, is said to make all efforts 'saphal' (successful). Its katha tells of Lumpaka, a prince exiled for his misdeeds, who unknowingly kept this fast while hungry in the forest and was transformed.",
+  "Paush Putrada": "Paush Putrada Ekadashi, Paush Shukla, is the second Putrada Ekadashi of the year, kept for children. Its katha tells of King Suketuman of Bhadravati, who was blessed with a son after keeping this fast on the advice of sages.",
+  "Shattila": "Shattila Ekadashi, in the dark fortnight of Magh, is named after six uses of til (sesame): bathing with it, applying it, offering it in havan, giving it in daan, eating it and offering it with water. Daan of sesame and food is central to the day.",
+  "Jaya": "Jaya Ekadashi, Magh Shukla, is said to free souls from lower births. Its katha tells of the gandharvas Malyavan and Pushpavati, cursed by Indra to become spirits, who were released after unknowingly keeping this fast.",
+  "Vijaya": "Vijaya Ekadashi, in the dark fortnight of Phalgun, brings victory. Tradition says Shri Ram kept this fast on the shore before crossing to Lanka, on the advice of the sage Bakadalbhya.",
+  "Amalaki": "Amalaki Ekadashi, Phalgun Shukla, honours the amla (Indian gooseberry) tree, in which Lord Vishnu is believed to dwell. Devotees worship the tree, and in Kashi it is celebrated as Rangbhari Ekadashi, beginning the Holi festivities.",
+  "Padmini": "Padmini (Kamala) Ekadashi comes only in the Adhik Maas, the extra lunar month added about every three years, so it is especially prized. Its katha tells of Queen Padmini, who kept it and was blessed with the mighty son Kartavirya Arjuna.",
+  "Parama": "Parama Ekadashi, in the dark fortnight of the Adhik Maas, comes only once in about three years. Its katha tells of a poor but devoted Brahmin couple, Sumedha and Pavitra, whose hardship ended after they kept this fast."
+ }
 }

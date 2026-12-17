@@ -5,7 +5,7 @@ export default defineConfig({
   site: 'https://artighar.com',
   trailingSlash: 'always',
   integrations: [sitemap({
-    filter: (page) => !page.includes('/admin') && !page.endsWith('/404/'),
+    filter: (page) => !page.includes('/admin') && !page.endsWith('/404/') && !page.includes('/pujas/'),
     changefreq: 'weekly',
     serialize(item) {
       const u = item.url;

@@ -12,7 +12,7 @@ const { Content } = await render(p);
 const temple = await getEntry('temples', p.data.temple);
 const wa = home.whatsapp_number ? `https://wa.me/${home.whatsapp_number.replace(/\D/g, '')}?text=${encodeURIComponent(`Namaste, I would like to book: ${p.data.title}`)}` : '';
 ---
-<Base title={p.data.title} description={p.data.summary} active="pujas">
+<Base title={p.data.title} description={p.data.summary} active="pujas" noindex>
   <article class="wrap section" style="display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start">
     <div style="flex:2 1 520px;min-width:0">
       <p class="small muted" style="margin:0 0 16px"><a href="/pujas/">Puja</a> › {p.data.title}</p>
