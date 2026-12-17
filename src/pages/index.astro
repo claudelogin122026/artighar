@@ -156,14 +156,6 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
     <div class="story-grid">{allStories.map((s) => <StoryCard s={s} />)}</div>
   </section>
   <section class="wrap" style="padding-bottom:56px;display:flex;flex-wrap:wrap;gap:24px">
-    {story && (
-      <div style="flex:1.4 1 480px;min-width:0;background:var(--soft);border-radius:20px;padding:28px">
-        <p class="eyebrow">Story of the day · आज की कथा</p>
-        <h3 style="font-size:24px;margin-bottom:10px">{story.data.title}</h3>
-        <p class="muted" style="margin:0 0 14px">{story.data.summary}</p>
-        <a href={`/stories/${story.id}/`} style="font-weight:600">Read the story →</a>
-      </div>
-    )}
     {puja && (
       <div class="card" style="flex:1 1 300px;min-width:0;padding:28px;display:flex;flex-direction:column;gap:10px;align-items:flex-start">
         <p class="eyebrow" style="color:var(--muted);margin:0">Puja in your name</p>
