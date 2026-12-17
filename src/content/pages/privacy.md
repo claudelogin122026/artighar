@@ -21,7 +21,7 @@ ArtiGhar is run by **NEXBID**, Wolverhampton, England ("ArtiGhar", "we", "us").
 
 - *Technical data.* Like every website, our hosting provider records basic request data such as your IP address, browser type, the page you asked for and the time. This keeps the site working and secure and helps us fix errors.
 - *Your theme choice.* If you switch between the Ganga and Kesari colour themes, your browser remembers the choice on your own device (browser storage). It is not sent to us. You can clear it by clearing your browser's site data.
-- We do not use analytics or advertising cookies.
+- We use Google Analytics, loaded through Google Tag Manager, to understand how many people visit and which pages they use. It sets cookies and sends Google your IP address, device and browser details and the pages you view. We use this only to improve the website, not for advertising. You can opt out with Google's [Analytics opt-out add-on](https://tools.google.com/dlpage/gaoptout) or by blocking cookies in your browser.
 
 **When you get aarti alerts on WhatsApp**
 
@@ -42,6 +42,7 @@ ArtiGhar is run by **NEXBID**, Wolverhampton, England ("ArtiGhar", "we", "us").
 ## Live darshan videos and other services we use
 
 - **YouTube.** Live darshan is shown from the temples' own official YouTube channels, using YouTube's privacy-enhanced mode (youtube-nocookie.com). YouTube does not set tracking cookies until you press play. Once you play a video, Google may collect data under the [Google Privacy Policy](https://policies.google.com/privacy).
+- **Google Analytics and Google Tag Manager** measure visits to the website, as described above, under the [Google Privacy Policy](https://policies.google.com/privacy).
 - **Google Fonts.** Our text fonts are loaded from Google's servers, which means Google receives your IP address when a page loads.
 - **Cloudflare** hosts the website and processes the technical data described above.
 - **WhatsApp (Meta)** carries alerts and booking messages you exchange with us, under WhatsApp's own privacy policy.
