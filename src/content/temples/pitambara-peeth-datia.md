@@ -13,6 +13,13 @@ cover_credit: "Photo: Suyash Dwivedi, CC BY-SA 4.0, via Wikimedia Commons"
 cover_source: https://commons.wikimedia.org/wiki/File:Shri_Peetambra_Peetha%2C_Datia_entrance_gate.jpg
 about_hi: "दतिया की पीतांबरा पीठ में माँ बगलामुखी और धूमावती की पूजा होती है। इसकी स्थापना 1935 में स्वामीजी महाराज ने की। भक्त यहाँ पीले वस्त्र पहनकर दर्शन करते हैं।"
 seo_title: "Shri Pitambara Peeth \u2013 Darshan, Aarti Timings & History"
+legend: "Pitambara Peeth in Datia was founded in 1935 by an ascetic remembered simply as Swami Ji Maharaj, whose original name and background are not known. He installed Maa Bagalamukhi, one of the ten Mahavidyas, who is dressed in yellow (pitambara) and is worshipped for victory over enemies, success in legal disputes and protection.\n\nWithin the complex is the ancient Vankhandeshwar Shiva temple, which tradition links with the Mahabharata period. During the 1962 India-China war, a special yagna for the nation's protection was performed here; the yagna site is still shown to visitors."
+legend_hi: "दतिया की पीताम्बरा पीठ की स्थापना 1935 में स्वामी जी महाराज ने की। यहाँ दस महाविद्याओं में से माँ बगलामुखी पीले वस्त्रों (पीताम्बर) में पूजी जाती हैं — शत्रु पर विजय और न्याय में सफलता के लिए। परिसर में प्राचीन वनखण्डेश्वर शिव मन्दिर है। 1962 के युद्ध में यहाँ राष्ट्र रक्षा हेतु विशेष यज्ञ हुआ।"
+scriptures: ["Bagalamukhi tantra tradition", "Teachings of Swami Ji Maharaj"]
+significance: "Devotees wear yellow and offer yellow things to Maa Bagalamukhi. The goddess is seen through a small window, and the temple follows strict rules of silence and discipline."
+celebrations: [{"name": "Navratri", "when": "Chaitra and Ashwin", "text": "Special anushthans and havans."}, {"name": "Bagalamukhi Jayanti", "when": "Vaishakh Shukla Ashtami", "text": "Birth day of the goddess."}]
+keywords: ["Pitambara Peeth Datia", "Maa Bagalamukhi", "Datia temple", "पीताम्बरा पीठ दतिया"]
+seo_description: "Pitambara Peeth, Datia: Maa Bagalamukhi in yellow, Swami Ji Maharaj, Vankhandeshwar Shiva, the 1962 yagna, Navratri, rules, timings and FAQs."
 ---
 Shri Pitambara Peeth at Datia is a seat of the goddess Baglamukhi, one of the ten Mahavidyas, and also of Dhumavati. It was founded in 1935 by a saint known as Swamiji Maharaj.
 
