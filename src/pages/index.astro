@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import AartiRow from '../components/AartiRow.astro';
 import TempleCard from '../components/TempleCard.astro';
+import deityPages from '../data/deities.json';
 import Wave from '../components/Wave.astro';
 import LiveCarousel from '../components/LiveCarousel.astro';
 import TithiBox from '../components/TithiBox.astro';
@@ -13,19 +14,21 @@ import home from '../data/home.json';
 const lyrics = (await getCollection('lyrics', ({ data }) => data.published)).slice(0, 4);
 
 const aartis = await allAartis();
-const temples = (await publishedTemples()).filter((t) => t.data.featured).slice(0, 6);
+const homePicks = ['kashi-vishwanath', 'tirumala-venkateswara', 'vaishno-devi', 'banke-bihari', 'ram-mandir-ayodhya', 'salasar-balaji', 'siddhivinayak', 'shirdi-sai-baba'];
+const allPublished = await publishedTemples();
+const temples = homePicks.map((id) => allPublished.find((t) => t.id === id)).filter(Boolean);
 const story = home.story_of_the_day ? await getEntry('stories', home.story_of_the_day) : undefined;
 const liveTemple = home.featured_live ? await getEntry('temples', home.featured_live) : undefined;
 const liveAll = (await publishedTemples()).filter((t) => t.data.youtube_channel_id || t.data.youtube_video_id)
   .sort((a, b) => Number(b.id === home.featured_live) - Number(a.id === home.featured_live) || Number(!!b.data.featured) - Number(!!a.data.featured));
 const puja = home.featured_puja ? await getEntry('pujas', home.featured_puja) : undefined;
-const deities = [...new Set((await publishedTemples()).map((t) => t.data.deity))];
+const deities = ['Shiva', 'Vishnu', 'Devi Maa', 'Krishna', 'Ram', 'Hanuman', 'Ganesh', 'Sai Baba'];
 const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' });
 ---
 <Base>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify([
     { '@context': 'https://schema.org', '@type': 'WebSite', name: 'ArtiGhar', alternateName: ['आरती घर', 'Arti Ghar'], url: 'https://artighar.com/', inLanguage: ['en-IN', 'hi-IN'] },
-    { '@context': 'https://schema.org', '@type': 'Organization', name: 'ArtiGhar', url: 'https://artighar.com/', logo: 'https://artighar.com/og-default.png' },
+    { '@context': 'https://schema.org', '@type': 'Organization', name: 'ArtiGhar', url: 'https://artighar.com/', logo: 'https://artighar.com/og-default.png', email: 'sales@nexbid.uk', telephone: '+44 7380 518041', parentOrganization: { '@type': 'Organization', name: 'NEXBID', url: 'https://nexbid.uk/' } },
   ])} />
   <section class="hero-bg" style="background:var(--soft);position:relative">
     <div class="deco"><Diya size={66} class="hero-diya l" /><Diya size={66} class="hero-diya r" /></div>
@@ -76,12 +79,13 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
   <section class="wrap" style="padding-top:28px;padding-bottom:16px">
     <h2 style="font-size:28px">Choose your deity <span class="hi" style="font-size:22px">· अपने आराध्य चुनें</span></h2>
     <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:16px">
-      {deities.map((d) => <a class="chip" href={`/temples/#${encodeURIComponent(d)}`}>{d}</a>)}
+      {deities.map((d) => <a class="chip" href={deityPages[d] ? `/temples/of/${deityPages[d].slug}/` : '/temples/'}>{d}</a>)}
     </div>
   </section>
 
   <section class="wrap section">
-    <div class="grid">{temples.map((t) => <TempleCard t={t} />)}</div>
+    <div class="grid-4">{temples.map((t) => <TempleCard t={t} />)}</div>
+    <p style="text-align:center;margin:24px 0 0"><a class="btn ghost" href="/temples/">See all {allPublished.length} temples →</a></p>
   </section>
 
   <Ornament />

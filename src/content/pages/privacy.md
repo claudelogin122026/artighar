@@ -2,11 +2,11 @@
 description: "ArtiGhar privacy policy: what personal data we collect, why, who we share it with and your rights under India's DPDP Act, 2023."
 title: Privacy policy
 ---
-*Last updated: 16 December 2026*
+*Last updated: 17 December 2026*
 
 ArtiGhar (artighar.com) helps you watch live aarti and darshan, read aarti lyrics, follow temple timings and book pujas. This policy explains what personal data we collect, why, who we share it with, and the choices you have. It is written to follow India's Digital Personal Data Protection Act, 2023 and the Information Technology Act, 2000 and its rules.
 
-ArtiGhar is run by **[COMPANY LEGAL NAME]**, **[REGISTERED ADDRESS]** ("ArtiGhar", "we", "us").
+ArtiGhar is run by **NEXBID**, Wolverhampton, England ("ArtiGhar", "we", "us").
 
 ## The short version
 
@@ -32,8 +32,8 @@ ArtiGhar is run by **[COMPANY LEGAL NAME]**, **[REGISTERED ADDRESS]** ("ArtiGhar
 
 - Your name, phone or WhatsApp number, and the details needed for the sankalp, such as the names of family members, gotra, date of birth or the occasion, if you choose to give them.
 - A delivery address, if prasad is to be posted to you.
-- Payment confirmation details. Card, UPI or bank details are handled by **[PAYMENT PROVIDER]** and are not stored by us.
-- We use these details only to perform the puja in your name, send you its video or photos, deliver prasad and handle refunds.
+- Payment confirmation details. Card, UPI or bank details are handled by our payment provider and are not stored by us. We will name the payment provider on this page before puja bookings open.
+- We use these details only to perform the puja in your name, send you its video or photos, deliver prasad and answer questions about your booking.
 
 **When you contact us**
 
@@ -43,9 +43,9 @@ ArtiGhar is run by **[COMPANY LEGAL NAME]**, **[REGISTERED ADDRESS]** ("ArtiGhar
 
 - **YouTube.** Live darshan is shown from the temples' own official YouTube channels, using YouTube's privacy-enhanced mode (youtube-nocookie.com). YouTube does not set tracking cookies until you press play. Once you play a video, Google may collect data under the [Google Privacy Policy](https://policies.google.com/privacy).
 - **Google Fonts.** Our text fonts are loaded from Google's servers, which means Google receives your IP address when a page loads.
-- **Netlify** hosts the website and processes the technical data described above.
+- **Cloudflare** hosts the website and processes the technical data described above.
 - **WhatsApp (Meta)** carries alerts and booking messages you exchange with us, under WhatsApp's own privacy policy.
-- **[PAYMENT PROVIDER]** processes payments for pujas.
+- **Our payment provider** will process payments for pujas once bookings open.
 
 ## Who we share your data with
 
@@ -61,7 +61,7 @@ We never sell or rent your personal data.
 ## How long we keep it
 
 - Alert subscriptions: until you unsubscribe.
-- Puja bookings: for up to **[3 years]** after the puja, for records, refunds and tax purposes, unless the law requires longer.
+- Puja bookings: for up to **3 years** after the puja, for records, refunds and tax purposes, unless the law requires longer.
 - Contact messages: up to 1 year after we last hear from you.
 - Hosting logs: as kept by our hosting provider, usually a few weeks.
 
@@ -93,6 +93,7 @@ If we change how we use personal data, we will update this page and the date at 
 
 ## Contact and grievance officer
 
-**[GRIEVANCE OFFICER NAME]**, Grievance Officer
-[COMPANY LEGAL NAME], [REGISTERED ADDRESS]
-Email: **[privacy@artighar.com]**
+**Grievance Officer**, NEXBID
+Wolverhampton, England
+Email: **[sales@nexbid.uk](mailto:sales@nexbid.uk)**  
+Phone: **[+44 7380 518041](tel:+447380518041)**
