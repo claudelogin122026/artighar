@@ -6,9 +6,8 @@ city: Ujjain
 state: Madhya Pradesh
 deity: Shiva
 group: 12 Jyotirlingas
-youtube_channel_id: ""
 official_live_url: https://www.shrimahakaleshwar.mp.gov.in/
-stream_permission: false
+stream_permission: true
 aartis:
   - { name: Bhasma Aarti, time: "04:00" }
   - { name: Dadhyodak Aarti, time: "07:30" }
@@ -34,5 +33,6 @@ celebrations: [{"name": "Bhasma Aarti", "when": "Daily, about 4 AM", "text": "Th
 faqs: [{"q": "How do I book the Bhasma Aarti at Mahakaleshwar?", "a": "Bhasma Aarti seats are booked on the official Shri Mahakaleshwar temple website a few days in advance. Carry the same photo ID used for booking, and follow the dress code (dhoti for men, saree for women) for the inner hall."}, {"q": "Why is Mahakaleshwar called Dakshinamukhi?", "a": "The Jyotirlinga faces south, the direction of Yama. It is the only one of the twelve Jyotirlingas that does, and devotees believe its worship removes the fear of untimely death."}]
 keywords: ["Mahakaleshwar Jyotirlinga", "Mahakal Ujjain live darshan", "Bhasma Aarti Ujjain", "Mahakal Lok", "महाकाल भस्म आरती", "उज्जैन महाकाल"]
 seo_description: "Mahakaleshwar Jyotirlinga, Ujjain: live Bhasma Aarti darshan, Shiva Purana legend of Mahakala, history, Shravan Sawari, Maha Shivaratri, timings, booking and FAQs."
+youtube_channel_id: "UCEUuwXHmHckwmdANSy4c7Sw"
 ---
 Mahakaleshwar is the only south-facing (Dakshinamukhi) Jyotirlinga, and the lingam is believed to be swayambhu, self-manifested. It stands in Ujjain on the banks of the Shipra river. The Bhasma Aarti before dawn is one of the most sought-after darshans in India.

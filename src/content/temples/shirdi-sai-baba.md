@@ -26,6 +26,8 @@ celebrations: [{"name": "Ram Navami", "when": "Chaitra Shukla Navami", "text": "
 faqs: [{"q": "What are the aarti timings at Shirdi?", "a": "Kakad Aarti is at 4:30 AM, Madhyan Aarti at 12 noon, Dhoop Aarti at sunset and Shej Aarti at 10 PM. Times can change on festival days; aarti passes are booked on the Shri Saibaba Sansthan website."}, {"q": "What is udi at Shirdi?", "a": "Udi is the sacred ash from the dhuni that Sai Baba kept burning in Dwarkamai. It is given to devotees as prasad and believed to heal."}]
 keywords: ["Shirdi Sai Baba", "Shirdi live darshan", "Sai Baba aarti timings", "Dwarkamai", "Shraddha Saburi", "शिरडी साईं बाबा"]
 seo_description: "Shirdi Sai Baba Samadhi Mandir: Sai Satcharitra story, Dwarkamai and udi, Shraddha-Saburi, Kakad to Shej aarti timings, Ram Navami, Guru Purnima, live darshan and FAQs."
+youtube_channel_id: "UCKGvJDh7g_Kzocbwy7aKicA"
+official_live_url: https://www.sai.org.in/
 ---
 The Samadhi Mandir at Shirdi enshrines the tomb of Sai Baba, who lived in Shirdi for about sixty years and took mahasamadhi here in 1918. His teaching of "Shraddha and Saburi" (faith and patience) and "Sabka Malik Ek" draws pilgrims of every faith.
 

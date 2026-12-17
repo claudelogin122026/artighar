@@ -22,6 +22,8 @@ celebrations: [{"name": "Chaitra and Shardiya Navratri", "when": "March–April 
 faqs: [{"q": "Is registration required for Vaishno Devi yatra?", "a": "Yes. Every pilgrim needs a yatra registration (RFID card), available online from the Shri Mata Vaishno Devi Shrine Board or at Katra. The card must be collected before crossing Banganga."}, {"q": "How far is the trek to Vaishno Devi?", "a": "The trek from Katra to the Bhawan is about 13 km, plus about 2.5 km more to Bhairon temple. Ponies, palkis, battery cars and a helicopter service to Sanjichhat are available."}]
 keywords: ["Vaishno Devi", "Mata Vaishno Devi live darshan", "Vaishno Devi yatra", "Katra", "Bhairon Baba", "माता वैष्णो देवी"]
 seo_description: "Mata Vaishno Devi, Trikuta hills: the legend of Vaishnavi and Bhairon Nath, the three pindis, Navratri, yatra registration, trek details, live darshan and FAQs."
+youtube_channel_id: "UCFYQr1l7ereS27SrLJ8bBtw"
+official_live_url: https://www.maavaishnodevi.org/
 ---
 Mata Vaishno Devi is worshipped in a holy cave on the Trikuta mountains, in the form of three natural rock pindis representing Mahakali, Mahalakshmi and Mahasaraswati. Pilgrims walk about 13 km from Katra, calling "Jai Mata Di".
 

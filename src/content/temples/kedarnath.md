@@ -23,6 +23,8 @@ celebrations: [{"name": "Kapat opening", "when": "Around Akshaya Tritiya / Maha 
 faqs: [{"q": "When does Kedarnath temple open and close?", "a": "Kedarnath opens around Akshaya Tritiya (late April or May) and closes on Bhai Dooj after Diwali. The exact opening date is announced each year on Maha Shivaratri."}, {"q": "Is registration needed for the Kedarnath yatra?", "a": "Yes. Pilgrims must register for the Char Dham yatra with the Uttarakhand Tourism Development Board before travelling. The trek is about 16 km from Gaurikund; ponies, palkis and helicopter services are available."}]
 keywords: ["Kedarnath Jyotirlinga", "Kedarnath live darshan", "Kedarnath yatra", "Panch Kedar", "Char Dham", "केदारनाथ धाम"]
 seo_description: "Kedarnath Jyotirlinga: live darshan, Shiva Purana legend of Nara-Narayana, Pandava and Panch Kedar story, Bhim Shila, kapat opening dates, yatra registration and FAQs."
+youtube_channel_id: "UCfBDZKKj8GmkCSB7b8zNl_A"
+official_live_url: https://badrinath-kedarnath.gov.in/
 ---
 High in the Garhwal Himalaya at about 3,583 metres, Kedarnath is one of the twelve Jyotirlingas and part of the Char Dham yatra. Tradition links the temple to the Pandavas and to Adi Shankaracharya, whose samadhi lies behind it.
 

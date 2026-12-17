@@ -20,6 +20,8 @@ significance: "Mayapur is the spiritual centre of ISKCON. The Navadvipa Mandala 
 celebrations: [{"name": "Gaura Purnima", "when": "Phalgun Purnima", "text": "Appearance day of Chaitanya Mahaprabhu, after a week-long Navadvipa parikrama."}, {"name": "Janmashtami and Rath Yatra", "when": "Bhadrapad and Ashadha", "text": "Celebrated with kirtans and processions."}]
 keywords: ["ISKCON Mayapur", "Chaitanya Mahaprabhu birthplace", "TOVP", "Gaura Purnima", "इस्कॉन मायापुर"]
 seo_description: "ISKCON Mayapur: birthplace of Sri Chaitanya Mahaprabhu, Hare Krishna sankirtan, Prabhupada's headquarters, Temple of the Vedic Planetarium, Gaura Purnima and FAQs."
+youtube_channel_id: "UCxY22GmVyLwQ0PyxaIdFctA"
+official_live_url: https://www.mayapur.com/
 ---
 Mayapur, at the meeting of the Ganga and Jalangi rivers, is revered as the birthplace of Sri Chaitanya Mahaprabhu and is the world headquarters of ISKCON. The Chandrodaya Mandir hosts daily aartis and kirtan, and the huge Temple of the Vedic Planetarium is being built nearby.
 

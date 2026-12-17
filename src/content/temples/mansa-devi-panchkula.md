@@ -20,6 +20,8 @@ significance: "Mansa Devi is the most visited Devi temple around Chandigarh; the
 celebrations: [{"name": "Navratri melas", "when": "Chaitra and Ashwin", "text": "Nine-day fairs run by the Shrine Board, with special transport."}]
 keywords: ["Mansa Devi Panchkula", "Mata Mansa Devi Chandigarh", "Navratri mela Panchkula", "मनसा देवी पंचकूला"]
 seo_description: "Mata Mansa Devi Temple, Panchkula: goddess of the mind's wishes, Maharaja Gopal Singh's temple of 1815, Patiala temple, Navratri melas, timings and FAQs."
+youtube_channel_id: "UCse62u7mSlythNVB-X91vsA"
+official_live_url: https://www.mansadevi.org.in/
 ---
 Mata Mansa Devi, the goddess who fulfils wishes, is worshipped in the Shivalik foothills at Panchkula, close to Chandigarh. The main temple was built in 1815 by Raja Gopal Singh of Mani Majra.
 

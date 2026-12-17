@@ -20,6 +20,8 @@ significance: "Dagdusheth is Pune's most famous Ganpati. Every year during Rishi
 celebrations: [{"name": "Ganeshotsav", "when": "Bhadrapad Shukla Chaturthi to Anant Chaturdashi", "text": "The Ganpati sits in a grand themed pandal, and the procession on Anant Chaturdashi lasts through the night."}, {"name": "Atharvashirsha recitation", "when": "Rishi Panchami", "text": "Tens of thousands of women chant the Ganapati Atharvashirsha at dawn."}]
 keywords: ["Dagdusheth Halwai Ganpati", "Dagdusheth live darshan", "Pune Ganpati", "Ganeshotsav Pune", "दगडूशेठ गणपति"]
 seo_description: "Shrimant Dagdusheth Halwai Ganpati, Pune: the story of Dagdusheth and Lokmanya Tilak, golden Ganesha, Ganeshotsav, Atharvashirsha recitation, live darshan and FAQs."
+youtube_channel_id: "UCFUYpQptYcTT_IKWf2GlESg"
+official_live_url: https://www.dagdushethganpati.com/
 ---
 Shrimant Dagdusheth Halwai Ganpati is Pune's most famous Ganesh temple, founded in the late 19th century by Dagdusheth Gadve, a sweet merchant, after the loss of his son.
 

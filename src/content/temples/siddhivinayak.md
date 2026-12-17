@@ -5,7 +5,6 @@ name_hi: श्री सिद्धिविनायक
 city: Mumbai
 state: Maharashtra
 deity: Ganesh
-youtube_channel_id: ""
 aartis:
   - { name: Kakad Aarti, time: "05:30" }
   - { name: Naivedya, time: "12:00" }
@@ -25,5 +24,7 @@ celebrations: [{"name": "Ganesh Chaturthi", "when": "Bhadrapad Shukla Chaturthi"
 faqs: [{"q": "Why is Tuesday special at Siddhivinayak?", "a": "Tuesday is Ganesha's day in Maharashtra, and Angarki Chaturthi (a Sankashti falling on Tuesday) is the most auspicious. Queues are longest on Tuesdays."}, {"q": "Is Siddhivinayak live darshan available online?", "a": "Yes. The temple trust streams the aartis and darshan, and ArtiGhar shows the live darshan on this page."}]
 keywords: ["Siddhivinayak temple", "Siddhivinayak live darshan", "Mumbai Ganpati", "Angarki Chaturthi", "सिद्धिविनायक"]
 seo_description: "Shree Siddhivinayak Temple, Mumbai: the right-trunk Ganesha, history since 1801, Tuesday and Angarki Chaturthi darshan, Ganesh Chaturthi, live aarti, timings and FAQs."
+youtube_channel_id: "UCF9FdiMBENIbM6jb44zWmCQ"
+official_live_url: https://www.siddhivinayak.org/
 ---
 Shree Siddhivinayak in Prabhadevi, Mumbai, is one of the most visited Ganesh temples in India. Devotees come to seek blessings before every new beginning.

@@ -23,6 +23,8 @@ celebrations: [{"name": "Kapat opening", "when": "April–May", "text": "The dat
 faqs: [{"q": "When is Badrinath temple open?", "a": "Badrinath is open from about late April or May until November. The opening date is announced on Basant Panchami and the closing date on Vijayadashami."}, {"q": "Where is Badrinath worshipped in winter?", "a": "When the temple is closed, Badri Vishal is worshipped at the Narsingh temple in Joshimath (Jyotirmath), and Uddhava ji at Pandukeshwar."}]
 keywords: ["Badrinath Dham", "Badrinath live darshan", "Char Dham yatra", "Badri Vishal", "Divya Desam", "बद्रीनाथ धाम"]
 seo_description: "Badrinath Dham: live darshan, Vishnu Purana legend of Nara-Narayana and Lakshmi as the badri tree, Adi Shankaracharya, kapat opening dates, Tapt Kund, Char Dham yatra and FAQs."
+youtube_channel_id: "UCfBDZKKj8GmkCSB7b8zNl_A"
+official_live_url: https://badrinath-kedarnath.gov.in/
 ---
 Badrinath, on the banks of the Alaknanda, is dedicated to Vishnu as Badrinarayan and is one of the four Char Dhams of India as well as of Uttarakhand. Adi Shankaracharya is credited with re-establishing the black-stone image found in the river.
 
