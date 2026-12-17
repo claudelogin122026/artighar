@@ -78,7 +78,7 @@ const tabs = [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 
       <div class="hdr-tools">
         <button type="button" class="icon-btn" aria-label="Search" data-search-open><Icon name="search" /></button>
         <details class="langs notranslate" translate="no">
-          <summary class="icon-btn lang-btn" aria-label="Language / भाषा"><Icon name="lang" /><span data-lang-now>EN</span></summary>
+          <summary class="icon-btn lang-btn" aria-label="Language / भाषा" title="भाषा · Language"><span class="lang-glyph" data-lang-now>अ</span><svg class="lang-caret" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
           <div class="lang-sheet" role="menu">
             <p class="lang-head">भाषा चुनें · Choose language</p>
             {[['en','English','EN'],['hi','हिन्दी','हि'],['bn','বাংলা','বা'],['mr','मराठी','म'],['gu','ગુજરાતી','ગુ'],['pa','ਪੰਜਾਬੀ','ਪੰ'],['ta','தமிழ்','த'],['te','తెలుగు','తె'],['kn','ಕನ್ನಡ','ಕ'],['ml','മലയാളം','മ'],['or','ଓଡ଼ିଆ','ଓ'],['as','অসমীয়া','অ'],['ur','اردو','ار'],['sa','संस्कृतम्','सं'],['ne','नेपाली','ने'],['kok','कोंकणी','को']].map(([c, n, a]) => <button type="button" role="menuitem" data-lang={c} data-abbr={a}>{n}</button>)}
@@ -190,7 +190,7 @@ const tabs = [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 
     document.cookie = 'googtrans=' + val + '; path=/; domain=.' + h.replace(/^www\./, '') + exp;
   }
   document.querySelectorAll('[data-lang]').forEach(function (b) {
-    if (b.dataset.lang === cur) { b.setAttribute('aria-current', 'true'); var n = document.querySelector('[data-lang-now]'); if (n) n.textContent = b.dataset.abbr; }
+    if (b.dataset.lang === cur) { b.setAttribute('aria-current', 'true'); var n = document.querySelector('[data-lang-now]'); if (n && cur !== 'en') n.textContent = b.dataset.abbr; }
     b.addEventListener('click', function () { setCookie(b.dataset.lang === 'en' ? '' : b.dataset.lang); try { window.dataLayer && dataLayer.push({ event: 'language_change', language: b.dataset.lang }); } catch (e) {} location.reload(); });
   });
   var dd = document.querySelectorAll('.hdr-tools details');

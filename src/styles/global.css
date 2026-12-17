@@ -630,3 +630,8 @@ html[data-mode="dark"] .story-card { background: #2B1C13; border-color: #4A3324;
 .goog-te-banner-frame, iframe.skiptranslate, #goog-gt-tt, .goog-te-balloon-frame, .goog-tooltip, .VIpgJd-ZVi9od-ORHb-OEVmcd, .VIpgJd-ZVi9od-aZ2wEe-wOHMyf { display: none !important; }
 body { top: 0 !important; }
 font[style] { background: transparent !important; box-shadow: none !important; }
+
+.lang-btn { gap: 3px !important; padding: 0 8px !important; }
+.lang-glyph { font-family: var(--font-hi); font-size: 21px !important; font-weight: 500 !important; line-height: 1; transform: translateY(1px); }
+.lang-caret { opacity: .8; }
+.langs[open] .lang-caret { transform: rotate(180deg); }
