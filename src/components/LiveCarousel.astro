@@ -43,15 +43,16 @@ const slides = temples.map((t) => ({
     var stage = root.querySelector('.lc-stage'), bar = root.querySelector('.lc-progress i');
     var slides = [].slice.call(root.querySelectorAll('.lc-slide')), dots = [].slice.call(root.querySelectorAll('.lc-dot'));
     var back = root.querySelector('.lc-back'), wait = +root.dataset.interval || 5000;
-    var cur = 0, timer = null, playing = false, hover = false;
+    var cur = 0, timer = null, playing = false, hover = false, touched = false;
     var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     var bucket = Math.floor(Date.now() / 300000);
 
     // Find the current video for channel-based temples; drop slides with nothing to show.
+    slides.forEach(function (s) { if (s.dataset.video) s.dataset.live = '1'; });
     slides.forEach(function (s) {
       if (s.dataset.video || !s.dataset.channel) return;
       fetch('/api/live?channel=' + s.dataset.channel + '&t=' + bucket).then(function (r) { return r.json(); }).then(function (j) {
-        if (j && j.videoId) { s.dataset.video = j.videoId; s.querySelector('.lc-thumb').src = 'https://i.ytimg.com/vi/' + j.videoId + '/hqdefault_live.jpg'; if (!j.live) s.querySelector('.lc-badge').textContent = 'RECENT DARSHAN'; }
+        if (j && j.videoId) { s.dataset.video = j.videoId; s.querySelector('.lc-thumb').src = 'https://i.ytimg.com/vi/' + j.videoId + '/hqdefault_live.jpg'; if (!j.live) s.querySelector('.lc-badge').textContent = 'RECENT DARSHAN'; else { s.dataset.live = '1'; if (!touched && !playing && !slides[cur].dataset.live) show(+s.dataset.i); } }
         else hide(s);
       }).catch(function () { hide(s); });
     });
@@ -88,7 +89,7 @@ const slides = temples.map((t) => ({
     }
 
     root.addEventListener('click', function (e) {
-      var t = e.target;
+      var t = e.target; touched = true;
       if (t.closest('.lc-play')) { play(t.closest('.lc-slide')); return; }
       if (t.closest('.lc-thumb') || t.closest('.lc-shade')) { play(t.closest('.lc-slide')); return; }
       if (t.closest('.lc-back')) { stopPlay(); return; }
