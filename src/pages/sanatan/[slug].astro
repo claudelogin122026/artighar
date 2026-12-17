@@ -1,0 +1,39 @@
+---
+import Base from '../../layouts/Base.astro';
+import sanatan from '../../data/sanatan.json';
+export function getStaticPaths() { return sanatan.topics.map((t) => ({ params: { slug: t.slug }, props: { t } })); }
+const { t } = Astro.props;
+const others = sanatan.topics.filter((x) => x.slug !== t.slug);
+const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: t.title, alternativeHeadline: t.sk, description: t.seo, author: { '@type': 'Organization', name: 'ArtiGhar' }, publisher: { '@type': 'Organization', name: 'ArtiGhar', logo: { '@type': 'ImageObject', url: 'https://artighar.com/og-default.png' } }, image: 'https://artighar.com/og-default.png', mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href };
+---
+<Base title={`${t.title} | Sanatan Dharma`} description={t.seo} active="sanatan">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="page-hero">
+    <div class="wrap" style="max-width:860px">
+      <p class="small muted" style="margin:0 0 12px"><a href="/">Home</a> › <a href="/sanatan/">Sanatan</a> › {t.title}</p>
+      <p class="s-big" style="font-family:var(--font-hi);font-size:56px;color:var(--accent);margin:0;line-height:1.1">{t.big}</p>
+      <h1>{t.title}</h1>
+      <p class="hi" style="font-size:22px;margin:4px 0 0">{t.sk}</p>
+    </div>
+  </section>
+  <article class="wrap section prose-wide" style="max-width:860px">
+    {t.sections.map((s) => (
+      <section style="margin-bottom:30px">
+        <h2>{s.h}</h2>
+        {(s.p || []).map((p) => <p>{p}</p>)}
+        {s.list && <ul class="observe">{s.list.map((li) => <li>{li}</li>)}</ul>}
+        {s.links && <ul class="observe">{s.links.map(([href, label]) => <li><a href={href}>{label}</a></li>)}</ul>}
+        {s.verses && s.verses.map((v) => (
+          <figure class="verse">
+            <figcaption>{v.ref}</figcaption>
+            <p class="verse-sa" lang="sa">{v.sa.split('\n').map((l) => <span>{l}<br /></span>)}</p>
+            <p class="verse-tr"><i>{v.tr}</i></p>
+            <p class="verse-en">{v.en}</p>
+          </figure>
+        ))}
+      </section>
+    ))}
+    <h2 style="margin-top:20px">Continue exploring</h2>
+    <div class="chips" style="margin-top:12px">{others.map((o) => <a class="chip" href={`/sanatan/${o.slug}/`}>{o.title}</a>)}<a class="chip" href="/sanatan/mantras/">Mantra & Chalisa</a></div>
+  </article>
+</Base>

@@ -8,6 +8,10 @@ import LiveCarousel from '../components/LiveCarousel.astro';
 import TithiBox from '../components/TithiBox.astro';
 import Diya from '../components/Diya.astro';
 import Ornament from '../components/Ornament.astro';
+import Icon from '../components/Icon.astro';
+import EventCard from '../components/EventCard.astro';
+import { events } from '../lib/calendar';
+import sanatan from '../data/sanatan.json';
 import { getEntry, getCollection } from 'astro:content';
 import { allAartis, publishedTemples } from '../lib/aartis';
 import home from '../data/home.json';
@@ -23,6 +27,12 @@ const liveAll = (await publishedTemples()).filter((t) => t.data.youtube_channel_
   .sort((a, b) => Number(b.id === home.featured_live) - Number(a.id === home.featured_live) || Number(!!b.data.featured) - Number(!!a.data.featured));
 const puja = home.featured_puja ? await getEntry('pujas', home.featured_puja) : undefined;
 const deities = ['Shiva', 'Vishnu', 'Devi Maa', 'Krishna', 'Ram', 'Hanuman', 'Ganesh', 'Sai Baba'];
+const buildDay = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10);
+const upcoming = events.filter((e) => e.date >= buildDay && e.type !== 'vrat').slice(0, 30);
+const bigNext = events.filter((e) => e.date >= buildDay && (e.type === 'festival' || e.type === 'ekadashi')).slice(0, 12);
+const quick = [['/live/', 'Live Darshan', 'live'], ['/calendar/', 'Calendar', 'calendar'], ['/schedule/', "Today's Aarti", 'aarti'], ['/aarti-lyrics/', 'Aarti Lyrics', 'book'], ['/sanatan/mantras/', 'Mantra & Chalisa', 'mantra'], ['/temples/', 'Temples', 'temple'], ['/yatra/12-jyotirlinga/', 'Tirth Yatra', 'yatra'], ['/sanatan/', 'Sanatan', 'om']];
+const totalTemples = (await publishedTemples()).length;
+const totalLyrics = (await getCollection('lyrics', ({ data }) => data.published)).length;
 const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' });
 ---
 <Base>
@@ -36,11 +46,14 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
       <!-- Left: words, mantra and today's schedule -->
       <div class="hero-left" style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:18px">
         <div>
-          <p class="eyebrow" style="text-transform:none;letter-spacing:0"><span id="today">{today}</span>{home.tithi && ` · ${home.tithi}`}</p>
-          <h1 class="hero-title">Never miss an aarti again</h1>
-          <p class="hi" lang="hi" style="margin:4px 0 0;font-size:19px">अब कोई आरती न छूटे</p>
-          <p class="muted" style="margin:10px 0 0;font-size:17px">Every aarti from India's great temples, in one schedule. Tap the bell and we'll remind you before it begins.</p>
+          <p class="hero-mantra">॥ ॐ सर्वे भवन्तु सुखिनः ॥</p>
+          <a class="pill" href="/calendar/" data-next-pill hidden><b>UPCOMING</b><span data-next-pill-text></span></a>
+          <h1 class="hero-title" style="margin-top:14px">Darshan of India's holiest temples, <em>live, every day</em></h1>
+          <p class="hi" lang="hi" style="margin:6px 0 0;font-size:19px">भारत के पावन मन्दिरों के लाइव दर्शन, आरती और पंचांग</p>
+          <p class="muted" style="margin:10px 0 0;font-size:17px">Watch aarti live from {totalTemples} temples' official channels, follow today's tithi and festivals, and read the stories behind every shrine.</p>
         </div>
+        <button type="button" class="hero-search" onclick="window.agOpenSearch && agOpenSearch()"><Icon name="search" /><span>Search Mahakal, Hanuman Chalisa, Ekadashi…</span><span class="btn" style="flex:0 0 auto">Search</span></button>
+        <div class="trust"><span><Icon name="temple" size={18} /> {totalTemples} temples</span><span><Icon name="book" size={18} /> {totalLyrics} aartis</span><span><Icon name="live" size={18} /> Official live streams</span><span><Icon name="star" size={18} /> Free, no sign-up</span></div>
         <div class="card mantra-card" style="padding:14px 16px;display:flex;gap:12px;align-items:center">
           <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="var(--glow)"/><text x="20" y="27" text-anchor="middle" font-size="20" fill="var(--flame)" font-family="Tiro Devanagari Hindi, serif">ॐ</text></svg>
           <div>
@@ -76,8 +89,42 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
   </section>
   <Ornament />
 
+  <section class="wrap" style="padding-top:30px">
+    <nav class="quick" aria-label="Explore">{quick.map(([href, label, icon]) => <a href={href}><span class="q-ic"><Icon name={icon} size={28} /></span>{label}</a>)}</nav>
+  </section>
+
+  <section class="wrap section" style="padding-bottom:20px">
+    <div class="sec-head">
+      <div><p class="eyebrow">Panchang · पंचांग</p><h2>Upcoming festivals &amp; vrat</h2></div>
+      <a href="/calendar/">Full calendar →</a>
+    </div>
+    <div class="hscroll" data-upcoming>{upcoming.map((e) => <EventCard e={e} compact />)}</div>
+  </section>
+
+  {bigNext.length > 0 && (
+    <section class="wrap" style="padding-top:20px;padding-bottom:8px">
+      <div class="countdown" data-countdown={JSON.stringify(bigNext.map((e) => ({ d: e.date, n: e.name, h: e.hi, s: e.sub, u: `/calendar/${e.slug}/` })))}>
+        <div style="z-index:1">
+          <p class="eyebrow" style="margin:0 0 6px">Next auspicious day</p>
+          <h3 data-cd-name>{bigNext[0].name}</h3>
+          <p style="margin:4px 0 0;opacity:.85" data-cd-sub>{bigNext[0].hi} · {bigNext[0].sub}</p>
+        </div>
+        <div class="cd-boxes"><span><b data-cd-d>–</b><small>Days</small></span><span><b data-cd-h>–</b><small>Hrs</small></span><span><b data-cd-m>–</b><small>Min</small></span></div>
+        <a class="btn" href={`/calendar/${bigNext[0].slug}/`} data-cd-link>Date &amp; significance</a>
+      </div>
+    </section>
+  )}
+
+  <section class="wrap section">
+    <div class="sec-head">
+      <div><p class="eyebrow">Sanatan Dharma · सनातन धर्म</p><h2>The eternal path</h2></div>
+      <a href="/sanatan/">Explore →</a>
+    </div>
+    <div class="s-grid">{sanatan.topics.slice(0, 6).map((t) => <a class="s-tile" href={`/sanatan/${t.slug}/`}><span class="s-big">{t.big}</span><span class="s-sk">{t.sk}</span><h3>{t.title}</h3><p>{t.teaser}</p><span class="s-go">{t.cta} →</span></a>)}</div>
+  </section>
+
   <section class="wrap" style="padding-top:28px;padding-bottom:16px">
-    <h2 style="font-size:28px">Choose your deity <span class="hi" style="font-size:22px">· अपने आराध्य चुनें</span></h2>
+    <div class="sec-head" style="margin-bottom:6px"><div><p class="eyebrow">Temples · मन्दिर</p><h2>Choose your deity</h2></div><a href="/temples/">All temples →</a></div>
     <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:16px">
       {deities.map((d) => <a class="chip" href={deityPages[d] ? `/temples/of/${deityPages[d].slug}/` : '/temples/'}>{d}</a>)}
     </div>
@@ -117,4 +164,30 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
       </div>
     )}
   </section>
+  <script is:inline>
+    (function () {
+      var today = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10);
+      function rel(d) { var n = Math.round((Date.parse(d) - Date.parse(today)) / 864e5); return n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : 'in ' + n + ' days'; }
+      document.querySelectorAll('[data-upcoming] .ev-card').forEach(function (c) {
+        if (c.dataset.date < today) { c.remove(); return; }
+        var w = c.querySelector('[data-when]'); if (w) w.textContent = rel(c.dataset.date);
+        c.classList.toggle('is-today', c.dataset.date === today);
+      });
+      var cd = document.querySelector('[data-countdown]');
+      if (cd) {
+        var list = JSON.parse(cd.dataset.countdown).filter(function (e) { return e.d >= today; });
+        var e = list[0];
+        if (!e) cd.hidden = true; else {
+          cd.querySelector('[data-cd-name]').textContent = e.n; cd.querySelector('[data-cd-sub]').textContent = e.h + ' · ' + e.s; cd.querySelector('[data-cd-link]').href = e.u;
+          var t = Date.parse(e.d + 'T00:00:00+05:30');
+          var tick = function () { var ms = Math.max(0, t - Date.now()); var d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60;
+            cd.querySelector('[data-cd-d]').textContent = d; cd.querySelector('[data-cd-h]').textContent = h; cd.querySelector('[data-cd-m]').textContent = m; };
+          tick(); setInterval(tick, 30000);
+        }
+      }
+      var pill = document.querySelector('[data-next-pill]');
+      if (pill && window.agCal) agCal.then(function (l) { var e = l.filter(function (x) { return x.d >= today && (x.t === 'festival' || x.t === 'ekadashi'); })[0]; if (!e) return;
+        var dt = new Date(e.d + 'T00:00:00Z'); pill.querySelector('[data-next-pill-text]').textContent = e.n + ' · ' + dt.getUTCDate() + ' ' + ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][dt.getUTCMonth()]; pill.href = e.u; pill.hidden = false; });
+    })();
+  </script>
 </Base>

@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
 import Diya from '../components/Diya.astro';
+import Icon from '../components/Icon.astro';
 import home from '../data/home.json';
 const defaultTheme = home.theme === 'saffron' ? 'saffron' : 'ganga';
 
@@ -11,12 +12,19 @@ const fullTitle = title ? (title.length > 56 ? title : `${title} | ArtiGhar`) : 
 const rawDesc = description ?? 'Watch live aarti from India\'s temples, follow today\'s aarti schedule and read the stories behind each temple.';
 const desc = rawDesc.length > 160 ? rawDesc.slice(0, 157).replace(/\s+\S*$/, '') + '…' : rawDesc;
 const nav = [
+  ['/live/', 'Live Darshan', 'live'],
+  ['/calendar/', 'Calendar', 'calendar'],
   ['/schedule/', "Today's Aarti", 'schedule'],
-  ['/aarti-lyrics/', 'Aarti Lyrics', 'lyrics'],
+  ['/aarti-lyrics/', 'Aarti', 'lyrics'],
   ['/temples/', 'Temples', 'temples'],
+  ['/sanatan/', 'Sanatan', 'sanatan'],
   ['/stories/', 'Stories', 'stories'],
-  ['/pujas/', 'Puja', 'pujas'],
 ];
+const more = [
+  ['/yatra/12-jyotirlinga/', '12 Jyotirlinga'], ['/yatra/char-dham/', 'Char Dham'], ['/yatra/shakti-peeth/', 'Shakti Peeth'],
+  ['/sanatan/mantras/', 'Mantra & Chalisa'], ['/pujas/', 'Puja'], ['/about/', 'About'], ['/contact/', 'Contact'],
+];
+const tabs = [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 'calendar'], ['/live/', 'Live', 'live', 'live'], ['/aarti-lyrics/', 'Aarti', 'aarti', 'lyrics'], ['/temples/', 'Temples', 'temple', 'temples']];
 ---
 <!doctype html>
 <html lang="en" data-theme={defaultTheme}>
@@ -41,29 +49,51 @@ const nav = [
   <script is:inline define:vars={{ defaultTheme }}>
     (function () { var t = new URLSearchParams(location.search).get('theme'), d = document.documentElement;
       try { if (t === 'saffron' || t === 'ganga') localStorage.setItem('ag-theme', t); t = localStorage.getItem('ag-theme') || defaultTheme; } catch (e) { t = t || defaultTheme; }
-      d.dataset.theme = t; })();
+      d.dataset.theme = t;
+      try { if (localStorage.getItem('ag-mode') === 'dark') d.dataset.mode = 'dark'; if (localStorage.getItem('ag-size') === 'lg') d.dataset.size = 'lg'; } catch (e) {} })();
   </script>
   <slot name="head" />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Hind:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Poppins:wght@500;600&family=Hind:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
 </head>
 <body>
+  <div class="ann" data-ann hidden><div class="wrap"><span data-ann-text></span><button type="button" class="ann-x" aria-label="Close" data-ann-x><Icon name="close" size={16} /></button></div></div>
   <header class="site-header">
     <div class="wrap">
       <a href="/" class="logo"><Logo size={34} /><span><b>ArtiGhar</b><span>आरती घर</span></span></a>
       <nav class="nav" aria-label="Main">
         {nav.map(([href, label, key]) => <a href={href} aria-current={active === key ? 'page' : undefined}>{label}</a>)}
       </nav>
-      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
-        <div class="theme-switch" role="group" aria-label="Colour theme">
-          <button type="button" data-set-theme="ganga"><i style="background:#2F6E8E"></i>Ganga</button>
-          <button type="button" data-set-theme="saffron"><i style="background:#E8821C"></i>Kesari</button>
-        </div>
-        <a href="/schedule/#alerts" class="btn">Get aarti alerts</a>
+      <div class="hdr-tools">
+        <button type="button" class="icon-btn" aria-label="Search" data-search-open><Icon name="search" /></button>
+        <button type="button" class="icon-btn" aria-label="Dark mode" data-mode-toggle><Icon name="moon" class="i-moon" /><Icon name="sun" class="i-sun" /></button>
+        <button type="button" class="icon-btn" aria-label="Larger text" data-size-toggle><Icon name="text" /></button>
+        <a href="/schedule/#alerts" class="icon-btn hide-sm" aria-label="Aarti alerts"><Icon name="bell" /></a>
+        <details class="menu">
+          <summary class="icon-btn" aria-label="Menu"><Icon name="menu" /></summary>
+          <div class="menu-sheet">
+            {nav.map(([href, label]) => <a href={href}>{label}</a>)}
+            <hr />
+            {more.map(([href, label]) => <a href={href}>{label}</a>)}
+            <hr />
+            <div class="theme-switch" role="group" aria-label="Colour theme">
+              <button type="button" data-set-theme="saffron"><i style="background:#E8821C"></i>Kesari</button>
+              <button type="button" data-set-theme="ganga"><i style="background:#2F6E8E"></i>Ganga</button>
+            </div>
+          </div>
+        </details>
       </div>
     </div>
   </header>
-  <div class="toran deco" aria-hidden="true"></div>
+  <div class="search-ov" data-search hidden>
+    <div class="search-box" role="dialog" aria-label="Search ArtiGhar">
+      <div class="search-in"><Icon name="search" /><input type="search" placeholder="Search temples, aartis, festivals… e.g. Mahakal, Hanuman Chalisa, Diwali" data-search-input autocomplete="off" /><button type="button" class="icon-btn" aria-label="Close search" data-search-close><Icon name="close" /></button></div>
+      <div class="search-res" data-search-res></div>
+    </div>
+  </div>
   <main><slot /></main>
+  <nav class="tabbar" aria-label="Quick">
+    {tabs.map(([href, label, icon, key]) => <a href={href} class={key === 'live' ? 'tab-live' : ''} aria-current={(active === key && key) || (!active && key === '' && Astro.url.pathname === '/') ? 'page' : undefined}><span class="tab-ic"><Icon name={icon} /></span><span>{label}</span></a>)}
+  </nav>
   <footer class="footer">
     <div class="deco" style="text-align:center;padding-top:14px"><Diya size={44} class="footer-diya" /></div>
     <div class="wrap">
@@ -82,6 +112,49 @@ const nav = [
       function sync() { b.forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.setTheme === d.dataset.theme)); }); }
       b.forEach(function (x) { x.addEventListener('click', function () { d.dataset.theme = x.dataset.setTheme; try { localStorage.setItem('ag-theme', x.dataset.setTheme); } catch (e) {} sync(); }); });
       sync(); })();
+  </script>
+  <script is:inline>
+    (function () {
+      var d = document.documentElement;
+      var mt = document.querySelector('[data-mode-toggle]'), st = document.querySelector('[data-size-toggle]');
+      mt && mt.addEventListener('click', function () { var on = d.dataset.mode !== 'dark'; if (on) d.dataset.mode = 'dark'; else delete d.dataset.mode; try { localStorage.setItem('ag-mode', on ? 'dark' : ''); } catch (e) {} });
+      st && st.addEventListener('click', function () { var on = d.dataset.size !== 'lg'; if (on) d.dataset.size = 'lg'; else delete d.dataset.size; try { localStorage.setItem('ag-size', on ? 'lg' : ''); } catch (e) {} });
+      // announcement bar: today's or the next festival / ekadashi
+      var today = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10);
+      var ann = document.querySelector('[data-ann]');
+      var closed; try { closed = sessionStorage.getItem('ag-ann'); } catch (e) {}
+      window.agCal = fetch('/cal.json').then(function (r) { return r.json(); }).catch(function () { return []; });
+      window.agCal.then(function (list) {
+        if (!ann || closed) return;
+        var up = list.filter(function (e) { return e.d >= today && (e.t === 'festival' || e.t === 'ekadashi' || e.t === 'sankranti' || e.t === 'purnima'); });
+        var e = up[0]; if (!e) return;
+        var n = Math.round((Date.parse(e.d) - Date.parse(today)) / 864e5);
+        if (n > 4) return;
+        var when = n === 0 ? 'today' : n === 1 ? 'tomorrow' : 'in ' + n + ' days';
+        ann.querySelector('[data-ann-text]').innerHTML = '🪔 <b>' + e.n + '</b> — ' + when + ' · <a href="' + e.u + '">Know more →</a>';
+        ann.hidden = false;
+      });
+      var x = document.querySelector('[data-ann-x]'); x && x.addEventListener('click', function () { ann.hidden = true; try { sessionStorage.setItem('ag-ann', '1'); } catch (e) {} });
+      // search
+      var ov = document.querySelector('[data-search]'), inp = document.querySelector('[data-search-input]'), res = document.querySelector('[data-search-res]'), idx;
+      function norm(s) { return (s || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, ''); }
+      function open() { ov.hidden = false; document.body.style.overflow = 'hidden'; inp.focus(); if (!idx) fetch('/search.json').then(function (r) { return r.json(); }).then(function (j) { idx = j; run(); }); }
+      function close() { ov.hidden = true; document.body.style.overflow = ''; }
+      function run() {
+        var q = norm(inp.value.trim()); if (!idx) return;
+        if (!q) { res.innerHTML = '<p class="muted small" style="padding:8px 4px">Try: Somnath, Kedarnath, Hanuman, Om Jai Jagdish, Ekadashi, Diwali, Char Dham</p>'; return; }
+        var words = q.split(/\s+/);
+        var hits = idx.map(function (it) { var hay = norm(it.n + ' ' + it.h + ' ' + it.x); var sc = 0; for (var i = 0; i < words.length; i++) { var p = hay.indexOf(words[i]); if (p < 0) return null; sc += p === 0 ? 3 : (hay.indexOf(' ' + words[i]) > -1 ? 2 : 1); } return { it: it, sc: sc }; })
+          .filter(Boolean).sort(function (a, b) { return b.sc - a.sc; }).slice(0, 12);
+        res.innerHTML = hits.length ? hits.map(function (h) { return '<a href="' + h.it.u + '"><span class="sr-k">' + h.it.k + '</span><span><b>' + h.it.n + '</b>' + (h.it.h ? ' <span class="hi">' + h.it.h + '</span>' : '') + '</span></a>'; }).join('') : '<p class="muted" style="padding:8px 4px">Nothing found. Try another spelling.</p>';
+      }
+      document.querySelectorAll('[data-search-open]').forEach(function (b) { b.addEventListener('click', open); });
+      document.querySelector('[data-search-close]').addEventListener('click', close);
+      ov.addEventListener('click', function (e) { if (e.target === ov) close(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !ov.hidden) close(); if (e.key === '/' && ov.hidden && !/input|textarea/i.test((document.activeElement || {}).tagName)) { e.preventDefault(); open(); } });
+      inp.addEventListener('input', run);
+      window.agOpenSearch = function (q) { open(); if (q) { inp.value = q; run(); } };
+    })();
   </script>
 </body>
 </html>

@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import m from '../../data/mantras.json';
+import { getCollection } from 'astro:content';
+const lyrics = (await getCollection('lyrics', ({ data }) => data.published)).slice(0, 12);
+---
+<Base title="Mantra, Shloka & Chalisa Library with Meaning" description="Gayatri Mantra, Mahamrityunjaya, Om Namah Shivaya, Hare Krishna, Ganesh and Durga shlokas and the Hanuman Chalisa — in Sanskrit/Hindi with transliteration, meaning and source." active="sanatan">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="small muted" style="margin:0 0 12px"><a href="/">Home</a> › <a href="/sanatan/">Sanatan</a> › Mantra & Chalisa</p>
+      <h1>Mantra, Shloka & Chalisa</h1>
+      <p class="hi" style="font-size:22px;margin:2px 0 10px">मन्त्र · श्लोक · चालीसा</p>
+      <p class="muted" style="max-width:720px;margin:0">Daily mantras with their source in scripture, word-for-word transliteration and meaning. Jump to: {m.mantras.map((x, i) => <><a href={`#${x.slug}`}>{x.title}</a>{i < m.mantras.length - 1 ? ' · ' : ''}</>)}</p>
+    </div>
+  </section>
+  <div class="wrap section" style="max-width:920px">
+    <a class="countdown" href="/sanatan/hanuman-chalisa/" style="margin-bottom:28px;text-decoration:none">
+      <div style="z-index:1"><p class="eyebrow" style="margin:0 0 6px">Chalisa</p><h3>श्री हनुमान चालीसा</h3><p style="margin:4px 0 0;opacity:.85">Shri Hanuman Chalisa by Goswami Tulsidas — full text with transliteration and meaning</p></div>
+      <span class="btn">Read Hanuman Chalisa</span>
+    </a>
+    {m.mantras.map((x) => (
+      <figure class="verse" id={x.slug}>
+        <figcaption><b>{x.title}</b> · <span class="hi">{x.hi}</span> · {x.kind} · {x.deity}</figcaption>
+        <p class="verse-sa" lang="sa">{x.sa.split('\n').map((l) => <span>{l}<br /></span>)}</p>
+        <p class="verse-tr"><i>{x.tr.split('\n').map((l) => <span>{l}<br /></span>)}</i></p>
+        <p class="verse-en">{x.en}</p>
+        <p class="small muted" style="margin:6px 0 0"><b>Source:</b> {x.source} · {x.how}</p>
+      </figure>
+    ))}
+    <h2 style="margin-top:36px">Aartis</h2>
+    <div class="chips" style="margin-top:12px">{lyrics.map((l) => <a class="chip" href={`/aarti-lyrics/${l.id}/`}>{l.data.title}</a>)}<a class="chip" href="/aarti-lyrics/">All aartis →</a></div>
+  </div>
+</Base>

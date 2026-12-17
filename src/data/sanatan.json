@@ -1,0 +1,97 @@
+{
+  "topics": [
+    {
+      "slug": "om", "big": "ॐ", "sk": "नाद ब्रह्म · प्रणव", "title": "Om — the primordial sound", "cta": "Understand Om",
+      "teaser": "The sacred syllable from which, the Upanishads say, all creation unfolds.",
+      "seo": "Meaning of Om (Aum) in Sanatan Dharma: the Mandukya Upanishad's teaching of A, U, M and the fourth state, how to chant Om, and why every mantra begins with it.",
+      "sections": [
+        {"h": "What Om means", "p": ["Om, also written Aum and called Pranava, is the most sacred sound in Sanatan Dharma. The Mandukya Upanishad opens by saying that all this — past, present and future — is Om, and whatever lies beyond the three times is also Om.", "The Katha Upanishad calls it the syllable that all the Vedas declare, and the Bhagavad Gita (8.13) says that one who leaves the body while uttering Om and remembering the Lord reaches the supreme goal."]},
+        {"h": "A · U · M and the silence after", "p": ["The Mandukya Upanishad divides Om into three sounds and a fourth state:"], "list": ["A — the waking state (jagrat), the world we see", "U — the dreaming state (svapna), the world of the mind", "M — deep sleep (sushupti), where the mind rests", "The silence after Om — turiya, the 'fourth', pure consciousness that underlies the other three"]},
+        {"h": "Chanting Om", "p": ["Sit upright and breathe in deeply. Let the sound begin as 'A' from the throat, rise to 'U' in the mouth and close on a long humming 'M' with the lips together, then rest in the silence that follows. Most mantras begin with Om, and many traditions chant it three times at the start and end of prayer."]}
+      ]
+    },
+    {
+      "slug": "vedas", "big": "वेद", "sk": "ऋग्यजुःसामाथर्व", "title": "The four Vedas", "cta": "Explore the Vedas",
+      "teaser": "Rig, Yajur, Sama and Atharva — the oldest scriptures, heard by the rishis.",
+      "seo": "The four Vedas explained: Rig Veda, Yajur Veda, Sama Veda and Atharva Veda, their four parts (Samhita, Brahmana, Aranyaka, Upanishad) and why they are called Shruti.",
+      "sections": [
+        {"h": "Shruti — what was heard", "p": ["The Vedas are the oldest scriptures of Sanatan Dharma. They are called shruti, 'that which was heard', because tradition holds that the rishis received them in deep meditation rather than composing them. For thousands of years they were passed down orally, with special methods of recitation that keep every syllable and accent exact; Vedic chanting is recognised by UNESCO as an Intangible Cultural Heritage."]},
+        {"h": "The four Vedas", "list": ["Rig Veda — over a thousand hymns (suktas) to Agni, Indra, Varuna, Surya and other devatas, including the Gayatri mantra and the Nasadiya hymn on creation", "Yajur Veda — the formulas used in yajna, in two branches, Shukla (White) and Krishna (Black)", "Sama Veda — verses, mostly from the Rig Veda, set to melody; the root of Indian classical music", "Atharva Veda — hymns for health, protection, family life and the knowledge of Brahman"]},
+        {"h": "Four layers in each Veda", "list": ["Samhita — the collection of mantras and hymns", "Brahmana — explanations of the rituals", "Aranyaka — 'forest texts' for reflection on the meaning of ritual", "Upanishad — the philosophical teachings on Atman and Brahman, also called Vedanta, 'the end of the Vedas'"]}
+      ]
+    },
+    {
+      "slug": "bhagavad-gita", "big": "गीता", "sk": "कर्मण्येवाधिकारस्ते", "title": "Bhagavad Gita", "cta": "Read key shlokas",
+      "teaser": "Shri Krishna's guidance to Arjuna on karma, bhakti and jnana — 700 verses for life.",
+      "seo": "Bhagavad Gita: summary of the 18 chapters, the paths of karma, bhakti and jnana yoga, and key shlokas such as 2.47 Karmanye Vadhikaraste with meaning.",
+      "sections": [
+        {"h": "The song of the Lord", "p": ["The Bhagavad Gita is a dialogue of 700 verses in 18 chapters, found in the Bhishma Parva of the Mahabharata. On the battlefield of Kurukshetra, the warrior Arjuna loses heart at the thought of fighting his own family. His charioteer, Shri Krishna, answers his doubts and reveals the path of dharma and the nature of the Self and of God. Gita Jayanti, on Margashirsha Shukla Ekadashi, marks the day it was spoken."]},
+        {"h": "Three paths, one goal", "list": ["Karma yoga — act according to your duty without attachment to its results", "Bhakti yoga — loving devotion and surrender to God", "Jnana yoga — knowledge that the Self (Atman) is eternal and one with the Supreme"]},
+        {"h": "Key shlokas", "verses": [
+          {"ref": "2.47", "sa": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥", "tr": "karmaṇy evādhikāras te mā phaleṣu kadācana, mā karma-phala-hetur bhūr mā te saṅgo 'stv akarmaṇi", "en": "You have a right to your actions, but never to their fruits. Do not act for the sake of the fruits, and do not be attached to inaction."},
+          {"ref": "2.20", "sa": "न जायते म्रियते वा कदाचिन्नायं भूत्वा भविता वा न भूयः।\nअजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमाने शरीरे॥", "tr": "na jāyate mriyate vā kadācin nāyaṁ bhūtvā bhavitā vā na bhūyaḥ, ajo nityaḥ śāśvato 'yaṁ purāṇo na hanyate hanyamāne śarīre", "en": "The Self is never born and never dies. Unborn, eternal and ancient, it is not destroyed when the body is destroyed."},
+          {"ref": "4.7", "sa": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत।\nअभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥", "tr": "yadā yadā hi dharmasya glānir bhavati bhārata, abhyutthānam adharmasya tadātmānaṁ sṛjāmy aham", "en": "Whenever dharma declines and adharma rises, O Bharata, I manifest Myself."},
+          {"ref": "9.22", "sa": "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते।\nतेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्॥", "tr": "ananyāś cintayanto māṁ ye janāḥ paryupāsate, teṣāṁ nityābhiyuktānāṁ yoga-kṣemaṁ vahāmy aham", "en": "To those who worship Me with undivided devotion, always united with Me, I bring what they lack and protect what they have."},
+          {"ref": "18.66", "sa": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।\nअहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः॥", "tr": "sarva-dharmān parityajya mām ekaṁ śaraṇaṁ vraja, ahaṁ tvā sarva-pāpebhyo mokṣayiṣyāmi mā śucaḥ", "en": "Abandon all other duties and take refuge in Me alone. I will free you from all sins; do not grieve."}
+        ]}
+      ]
+    },
+    {
+      "slug": "sanskars", "big": "संस्कार", "sk": "षोडश संस्कार", "title": "The 16 Sanskars", "cta": "See all sixteen",
+      "teaser": "From before birth to the last rites — sacred rituals for every stage of life.",
+      "seo": "The 16 Sanskars (Shodasha Samskara) of Sanatan Dharma explained: Garbhadhana, Namakarana, Annaprashana, Mundan, Upanayana, Vivaha, Antyeshti and more.",
+      "sections": [
+        {"h": "Rituals that sanctify life", "p": ["Sanskars are sacred rites that mark the important stages of a person's life and are believed to refine and purify. The Grihya Sutras describe them, and sixteen (shodasha) are traditionally counted. Families today usually keep the main ones: naming, first food, mundan, thread ceremony, marriage and the last rites."]},
+        {"h": "The sixteen", "list": ["Garbhadhana — prayer for conception", "Pumsavana — for the health of the unborn child", "Simantonnayana — blessing of the mother in pregnancy (godh bharai)", "Jatakarma — welcome of the newborn", "Namakarana — naming ceremony", "Nishkramana — the baby's first outing to see the sun", "Annaprashana — first solid food", "Chudakarana (Mundan) — first haircut", "Karnavedha — ear piercing", "Vidyarambha — beginning of learning", "Upanayana — sacred thread and initiation to study", "Vedarambha — beginning of Vedic study", "Keshanta — first shave, coming of age", "Samavartana — completion of studies", "Vivaha — marriage", "Antyeshti — the last rites"]}
+      ]
+    },
+    {
+      "slug": "tirth", "big": "तीर्थ", "sk": "चार धाम · ज्योतिर्लिंग", "title": "Tirth yatra", "cta": "Plan a yatra",
+      "teaser": "Char Dham, the 12 Jyotirlingas, Shakti Peethas and the seven sacred cities.",
+      "seo": "Hindu tirth yatra guide: Char Dham, Chota Char Dham, 12 Jyotirlingas, Shakti Peethas, Sapta Puri (seven moksha-puris) and the four Kumbh Mela cities.",
+      "sections": [
+        {"h": "Why pilgrimage", "p": ["A tirtha is a 'crossing place' — a place where the boundary between the human and the divine is thin. The Mahabharata's Tirtha Yatra Parva describes pilgrimage as a path open to everyone, which brings the merit of great sacrifices. A yatra combines darshan, a holy dip, daan and time away from ordinary life."]},
+        {"h": "The great circuits", "links": [["/yatra/char-dham/", "Char Dham — Badrinath, Dwarka, Puri, Rameswaram"], ["/yatra/chota-char-dham/", "Uttarakhand Char Dham — Yamunotri, Gangotri, Kedarnath, Badrinath"], ["/yatra/12-jyotirlinga/", "The 12 Jyotirlingas of Shiva"], ["/yatra/shakti-peeth/", "Shakti Peethas of the Goddess"], ["/yatra/divya-desam/", "Divya Desams of Vishnu"]]},
+        {"h": "Sapta Puri — the seven moksha cities", "p": ["An old verse names seven cities that grant liberation: Ayodhya, Mathura, Maya (Haridwar), Kashi (Varanasi), Kanchi, Avantika (Ujjain) and Dwaraka. Kumbh Mela is held in turn at Prayagraj, Haridwar, Ujjain and Nashik, where drops of amrit fell during the churning of the ocean."]}
+      ]
+    },
+    {
+      "slug": "purusharthas", "big": "मोक्ष", "sk": "धर्म · अर्थ · काम · मोक्ष", "title": "The four goals of life", "cta": "Learn the purusharthas",
+      "teaser": "Dharma, artha, kama and moksha — and the four stages of life that hold them.",
+      "seo": "The four purusharthas (dharma, artha, kama, moksha) and the four ashramas (brahmacharya, grihastha, vanaprastha, sannyasa) in Sanatan Dharma.",
+      "sections": [
+        {"h": "Purusharthas", "p": ["Sanatan Dharma sees a full human life as one that pursues four goals in balance:"], "list": ["Dharma — right conduct, duty and harmony with the cosmic order", "Artha — wealth and security, earned by right means", "Kama — love, beauty and enjoyment, within dharma", "Moksha — liberation from the cycle of birth and death, the highest goal"]},
+        {"h": "Ashramas — stages of life", "list": ["Brahmacharya — the student, learning with discipline", "Grihastha — the householder, raising a family and supporting society", "Vanaprastha — the retired, gradually withdrawing to reflection and service", "Sannyasa — renunciation and complete dedication to moksha"]},
+        {"h": "Seva and daan", "p": ["Service (seva) and giving (daan) are central practices. The Taittiriya Upanishad teaches 'Give with faith, give with grace, give with humility'. Feeding the hungry (annadaan), caring for cows (gau seva) and helping pilgrims are seen as direct worship of God present in all beings."]}
+      ]
+    },
+    {
+      "slug": "upanishads", "big": "उपनिषद्", "sk": "तत्त्वमसि", "title": "The Upanishads", "cta": "Read the mahavakyas",
+      "teaser": "The philosophical heart of the Vedas: Atman, Brahman and the four great sayings.",
+      "seo": "The Upanishads explained: the principal Upanishads, Atman and Brahman, and the four mahavakyas — Prajnanam Brahma, Aham Brahmasmi, Tat Tvam Asi, Ayam Atma Brahma.",
+      "sections": [
+        {"h": "Vedanta", "p": ["The Upanishads are the concluding, philosophical part of the Vedas, which is why they are called Vedanta. Tradition counts 108, of which about ten to thirteen are called principal (mukhya) and were commented on by Adi Shankaracharya: Isha, Kena, Katha, Prashna, Mundaka, Mandukya, Taittiriya, Aitareya, Chandogya and Brihadaranyaka, among others."]},
+        {"h": "The four mahavakyas", "p": ["Each Veda has one 'great saying' that sums up the teaching that the individual Self (Atman) is one with the Supreme (Brahman):"], "list": ["प्रज्ञानं ब्रह्म — 'Consciousness is Brahman' (Aitareya Upanishad, Rig Veda)", "अहं ब्रह्मास्मि — 'I am Brahman' (Brihadaranyaka Upanishad, Yajur Veda)", "तत्त्वमसि — 'You are That' (Chandogya Upanishad, Sama Veda)", "अयमात्मा ब्रह्म — 'This Self is Brahman' (Mandukya Upanishad, Atharva Veda)"]},
+        {"h": "A prayer from the Upanishads", "verses": [{"ref": "Brihadaranyaka Upanishad 1.3.28", "sa": "असतो मा सद्गमय। तमसो मा ज्योतिर्गमय। मृत्योर्मा अमृतं गमय॥", "tr": "asato mā sad gamaya, tamaso mā jyotir gamaya, mṛtyor mā amṛtaṁ gamaya", "en": "Lead me from the unreal to the real, from darkness to light, from death to immortality."}]}
+      ]
+    },
+    {
+      "slug": "dashavatar", "big": "अवतार", "sk": "दशावतार", "title": "The ten avatars of Vishnu", "cta": "Meet the avatars",
+      "teaser": "Matsya to Kalki — how Vishnu descends whenever dharma declines.",
+      "seo": "Dashavatara: the ten avatars of Lord Vishnu — Matsya, Kurma, Varaha, Narasimha, Vamana, Parashurama, Rama, Krishna, Buddha or Balarama, and Kalki — with their stories.",
+      "sections": [
+        {"h": "Why God descends", "p": ["In the Gita (4.7–8) Shri Krishna says that whenever dharma declines, He comes age after age to protect the good and restore dharma. The Puranas list many avatars; ten are most widely honoured as the Dashavatara."]},
+        {"h": "The ten", "list": ["Matsya — the fish who saved Manu and the Vedas from the great flood", "Kurma — the tortoise who held Mount Mandara during the churning of the ocean", "Varaha — the boar who lifted the earth from the cosmic waters", "Narasimha — half-man, half-lion, who protected the child Prahlada", "Vamana — the dwarf who covered the worlds in three steps and humbled King Bali", "Parashurama — the warrior-sage with the axe", "Rama — the ideal king, hero of the Ramayana", "Krishna — the teacher of the Gita and beloved of Braj", "Buddha (or Balarama in many south and east Indian lists)", "Kalki — who will come at the end of Kali Yuga to restore dharma"]}
+      ]
+    },
+    {
+      "slug": "puranas", "big": "पुराण", "sk": "अष्टादश महापुराण", "title": "The 18 Puranas", "cta": "List of Puranas",
+      "teaser": "The great story-scriptures of creation, gods, kings and sacred places.",
+      "seo": "The 18 Mahapuranas of Hinduism listed: Vishnu, Bhagavata, Shiva, Skanda, Padma, Markandeya and more, with what each is known for.",
+      "sections": [
+        {"h": "Stories that teach", "p": ["The Puranas ('ancient tales') tell the stories of creation, the gods and goddesses, the avatars, great kings and sages, and the glory of sacred places. Tradition credits Veda Vyasa with compiling them. They are where most temple legends on ArtiGhar come from."]},
+        {"h": "The 18 Mahapuranas", "list": ["Brahma Purana", "Padma Purana", "Vishnu Purana", "Shiva Purana (or Vayu Purana in some lists)", "Bhagavata Purana — the life of Krishna", "Narada Purana", "Markandeya Purana — contains the Devi Mahatmya (Durga Saptashati)", "Agni Purana", "Bhavishya Purana", "Brahmavaivarta Purana", "Linga Purana", "Varaha Purana", "Skanda Purana — the largest, with the glories of many tirthas", "Vamana Purana", "Kurma Purana", "Matsya Purana", "Garuda Purana", "Brahmanda Purana — includes the Lalita Sahasranama"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+---
+import { parts, hasPage, pageUrl } from '../lib/calendar';
+const { e, compact = false } = Astro.props;
+const p = parts(e.date);
+const href = hasPage(e) ? pageUrl(e) : (e.link ?? undefined);
+const Tag = href ? 'a' : 'div';
+---
+<Tag href={href} class={`ev-card ev-${e.type}${compact ? ' ev-compact' : ''}`} data-date={e.date} data-type={e.type}>
+  <span class="ev-date"><b>{p.day}</b><small>{p.mon}</small><small class="ev-wd">{p.wd}</small></span>
+  <span class="ev-body">
+    <span class="ev-name">{e.name}</span>
+    <span class="ev-hi" lang="hi">{e.hi}</span>
+    {!compact && <span class="ev-sub">{e.sub}</span>}
+    <span class="ev-when" data-when></span>
+  </span>
+</Tag>

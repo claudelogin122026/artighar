@@ -1,0 +1,69 @@
+---
+import Base from '../../layouts/Base.astro';
+import EventCard from '../../components/EventCard.astro';
+import { events, TYPES, parts } from '../../lib/calendar';
+const months = [];
+for (const e of events) {
+  const p = parts(e.date); const key = `${p.year}-${e.date.slice(5, 7)}`;
+  let m = months.find((x) => x.key === key); if (!m) { m = { key, label: `${p.month} ${p.year}`, list: [] }; months.push(m); }
+  m.list.push(e);
+}
+const years = [...new Set(events.map((e) => e.date.slice(0, 4)))];
+const ld = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Hindu festival and vrat calendar', itemListElement: events.filter((e) => e.type === 'festival').slice(0, 60).map((e, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Event', name: e.name, startDate: e.date, endDate: e.date, eventAttendanceMode: 'https://schema.org/MixedEventAttendanceMode', eventStatus: 'https://schema.org/EventScheduled', location: { '@type': 'Place', name: 'India', address: { '@type': 'PostalAddress', addressCountry: 'IN' } }, description: e.sub } })) };
+---
+<Base title={`Hindu Calendar ${years.join('–')}: Festivals, Ekadashi, Purnima & Vrat Dates`} description={`Hindu festival and vrat calendar ${years.join('–')}: Ekadashi, Purnima, Amavasya, Sankranti, Pradosh and all major festivals, with dates for New Delhi.`} active="calendar">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow">Panchang · पंचांग</p>
+      <h1>Festival & Vrat Calendar</h1>
+      <p class="hi" style="font-size:22px;margin:2px 0 10px">त्योहार और व्रत कैलेंडर</p>
+      <p class="muted" style="max-width:720px;margin:0">Every Ekadashi, Purnima, Amavasya, Sankranti, Pradosh and major festival for {years.join(' and ')}, worked out from the positions of the sun and moon for New Delhi. Regional calendars can differ by a day; follow your family's tradition.</p>
+    </div>
+  </section>
+  <div class="wrap section">
+    <div class="cal-bar">
+      <div class="chips" data-cfilter>
+        {TYPES.map(([v, en, hi]) => <button type="button" class="chip" aria-pressed={v === '' ? 'true' : 'false'} data-v={v}>{en}<span class="hi muted" style="margin-left:6px;font-size:.92em">{hi}</span></button>)}
+      </div>
+      <label class="small cal-past"><input type="checkbox" data-showpast /> Show past dates</label>
+    </div>
+    <nav class="chips cal-jump" aria-label="Jump to month">{months.map((m) => <a class="chip" href={`#m-${m.key}`} data-mjump={m.key}>{m.label.replace(/ (\d{4})$/, " '$1").replace("'20", "'")}</a>)}</nav>
+    {months.map((m) => (
+      <section class="cal-month" id={`m-${m.key}`} data-month={m.key}>
+        <h2>{m.label}</h2>
+        <div class="ev-grid">{m.list.map((e) => <EventCard e={e} />)}</div>
+      </section>
+    ))}
+    <p id="cal-none" class="muted" hidden>No dates match this filter.</p>
+    <p class="small muted" style="margin-top:32px">How these dates are worked out: tithis are calculated for New Delhi using the traditional rule for each observance — the tithi at sunrise for most vrats, at noon for Ram Navami and Ganesh Chaturthi, at midnight for Janmashtami and Shivaratri, and in the evening (pradosh kaal) for Diwali, Dhanteras and Pradosh. Ekadashi dates follow the Smarta (udaya tithi) rule; Vaishnava (ISKCON) dates can be a day later.</p>
+  </div>
+  <script is:inline>
+    (function () {
+      var today = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10), type = '', past = false;
+      function rel(d) { var n = Math.round((Date.parse(d) - Date.parse(today)) / 864e5); return n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : n > 1 ? 'in ' + n + ' days' : ''; }
+      function apply() {
+        var any = false;
+        document.querySelectorAll('.cal-month').forEach(function (m) {
+          var shown = 0;
+          m.querySelectorAll('.ev-card').forEach(function (c) {
+            var ok = (!type || c.dataset.type === type) && (past || c.dataset.date >= today);
+            c.hidden = !ok; if (ok) shown++;
+            c.classList.toggle('is-today', c.dataset.date === today);
+            var w = c.querySelector('[data-when]'); if (w) w.textContent = rel(c.dataset.date);
+          });
+          m.hidden = !shown; if (shown) any = true;
+          var j = document.querySelector('[data-mjump="' + m.dataset.month + '"]'); if (j) j.hidden = !shown;
+        });
+        document.getElementById('cal-none').hidden = any;
+      }
+      document.querySelector('[data-cfilter]').addEventListener('click', function (e) {
+        var b = e.target.closest('button'); if (!b) return; type = b.dataset.v;
+        this.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); apply();
+      });
+      document.querySelector('[data-showpast]').addEventListener('change', function () { past = this.checked; apply(); });
+      var h = location.hash.replace('#', ''); if (['festival','ekadashi','purnima','amavasya','sankranti','vrat'].indexOf(h) > -1) { var b = document.querySelector('[data-cfilter] [data-v="' + h + '"]'); if (b) b.click(); }
+      apply();
+    })();
+  </script>
+</Base>

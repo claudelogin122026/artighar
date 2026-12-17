@@ -1,0 +1,2182 @@
+[
+ {
+  "date": "2026-01-01",
+  "type": "vrat",
+  "name": "Guru Pradosh Vrat",
+  "hi": "गुरु प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2026-01-01-guru-pradosh-vrat"
+ },
+ {
+  "date": "2026-01-03",
+  "type": "purnima",
+  "name": "Paush Purnima",
+  "hi": "पौष पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2026-01-03-paush-purnima"
+ },
+ {
+  "date": "2026-01-14",
+  "type": "ekadashi",
+  "name": "Shattila Ekadashi",
+  "hi": "षटतिला एकादशी",
+  "sub": "Krishna Ekadashi, Magh",
+  "slug": "2026-01-14-shattila-ekadashi"
+ },
+ {
+  "date": "2026-01-14",
+  "type": "sankranti",
+  "name": "Makar Sankranti",
+  "hi": "मकर संक्रान्ति",
+  "sub": "Sun enters Makara · Uttarayan, til-gud, kite flying, Ganga snan",
+  "slug": "2026-01-14-makar-sankranti"
+ },
+ {
+  "date": "2026-01-16",
+  "type": "vrat",
+  "name": "Shukra Pradosh Vrat",
+  "hi": "शुक्र प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2026-01-16-shukra-pradosh-vrat"
+ },
+ {
+  "date": "2026-01-16",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2026-01-16-masik-shivaratri"
+ },
+ {
+  "date": "2026-01-18",
+  "type": "amavasya",
+  "name": "Paush Amavasya",
+  "hi": "पौष अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2026-01-18-paush-amavasya"
+ },
+ {
+  "date": "2026-01-23",
+  "type": "festival",
+  "name": "Vasant Panchami",
+  "hi": "वसन्त पंचमी",
+  "sub": "Saraswati Puja · start of spring",
+  "link": "/aarti-lyrics/",
+  "slug": "2026-01-23-vasant-panchami"
+ },
+ {
+  "date": "2026-01-29",
+  "type": "ekadashi",
+  "name": "Jaya Ekadashi",
+  "hi": "जया एकादशी",
+  "sub": "Shukla Ekadashi, Magh",
+  "slug": "2026-01-29-jaya-ekadashi"
+ },
+ {
+  "date": "2026-01-30",
+  "type": "vrat",
+  "name": "Shukra Pradosh Vrat",
+  "hi": "शुक्र प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2026-01-30-shukra-pradosh-vrat"
+ },
+ {
+  "date": "2026-02-01",
+  "type": "purnima",
+  "name": "Magh Purnima",
+  "hi": "माघ पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2026-02-01-magh-purnima"
+ },
+ {
+  "date": "2026-02-13",
+  "type": "ekadashi",
+  "name": "Vijaya Ekadashi",
+  "hi": "विजया एकादशी",
+  "sub": "Krishna Ekadashi, Phalgun",
+  "slug": "2026-02-13-vijaya-ekadashi"
+ },
+ {
+  "date": "2026-02-13",
+  "type": "sankranti",
+  "name": "Kumbha Sankranti",
+  "hi": "कुम्भ संक्रान्ति",
+  "sub": "Sun enters Kumbha",
+  "slug": "2026-02-13-kumbha-sankranti"
+ },
+ {
+  "date": "2026-02-14",
+  "type": "vrat",
+  "name": "Shani Pradosh Vrat",
+  "hi": "शनि प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2026-02-14-shani-pradosh-vrat"
+ },
+ {
+  "date": "2026-02-15",
+  "type": "festival",
+  "name": "Maha Shivaratri",
+  "hi": "महाशिवरात्रि",
+  "sub": "Night-long worship of Shiva · four prahar puja",
+  "link": "/temples/of/shiva/",
+  "slug": "2026-02-15-maha-shivaratri"
+ },
+ {
+  "date": "2026-02-17",
+  "type": "amavasya",
+  "name": "Magh Amavasya",
+  "hi": "माघ अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2026-02-17-magh-amavasya"
+ },
+ {
+  "date": "2026-02-27",
+  "type": "ekadashi",
+  "name": "Amalaki Ekadashi",
+  "hi": "आमलकी एकादशी",
+  "sub": "Shukla Ekadashi, Phalgun",
+  "slug": "2026-02-27-amalaki-ekadashi"
+ },
+ {
+  "date": "2026-03-01",
+  "type": "vrat",
+  "name": "Ravi Pradosh Vrat",
+  "hi": "रवि प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2026-03-01-ravi-pradosh-vrat"
+ },
+ {
+  "date": "2026-03-03",
+  "type": "festival",
+  "name": "Holika Dahan",
+  "hi": "होलिका दहन",
+  "sub": "Bonfire on Phalgun Purnima evening",
+  "link": null,
+  "slug": "2026-03-03-holika-dahan"
+ },
+ {
+  "date": "2026-03-03",
+  "type": "purnima",
+  "name": "Phalgun Purnima",
+  "hi": "फाल्गुन पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2026-03-03-phalgun-purnima"
+ },
+ {
+  "date": "2026-03-04",
+  "type": "festival",
+  "name": "Holi",
+  "hi": "होली",
+  "sub": "Festival of colours",
+  "link": "/temples/banke-bihari/",
+  "slug": "2026-03-04-holi"
+ },
+ {
+  "date": "2026-03-15",
+  "type": "ekadashi",
+  "name": "Papmochani Ekadashi",
+  "hi": "पापमोचनी एकादशी",
+  "sub": "Krishna Ekadashi, Chaitra",
+  "slug": "2026-03-15-papmochani-ekadashi"
+ },
+ {
+  "date": "2026-03-15",
+  "type": "sankranti",
+  "name": "Meena Sankranti",
+  "hi": "मीन संक्रान्ति",
+  "sub": "Sun enters Meena",
+  "slug": "2026-03-15-meena-sankranti"
+ },
+ {
+  "date": "2026-03-16",
+  "type": "vrat",
+  "name": "Som Pradosh Vrat",
+  "hi": "सोम प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2026-03-16-som-pradosh-vrat"
+ },
+ {
+  "date": "2026-03-17",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2026-03-17-masik-shivaratri"
+ },
+ {
+  "date": "2026-03-19",
+  "type": "festival",
+  "name": "Chaitra Navratri begins · Gudi Padwa · Ugadi",
+  "hi": "चैत्र नवरात्रि आरम्भ · गुड़ी पड़वा · उगादि",
+  "sub": "Hindu new year · Vikram Samvat begins",
+  "link": "/temples/of/devi/",
+  "slug": "2026-03-19-chaitra-navratri-begins-gudi-padwa-ugadi"
+ },
+ {
+  "date": "2026-03-19",
+  "type": "amavasya",
+  "name": "Phalgun Amavasya",
+  "hi": "फाल्गुन अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2026-03-19-phalgun-amavasya"
+ },
+ {
+  "date": "2026-03-26",
+  "type": "festival",
+  "name": "Ram Navami",
+  "hi": "राम नवमी",
+  "sub": "Birth of Shri Ram at noon",
+  "link": "/temples/of/ram/",
+  "slug": "2026-03-26-ram-navami"
+ },
+ {
+  "date": "2026-03-29",
+  "type": "ekadashi",
+  "name": "Kamada Ekadashi",
+  "hi": "कामदा एकादशी",
+  "sub": "Shukla Ekadashi, Chaitra",
+  "slug": "2026-03-29-kamada-ekadashi"
+ },
+ {
+  "date": "2026-03-30",
+  "type": "vrat",
+  "name": "Som Pradosh Vrat",
+  "hi": "सोम प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2026-03-30-som-pradosh-vrat"
+ },
+ {
+  "date": "2026-04-02",
+  "type": "festival",
+  "name": "Hanuman Jayanti",
+  "hi": "हनुमान जयन्ती",
+  "sub": "Chaitra Purnima · birth of Hanuman",
+  "link": "/temples/of/hanuman/",
+  "slug": "2026-04-02-hanuman-jayanti"
+ },
+ {
+  "date": "2026-04-02",
+  "type": "purnima",
+  "name": "Chaitra Purnima",
+  "hi": "चैत्र पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2026-04-02-chaitra-purnima"
+ },
+ {
+  "date": "2026-04-13",
+  "type": "ekadashi",
+  "name": "Varuthini Ekadashi",
+  "hi": "वरूथिनी एकादशी",
+  "sub": "Krishna Ekadashi, Vaishakha",
+  "slug": "2026-04-13-varuthini-ekadashi"
+ },
+ {
+  "date": "2026-04-14",
+  "type": "sankranti",
+  "name": "Mesha Sankranti (Baisakhi)",
+  "hi": "मेष संक्रान्ति (बैसाखी)",
+  "sub": "Solar new year in many regions · Baisakhi, Vishu, Puthandu, Pohela Boishakh",
+  "slug": "2026-04-14-mesha-sankranti-baisakhi"
+ },
+ {
+  "date": "2026-04-15",
+  "type": "vrat",
+  "name": "Budh Pradosh Vrat",
+  "hi": "बुध प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2026-04-15-budh-pradosh-vrat"
+ },
+ {
+  "date": "2026-04-15",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2026-04-15-masik-shivaratri"
+ },
+ {
+  "date": "2026-04-17",
+  "type": "amavasya",
+  "name": "Chaitra Amavasya",
+  "hi": "चैत्र अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2026-04-17-chaitra-amavasya"
+ },
+ {
+  "date": "2026-04-19",
+  "type": "festival",
+  "name": "Akshaya Tritiya",
+  "hi": "अक्षय तृतीया",
+  "sub": "Most auspicious day for new beginnings · Char Dham doors open",
+  "link": "/yatra/chota-char-dham/",
+  "slug": "2026-04-19-akshaya-tritiya"
+ },
+ {
+  "date": "2026-04-27",
+  "type": "ekadashi",
+  "name": "Mohini Ekadashi",
+  "hi": "मोहिनी एकादशी",
+  "sub": "Shukla Ekadashi, Vaishakha",
+  "slug": "2026-04-27-mohini-ekadashi"
+ },
+ {
+  "date": "2026-04-28",
+  "type": "vrat",
+  "name": "Bhaum Pradosh Vrat",
+  "hi": "मंगल प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2026-04-28-bhaum-pradosh-vrat"
+ },
+ {
+  "date": "2026-05-01",
+  "type": "festival",
+  "name": "Buddha Purnima",
+  "hi": "बुद्ध पूर्णिमा",
+  "sub": "Vaishakh Purnima",
+  "link": "/temples/mahabodhi-bodh-gaya/",
+  "slug": "2026-05-01-buddha-purnima"
+ },
+ {
+  "date": "2026-05-01",
+  "type": "purnima",
+  "name": "Vaishakha Purnima",
+  "hi": "वैशाख पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2026-05-01-vaishakha-purnima"
+ },
+ {
+  "date": "2026-05-13",
+  "type": "ekadashi",
+  "name": "Apara Ekadashi",
+  "hi": "अपरा एकादशी",
+  "sub": "Krishna Ekadashi, Jyeshtha",
+  "slug": "2026-05-13-apara-ekadashi"
+ },
+ {
+  "date": "2026-05-14",
+  "type": "vrat",
+  "name": "Guru Pradosh Vrat",
+  "hi": "गुरु प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2026-05-14-guru-pradosh-vrat"
+ },
+ {
+  "date": "2026-05-15",
+  "type": "sankranti",
+  "name": "Vrishabha Sankranti",
+  "hi": "वृषभ संक्रान्ति",
+  "sub": "Sun enters Vrishabha",
+  "slug": "2026-05-15-vrishabha-sankranti"
+ },
+ {
+  "date": "2026-05-15",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2026-05-15-masik-shivaratri"
+ },
+ {
+  "date": "2026-05-16",
+  "type": "amavasya",
+  "name": "Vaishakha Amavasya",
+  "hi": "वैशाख अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2026-05-16-vaishakha-amavasya"
+ },
+ {
+  "date": "2026-05-26",
+  "type": "ekadashi",
+  "name": "Padmini Ekadashi",
+  "hi": "पद्मिनी एकादशी",
+  "sub": "Shukla Ekadashi, Adhik Jyeshtha",
+  "slug": "2026-05-26-padmini-ekadashi"
+ },
+ {
+  "date": "2026-05-28",
+  "type": "vrat",
+  "name": "Guru Pradosh Vrat",
+  "hi": "गुरु प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2026-05-28-guru-pradosh-vrat"
+ },
+ {
+  "date": "2026-05-31",
+  "type": "purnima",
+  "name": "Adhik Jyeshtha Purnima",
+  "hi": "ज्येष्ठ पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2026-05-31-adhik-jyeshtha-purnima"
+ },
+ {
+  "date": "2026-06-11",
+  "type": "ekadashi",
+  "name": "Parama Ekadashi",
+  "hi": "परमा एकादशी",
+  "sub": "Krishna Ekadashi, Adhik Ashadha",
+  "slug": "2026-06-11-parama-ekadashi"
+ },
+ {
+  "date": "2026-06-12",
+  "type": "vrat",
+  "name": "Shukra Pradosh Vrat",
+  "hi": "शुक्र प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2026-06-12-shukra-pradosh-vrat"
+ },
+ {
+  "date": "2026-06-13",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2026-06-13-masik-shivaratri"
+ },
+ {
+  "date": "2026-06-15",
+  "type": "sankranti",
+  "name": "Mithuna Sankranti",
+  "hi": "मिथुन संक्रान्ति",
+  "sub": "Sun enters Mithuna",
+  "slug": "2026-06-15-mithuna-sankranti"
+ },
+ {
+  "date": "2026-06-15",
+  "type": "amavasya",
+  "name": "Adhik Jyeshtha Amavasya",
+  "hi": "ज्येष्ठ अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2026-06-15-adhik-jyeshtha-amavasya"
+ },
+ {
+  "date": "2026-06-24",
+  "type": "festival",
+  "name": "Ganga Dussehra",
+  "hi": "गंगा दशहरा",
+  "sub": "Descent of Maa Ganga to earth",
+  "link": "/temples/har-ki-pauri-haridwar/",
+  "slug": "2026-06-24-ganga-dussehra"
+ },
+ {
+  "date": "2026-06-25",
+  "type": "ekadashi",
+  "name": "Nirjala Ekadashi",
+  "hi": "निर्जला एकादशी",
+  "sub": "Shukla Ekadashi, Jyeshtha",
+  "slug": "2026-06-25-nirjala-ekadashi"
+ },
+ {
+  "date": "2026-06-27",
+  "type": "vrat",
+  "name": "Shani Pradosh Vrat",
+  "hi": "शनि प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2026-06-27-shani-pradosh-vrat"
+ },
+ {
+  "date": "2026-06-29",
+  "type": "purnima",
+  "name": "Jyeshtha Purnima",
+  "hi": "ज्येष्ठ पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2026-06-29-jyeshtha-purnima"
+ },
+ {
+  "date": "2026-07-10",
+  "type": "ekadashi",
+  "name": "Yogini Ekadashi",
+  "hi": "योगिनी एकादशी",
+  "sub": "Krishna Ekadashi, Ashadha",
+  "slug": "2026-07-10-yogini-ekadashi"
+ },
+ {
+  "date": "2026-07-12",
+  "type": "vrat",
+  "name": "Ravi Pradosh Vrat",
+  "hi": "रवि प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2026-07-12-ravi-pradosh-vrat"
+ },
+ {
+  "date": "2026-07-12",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2026-07-12-masik-shivaratri"
+ },
+ {
+  "date": "2026-07-14",
+  "type": "amavasya",
+  "name": "Jyeshtha Amavasya",
+  "hi": "ज्येष्ठ अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2026-07-14-jyeshtha-amavasya"
+ },
+ {
+  "date": "2026-07-16",
+  "type": "festival",
+  "name": "Jagannath Rath Yatra",
+  "hi": "जगन्नाथ रथ यात्रा",
+  "sub": "Chariot festival at Puri",
+  "link": "/temples/jagannath-puri/",
+  "slug": "2026-07-16-jagannath-rath-yatra"
+ },
+ {
+  "date": "2026-07-16",
+  "type": "sankranti",
+  "name": "Karka Sankranti",
+  "hi": "कर्क संक्रान्ति",
+  "sub": "Sun enters Karka",
+  "slug": "2026-07-16-karka-sankranti"
+ },
+ {
+  "date": "2026-07-25",
+  "type": "ekadashi",
+  "name": "Devshayani Ekadashi",
+  "hi": "देवशयनी एकादशी",
+  "sub": "Shukla Ekadashi, Ashadha",
+  "slug": "2026-07-25-devshayani-ekadashi"
+ },
+ {
+  "date": "2026-07-26",
+  "type": "vrat",
+  "name": "Ravi Pradosh Vrat",
+  "hi": "रवि प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2026-07-26-ravi-pradosh-vrat"
+ },
+ {
+  "date": "2026-07-29",
+  "type": "festival",
+  "name": "Guru Purnima",
+  "hi": "गुरु पूर्णिमा",
+  "sub": "Vyasa Purnima · honour your guru",
+  "link": null,
+  "slug": "2026-07-29-guru-purnima"
+ },
+ {
+  "date": "2026-07-29",
+  "type": "purnima",
+  "name": "Ashadha Purnima",
+  "hi": "आषाढ़ पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2026-07-29-ashadha-purnima"
+ },
+ {
+  "date": "2026-08-09",
+  "type": "ekadashi",
+  "name": "Kamika Ekadashi",
+  "hi": "कामिका एकादशी",
+  "sub": "Krishna Ekadashi, Shravana",
+  "slug": "2026-08-09-kamika-ekadashi"
+ },
+ {
+  "date": "2026-08-10",
+  "type": "vrat",
+  "name": "Som Pradosh Vrat",
+  "hi": "सोम प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2026-08-10-som-pradosh-vrat"
+ },
+ {
+  "date": "2026-08-11",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2026-08-11-masik-shivaratri"
+ },
+ {
+  "date": "2026-08-12",
+  "type": "amavasya",
+  "name": "Ashadha Amavasya",
+  "hi": "आषाढ़ अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2026-08-12-ashadha-amavasya"
+ },
+ {
+  "date": "2026-08-15",
+  "type": "festival",
+  "name": "Hariyali Teej",
+  "hi": "हरियाली तीज",
+  "sub": "Shravan Shukla Tritiya · swings and green",
+  "link": null,
+  "slug": "2026-08-15-hariyali-teej"
+ },
+ {
+  "date": "2026-08-17",
+  "type": "festival",
+  "name": "Nag Panchami",
+  "hi": "नाग पंचमी",
+  "sub": "Worship of the serpent deities",
+  "link": null,
+  "slug": "2026-08-17-nag-panchami"
+ },
+ {
+  "date": "2026-08-17",
+  "type": "sankranti",
+  "name": "Simha Sankranti",
+  "hi": "सिंह संक्रान्ति",
+  "sub": "Sun enters Simha",
+  "slug": "2026-08-17-simha-sankranti"
+ },
+ {
+  "date": "2026-08-23",
+  "type": "ekadashi",
+  "name": "Shravana Putrada Ekadashi",
+  "hi": "श्रावण पुत्रदा एकादशी",
+  "sub": "Shukla Ekadashi, Shravana",
+  "slug": "2026-08-23-shravana-putrada-ekadashi"
+ },
+ {
+  "date": "2026-08-25",
+  "type": "vrat",
+  "name": "Bhaum Pradosh Vrat",
+  "hi": "मंगल प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2026-08-25-bhaum-pradosh-vrat"
+ },
+ {
+  "date": "2026-08-28",
+  "type": "festival",
+  "name": "Raksha Bandhan",
+  "hi": "रक्षा बन्धन",
+  "sub": "Shravan Purnima · check Bhadra kaal for rakhi muhurat",
+  "link": null,
+  "slug": "2026-08-28-raksha-bandhan"
+ },
+ {
+  "date": "2026-08-28",
+  "type": "purnima",
+  "name": "Shravana Purnima",
+  "hi": "श्रावण पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2026-08-28-shravana-purnima"
+ },
+ {
+  "date": "2026-09-04",
+  "type": "festival",
+  "name": "Krishna Janmashtami",
+  "hi": "श्रीकृष्ण जन्माष्टमी",
+  "sub": "Midnight birth of Shri Krishna",
+  "link": "/temples/of/krishna/",
+  "slug": "2026-09-04-krishna-janmashtami"
+ },
+ {
+  "date": "2026-09-07",
+  "type": "ekadashi",
+  "name": "Aja Ekadashi",
+  "hi": "अजा एकादशी",
+  "sub": "Krishna Ekadashi, Bhadrapada",
+  "slug": "2026-09-07-aja-ekadashi"
+ },
+ {
+  "date": "2026-09-08",
+  "type": "vrat",
+  "name": "Bhaum Pradosh Vrat",
+  "hi": "मंगल प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2026-09-08-bhaum-pradosh-vrat"
+ },
+ {
+  "date": "2026-09-09",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2026-09-09-masik-shivaratri"
+ },
+ {
+  "date": "2026-09-11",
+  "type": "amavasya",
+  "name": "Shravana Amavasya",
+  "hi": "श्रावण अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2026-09-11-shravana-amavasya"
+ },
+ {
+  "date": "2026-09-14",
+  "type": "festival",
+  "name": "Ganesh Chaturthi",
+  "hi": "गणेश चतुर्थी",
+  "sub": "Ganeshotsav begins · 10 days",
+  "link": "/temples/of/ganesh/",
+  "slug": "2026-09-14-ganesh-chaturthi"
+ },
+ {
+  "date": "2026-09-17",
+  "type": "sankranti",
+  "name": "Kanya Sankranti",
+  "hi": "कन्या संक्रान्ति",
+  "sub": "Sun enters Kanya",
+  "slug": "2026-09-17-kanya-sankranti"
+ },
+ {
+  "date": "2026-09-19",
+  "type": "festival",
+  "name": "Radha Ashtami",
+  "hi": "राधा अष्टमी",
+  "sub": "Birth of Shri Radha",
+  "link": "/temples/banke-bihari/",
+  "slug": "2026-09-19-radha-ashtami"
+ },
+ {
+  "date": "2026-09-22",
+  "type": "ekadashi",
+  "name": "Parivartini Ekadashi",
+  "hi": "परिवर्तिनी एकादशी",
+  "sub": "Shukla Ekadashi, Bhadrapada",
+  "slug": "2026-09-22-parivartini-ekadashi"
+ },
+ {
+  "date": "2026-09-24",
+  "type": "vrat",
+  "name": "Guru Pradosh Vrat",
+  "hi": "गुरु प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2026-09-24-guru-pradosh-vrat"
+ },
+ {
+  "date": "2026-09-25",
+  "type": "festival",
+  "name": "Anant Chaturdashi",
+  "hi": "अनन्त चतुर्दशी",
+  "sub": "Ganesh visarjan",
+  "link": null,
+  "slug": "2026-09-25-anant-chaturdashi"
+ },
+ {
+  "date": "2026-09-26",
+  "type": "purnima",
+  "name": "Bhadrapada Purnima",
+  "hi": "भाद्रपद पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2026-09-26-bhadrapada-purnima"
+ },
+ {
+  "date": "2026-10-06",
+  "type": "ekadashi",
+  "name": "Indira Ekadashi",
+  "hi": "इन्दिरा एकादशी",
+  "sub": "Krishna Ekadashi, Ashwin",
+  "slug": "2026-10-06-indira-ekadashi"
+ },
+ {
+  "date": "2026-10-08",
+  "type": "vrat",
+  "name": "Guru Pradosh Vrat",
+  "hi": "गुरु प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2026-10-08-guru-pradosh-vrat"
+ },
+ {
+  "date": "2026-10-08",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2026-10-08-masik-shivaratri"
+ },
+ {
+  "date": "2026-10-10",
+  "type": "festival",
+  "name": "Mahalaya Amavasya (Sarva Pitru)",
+  "hi": "सर्व पितृ अमावस्या",
+  "sub": "Last day of Pitru Paksha",
+  "link": "/temples/vishnupad-gaya/",
+  "slug": "2026-10-10-mahalaya-amavasya-sarva-pitru"
+ },
+ {
+  "date": "2026-10-10",
+  "type": "amavasya",
+  "name": "Bhadrapada Amavasya",
+  "hi": "भाद्रपद अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2026-10-10-bhadrapada-amavasya"
+ },
+ {
+  "date": "2026-10-11",
+  "type": "festival",
+  "name": "Shardiya Navratri begins",
+  "hi": "शारदीय नवरात्रि आरम्भ",
+  "sub": "Ghatasthapana · nine nights of the Goddess",
+  "link": "/temples/of/devi/",
+  "slug": "2026-10-11-shardiya-navratri-begins"
+ },
+ {
+  "date": "2026-10-17",
+  "type": "sankranti",
+  "name": "Tula Sankranti",
+  "hi": "तुला संक्रान्ति",
+  "sub": "Sun enters Tula",
+  "slug": "2026-10-17-tula-sankranti"
+ },
+ {
+  "date": "2026-10-19",
+  "type": "festival",
+  "name": "Durga Ashtami",
+  "hi": "दुर्गा अष्टमी",
+  "sub": "Maha Ashtami · kanya pujan",
+  "link": "/temples/of/devi/",
+  "slug": "2026-10-19-durga-ashtami"
+ },
+ {
+  "date": "2026-10-20",
+  "type": "festival",
+  "name": "Dussehra (Vijayadashami)",
+  "hi": "दशहरा (विजयादशमी)",
+  "sub": "Victory of good over evil",
+  "link": null,
+  "slug": "2026-10-20-dussehra-vijayadashami"
+ },
+ {
+  "date": "2026-10-22",
+  "type": "ekadashi",
+  "name": "Papankusha Ekadashi",
+  "hi": "पापांकुशा एकादशी",
+  "sub": "Shukla Ekadashi, Ashwin",
+  "slug": "2026-10-22-papankusha-ekadashi"
+ },
+ {
+  "date": "2026-10-23",
+  "type": "vrat",
+  "name": "Shukra Pradosh Vrat",
+  "hi": "शुक्र प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2026-10-23-shukra-pradosh-vrat"
+ },
+ {
+  "date": "2026-10-26",
+  "type": "festival",
+  "name": "Sharad Purnima",
+  "hi": "शरद पूर्णिमा",
+  "sub": "Kheer under the full moon",
+  "link": null,
+  "slug": "2026-10-26-sharad-purnima"
+ },
+ {
+  "date": "2026-10-26",
+  "type": "purnima",
+  "name": "Ashwin Purnima",
+  "hi": "आश्विन पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2026-10-26-ashwin-purnima"
+ },
+ {
+  "date": "2026-10-29",
+  "type": "festival",
+  "name": "Karwa Chauth",
+  "hi": "करवा चौथ",
+  "sub": "Fast for husbands · moonrise puja",
+  "link": null,
+  "slug": "2026-10-29-karwa-chauth"
+ },
+ {
+  "date": "2026-11-05",
+  "type": "ekadashi",
+  "name": "Rama Ekadashi",
+  "hi": "रमा एकादशी",
+  "sub": "Krishna Ekadashi, Kartik",
+  "slug": "2026-11-05-rama-ekadashi"
+ },
+ {
+  "date": "2026-11-06",
+  "type": "festival",
+  "name": "Dhanteras",
+  "hi": "धनतेरस",
+  "sub": "Dhanvantari and Lakshmi-Kubera puja",
+  "link": null,
+  "slug": "2026-11-06-dhanteras"
+ },
+ {
+  "date": "2026-11-06",
+  "type": "vrat",
+  "name": "Shukra Pradosh Vrat",
+  "hi": "शुक्र प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2026-11-06-shukra-pradosh-vrat"
+ },
+ {
+  "date": "2026-11-07",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2026-11-07-masik-shivaratri"
+ },
+ {
+  "date": "2026-11-08",
+  "type": "festival",
+  "name": "Diwali (Lakshmi Puja)",
+  "hi": "दीपावली (लक्ष्मी पूजा)",
+  "sub": "Lakshmi-Ganesh puja in pradosh kaal",
+  "link": "/temples/mahalaxmi-mumbai/",
+  "slug": "2026-11-08-diwali-lakshmi-puja"
+ },
+ {
+  "date": "2026-11-09",
+  "type": "amavasya",
+  "name": "Ashwin Amavasya",
+  "hi": "आश्विन अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2026-11-09-ashwin-amavasya"
+ },
+ {
+  "date": "2026-11-10",
+  "type": "festival",
+  "name": "Govardhan Puja · Annakut",
+  "hi": "गोवर्धन पूजा · अन्नकूट",
+  "sub": "Annakut offering to Shri Krishna",
+  "link": "/temples/shrinathji-nathdwara/",
+  "slug": "2026-11-10-govardhan-puja-annakut"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "festival",
+  "name": "Bhai Dooj",
+  "hi": "भाई दूज",
+  "sub": "Yama Dwitiya",
+  "link": null,
+  "slug": "2026-11-11-bhai-dooj"
+ },
+ {
+  "date": "2026-11-15",
+  "type": "festival",
+  "name": "Chhath Puja",
+  "hi": "छठ पूजा",
+  "sub": "Evening arghya to the setting sun",
+  "link": null,
+  "slug": "2026-11-15-chhath-puja"
+ },
+ {
+  "date": "2026-11-16",
+  "type": "sankranti",
+  "name": "Vrishchika Sankranti",
+  "hi": "वृश्चिक संक्रान्ति",
+  "sub": "Sun enters Vrishchika",
+  "slug": "2026-11-16-vrishchika-sankranti"
+ },
+ {
+  "date": "2026-11-20",
+  "type": "ekadashi",
+  "name": "Devutthana Ekadashi",
+  "hi": "देवउठनी एकादशी",
+  "sub": "Shukla Ekadashi, Kartik",
+  "slug": "2026-11-20-devutthana-ekadashi"
+ },
+ {
+  "date": "2026-11-22",
+  "type": "vrat",
+  "name": "Ravi Pradosh Vrat",
+  "hi": "रवि प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2026-11-22-ravi-pradosh-vrat"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "festival",
+  "name": "Kartik Purnima · Dev Deepawali",
+  "hi": "कार्तिक पूर्णिमा · देव दीपावली",
+  "sub": "Ganga snan, Dev Deepawali at Kashi",
+  "link": "/temples/kashi-vishwanath/",
+  "slug": "2026-11-24-kartik-purnima-dev-deepawali"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "purnima",
+  "name": "Kartik Purnima",
+  "hi": "कार्तिक पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2026-11-24-kartik-purnima"
+ },
+ {
+  "date": "2026-12-04",
+  "type": "ekadashi",
+  "name": "Utpanna Ekadashi",
+  "hi": "उत्पन्ना एकादशी",
+  "sub": "Krishna Ekadashi, Margashirsha",
+  "slug": "2026-12-04-utpanna-ekadashi"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "vrat",
+  "name": "Ravi Pradosh Vrat",
+  "hi": "रवि प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2026-12-06-ravi-pradosh-vrat"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2026-12-07-masik-shivaratri"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "amavasya",
+  "name": "Kartik Amavasya",
+  "hi": "कार्तिक अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2026-12-08-kartik-amavasya"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "festival",
+  "name": "Vivah Panchami",
+  "hi": "विवाह पंचमी",
+  "sub": "Wedding of Sita and Ram",
+  "link": "/temples/ram-raja-orchha/",
+  "slug": "2026-12-14-vivah-panchami"
+ },
+ {
+  "date": "2026-12-16",
+  "type": "sankranti",
+  "name": "Dhanu Sankranti",
+  "hi": "धनु संक्रान्ति",
+  "sub": "Sun enters Dhanu",
+  "slug": "2026-12-16-dhanu-sankranti"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "festival",
+  "name": "Gita Jayanti",
+  "hi": "गीता जयन्ती",
+  "sub": "Day the Bhagavad Gita was spoken",
+  "link": "/temples/brahma-sarovar-kurukshetra/",
+  "slug": "2026-12-20-gita-jayanti"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "ekadashi",
+  "name": "Mokshada Ekadashi",
+  "hi": "मोक्षदा एकादशी",
+  "sub": "Shukla Ekadashi, Margashirsha",
+  "slug": "2026-12-20-mokshada-ekadashi"
+ },
+ {
+  "date": "2026-12-21",
+  "type": "vrat",
+  "name": "Som Pradosh Vrat",
+  "hi": "सोम प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2026-12-21-som-pradosh-vrat"
+ },
+ {
+  "date": "2026-12-23",
+  "type": "festival",
+  "name": "Dattatreya Jayanti",
+  "hi": "दत्तात्रेय जयन्ती",
+  "sub": "Birth of Lord Dattatreya",
+  "link": null,
+  "slug": "2026-12-23-dattatreya-jayanti"
+ },
+ {
+  "date": "2026-12-23",
+  "type": "purnima",
+  "name": "Margashirsha Purnima",
+  "hi": "मार्गशीर्ष पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2026-12-23-margashirsha-purnima"
+ },
+ {
+  "date": "2027-01-03",
+  "type": "ekadashi",
+  "name": "Saphala Ekadashi",
+  "hi": "सफला एकादशी",
+  "sub": "Krishna Ekadashi, Paush",
+  "slug": "2027-01-03-saphala-ekadashi"
+ },
+ {
+  "date": "2027-01-04",
+  "type": "vrat",
+  "name": "Som Pradosh Vrat",
+  "hi": "सोम प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2027-01-04-som-pradosh-vrat"
+ },
+ {
+  "date": "2027-01-05",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2027-01-05-masik-shivaratri"
+ },
+ {
+  "date": "2027-01-07",
+  "type": "amavasya",
+  "name": "Margashirsha Amavasya",
+  "hi": "मार्गशीर्ष अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2027-01-07-margashirsha-amavasya"
+ },
+ {
+  "date": "2027-01-14",
+  "type": "sankranti",
+  "name": "Makar Sankranti",
+  "hi": "मकर संक्रान्ति",
+  "sub": "Sun enters Makara · Uttarayan, til-gud, kite flying, Ganga snan",
+  "slug": "2027-01-14-makar-sankranti"
+ },
+ {
+  "date": "2027-01-19",
+  "type": "ekadashi",
+  "name": "Paush Putrada Ekadashi",
+  "hi": "पौष पुत्रदा एकादशी",
+  "sub": "Shukla Ekadashi, Paush",
+  "slug": "2027-01-19-paush-putrada-ekadashi"
+ },
+ {
+  "date": "2027-01-20",
+  "type": "vrat",
+  "name": "Budh Pradosh Vrat",
+  "hi": "बुध प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2027-01-20-budh-pradosh-vrat"
+ },
+ {
+  "date": "2027-01-22",
+  "type": "purnima",
+  "name": "Paush Purnima",
+  "hi": "पौष पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2027-01-22-paush-purnima"
+ },
+ {
+  "date": "2027-02-02",
+  "type": "ekadashi",
+  "name": "Shattila Ekadashi",
+  "hi": "षटतिला एकादशी",
+  "sub": "Krishna Ekadashi, Magh",
+  "slug": "2027-02-02-shattila-ekadashi"
+ },
+ {
+  "date": "2027-02-03",
+  "type": "vrat",
+  "name": "Budh Pradosh Vrat",
+  "hi": "बुध प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2027-02-03-budh-pradosh-vrat"
+ },
+ {
+  "date": "2027-02-04",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2027-02-04-masik-shivaratri"
+ },
+ {
+  "date": "2027-02-06",
+  "type": "amavasya",
+  "name": "Paush Amavasya",
+  "hi": "पौष अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2027-02-06-paush-amavasya"
+ },
+ {
+  "date": "2027-02-11",
+  "type": "festival",
+  "name": "Vasant Panchami",
+  "hi": "वसन्त पंचमी",
+  "sub": "Saraswati Puja · start of spring",
+  "link": "/aarti-lyrics/",
+  "slug": "2027-02-11-vasant-panchami"
+ },
+ {
+  "date": "2027-02-13",
+  "type": "sankranti",
+  "name": "Kumbha Sankranti",
+  "hi": "कुम्भ संक्रान्ति",
+  "sub": "Sun enters Kumbha",
+  "slug": "2027-02-13-kumbha-sankranti"
+ },
+ {
+  "date": "2027-02-17",
+  "type": "ekadashi",
+  "name": "Jaya Ekadashi",
+  "hi": "जया एकादशी",
+  "sub": "Shukla Ekadashi, Magh",
+  "slug": "2027-02-17-jaya-ekadashi"
+ },
+ {
+  "date": "2027-02-18",
+  "type": "vrat",
+  "name": "Guru Pradosh Vrat",
+  "hi": "गुरु प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2027-02-18-guru-pradosh-vrat"
+ },
+ {
+  "date": "2027-02-20",
+  "type": "purnima",
+  "name": "Magh Purnima",
+  "hi": "माघ पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2027-02-20-magh-purnima"
+ },
+ {
+  "date": "2027-03-03",
+  "type": "ekadashi",
+  "name": "Vijaya Ekadashi",
+  "hi": "विजया एकादशी",
+  "sub": "Krishna Ekadashi, Phalgun",
+  "slug": "2027-03-03-vijaya-ekadashi"
+ },
+ {
+  "date": "2027-03-05",
+  "type": "vrat",
+  "name": "Shukra Pradosh Vrat",
+  "hi": "शुक्र प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2027-03-05-shukra-pradosh-vrat"
+ },
+ {
+  "date": "2027-03-06",
+  "type": "festival",
+  "name": "Maha Shivaratri",
+  "hi": "महाशिवरात्रि",
+  "sub": "Night-long worship of Shiva · four prahar puja",
+  "link": "/temples/of/shiva/",
+  "slug": "2027-03-06-maha-shivaratri"
+ },
+ {
+  "date": "2027-03-08",
+  "type": "amavasya",
+  "name": "Magh Amavasya",
+  "hi": "माघ अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2027-03-08-magh-amavasya"
+ },
+ {
+  "date": "2027-03-15",
+  "type": "sankranti",
+  "name": "Meena Sankranti",
+  "hi": "मीन संक्रान्ति",
+  "sub": "Sun enters Meena",
+  "slug": "2027-03-15-meena-sankranti"
+ },
+ {
+  "date": "2027-03-18",
+  "type": "ekadashi",
+  "name": "Amalaki Ekadashi",
+  "hi": "आमलकी एकादशी",
+  "sub": "Shukla Ekadashi, Phalgun",
+  "slug": "2027-03-18-amalaki-ekadashi"
+ },
+ {
+  "date": "2027-03-20",
+  "type": "vrat",
+  "name": "Shani Pradosh Vrat",
+  "hi": "शनि प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2027-03-20-shani-pradosh-vrat"
+ },
+ {
+  "date": "2027-03-22",
+  "type": "festival",
+  "name": "Holika Dahan",
+  "hi": "होलिका दहन",
+  "sub": "Bonfire on Phalgun Purnima evening",
+  "link": null,
+  "slug": "2027-03-22-holika-dahan"
+ },
+ {
+  "date": "2027-03-22",
+  "type": "purnima",
+  "name": "Phalgun Purnima",
+  "hi": "फाल्गुन पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2027-03-22-phalgun-purnima"
+ },
+ {
+  "date": "2027-03-23",
+  "type": "festival",
+  "name": "Holi",
+  "hi": "होली",
+  "sub": "Festival of colours",
+  "link": "/temples/banke-bihari/",
+  "slug": "2027-03-23-holi"
+ },
+ {
+  "date": "2027-04-02",
+  "type": "ekadashi",
+  "name": "Papmochani Ekadashi",
+  "hi": "पापमोचनी एकादशी",
+  "sub": "Krishna Ekadashi, Chaitra",
+  "slug": "2027-04-02-papmochani-ekadashi"
+ },
+ {
+  "date": "2027-04-04",
+  "type": "vrat",
+  "name": "Ravi Pradosh Vrat",
+  "hi": "रवि प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2027-04-04-ravi-pradosh-vrat"
+ },
+ {
+  "date": "2027-04-05",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2027-04-05-masik-shivaratri"
+ },
+ {
+  "date": "2027-04-06",
+  "type": "amavasya",
+  "name": "Phalgun Amavasya",
+  "hi": "फाल्गुन अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2027-04-06-phalgun-amavasya"
+ },
+ {
+  "date": "2027-04-07",
+  "type": "festival",
+  "name": "Chaitra Navratri begins · Gudi Padwa · Ugadi",
+  "hi": "चैत्र नवरात्रि आरम्भ · गुड़ी पड़वा · उगादि",
+  "sub": "Hindu new year · Vikram Samvat begins",
+  "link": "/temples/of/devi/",
+  "slug": "2027-04-07-chaitra-navratri-begins-gudi-padwa-ugadi"
+ },
+ {
+  "date": "2027-04-14",
+  "type": "sankranti",
+  "name": "Mesha Sankranti (Baisakhi)",
+  "hi": "मेष संक्रान्ति (बैसाखी)",
+  "sub": "Solar new year in many regions · Baisakhi, Vishu, Puthandu, Pohela Boishakh",
+  "slug": "2027-04-14-mesha-sankranti-baisakhi"
+ },
+ {
+  "date": "2027-04-15",
+  "type": "festival",
+  "name": "Ram Navami",
+  "hi": "राम नवमी",
+  "sub": "Birth of Shri Ram at noon",
+  "link": "/temples/of/ram/",
+  "slug": "2027-04-15-ram-navami"
+ },
+ {
+  "date": "2027-04-17",
+  "type": "ekadashi",
+  "name": "Kamada Ekadashi",
+  "hi": "कामदा एकादशी",
+  "sub": "Shukla Ekadashi, Chaitra",
+  "slug": "2027-04-17-kamada-ekadashi"
+ },
+ {
+  "date": "2027-04-18",
+  "type": "vrat",
+  "name": "Ravi Pradosh Vrat",
+  "hi": "रवि प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2027-04-18-ravi-pradosh-vrat"
+ },
+ {
+  "date": "2027-04-20",
+  "type": "festival",
+  "name": "Hanuman Jayanti",
+  "hi": "हनुमान जयन्ती",
+  "sub": "Chaitra Purnima · birth of Hanuman",
+  "link": "/temples/of/hanuman/",
+  "slug": "2027-04-20-hanuman-jayanti"
+ },
+ {
+  "date": "2027-04-20",
+  "type": "purnima",
+  "name": "Chaitra Purnima",
+  "hi": "चैत्र पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2027-04-20-chaitra-purnima"
+ },
+ {
+  "date": "2027-05-02",
+  "type": "ekadashi",
+  "name": "Varuthini Ekadashi",
+  "hi": "वरूथिनी एकादशी",
+  "sub": "Krishna Ekadashi, Vaishakha",
+  "slug": "2027-05-02-varuthini-ekadashi"
+ },
+ {
+  "date": "2027-05-03",
+  "type": "vrat",
+  "name": "Som Pradosh Vrat",
+  "hi": "सोम प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2027-05-03-som-pradosh-vrat"
+ },
+ {
+  "date": "2027-05-04",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2027-05-04-masik-shivaratri"
+ },
+ {
+  "date": "2027-05-06",
+  "type": "amavasya",
+  "name": "Chaitra Amavasya",
+  "hi": "चैत्र अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2027-05-06-chaitra-amavasya"
+ },
+ {
+  "date": "2027-05-08",
+  "type": "festival",
+  "name": "Akshaya Tritiya",
+  "hi": "अक्षय तृतीया",
+  "sub": "Most auspicious day for new beginnings · Char Dham doors open",
+  "link": "/yatra/chota-char-dham/",
+  "slug": "2027-05-08-akshaya-tritiya"
+ },
+ {
+  "date": "2027-05-15",
+  "type": "sankranti",
+  "name": "Vrishabha Sankranti",
+  "hi": "वृषभ संक्रान्ति",
+  "sub": "Sun enters Vrishabha",
+  "slug": "2027-05-15-vrishabha-sankranti"
+ },
+ {
+  "date": "2027-05-16",
+  "type": "ekadashi",
+  "name": "Mohini Ekadashi",
+  "hi": "मोहिनी एकादशी",
+  "sub": "Shukla Ekadashi, Vaishakha",
+  "slug": "2027-05-16-mohini-ekadashi"
+ },
+ {
+  "date": "2027-05-17",
+  "type": "vrat",
+  "name": "Som Pradosh Vrat",
+  "hi": "सोम प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2027-05-17-som-pradosh-vrat"
+ },
+ {
+  "date": "2027-05-20",
+  "type": "festival",
+  "name": "Buddha Purnima",
+  "hi": "बुद्ध पूर्णिमा",
+  "sub": "Vaishakh Purnima",
+  "link": "/temples/mahabodhi-bodh-gaya/",
+  "slug": "2027-05-20-buddha-purnima"
+ },
+ {
+  "date": "2027-05-20",
+  "type": "purnima",
+  "name": "Vaishakha Purnima",
+  "hi": "वैशाख पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2027-05-20-vaishakha-purnima"
+ },
+ {
+  "date": "2027-06-01",
+  "type": "ekadashi",
+  "name": "Apara Ekadashi",
+  "hi": "अपरा एकादशी",
+  "sub": "Krishna Ekadashi, Jyeshtha",
+  "slug": "2027-06-01-apara-ekadashi"
+ },
+ {
+  "date": "2027-06-02",
+  "type": "vrat",
+  "name": "Budh Pradosh Vrat",
+  "hi": "बुध प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2027-06-02-budh-pradosh-vrat"
+ },
+ {
+  "date": "2027-06-03",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2027-06-03-masik-shivaratri"
+ },
+ {
+  "date": "2027-06-04",
+  "type": "amavasya",
+  "name": "Vaishakha Amavasya",
+  "hi": "वैशाख अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2027-06-04-vaishakha-amavasya"
+ },
+ {
+  "date": "2027-06-13",
+  "type": "festival",
+  "name": "Ganga Dussehra",
+  "hi": "गंगा दशहरा",
+  "sub": "Descent of Maa Ganga to earth",
+  "link": "/temples/har-ki-pauri-haridwar/",
+  "slug": "2027-06-13-ganga-dussehra"
+ },
+ {
+  "date": "2027-06-14",
+  "type": "ekadashi",
+  "name": "Nirjala Ekadashi",
+  "hi": "निर्जला एकादशी",
+  "sub": "Shukla Ekadashi, Jyeshtha",
+  "slug": "2027-06-14-nirjala-ekadashi"
+ },
+ {
+  "date": "2027-06-15",
+  "type": "sankranti",
+  "name": "Mithuna Sankranti",
+  "hi": "मिथुन संक्रान्ति",
+  "sub": "Sun enters Mithuna",
+  "slug": "2027-06-15-mithuna-sankranti"
+ },
+ {
+  "date": "2027-06-16",
+  "type": "vrat",
+  "name": "Budh Pradosh Vrat",
+  "hi": "बुध प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2027-06-16-budh-pradosh-vrat"
+ },
+ {
+  "date": "2027-06-18",
+  "type": "purnima",
+  "name": "Jyeshtha Purnima",
+  "hi": "ज्येष्ठ पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2027-06-18-jyeshtha-purnima"
+ },
+ {
+  "date": "2027-06-30",
+  "type": "ekadashi",
+  "name": "Yogini Ekadashi",
+  "hi": "योगिनी एकादशी",
+  "sub": "Krishna Ekadashi, Ashadha",
+  "slug": "2027-06-30-yogini-ekadashi"
+ },
+ {
+  "date": "2027-07-01",
+  "type": "vrat",
+  "name": "Guru Pradosh Vrat",
+  "hi": "गुरु प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2027-07-01-guru-pradosh-vrat"
+ },
+ {
+  "date": "2027-07-02",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2027-07-02-masik-shivaratri"
+ },
+ {
+  "date": "2027-07-04",
+  "type": "amavasya",
+  "name": "Jyeshtha Amavasya",
+  "hi": "ज्येष्ठ अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2027-07-04-jyeshtha-amavasya"
+ },
+ {
+  "date": "2027-07-05",
+  "type": "festival",
+  "name": "Jagannath Rath Yatra",
+  "hi": "जगन्नाथ रथ यात्रा",
+  "sub": "Chariot festival at Puri",
+  "link": "/temples/jagannath-puri/",
+  "slug": "2027-07-05-jagannath-rath-yatra"
+ },
+ {
+  "date": "2027-07-14",
+  "type": "ekadashi",
+  "name": "Devshayani Ekadashi",
+  "hi": "देवशयनी एकादशी",
+  "sub": "Shukla Ekadashi, Ashadha",
+  "slug": "2027-07-14-devshayani-ekadashi"
+ },
+ {
+  "date": "2027-07-15",
+  "type": "vrat",
+  "name": "Guru Pradosh Vrat",
+  "hi": "गुरु प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2027-07-15-guru-pradosh-vrat"
+ },
+ {
+  "date": "2027-07-17",
+  "type": "sankranti",
+  "name": "Karka Sankranti",
+  "hi": "कर्क संक्रान्ति",
+  "sub": "Sun enters Karka",
+  "slug": "2027-07-17-karka-sankranti"
+ },
+ {
+  "date": "2027-07-18",
+  "type": "festival",
+  "name": "Guru Purnima",
+  "hi": "गुरु पूर्णिमा",
+  "sub": "Vyasa Purnima · honour your guru",
+  "link": null,
+  "slug": "2027-07-18-guru-purnima"
+ },
+ {
+  "date": "2027-07-18",
+  "type": "purnima",
+  "name": "Ashadha Purnima",
+  "hi": "आषाढ़ पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2027-07-18-ashadha-purnima"
+ },
+ {
+  "date": "2027-07-29",
+  "type": "ekadashi",
+  "name": "Kamika Ekadashi",
+  "hi": "कामिका एकादशी",
+  "sub": "Krishna Ekadashi, Shravana",
+  "slug": "2027-07-29-kamika-ekadashi"
+ },
+ {
+  "date": "2027-07-31",
+  "type": "vrat",
+  "name": "Shani Pradosh Vrat",
+  "hi": "शनि प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2027-07-31-shani-pradosh-vrat"
+ },
+ {
+  "date": "2027-07-31",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2027-07-31-masik-shivaratri"
+ },
+ {
+  "date": "2027-08-02",
+  "type": "amavasya",
+  "name": "Ashadha Amavasya",
+  "hi": "आषाढ़ अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2027-08-02-ashadha-amavasya"
+ },
+ {
+  "date": "2027-08-04",
+  "type": "festival",
+  "name": "Hariyali Teej",
+  "hi": "हरियाली तीज",
+  "sub": "Shravan Shukla Tritiya · swings and green",
+  "link": null,
+  "slug": "2027-08-04-hariyali-teej"
+ },
+ {
+  "date": "2027-08-06",
+  "type": "festival",
+  "name": "Nag Panchami",
+  "hi": "नाग पंचमी",
+  "sub": "Worship of the serpent deities",
+  "link": null,
+  "slug": "2027-08-06-nag-panchami"
+ },
+ {
+  "date": "2027-08-12",
+  "type": "ekadashi",
+  "name": "Shravana Putrada Ekadashi",
+  "hi": "श्रावण पुत्रदा एकादशी",
+  "sub": "Shukla Ekadashi, Shravana",
+  "slug": "2027-08-12-shravana-putrada-ekadashi"
+ },
+ {
+  "date": "2027-08-14",
+  "type": "vrat",
+  "name": "Shani Pradosh Vrat",
+  "hi": "शनि प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2027-08-14-shani-pradosh-vrat"
+ },
+ {
+  "date": "2027-08-17",
+  "type": "festival",
+  "name": "Raksha Bandhan",
+  "hi": "रक्षा बन्धन",
+  "sub": "Shravan Purnima · check Bhadra kaal for rakhi muhurat",
+  "link": null,
+  "slug": "2027-08-17-raksha-bandhan"
+ },
+ {
+  "date": "2027-08-17",
+  "type": "sankranti",
+  "name": "Simha Sankranti",
+  "hi": "सिंह संक्रान्ति",
+  "sub": "Sun enters Simha",
+  "slug": "2027-08-17-simha-sankranti"
+ },
+ {
+  "date": "2027-08-17",
+  "type": "purnima",
+  "name": "Shravana Purnima",
+  "hi": "श्रावण पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2027-08-17-shravana-purnima"
+ },
+ {
+  "date": "2027-08-24",
+  "type": "festival",
+  "name": "Krishna Janmashtami",
+  "hi": "श्रीकृष्ण जन्माष्टमी",
+  "sub": "Midnight birth of Shri Krishna",
+  "link": "/temples/of/krishna/",
+  "slug": "2027-08-24-krishna-janmashtami"
+ },
+ {
+  "date": "2027-08-28",
+  "type": "ekadashi",
+  "name": "Aja Ekadashi",
+  "hi": "अजा एकादशी",
+  "sub": "Krishna Ekadashi, Bhadrapada",
+  "slug": "2027-08-28-aja-ekadashi"
+ },
+ {
+  "date": "2027-08-29",
+  "type": "vrat",
+  "name": "Ravi Pradosh Vrat",
+  "hi": "रवि प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2027-08-29-ravi-pradosh-vrat"
+ },
+ {
+  "date": "2027-08-30",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2027-08-30-masik-shivaratri"
+ },
+ {
+  "date": "2027-08-31",
+  "type": "amavasya",
+  "name": "Shravana Amavasya",
+  "hi": "श्रावण अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2027-08-31-shravana-amavasya"
+ },
+ {
+  "date": "2027-09-04",
+  "type": "festival",
+  "name": "Ganesh Chaturthi",
+  "hi": "गणेश चतुर्थी",
+  "sub": "Ganeshotsav begins · 10 days",
+  "link": "/temples/of/ganesh/",
+  "slug": "2027-09-04-ganesh-chaturthi"
+ },
+ {
+  "date": "2027-09-08",
+  "type": "festival",
+  "name": "Radha Ashtami",
+  "hi": "राधा अष्टमी",
+  "sub": "Birth of Shri Radha",
+  "link": "/temples/banke-bihari/",
+  "slug": "2027-09-08-radha-ashtami"
+ },
+ {
+  "date": "2027-09-11",
+  "type": "ekadashi",
+  "name": "Parivartini Ekadashi",
+  "hi": "परिवर्तिनी एकादशी",
+  "sub": "Shukla Ekadashi, Bhadrapada",
+  "slug": "2027-09-11-parivartini-ekadashi"
+ },
+ {
+  "date": "2027-09-13",
+  "type": "vrat",
+  "name": "Som Pradosh Vrat",
+  "hi": "सोम प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2027-09-13-som-pradosh-vrat"
+ },
+ {
+  "date": "2027-09-14",
+  "type": "festival",
+  "name": "Anant Chaturdashi",
+  "hi": "अनन्त चतुर्दशी",
+  "sub": "Ganesh visarjan",
+  "link": null,
+  "slug": "2027-09-14-anant-chaturdashi"
+ },
+ {
+  "date": "2027-09-15",
+  "type": "purnima",
+  "name": "Bhadrapada Purnima",
+  "hi": "भाद्रपद पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2027-09-15-bhadrapada-purnima"
+ },
+ {
+  "date": "2027-09-17",
+  "type": "sankranti",
+  "name": "Kanya Sankranti",
+  "hi": "कन्या संक्रान्ति",
+  "sub": "Sun enters Kanya",
+  "slug": "2027-09-17-kanya-sankranti"
+ },
+ {
+  "date": "2027-09-26",
+  "type": "ekadashi",
+  "name": "Indira Ekadashi",
+  "hi": "इन्दिरा एकादशी",
+  "sub": "Krishna Ekadashi, Ashwin",
+  "slug": "2027-09-26-indira-ekadashi"
+ },
+ {
+  "date": "2027-09-27",
+  "type": "vrat",
+  "name": "Som Pradosh Vrat",
+  "hi": "सोम प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2027-09-27-som-pradosh-vrat"
+ },
+ {
+  "date": "2027-09-28",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2027-09-28-masik-shivaratri"
+ },
+ {
+  "date": "2027-09-30",
+  "type": "festival",
+  "name": "Mahalaya Amavasya (Sarva Pitru)",
+  "hi": "सर्व पितृ अमावस्या",
+  "sub": "Last day of Pitru Paksha",
+  "link": "/temples/vishnupad-gaya/",
+  "slug": "2027-09-30-mahalaya-amavasya-sarva-pitru"
+ },
+ {
+  "date": "2027-09-30",
+  "type": "festival",
+  "name": "Shardiya Navratri begins",
+  "hi": "शारदीय नवरात्रि आरम्भ",
+  "sub": "Ghatasthapana · nine nights of the Goddess",
+  "link": "/temples/of/devi/",
+  "slug": "2027-09-30-shardiya-navratri-begins"
+ },
+ {
+  "date": "2027-09-30",
+  "type": "amavasya",
+  "name": "Bhadrapada Amavasya",
+  "hi": "भाद्रपद अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2027-09-30-bhadrapada-amavasya"
+ },
+ {
+  "date": "2027-10-07",
+  "type": "festival",
+  "name": "Durga Ashtami",
+  "hi": "दुर्गा अष्टमी",
+  "sub": "Maha Ashtami · kanya pujan",
+  "link": "/temples/of/devi/",
+  "slug": "2027-10-07-durga-ashtami"
+ },
+ {
+  "date": "2027-10-09",
+  "type": "festival",
+  "name": "Dussehra (Vijayadashami)",
+  "hi": "दशहरा (विजयादशमी)",
+  "sub": "Victory of good over evil",
+  "link": null,
+  "slug": "2027-10-09-dussehra-vijayadashami"
+ },
+ {
+  "date": "2027-10-11",
+  "type": "ekadashi",
+  "name": "Papankusha Ekadashi",
+  "hi": "पापांकुशा एकादशी",
+  "sub": "Shukla Ekadashi, Ashwin",
+  "slug": "2027-10-11-papankusha-ekadashi"
+ },
+ {
+  "date": "2027-10-12",
+  "type": "vrat",
+  "name": "Bhaum Pradosh Vrat",
+  "hi": "मंगल प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2027-10-12-bhaum-pradosh-vrat"
+ },
+ {
+  "date": "2027-10-15",
+  "type": "festival",
+  "name": "Sharad Purnima",
+  "hi": "शरद पूर्णिमा",
+  "sub": "Kheer under the full moon",
+  "link": null,
+  "slug": "2027-10-15-sharad-purnima"
+ },
+ {
+  "date": "2027-10-15",
+  "type": "purnima",
+  "name": "Ashwin Purnima",
+  "hi": "आश्विन पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2027-10-15-ashwin-purnima"
+ },
+ {
+  "date": "2027-10-18",
+  "type": "sankranti",
+  "name": "Tula Sankranti",
+  "hi": "तुला संक्रान्ति",
+  "sub": "Sun enters Tula",
+  "slug": "2027-10-18-tula-sankranti"
+ },
+ {
+  "date": "2027-10-19",
+  "type": "festival",
+  "name": "Karwa Chauth",
+  "hi": "करवा चौथ",
+  "sub": "Fast for husbands · moonrise puja",
+  "link": null,
+  "slug": "2027-10-19-karwa-chauth"
+ },
+ {
+  "date": "2027-10-25",
+  "type": "ekadashi",
+  "name": "Rama Ekadashi",
+  "hi": "रमा एकादशी",
+  "sub": "Krishna Ekadashi, Kartik",
+  "slug": "2027-10-25-rama-ekadashi"
+ },
+ {
+  "date": "2027-10-27",
+  "type": "festival",
+  "name": "Dhanteras",
+  "hi": "धनतेरस",
+  "sub": "Dhanvantari and Lakshmi-Kubera puja",
+  "link": null,
+  "slug": "2027-10-27-dhanteras"
+ },
+ {
+  "date": "2027-10-27",
+  "type": "vrat",
+  "name": "Budh Pradosh Vrat",
+  "hi": "बुध प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2027-10-27-budh-pradosh-vrat"
+ },
+ {
+  "date": "2027-10-27",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2027-10-27-masik-shivaratri"
+ },
+ {
+  "date": "2027-10-29",
+  "type": "festival",
+  "name": "Diwali (Lakshmi Puja)",
+  "hi": "दीपावली (लक्ष्मी पूजा)",
+  "sub": "Lakshmi-Ganesh puja in pradosh kaal",
+  "link": "/temples/mahalaxmi-mumbai/",
+  "slug": "2027-10-29-diwali-lakshmi-puja"
+ },
+ {
+  "date": "2027-10-29",
+  "type": "amavasya",
+  "name": "Ashwin Amavasya",
+  "hi": "आश्विन अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2027-10-29-ashwin-amavasya"
+ },
+ {
+  "date": "2027-10-30",
+  "type": "festival",
+  "name": "Govardhan Puja · Annakut",
+  "hi": "गोवर्धन पूजा · अन्नकूट",
+  "sub": "Annakut offering to Shri Krishna",
+  "link": "/temples/shrinathji-nathdwara/",
+  "slug": "2027-10-30-govardhan-puja-annakut"
+ },
+ {
+  "date": "2027-10-31",
+  "type": "festival",
+  "name": "Bhai Dooj",
+  "hi": "भाई दूज",
+  "sub": "Yama Dwitiya",
+  "link": null,
+  "slug": "2027-10-31-bhai-dooj"
+ },
+ {
+  "date": "2027-11-04",
+  "type": "festival",
+  "name": "Chhath Puja",
+  "hi": "छठ पूजा",
+  "sub": "Evening arghya to the setting sun",
+  "link": null,
+  "slug": "2027-11-04-chhath-puja"
+ },
+ {
+  "date": "2027-11-10",
+  "type": "ekadashi",
+  "name": "Devutthana Ekadashi",
+  "hi": "देवउठनी एकादशी",
+  "sub": "Shukla Ekadashi, Kartik",
+  "slug": "2027-11-10-devutthana-ekadashi"
+ },
+ {
+  "date": "2027-11-11",
+  "type": "vrat",
+  "name": "Guru Pradosh Vrat",
+  "hi": "गुरु प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2027-11-11-guru-pradosh-vrat"
+ },
+ {
+  "date": "2027-11-14",
+  "type": "festival",
+  "name": "Kartik Purnima · Dev Deepawali",
+  "hi": "कार्तिक पूर्णिमा · देव दीपावली",
+  "sub": "Ganga snan, Dev Deepawali at Kashi",
+  "link": "/temples/kashi-vishwanath/",
+  "slug": "2027-11-14-kartik-purnima-dev-deepawali"
+ },
+ {
+  "date": "2027-11-14",
+  "type": "purnima",
+  "name": "Kartik Purnima",
+  "hi": "कार्तिक पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2027-11-14-kartik-purnima"
+ },
+ {
+  "date": "2027-11-17",
+  "type": "sankranti",
+  "name": "Vrishchika Sankranti",
+  "hi": "वृश्चिक संक्रान्ति",
+  "sub": "Sun enters Vrishchika",
+  "slug": "2027-11-17-vrishchika-sankranti"
+ },
+ {
+  "date": "2027-11-24",
+  "type": "ekadashi",
+  "name": "Utpanna Ekadashi",
+  "hi": "उत्पन्ना एकादशी",
+  "sub": "Krishna Ekadashi, Margashirsha",
+  "slug": "2027-11-24-utpanna-ekadashi"
+ },
+ {
+  "date": "2027-11-25",
+  "type": "vrat",
+  "name": "Guru Pradosh Vrat",
+  "hi": "गुरु प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2027-11-25-guru-pradosh-vrat"
+ },
+ {
+  "date": "2027-11-26",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2027-11-26-masik-shivaratri"
+ },
+ {
+  "date": "2027-11-28",
+  "type": "amavasya",
+  "name": "Kartik Amavasya",
+  "hi": "कार्तिक अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2027-11-28-kartik-amavasya"
+ },
+ {
+  "date": "2027-12-03",
+  "type": "festival",
+  "name": "Vivah Panchami",
+  "hi": "विवाह पंचमी",
+  "sub": "Wedding of Sita and Ram",
+  "link": "/temples/ram-raja-orchha/",
+  "slug": "2027-12-03-vivah-panchami"
+ },
+ {
+  "date": "2027-12-09",
+  "type": "festival",
+  "name": "Gita Jayanti",
+  "hi": "गीता जयन्ती",
+  "sub": "Day the Bhagavad Gita was spoken",
+  "link": "/temples/brahma-sarovar-kurukshetra/",
+  "slug": "2027-12-09-gita-jayanti"
+ },
+ {
+  "date": "2027-12-09",
+  "type": "ekadashi",
+  "name": "Mokshada Ekadashi",
+  "hi": "मोक्षदा एकादशी",
+  "sub": "Shukla Ekadashi, Margashirsha",
+  "slug": "2027-12-09-mokshada-ekadashi"
+ },
+ {
+  "date": "2027-12-11",
+  "type": "vrat",
+  "name": "Shani Pradosh Vrat",
+  "hi": "शनि प्रदोष व्रत",
+  "sub": "Shukla Trayodashi · evening Shiva puja",
+  "slug": "2027-12-11-shani-pradosh-vrat"
+ },
+ {
+  "date": "2027-12-13",
+  "type": "festival",
+  "name": "Dattatreya Jayanti",
+  "hi": "दत्तात्रेय जयन्ती",
+  "sub": "Birth of Lord Dattatreya",
+  "link": null,
+  "slug": "2027-12-13-dattatreya-jayanti"
+ },
+ {
+  "date": "2027-12-13",
+  "type": "purnima",
+  "name": "Margashirsha Purnima",
+  "hi": "मार्गशीर्ष पूर्णिमा",
+  "sub": "Full moon · Satyanarayan katha, snan & daan",
+  "slug": "2027-12-13-margashirsha-purnima"
+ },
+ {
+  "date": "2027-12-16",
+  "type": "sankranti",
+  "name": "Dhanu Sankranti",
+  "hi": "धनु संक्रान्ति",
+  "sub": "Sun enters Dhanu",
+  "slug": "2027-12-16-dhanu-sankranti"
+ },
+ {
+  "date": "2027-12-23",
+  "type": "ekadashi",
+  "name": "Saphala Ekadashi",
+  "hi": "सफला एकादशी",
+  "sub": "Krishna Ekadashi, Paush",
+  "slug": "2027-12-23-saphala-ekadashi"
+ },
+ {
+  "date": "2027-12-25",
+  "type": "vrat",
+  "name": "Shani Pradosh Vrat",
+  "hi": "शनि प्रदोष व्रत",
+  "sub": "Krishna Trayodashi · evening Shiva puja",
+  "slug": "2027-12-25-shani-pradosh-vrat"
+ },
+ {
+  "date": "2027-12-25",
+  "type": "vrat",
+  "name": "Masik Shivaratri",
+  "hi": "मासिक शिवरात्रि",
+  "sub": "Krishna Chaturdashi · night worship of Shiva",
+  "slug": "2027-12-25-masik-shivaratri"
+ },
+ {
+  "date": "2027-12-27",
+  "type": "amavasya",
+  "name": "Margashirsha Amavasya",
+  "hi": "मार्गशीर्ष अमावस्या",
+  "sub": "New moon · tarpan for ancestors",
+  "slug": "2027-12-27-margashirsha-amavasya"
+ }
+]

@@ -1,0 +1,58 @@
+---
+import Base from '../../layouts/Base.astro';
+import EventCard from '../../components/EventCard.astro';
+import { events, hasPage, longDate, pageUrl } from '../../lib/calendar';
+import info from '../../data/festival-info.json';
+export async function getStaticPaths() {
+  return events.filter(hasPage).map((e) => ({ params: { slug: e.slug }, props: { e } }));
+}
+const { e } = Astro.props;
+const yr = e.date.slice(0, 4);
+const dupYear = events.some((x) => x !== e && x.name === e.name && x.date.slice(0, 4) === yr);
+const label = dupYear ? `${e.name} (${longDate(e.date).split(' ').slice(2).join(' ')})` : `${e.name} ${yr}`;
+const i = info[e.name] ?? (e.type === 'ekadashi' ? info._ekadashi : null);
+const others = events.filter((x) => x.name === e.name && x.slug !== e.slug);
+const idx = events.indexOf(e);
+const around = events.slice(Math.max(0, idx - 3), idx + 5).filter((x) => x !== e && x.type !== 'vrat').slice(0, 6);
+const faqs = [
+  { q: `When is ${e.name} in ${yr}?`, a: `${e.name} is on ${longDate(e.date)}. ${e.sub}.` },
+  ...(others.length ? [{ q: `When is ${e.name} next year?`, a: others.map((o) => `${longDate(o.date)}`).join('; ') + '.' }] : []),
+  ...(e.type === 'ekadashi' ? [{ q: `When should the ${e.name} fast be broken?`, a: 'The fast is broken (parana) on the next morning, after sunrise and within Dwadashi tithi. Avoid breaking it during Hari Vasara, the first quarter of Dwadashi.' }] : []),
+];
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'Event', name: label, alternateName: e.hi, startDate: e.date, endDate: e.date, eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/MixedEventAttendanceMode', description: i?.about ?? e.sub, location: { '@type': 'Place', name: 'India', address: { '@type': 'PostalAddress', addressCountry: 'IN' } }, organizer: { '@type': 'Organization', name: 'ArtiGhar', url: 'https://artighar.com/' } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+const gcal = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(e.name)}&dates=${e.date.replace(/-/g, '')}/${new Date(Date.parse(e.date) + 864e5).toISOString().slice(0, 10).replace(/-/g, '')}&details=${encodeURIComponent(e.sub + ' — artighar.com' + pageUrl(e))}`;
+---
+<Base title={`${label}: Date, Tithi & Significance`} description={`${e.name} ${yr} is on ${longDate(e.date)}. ${e.sub}. ${i ? i.about.slice(0, 80) : ''}`} active="calendar">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="page-hero">
+    <div class="wrap" style="max-width:860px">
+      <p class="small muted" style="margin:0 0 12px"><a href="/">Home</a> › <a href="/calendar/">Calendar</a> › {e.name} {yr}</p>
+      <p class="eyebrow">{e.type === 'ekadashi' ? 'Ekadashi vrat' : 'Festival'} · {yr}</p>
+      <h1>{label}</h1>
+      <p class="hi" style="font-size:24px;margin:2px 0 14px">{e.hi}</p>
+      <div class="date-hero"><span class="ev-date big"><b>{new Date(e.date + 'T00:00:00Z').getUTCDate()}</b><small>{longDate(e.date).split(', ')[1].split(' ')[1]}</small></span>
+        <div><p style="margin:0;font-weight:600;font-size:19px">{longDate(e.date)}</p><p class="muted" style="margin:2px 0 10px">{e.sub}</p>
+          <a class="btn ghost" href={gcal} target="_blank" rel="noopener">Add to Google Calendar</a></div></div>
+    </div>
+  </section>
+  <div class="wrap section" style="max-width:860px">
+    {i && <>
+      <h2>About {e.name}</h2>
+      <p style="font-size:17px">{i.about}</p>
+      <h2 style="margin-top:28px">How it is observed</h2>
+      <ul class="observe">{i.observe.map((o) => <li>{o}</li>)}</ul>
+    </>}
+    {e.link && <p style="margin-top:20px"><a class="btn" href={e.link}>Related temples & darshan →</a></p>}
+    <h2 style="margin-top:32px">Frequently asked questions</h2>
+    {faqs.map((f) => <details class="faq" open><summary>{f.q}</summary><p>{f.a}</p></details>)}
+    {around.length > 0 && <>
+      <h2 style="margin-top:32px">Around the same time</h2>
+      <div class="ev-grid">{around.map((x) => <EventCard e={x} compact />)}</div>
+    </>}
+    <p style="margin-top:28px"><a href="/calendar/">← Full festival & vrat calendar</a></p>
+    <p class="small muted">Date worked out for New Delhi. Regional and Vaishnava calendars can differ by a day.</p>
+  </div>
+</Base>

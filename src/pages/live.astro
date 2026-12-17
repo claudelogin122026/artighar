@@ -1,0 +1,69 @@
+---
+import Base from '../layouts/Base.astro';
+import { publishedTemples } from '../lib/aartis';
+import yatras from '../data/yatras.json';
+const all = await publishedTemples();
+const live = all.filter((t) => t.data.youtube_channel_id || t.data.youtube_video_id || t.data.official_live_url);
+const groupOf = (t) => {
+  const y = yatras.find((y) => y.slug !== 'divya-desam' && y.temples.includes(t.id));
+  if (y) return y.slug === '12-jyotirlinga' ? 'Jyotirlinga' : y.slug.includes('char-dham') ? 'Char Dham' : y.slug === 'shakti-peeth' ? 'Mata & Shakti Peeth' : 'Tirth';
+  return { 'Devi Maa': 'Mata & Shakti Peeth', Krishna: 'Shri Krishna', Hanuman: 'Hanuman & Balaji', Shiva: 'Shiva', Ganesh: 'Ganesh', 'Sai Baba': 'Sai Baba', Ram: 'Shri Ram', Vishnu: 'Vishnu' }[t.data.deity] ?? 'Temples';
+};
+const thumb = (t) => t.data.youtube_video_id ? `https://i.ytimg.com/vi/${t.data.youtube_video_id}/hqdefault.jpg` : t.data.cover;
+const groups = [...new Set(live.map(groupOf))];
+---
+<Base title="Live Darshan Today: Watch Temple Aarti Live Online" description={`Watch live darshan and aarti online from ${live.length} temples' official streams: Somnath, Kashi Vishwanath, Shrinathji, Salasar Balaji, Govind Dev Ji and more.`} active="live">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow">Darshan from anywhere · घर बैठे दर्शन</p>
+      <h1>Live darshan</h1>
+      <p class="hi" style="font-size:22px;margin:2px 0 10px">लाइव दर्शन</p>
+      <p class="muted" style="max-width:720px;margin:0">Every stream here comes from the temple's own official YouTube channel or website. Status updates every few minutes: <span class="lv-dot on"></span> live now, <span class="lv-dot"></span> recent darshan.</p>
+      <div class="chips" style="margin-top:16px" data-lfilter>
+        <button type="button" class="chip" aria-pressed="true" data-v="">All <span class="muted" style="margin-left:6px">{live.length}</span></button>
+        <button type="button" class="chip" aria-pressed="false" data-v="__live">● Live now</button>
+        {groups.map((g) => <button type="button" class="chip" aria-pressed="false" data-v={g}>{g}</button>)}
+      </div>
+    </div>
+  </section>
+  <div class="wrap section">
+    <div class="lv-grid">
+      {live.map((t) => (
+        <a class="lv-card" href={`/temples/${t.id}/`} data-group={groupOf(t)} data-channel={t.data.youtube_channel_id || undefined} data-video={t.data.youtube_video_id || undefined}>
+          <span class="lv-thumb" style={thumb(t) ? `background-image:url('${thumb(t)}')` : ''}>
+            <span class="lv-badge" data-lv-badge>{t.data.youtube_video_id ? '● Live stream' : t.data.youtube_channel_id ? 'Checking…' : 'Official website'}</span>
+            <span class="lv-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+          </span>
+          <span class="lv-body">
+            <span class="lv-group">{groupOf(t)}</span>
+            <b>{t.data.name}</b>
+            {t.data.name_hi && <span class="hi" style="font-size:15px">{t.data.name_hi}</span>}
+            <span class="small muted">📍 {t.data.city}, {t.data.state}</span>
+            <span class="lv-src">✓ {t.data.youtube_channel_id || t.data.youtube_video_id ? 'Official YouTube' : 'Official website'}</span>
+          </span>
+        </a>
+      ))}
+    </div>
+    <p id="lv-none" class="muted" hidden>No temple is streaming live right now. Recent darshan videos are still available on every temple page.</p>
+    <div class="card" style="padding:22px;margin-top:32px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between">
+      <div><h3 style="font-size:20px">Represent a temple with a live stream?</h3><p class="muted" style="margin:4px 0 0">Send us your official channel and we'll add your darshan here.</p></div>
+      <a class="btn ghost" href="/contact/">Contact us</a>
+    </div>
+  </div>
+  <script is:inline>
+    (function () {
+      var cards = [].slice.call(document.querySelectorAll('.lv-card')), filter = '';
+      function apply() { var any = false; cards.forEach(function (c) { var ok = !filter || (filter === '__live' ? c.classList.contains('is-live') : c.dataset.group === filter); c.hidden = !ok; if (ok) any = true; }); document.getElementById('lv-none').hidden = any; }
+      document.querySelector('[data-lfilter]').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; filter = b.dataset.v; this.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); apply(); });
+      cards.forEach(function (c) { if (c.dataset.video) c.classList.add('is-live'); });
+      var q = cards.filter(function (c) { return c.dataset.channel && !c.dataset.video; });
+      (function next() { var c = q.shift(); if (!c) return apply();
+        fetch('/api/live?channel=' + c.dataset.channel).then(function (r) { return r.json(); }).then(function (j) {
+          var b = c.querySelector('[data-lv-badge]');
+          if (j && j.videoId) { c.querySelector('.lv-thumb').style.backgroundImage = "url('https://i.ytimg.com/vi/" + j.videoId + "/hqdefault.jpg')"; }
+          if (j && j.live) { c.classList.add('is-live'); b.textContent = '● Live now'; } else { b.textContent = 'Recent darshan'; b.classList.add('off'); }
+        }).catch(function () { c.querySelector('[data-lv-badge]').textContent = 'Watch'; }).then(next);
+      })();
+    })();
+  </script>
+</Base>

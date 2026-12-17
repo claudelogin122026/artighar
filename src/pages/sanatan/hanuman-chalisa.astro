@@ -1,0 +1,38 @@
+---
+import Base from '../../layouts/Base.astro';
+import m from '../../data/mantras.json';
+const c = m.chalisa;
+let n = 0;
+const ld = [{ '@context': 'https://schema.org', '@type': 'CreativeWork', name: 'Shri Hanuman Chalisa', alternateName: 'श्री हनुमान चालीसा', author: { '@type': 'Person', name: 'Goswami Tulsidas' }, inLanguage: 'hi', description: c.en },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'Who wrote the Hanuman Chalisa?', acceptedAnswer: { '@type': 'Answer', text: 'The Hanuman Chalisa was written by Goswami Tulsidas, the 16th-century poet-saint who also wrote the Ramcharitmanas. It is in Awadhi, a dialect of Hindi.' } },
+    { '@type': 'Question', name: 'How many verses are in the Hanuman Chalisa?', acceptedAnswer: { '@type': 'Answer', text: 'It has 40 chaupais (quatrain verses), which give it the name Chalisa, framed by two dohas at the beginning and one at the end.' } },
+    { '@type': 'Question', name: 'When should the Hanuman Chalisa be recited?', acceptedAnswer: { '@type': 'Answer', text: c.how } } ] }];
+---
+<Base title="Hanuman Chalisa Lyrics in Hindi with Meaning | हनुमान चालीसा" description="Shri Hanuman Chalisa by Goswami Tulsidas — full lyrics in Hindi with English transliteration, meaning and when to recite it." active="sanatan">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="page-hero">
+    <div class="wrap" style="max-width:860px">
+      <p class="small muted" style="margin:0 0 12px"><a href="/">Home</a> › <a href="/sanatan/mantras/">Mantra & Chalisa</a> › Hanuman Chalisa</p>
+      <h1>Shri Hanuman Chalisa</h1>
+      <p class="hi" style="font-size:28px;margin:4px 0 10px">श्री हनुमान चालीसा</p>
+      <p class="muted" style="margin:0">{c.source}</p>
+    </div>
+  </section>
+  <article class="wrap section" style="max-width:860px">
+    <p style="font-size:17px">{c.en}</p>
+    <div class="chalisa">
+      {c.blocks.map((b) => (
+        <section class={`ch-${b.kind.toLowerCase()}`}>
+          <p class="eyebrow">{b.kind === 'Doha' ? 'दोहा · Doha' : 'चौपाई · Chaupai'}</p>
+          {b.kind === 'Doha'
+            ? <div class="ch-doha-box">{b.lines.map((l) => <p><span class="ch-hi" lang="hi">{l.hi}</span><span class="ch-ro">{l.ro}</span></p>)}</div>
+            : <ol class="ch-list">{b.lines.map((l) => <li><span class="ch-hi" lang="hi">{l.hi}</span><span class="ch-ro">{l.ro}</span></li>)}</ol>}
+        </section>
+      ))}
+    </div>
+    <h2 style="margin-top:32px">When to recite</h2>
+    <p>{c.how}</p>
+    <p><a class="btn ghost" href="/temples/of/hanuman/">Hanuman temples with live darshan →</a></p>
+  </article>
+</Base>
