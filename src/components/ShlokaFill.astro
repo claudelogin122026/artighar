@@ -1,0 +1,75 @@
+---
+// Fills spare space at the bottom of a card with a shloka suited to the time of day (IST).
+// Shown only when it fits, so it never makes the card taller.
+const S = {
+  morning: [
+    ['कराग्रे वसते लक्ष्मीः करमध्ये सरस्वती।\nकरमूले तु गोविन्दः प्रभाते करदर्शनम्॥', 'Lakshmi dwells at the fingertips, Saraswati in the palm, Govinda at the base of the hand — look at your hands at dawn.', 'Prabhata shloka'],
+    ['समुद्रवसने देवि पर्वतस्तनमण्डिते।\nविष्णुपत्नि नमस्तुभ्यं पादस्पर्शं क्षमस्व मे॥', 'O Mother Earth, clothed by the oceans and adorned with mountains, consort of Vishnu — I bow to you; forgive me for touching you with my feet.', 'Bhoomi vandana, on rising'],
+    ['ॐ भूर्भुवः स्वः। तत्सवितुर्वरेण्यं\nभर्गो देवस्य धीमहि। धियो यो नः प्रचोदयात्॥', 'We meditate on the radiance of the divine Savitr; may it inspire our minds.', 'Gayatri mantra · Rig Veda 3.62.10'],
+  ],
+  day: [
+    ['कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥', 'You have a right to your actions, never to their fruits; do not act for the fruits, nor cling to inaction.', 'Bhagavad Gita 2.47'],
+    ['त्वमेव माता च पिता त्वमेव त्वमेव बन्धुश्च सखा त्वमेव।\nत्वमेव विद्या द्रविणं त्वमेव त्वमेव सर्वं मम देव देव॥', 'You are my mother and father, my kin and friend, my knowledge and wealth — You are my everything, O God of gods.', 'Traditional prayer'],
+    ['वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥', 'O Ganesha, mighty and radiant as a crore suns, remove the obstacles from all my work, always.', 'Ganesha vandana'],
+  ],
+  evening: [
+    ['शुभं करोति कल्याणम् आरोग्यं धनसम्पदा।\nशत्रुबुद्धिविनाशाय दीपज्योतिर्नमोऽस्तु ते॥', 'Salutations to the lamp\'s flame, which brings auspiciousness, well-being, health and prosperity, and destroys hostile thoughts.', 'Sandhya deep shloka'],
+    ['दीपज्योतिः परब्रह्म दीपज्योतिर्जनार्दनः।\nदीपो हरतु मे पापं दीपज्योतिर्नमोऽस्तु ते॥', 'The lamp\'s light is the Supreme, the light is Janardana; may the lamp remove my faults — salutations to its flame.', 'Sandhya deep shloka'],
+    ['या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता।\nनमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥', 'To the Goddess who dwells in all beings as power — salutations again and again.', 'Devi Mahatmya, chapter 5'],
+  ],
+  night: [
+    ['कर्पूरगौरं करुणावतारं संसारसारं भुजगेन्द्रहारम्।\nसदा वसन्तं हृदयारविन्दे भवं भवानीसहितं नमामि॥', 'I bow to Shiva, white as camphor, compassion embodied, who dwells forever in the lotus of the heart with Bhavani.', 'Sung at the end of every aarti'],
+    ['करचरणकृतं वाक्कायजं कर्मजं वा\nश्रवणनयनजं वा मानसं वापराधम्।\nविहितमविहितं वा सर्वमेतत्क्षमस्व\nजय जय करुणाब्धे श्रीमहादेव शम्भो॥', 'Forgive every fault of hand, foot, speech, body, ear, eye or mind, done or left undone — glory to You, ocean of mercy, Mahadeva Shambhu.', 'Shiva aparadha kshamapana · bedtime prayer'],
+    ['ॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते।\nपूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते॥', 'That is whole, this is whole; from the whole the whole arises. Taking the whole from the whole, the whole remains.', 'Isha Upanishad, shanti mantra'],
+  ],
+};
+---
+<figure class="shloka-fill" data-shlokas={JSON.stringify(S)} hidden>
+  <p class="sf-label">श्लोक · <span data-sf-slot>Shloka</span></p>
+  <blockquote class="sf-sa" lang="sa" data-sf-sa></blockquote>
+  <figcaption><span class="sf-en" data-sf-en></span><span class="sf-src" data-sf-src></span></figcaption>
+</figure>
+<script is:inline>
+(function () {
+  document.querySelectorAll('.shloka-fill').forEach(function (box) {
+    var S = JSON.parse(box.dataset.shlokas), card = box.parentElement, i = 0, timer;
+    var LBL = { morning: 'प्रातः स्मरण · Morning', day: 'दिन का श्लोक · Daytime', evening: 'सन्ध्या · Evening', night: 'शयन · Night' };
+    function slot() { var h = new Date(Date.now() + 330 * 60000).getUTCHours(); return h >= 4 && h < 11 ? 'morning' : h < 16 ? 'day' : h < 20 ? 'evening' : 'night'; }
+    function render() {
+      var s = slot(), list = S[s]; var x = list[i % list.length];
+      box.querySelector('[data-sf-slot]').textContent = LBL[s];
+      box.querySelector('[data-sf-sa]').innerHTML = x[0].split('\n').join('<br>');
+      box.querySelector('[data-sf-en]').textContent = x[1];
+      box.querySelector('[data-sf-src]').textContent = x[2];
+    }
+    function free() {
+      // space between the last visible child (other than this box) and the card's bottom padding
+      box.hidden = true;
+      var kids = [].slice.call(card.querySelectorAll(':scope > *')).filter(function (k) { return k !== box && k.offsetParent; });
+      var last = kids.reduce(function (m, k) { return Math.max(m, k.getBoundingClientRect().bottom); }, card.getBoundingClientRect().top);
+      var pad = parseFloat(getComputedStyle(card).paddingBottom) || 0;
+      return card.getBoundingClientRect().bottom - pad - last;
+    }
+    function fit() {
+      var room = free(); if (room < 120) { box.hidden = true; return; }
+      render(); box.hidden = false; box.style.maxHeight = (room - 12) + 'px';
+      if (box.scrollHeight > room - 12) { box.classList.add('sf-compact'); if (box.scrollHeight > room - 12) box.hidden = true; } else box.classList.remove('sf-compact');
+    }
+    function cycle() { box.classList.add('sf-fade'); setTimeout(function () { i++; fit(); box.classList.remove('sf-fade'); }, 400); }
+    fit(); window.addEventListener('resize', fit);
+    setTimeout(fit, 1500); setTimeout(fit, 4000); // after live rows and tithi box settle
+    clearInterval(timer); timer = setInterval(cycle, 12000);
+  });
+})();
+</script>
+<style is:global>
+  .shloka-fill { margin: auto 0 0; padding: 16px 18px; border-radius: 16px; background: linear-gradient(160deg, var(--glow), var(--soft)); border: 1px solid var(--line-2); text-align: center; overflow: hidden; transition: opacity .4s; }
+  .shloka-fill.sf-fade { opacity: 0; }
+  .sf-label { margin: 0 0 6px; font-size: 12.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+  .sf-sa { margin: 0; font-family: var(--font-hi); font-size: 19px; line-height: 1.65; color: var(--text); }
+  .shloka-fill figcaption { margin-top: 8px; }
+  .sf-en { display: block; font-size: 14px; color: var(--muted); line-height: 1.45; }
+  .sf-src { display: block; margin-top: 4px; font-size: 12px; color: var(--accent); font-weight: 600; }
+  .sf-compact .sf-en { display: none; }
+  .sf-compact .sf-sa { font-size: 17px; }
+</style>

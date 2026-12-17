@@ -9,6 +9,11 @@ const NAK = ['अश्विनी','भरणी','कृत्तिका','
 const VAR = ['रविवार','सोमवार','मंगलवार','बुधवार','गुरुवार','शुक्रवार','शनिवार'];
 const VAR_EN = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 const MON_HI = ['जनवरी','फ़रवरी','मार्च','अप्रैल','मई','जून','जुलाई','अगस्त','सितंबर','अक्टूबर','नवंबर','दिसंबर'];
+const YOGA = ['विष्कम्भ','प्रीति','आयुष्मान','सौभाग्य','शोभन','अतिगण्ड','सुकर्मा','धृति','शूल','गण्ड','वृद्धि','ध्रुव','व्याघात','हर्षण','वज्र','सिद्धि','व्यतीपात','वरीयान','परिघ','शिव','सिद्ध','साध्य','शुभ','शुक्ल','ब्रह्म','ऐन्द्र','वैधृति'];
+const YOGA_EN = ['Vishkambha','Priti','Ayushman','Saubhagya','Shobhana','Atiganda','Sukarma','Dhriti','Shula','Ganda','Vriddhi','Dhruva','Vyaghata','Harshana','Vajra','Siddhi','Vyatipata','Variyan','Parigha','Shiva','Siddha','Sadhya','Shubha','Shukla','Brahma','Indra','Vaidhriti'];
+const KAR = ['बव','बालव','कौलव','तैतिल','गर','वणिज','विष्टि'], KAR_EN = ['Bava','Balava','Kaulava','Taitila','Garaja','Vanija','Vishti'];
+const karana = (ph) => { const k = Math.floor(ph / 6); if (k === 0) return ['किंस्तुघ्न', 'Kimstughna']; if (k >= 57) return [['शकुनि','चतुष्पद','नाग'][k - 57], ['Shakuni','Chatushpada','Naga'][k - 57]]; return [KAR[(k - 1) % 7], KAR_EN[(k - 1) % 7]]; };
+const NAK_EN = ['Ashwini','Bharani','Krittika','Rohini','Mrigashira','Ardra','Punarvasu','Pushya','Ashlesha','Magha','Purva Phalguni','Uttara Phalguni','Hasta','Chitra','Swati','Vishakha','Anuradha','Jyeshtha','Mula','Purva Ashadha','Uttara Ashadha','Shravana','Dhanishtha','Shatabhisha','Purva Bhadrapada','Uttara Bhadrapada','Revati'];
 const IST = 330 * 60000;
 const delhi = new A.Observer(28.6139, 77.209, 216);
 
@@ -54,12 +59,20 @@ export function panchang(dateStr) {
   const nakI = Math.floor((((moonLon(sunrise) - ayanamsa(sunrise)) % 360) + 360) % 360 / (360 / 27));
   const wd = new Date(Date.UTC(y, mo - 1, da)).getUTCDay();
   const t = name(ti);
+  const sid = (x) => ((x % 360) + 360) % 360;
+  const yI = Math.floor(sid(sunLon(sunrise) - ayanamsa(sunrise) + moonLon(sunrise) - ayanamsa(sunrise)) / (360 / 27));
+  const kr = karana(phase(sunrise));
+  const dl = sunset - sunrise, part = dl / 8;
+  const seg = (k) => `${istParts(new Date(sunrise.getTime() + (k - 1) * part)).time} – ${istParts(new Date(sunrise.getTime() + k * part)).time}`;
+  const RAHU = [8, 2, 7, 5, 6, 4, 3], YAMA = [5, 4, 3, 2, 1, 7, 6], GULI = [7, 6, 5, 4, 3, 2, 1];
+  const abhijit = `${istParts(new Date(sunrise.getTime() + dl * 7 / 15)).time} – ${istParts(new Date(sunrise.getTime() + dl * 8 / 15)).time}`;
   return {
     date: dateStr,
     dateHi: `${VAR[wd]}, ${da} ${MON_HI[mo - 1]} ${y}`, weekday: VAR_EN[wd],
     tithi: t.hi, tithiEn: t.en, paksha: shukla ? 'शुक्ल' : 'कृष्ण', pakshaEn: shukla ? 'Shukla' : 'Krishna',
     month: MONTH[purnimanta], monthEn: MONTH_EN[purnimanta], amantaMonth: MONTH[amanta],
-    samvat: vs, nakshatra: NAK[nakI],
+    samvat: vs, nakshatra: NAK[nakI], nakshatraEn: NAK_EN[nakI], yoga: YOGA[yI], yogaEn: YOGA_EN[yI], karana: kr[0], karanaEn: kr[1],
+    rahukaal: seg(RAHU[wd]), yamaganda: seg(YAMA[wd]), gulika: seg(GULI[wd]), abhijit,
     sunrise: istParts(sunrise).time, sunset: istParts(sunset).time,
     spans: [cur, nxt].map((s) => ({ name: name(s.i).hi, nameEn: name(s.i).en, from: fmtHi(s.start), to: fmtHi(s.end) })),
   };

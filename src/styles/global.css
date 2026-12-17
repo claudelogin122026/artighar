@@ -446,3 +446,31 @@ html[data-mode="dark"] .lv-src{color:#8FD694}
 @media (max-width:1100px){.s-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.s-grid{grid-template-columns:1fr}}
 .hero-side .hero-fill{flex:1}
+.dl-table{border:1px solid var(--line-2);border-radius:20px;overflow:hidden;background:var(--bg)}
+.dl-row{display:grid;grid-template-columns:140px minmax(0,1.2fr) minmax(0,1.4fr);gap:16px;padding:12px 18px;border-top:1px solid var(--line-2);align-items:center}
+.dl-row:first-child{border-top:0}
+.dl-head{background:var(--soft);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.dl-row small{display:block;color:var(--muted);font-size:13.5px}
+.dl-date b{font-family:var(--serif);font-size:18px;color:var(--accent)}
+.dl-row.past{opacity:.55}
+.dl-row.next{background:var(--glow)}
+@media (max-width:640px){.dl-row{grid-template-columns:96px 1fr}.dl-row>span:nth-child(3){grid-column:2;font-size:14px}.dl-head>span:nth-child(3){display:none}}
+.pc-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px}
+.pc-card{padding:22px 24px}
+.pc-card h2{font-family:var(--font-hi);font-size:24px;margin-bottom:10px}
+.pc-card h2 .muted{font-family:var(--serif);font-size:18px}
+.pc-dl{margin:0;display:grid}
+.pc-dl>div{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line-2)}
+.pc-dl>div:first-child{border-top:0}
+.pc-dl dt{font-weight:600;color:var(--muted);font-family:var(--font-hi);font-size:17px}
+.pc-dl dt small{display:block;font-family:var(--font-body);font-size:12.5px;font-weight:500}
+.pc-dl dd{margin:0;font-family:var(--font-hi);font-size:18px}
+.pc-dl dd small{display:block;font-family:var(--font-body);font-size:13px;color:var(--muted)}
+.pc-abhijit dd b{color:#2E7D32}.pc-rahukaal dd b{color:#B3261E}
+html[data-mode="dark"] .pc-abhijit dd b{color:#8FD694} html[data-mode="dark"] .pc-rahukaal dd b{color:#FF8A80}
+.pc-spans{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-family:var(--font-hi)}
+.pc-spans p{margin:4px 0}
+.pc-pick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.pc-pick input{font:inherit;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text)}
+@media (max-width:860px){.pc-grid{grid-template-columns:1fr}.pc-dl>div{grid-template-columns:120px 1fr}}
+.hero-side .hero-fill{display:flex;flex-direction:column}

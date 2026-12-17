@@ -6,6 +6,7 @@ import deityPages from '../data/deities.json';
 import Wave from '../components/Wave.astro';
 import LiveCarousel from '../components/LiveCarousel.astro';
 import TithiBox from '../components/TithiBox.astro';
+import ShlokaFill from '../components/ShlokaFill.astro';
 import Diya from '../components/Diya.astro';
 import Ornament from '../components/Ornament.astro';
 import Icon from '../components/Icon.astro';
@@ -81,6 +82,7 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
             {aartis.map((a) => <AartiRow a={a} />)}
             <p class="none-left muted" hidden>That's all for today. Tomorrow begins with the dawn aartis. <a href="/schedule/">See the schedule</a></p>
           </div>
+          <ShlokaFill />
         </div>
       </div>
     </div>

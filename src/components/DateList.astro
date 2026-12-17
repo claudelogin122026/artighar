@@ -1,0 +1,53 @@
+---
+import Base from '../layouts/Base.astro';
+import { events, longDate, parts, hasPage, pageUrl } from '../lib/calendar';
+import lists from '../data/date-lists.json';
+const { kind, year } = Astro.props;
+const L = lists[kind];
+const rows = events.filter((e) => e.date.startsWith(String(year)) && (L.filter === 'pradosh' ? /Pradosh/.test(e.name) : e.type === L.filter));
+const years = [...new Set(events.map((e) => e.date.slice(0, 4)))];
+const title = `${L.title} ${year} Dates List`;
+const faqs = [
+  { q: `How many ${L.title === 'Hindu Festivals' ? 'major festivals are' : L.title + ' dates are'} there in ${year}?`, a: `There are ${rows.length} in ${year}: from ${rows[0] ? rows[0].name + ' on ' + longDate(rows[0].date) : ''} to ${rows.at(-1) ? rows.at(-1).name + ' on ' + longDate(rows.at(-1).date) : ''}.` },
+  ...L.faq.map(([q, a]) => ({ q, a })),
+];
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: title, itemListElement: rows.map((e, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Event', name: `${e.name} ${year}`, startDate: e.date, endDate: e.date, eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/MixedEventAttendanceMode', location: { '@type': 'Place', name: 'India', address: { '@type': 'PostalAddress', addressCountry: 'IN' } }, description: e.sub } })) },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+const desc = `${L.title} ${year} list with all ${rows.length} dates, day and tithi: ${rows.slice(0, 3).map((e) => `${e.name} (${parts(e.date).day} ${parts(e.date).mon})`).join(', ')} and more. Dates for India (New Delhi).`;
+---
+<Base title={title} description={desc} active="calendar">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="small muted" style="margin:0 0 12px"><a href="/">Home</a> › <a href="/calendar/">Calendar</a> › {L.title} {year}</p>
+      <p class="eyebrow">Panchang · पंचांग</p>
+      <h1>{L.title} {year}: all dates</h1>
+      <p class="hi" style="font-size:22px;margin:2px 0 10px">{L.hi} {year} — पूरी सूची</p>
+      <p class="muted" style="max-width:780px;margin:0 0 6px">{L.intro}</p>
+      <p class="hi" lang="hi" style="max-width:780px;margin:0;font-size:17px">{L.intro_hi}</p>
+      <div class="chips" style="margin-top:14px">{years.map((y) => <a class="chip" href={`/${kind}/${y}/`} aria-pressed={String(y) === String(year) ? 'true' : 'false'}>{L.title} {y}</a>)}</div>
+    </div>
+  </section>
+  <div class="wrap section" style="max-width:1000px">
+    <div class="dl-table" role="table" aria-label={title}>
+      <div class="dl-row dl-head" role="row"><span role="columnheader">Date</span><span role="columnheader">{L.title === 'Hindu Festivals' ? 'Festival' : 'Name'}</span><span role="columnheader">Details</span></div>
+      {rows.map((e) => { const p = parts(e.date); const href = hasPage(e) ? pageUrl(e) : e.link; return (
+        <div class="dl-row" role="row" data-date={e.date}>
+          <span role="cell" class="dl-date"><b>{p.day} {p.mon}</b><small>{p.weekday}</small></span>
+          <span role="cell">{href ? <a href={href}><b>{e.name}</b></a> : <b>{e.name}</b>}<small class="hi" lang="hi">{e.hi}</small></span>
+          <span role="cell" class="muted">{e.sub}</span>
+        </div>); })}
+    </div>
+    <h2 style="margin-top:36px">Frequently asked questions</h2>
+    {faqs.map((f) => <details class="faq" open><summary>{f.q}</summary><p>{f.a}</p></details>)}
+    <h2 style="margin-top:32px">More date lists</h2>
+    <div class="chips" style="margin-top:12px">{Object.entries(lists).filter(([k]) => k !== kind).map(([k, x]) => <a class="chip" href={`/${k}/${year}/`}>{x.title} {year}</a>)}<a class="chip" href="/calendar/">Full calendar</a><a class="chip" href="/panchang/">Aaj ka Panchang</a></div>
+    <p class="small muted" style="margin-top:24px">Dates are calculated for New Delhi from the positions of the sun and moon. Local and Vaishnava calendars can differ by a day.</p>
+  </div>
+  <script is:inline>
+    (function () { var t = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10), done = false;
+      document.querySelectorAll('.dl-row[data-date]').forEach(function (r) { if (r.dataset.date < t) r.classList.add('past'); else if (!done) { r.classList.add('next'); done = true; } }); })();
+  </script>
+</Base>

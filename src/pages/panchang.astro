@@ -1,0 +1,88 @@
+---
+import Base from '../layouts/Base.astro';
+import EventCard from '../components/EventCard.astro';
+import { panchang } from '../lib/panchang.mjs';
+import { events } from '../lib/calendar';
+const today = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10);
+const p = panchang(today);
+const upcoming = events.filter((e) => e.date >= today && e.type !== 'vrat').slice(0, 8);
+const rows = [
+  ['tithi', 'तिथि', 'Tithi', (x) => `${x.paksha} ${x.tithi}`, (x) => `${x.pakshaEn} ${x.tithiEn}`],
+  ['nakshatra', 'नक्षत्र', 'Nakshatra', (x) => x.nakshatra, (x) => x.nakshatraEn],
+  ['yoga', 'योग', 'Yoga', (x) => x.yoga, (x) => x.yogaEn],
+  ['karana', 'करण', 'Karana', (x) => x.karana, (x) => x.karanaEn],
+  ['month', 'मास', 'Month', (x) => `${x.month} (पूर्णिमान्त) · ${x.amantaMonth} (अमान्त)`, (x) => x.monthEn],
+  ['samvat', 'संवत्', 'Samvat', (x) => `विक्रम संवत् ${x.samvat}`, (x) => `Vikram Samvat ${x.samvat}`],
+];
+const times = [
+  ['sunrise', 'सूर्योदय', 'Sunrise'], ['sunset', 'सूर्यास्त', 'Sunset'],
+  ['abhijit', 'अभिजित मुहूर्त', 'Abhijit Muhurat (auspicious)'], ['rahukaal', 'राहु काल', 'Rahu Kaal (avoid new work)'],
+  ['yamaganda', 'यमगण्ड', 'Yamaganda'], ['gulika', 'गुलिक काल', 'Gulika Kaal'],
+];
+const faqs = [
+  { q: 'What is the tithi today?', a: `On ${p.dateHi}, the tithi at sunrise in New Delhi is ${p.pakshaEn} ${p.tithiEn} of ${p.monthEn}. Tithi timings change every day; this page updates automatically.` },
+  { q: 'What is Rahu Kaal?', a: 'Rahu Kaal is a period of about 90 minutes each day, ruled by Rahu, that is considered inauspicious for starting new work, journeys or purchases. Its time depends on the weekday and on local sunrise and sunset.' },
+  { q: 'What is Abhijit Muhurat?', a: 'Abhijit Muhurat is the eighth of the fifteen daytime muhurtas, around local noon. It is considered auspicious for beginning almost any important work (traditionally except on Wednesdays).' },
+  { q: 'What are the five limbs of the Panchang?', a: 'Pancha-anga means five limbs: tithi (lunar day), vara (weekday), nakshatra (lunar mansion), yoga and karana. Together they describe the quality of a day in Hindu astronomy.' },
+];
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: "Aaj Ka Panchang — today's Hindu calendar", description: 'Daily panchang for New Delhi: tithi, nakshatra, yoga, karana, sunrise, sunset, Rahu Kaal and Abhijit Muhurat.' },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title="Aaj Ka Panchang: Today's Tithi, Nakshatra, Rahu Kaal & Muhurat" description="Aaj ka panchang (आज का पंचांग) for New Delhi: today's tithi, nakshatra, yoga, karana, sunrise, sunset, Rahu Kaal, Abhijit Muhurat and upcoming festivals. Updated daily." active="calendar">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="small muted" style="margin:0 0 12px"><a href="/">Home</a> › <a href="/calendar/">Calendar</a> › Aaj ka Panchang</p>
+      <p class="eyebrow">Daily panchang · दैनिक पंचांग</p>
+      <h1>Aaj ka Panchang</h1>
+      <p class="hi" style="font-size:24px;margin:2px 0 8px">आज का पंचांग · <span data-p="dateHi">{p.dateHi}</span></p>
+      <div class="pc-pick"><label class="small muted" for="pc-date">Panchang for another date:</label> <input id="pc-date" type="date" value={today} min="2025-01-01" max="2028-12-31" /> <span class="small muted">· New Delhi (IST)</span></div>
+    </div>
+  </section>
+  <div class="wrap section">
+    <div class="pc-grid">
+      <div class="card pc-card" lang="hi">
+        <h2>पंचांग के पाँच अंग <span class="muted" lang="en">· Five limbs</span></h2>
+        <dl class="pc-dl">
+          <div><dt>वार <small lang="en">Weekday</small></dt><dd><span data-p="dateHi">{p.dateHi}</span></dd></div>
+          {rows.map(([k, hi, en, fh, fe]) => <div><dt>{hi} <small lang="en">{en}</small></dt><dd><b data-f={k}>{fh(p)}</b><small lang="en" data-fe={k}>{fe(p)}</small></dd></div>)}
+        </dl>
+        <div class="pc-spans" data-spans>{p.spans.map((s) => <p><b>{s.name}</b> ({s.nameEn}): {s.from} से {s.to}</p>)}</div>
+      </div>
+      <div class="card pc-card" lang="hi">
+        <h2>सूर्य और मुहूर्त <span class="muted" lang="en">· Sun & muhurat</span></h2>
+        <dl class="pc-dl">{times.map(([k, hi, en]) => <div class={`pc-${k}`}><dt>{hi} <small lang="en">{en}</small></dt><dd><b data-p={k}>{p[k]}</b></dd></div>)}</dl>
+        <p class="small muted" lang="en" style="margin:12px 0 0">Times are for New Delhi. Rahu Kaal and muhurats shift with your local sunrise and sunset.</p>
+      </div>
+    </div>
+    <div class="sec-head" style="margin-top:40px">
+      <div><p class="eyebrow">Coming up · आगामी</p><h2>Festivals &amp; vrat</h2></div>
+      <a href="/calendar/">Full calendar →</a>
+    </div>
+    <div class="ev-grid" data-pc-up>{upcoming.map((e) => <EventCard e={e} />)}</div>
+    <div class="chips" style="margin-top:18px"><a class="chip" href="/ekadashi/2027/">Ekadashi 2027</a><a class="chip" href="/purnima/2027/">Purnima 2027</a><a class="chip" href="/amavasya/2027/">Amavasya 2027</a><a class="chip" href="/pradosh/2027/">Pradosh 2027</a><a class="chip" href="/sankranti/2027/">Sankranti 2027</a><a class="chip" href="/festivals/2027/">Festivals 2027</a></div>
+    <h2 style="margin-top:40px">Frequently asked questions</h2>
+    {faqs.map((f) => <details class="faq"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+  </div>
+  <script is:inline>
+    (function () {
+      var inp = document.getElementById('pc-date');
+      var F = { tithi: function (x) { return [x.paksha + ' ' + x.tithi, x.pakshaEn + ' ' + x.tithiEn]; }, nakshatra: function (x) { return [x.nakshatra, x.nakshatraEn]; }, yoga: function (x) { return [x.yoga, x.yogaEn]; }, karana: function (x) { return [x.karana, x.karanaEn]; },
+        month: function (x) { return [x.month + ' (पूर्णिमान्त) · ' + x.amantaMonth + ' (अमान्त)', x.monthEn]; }, samvat: function (x) { return ['विक्रम संवत् ' + x.samvat, 'Vikram Samvat ' + x.samvat]; } };
+      function load(d) {
+        fetch('/api/panchang?date=' + d).then(function (r) { return r.json(); }).then(function (p) {
+          if (!p || p.error) return;
+          document.querySelectorAll('[data-p]').forEach(function (el) { var k = el.dataset.p; if (p[k] != null) el.textContent = p[k]; });
+          Object.keys(F).forEach(function (k) { var v = F[k](p); var a = document.querySelector('[data-f="' + k + '"]'), b = document.querySelector('[data-fe="' + k + '"]'); if (a) a.textContent = v[0]; if (b) b.textContent = v[1]; });
+          document.querySelector('[data-spans]').innerHTML = p.spans.map(function (s) { return '<p><b>' + s.name + '</b> (' + s.nameEn + '): ' + s.from + ' से ' + s.to + '</p>'; }).join('');
+        }).catch(function () {});
+      }
+      var today = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10);
+      inp.value = today; load(today);
+      inp.addEventListener('change', function () { if (inp.value) load(inp.value); });
+      document.querySelectorAll('[data-pc-up] .ev-card').forEach(function (c) { if (c.dataset.date < today) c.remove(); else { var n = Math.round((Date.parse(c.dataset.date) - Date.parse(today)) / 864e5), w = c.querySelector('[data-when]'); if (w) w.textContent = n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : 'in ' + n + ' days'; } });
+    })();
+  </script>
+</Base>
