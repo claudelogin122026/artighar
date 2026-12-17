@@ -4,7 +4,11 @@ export async function onRequestGet({ request }) {
   const channel = new URL(request.url).searchParams.get('channel') || '';
   if (!/^UC[\w-]{22}$/.test(channel)) return Response.json({ error: 'bad channel' }, { status: 400 });
   try {
-    const xml = await fetch(`https://www.youtube.com/feeds/videos.xml?channel_id=${channel}`, { cf: { cacheTtl: 120 } }).then((r) => r.text());
+    const url = `https://www.youtube.com/feeds/videos.xml?channel_id=${channel}`;
+    let res = await fetch(url, { cf: { cacheTtl: 300 } });
+    if (!res.ok) res = await fetch(url, { cf: { cacheTtl: 300 } }); // YouTube's feed sometimes fails once
+    if (!res.ok) return Response.json({ videoId: null, live: false, title: '' }, { headers: { 'cache-control': 'no-store' } });
+    const xml = await res.text();
     const entries = [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].map((m) => {
       const e = m[1];
       return {
