@@ -495,3 +495,5 @@ html[data-mode="dark"] .logo-mark path[stroke] { stroke: var(--maroon-gold); }
 footer.footer { background: var(--maroon) var(--maroon-pattern); color: #F1D3AE; }
 footer.footer a { color: #FFE2A6; }
 footer.footer .small, footer.footer .muted { color: #E8C9A2; }
+
+.footer-mark .logo-mark path[stroke]{stroke:var(--maroon-gold)}

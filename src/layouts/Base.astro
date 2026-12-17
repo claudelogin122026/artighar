@@ -103,7 +103,7 @@ const tabs = [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 
     {tabs.map(([href, label, icon, key]) => <a href={href} class={key === 'live' ? 'tab-live' : ''} aria-current={(active === key && key) || (!active && key === '' && Astro.url.pathname === '/') ? 'page' : undefined}><span class="tab-ic"><Icon name={icon} /></span><span>{label}</span></a>)}
   </nav>
   <footer class="footer">
-    <div class="deco" style="text-align:center;padding-top:14px"><Diya size={44} class="footer-diya" /></div>
+    <div class="deco" style="text-align:center;padding-top:14px"><span class="footer-mark"><Logo size={46} /></span></div>
     <div class="wrap">
       <span><b lang="sa" style="font-family:var(--font-hi);font-size:18px">आरतीगृहम्</b> · Live aarti and darshan from India's temples<br /><span class="small">Owned and operated by <a href="https://nexbid.uk/" rel="noopener">NEXBID</a> · <a href="mailto:sales@nexbid.uk">sales@nexbid.uk</a></span></span>
       <nav aria-label="Footer">
