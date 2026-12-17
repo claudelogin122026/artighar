@@ -16,10 +16,11 @@ const temples = (await getCollection('temples', ({ data }) => data.published && 
 ---
 <Base title={`${state} Aarti Lyrics in ${main} | ${state} की आरतियाँ`} description={`Aartis sung in ${state}, in ${main} with English transliteration and meaning.`} active="lyrics">
   {fonts.map((f) => <link slot="head" href={f} rel="stylesheet" />)}
-  <section style="background:var(--soft)">
-    <div class="wrap" style="padding-top:36px;padding-bottom:28px">
+  <section class="page-hero">
+    <div class="wrap">
       <p class="small muted" style="margin:0 0 12px"><a href="/aarti-lyrics/">Aarti Lyrics</a> › {state}</p>
-      <h1 style="font-size:clamp(30px,4vw,40px)">{state === 'All India' ? 'Aartis sung across India' : `Aartis of ${state}`}</h1>
+      <p class="eyebrow">Bhakti · भक्ति</p>
+      <h1>{state === 'All India' ? 'Aartis sung across India' : `Aartis of ${state}`}</h1>
       <p lang={L.code} style={`margin:6px 0 0;font-size:22px;font-family:${L.family};color:var(--muted)`}>{L.native}{main !== 'Hindi' && ' · English'}</p>
     </div>
   </section>

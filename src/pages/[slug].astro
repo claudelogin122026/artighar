@@ -9,8 +9,8 @@ const { p } = Astro.props;
 const { Content } = await render(p);
 ---
 <Base title={p.data.title} description={p.data.description}>
+  <section class="page-hero"><div class="wrap"><p class="small muted" style="margin:0 0 10px"><a href="/">Home</a> › {p.data.title}</p><h1>{p.data.title}</h1></div></section>
   <article class="wrap section">
-    <h1 style="font-size:36px;margin-bottom:20px">{p.data.title}</h1>
     <div class="prose"><Content /></div>
   </article>
 </Base>

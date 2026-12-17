@@ -51,8 +51,8 @@ const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.ci
 ---
 <Base title={d.seo_title ?? `${d.name} live darshan & aarti timings`} description={d.seo_description ?? autoDesc} active="temples" image={d.cover} keywords={kw.join(', ')}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
-  <section style="background:var(--soft)">
-    <div class="wrap" style="padding-top:20px;padding-bottom:40px">
+  <section class="page-hero">
+    <div class="wrap" >
       <p class="small muted" style="margin:0 0 16px"><a href="/">Home</a> › <a href="/temples/">Temples</a> › <a href={stateUrl}>{d.state}</a> › {d.name}</p>
       <div style="display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start">
         <div style="flex:2 1 540px;min-width:0">
@@ -60,7 +60,7 @@ const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.ci
             <TemplePhoto d={d} eager={true} />
             {d.official_live_url && <p style="margin:10px 0 0"><a class="btn" href={d.official_live_url} target="_blank" rel="noopener">Watch live darshan ↗</a></p>}
           </>}
-          <h1 style="font-size:clamp(28px,4vw,38px);margin-top:20px">{d.name}</h1>
+          <h1 style="margin-top:20px">{d.name}</h1>
           {d.name_hi && <p class="hi" style="margin:2px 0 6px;font-size:22px">{d.name_hi}</p>}
           <p class="muted" style="margin:0">{d.city}, <a href={stateUrl} style="color:inherit">{d.state}</a>{d.group && ` · ${d.group}`}</p>
           {(circuits.length > 0 || deityPage) && <div class="chips" style="margin-top:10px">{circuits.map((y) => <a class="chip" href={`/yatra/${y.slug}/`}>{y.h1.replace(/^The /, '')}</a>)}{deityPage && <a class="chip" href={`/temples/of/${deityPage.slug}/`}>More {deityPage.h1}</a>}</div>}

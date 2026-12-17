@@ -13,9 +13,10 @@ const parts = dayParts
 const wa = home.whatsapp_number ? `https://wa.me/${home.whatsapp_number.replace(/\D/g, '')}?text=${encodeURIComponent('Please add me to ArtiGhar daily aarti alerts')}` : '';
 ---
 <Base title="Today's aarti schedule" description="Every aarti of the day from India's temples, with live status in India time." active="schedule">
-  <section style="background:var(--soft)">
-    <div class="wrap" style="padding-top:36px;padding-bottom:28px">
-      <h1 style="font-size:clamp(30px,4vw,40px)">Today's aarti schedule</h1>
+  <section class="page-hero">
+    <div class="wrap" >
+      <p class="eyebrow">Daily aarti · दैनिक आरती</p>
+      <h1>Today's aarti schedule</h1>
       <p class="hi" style="margin:4px 0 20px;font-size:22px">आज की आरती, सभी मंदिरों से</p>
       <div style="display:flex;flex-wrap:wrap;gap:10px" role="group" aria-label="Filter by deity">
         {deities.map((d, i) => <button type="button" class="chip" data-filter={d} aria-pressed={i === 0 ? 'true' : 'false'}>{d}</button>)}

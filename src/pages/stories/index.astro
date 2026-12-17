@@ -6,9 +6,10 @@ const stories = await getCollection('stories', ({ data }) => data.published);
 const types = [...new Set(stories.map((s) => s.data.type))];
 ---
 <Base title="Stories & Vrat Katha" description="Stories behind India's temples, vrat kathas and festival stories, retold simply." active="stories">
-  <section style="background:var(--soft)">
-    <div class="wrap" style="padding-top:36px;padding-bottom:28px">
-      <h1 style="font-size:clamp(30px,4vw,40px)">Stories &amp; Katha</h1>
+  <section class="page-hero">
+    <div class="wrap" >
+      <p class="eyebrow">Katha · कथा</p>
+      <h1>Stories &amp; Katha</h1>
       <p class="hi" style="margin:4px 0 0;font-size:22px">कथाएँ</p>
     </div>
   </section>

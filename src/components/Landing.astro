@@ -15,10 +15,10 @@ const img = temples.find((t) => t.data.cover)?.data.cover;
 ---
 <Base title={title} description={description} active="temples" image={img}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
-  <section style="background:var(--soft)">
-    <div class="wrap" style="padding-top:24px;padding-bottom:32px;max-width:980px">
+  <section class="page-hero">
+    <div class="wrap" style="max-width:980px">
       <p class="small muted" style="margin:0 0 14px"><a href="/">Home</a>{crumbs.map((c) => <> › <a href={c.url}>{c.name}</a></>)} › {h1}</p>
-      <h1 style="font-size:clamp(30px,4vw,42px)">{h1}</h1>
+      <h1>{h1}</h1>
       {h1_hi && <p class="hi" style="margin:4px 0 14px;font-size:24px">{h1_hi}</p>}
       <p style="font-size:17px;line-height:1.65;margin:0 0 12px">{intro}</p>
       {intro_hi && <p class="hi" lang="hi" style="font-size:17px;line-height:1.7;margin:0">{intro_hi}</p>}

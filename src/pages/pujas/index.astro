@@ -4,9 +4,10 @@ import { getCollection } from 'astro:content';
 const pujas = await getCollection('pujas', ({ data }) => data.published);
 ---
 <Base title="Puja in your name" description="Have a puja performed at the temple in your name and gotra." active="pujas">
-  <section style="background:var(--soft)">
-    <div class="wrap" style="padding-top:36px;padding-bottom:28px">
-      <h1 style="font-size:clamp(30px,4vw,40px)">Puja in your name</h1>
+  <section class="page-hero">
+    <div class="wrap" >
+      <p class="eyebrow">Seva · सेवा</p>
+      <h1>Puja in your name</h1>
       <p class="hi" style="margin:4px 0 0;font-size:22px">आपके नाम से पूजा</p>
     </div>
   </section>

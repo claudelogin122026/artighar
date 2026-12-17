@@ -42,20 +42,29 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
   ])} />
   <section class="hero-bg" style="background:var(--soft);position:relative">
     <div class="deco"><Diya size={66} class="hero-diya l" /><Diya size={66} class="hero-diya r" /></div>
-    <div class="wrap hero-intro">
-      <div>
-          <p class="hero-mantra">॥ ॐ सर्वे भवन्तु सुखिनः ॥</p>
-          <a class="pill" href="/calendar/" data-next-pill hidden><b>UPCOMING</b><span data-next-pill-text></span></a>
-          <h1 class="hero-title" style="margin-top:14px">Darshan of India's holiest temples, <em>live, every day</em></h1>
-          <p class="hi" lang="hi" style="margin:6px 0 0;font-size:19px">भारत के पावन मन्दिरों के लाइव दर्शन, आरती और पंचांग</p>
-          <p class="muted" style="margin:10px 0 0;font-size:17px">Watch aarti live from {totalTemples} temples' official channels, follow today's tithi and festivals, and read the stories behind every shrine.</p>
-        </div>
+    <div class="wrap hero-grid">
+      <div class="hero-intro">
+        <p class="hero-mantra">॥ ॐ सर्वे भवन्तु सुखिनः ॥</p>
+        <a class="pill" href="/calendar/" data-next-pill hidden><b>UPCOMING</b><span data-next-pill-text></span></a>
+        <h1 class="hero-title">Darshan of India's holiest temples, <em>live, every day</em></h1>
+        <p class="hi" lang="hi" style="margin:0;font-size:19px">भारत के पावन मन्दिरों के लाइव दर्शन, आरती और पंचांग</p>
+        <p class="muted" style="margin:0;font-size:17px">Watch aarti live from the temples' own official channels, follow today's tithi and festivals, and read the stories behind {totalTemples} shrines.</p>
         <button type="button" class="hero-search" onclick="window.agOpenSearch && agOpenSearch()"><Icon name="search" /><span>Search Mahakal, Hanuman Chalisa, Ekadashi…</span><span class="btn" style="flex:0 0 auto">Search</span></button>
-        <div class="trust"><span><Icon name="temple" size={18} /> {totalTemples} temples</span><span><Icon name="book" size={18} /> {totalLyrics} aartis</span><span><Icon name="live" size={18} /> Official live streams</span><span><Icon name="star" size={18} /> Free, no sign-up</span></div>
+        <div class="trust"><span><Icon name="temple" size={18} /> {totalTemples} temples</span><span><Icon name="book" size={18} /> {totalLyrics} aartis</span><span><Icon name="live" size={18} /> {liveAll.length} live streams</span><span><Icon name="star" size={18} /> Free, no sign-up</span></div>
+      </div>
+      {liveAll.length > 0 && (
+        <div class="hero-live">
+          <div class="mini-head">
+            <h2>Live darshan <span class="hi">· लाइव दर्शन</span></h2>
+            <a href="/live/">All live →</a>
+          </div>
+          <LiveCarousel temples={liveAll} interval={5000} />
+        </div>
+      )}
     </div>
-    <div class="wrap hero" style="padding-top:22px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:32px;align-items:stretch">
-      <!-- Left: words, mantra and today's schedule -->
-      <div class="hero-left" style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:18px">
+    <div class="wrap hero-row">
+      <div class="hero-tithi"><TithiBox /></div>
+      <div class="hero-side">
         <div class="card mantra-card" style="padding:14px 16px;display:flex;gap:12px;align-items:center">
           <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="var(--glow)"/><text x="20" y="27" text-anchor="middle" font-size="20" fill="var(--flame)" font-family="Tiro Devanagari Hindi, serif">ॐ</text></svg>
           <div>
@@ -64,28 +73,16 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
           </div>
         </div>
         <div class="card hero-fill" style="padding:18px">
-          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px">
+          <div class="mini-head" style="margin-bottom:6px">
             <h2 style="font-size:20px">Live &amp; next <span class="hi" style="font-size:17px">· आज की आरती</span></h2>
             <a href="/schedule/" class="small">Full day →</a>
           </div>
-          <div data-next="6" class="compact">
+          <div data-next="4" class="compact">
             {aartis.map((a) => <AartiRow a={a} />)}
             <p class="none-left muted" hidden>That's all for today. Tomorrow begins with the dawn aartis. <a href="/schedule/">See the schedule</a></p>
           </div>
         </div>
       </div>
-
-      <!-- Right: live darshan player -->
-      {liveAll.length > 0 && (
-        <div class="hero-right" style="flex:1.4 1 520px;min-width:0;display:flex;flex-direction:column;gap:14px">
-          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap">
-            <h2 style="font-size:24px">Live darshan <span class="hi" style="font-size:20px">· लाइव दर्शन</span></h2>
-            <a href="/temples/" style="font-weight:600">All temples →</a>
-          </div>
-          <LiveCarousel temples={liveAll} interval={5000} />
-          <TithiBox />
-        </div>
-      )}
     </div>
     <Wave />
   </section>

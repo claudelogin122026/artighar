@@ -14,9 +14,10 @@ const deities = [...new Set(temples.map((t) => t.data.deity))].sort((a, b) => (a
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 ---
 <Base title="Temples – live darshan & aarti timings" description="Live darshan and aarti timings from India's great temples, state by state." active="temples">
-  <section style="background:var(--soft)">
-    <div class="wrap" style="padding-top:36px;padding-bottom:28px">
-      <h1 style="font-size:clamp(30px,4vw,40px)">Temples</h1>
+  <section class="page-hero">
+    <div class="wrap" >
+      <p class="eyebrow">Darshan · दर्शन</p>
+      <h1>Temples</h1>
       <p class="hi" style="margin:4px 0 16px;font-size:22px">मंदिर · {temples.length} temples</p>
       <p class="small" style="margin:0 0 8px;font-weight:600">Pilgrimage circuits · तीर्थ यात्रा</p>
       <div class="chips" style="margin-bottom:14px">{yatras.map((y) => <a class="chip" href={`/yatra/${y.slug}/`}>{y.h1.replace(/^The /, '')}</a>)}{Object.values(deityPages).map((d) => <a class="chip" href={`/temples/of/${d.slug}/`}>{d.h1}</a>)}</div>
