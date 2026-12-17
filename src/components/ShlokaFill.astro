@@ -51,7 +51,7 @@ const S = {
       return card.getBoundingClientRect().bottom - pad - last;
     }
     function fit() {
-      var room = free(); if (room < 120) { box.hidden = true; return; }
+      var room = free(); if (room < 96) { box.hidden = true; return; }
       render(); box.hidden = false; box.style.maxHeight = (room - 12) + 'px';
       if (box.scrollHeight > room - 12) { box.classList.add('sf-compact'); if (box.scrollHeight > room - 12) box.hidden = true; } else box.classList.remove('sf-compact');
     }
