@@ -526,3 +526,11 @@ html .site-header, html[data-theme] .site-header { background: var(--maroon) var
 .site-header .nav a[aria-current="page"]::after { background: var(--maroon-gold); }
 .site-header .hdr-tools > .icon-btn, .site-header .hdr-tools > details > summary.icon-btn { color: #F6DDBB; }
 .site-header .hdr-tools > .icon-btn:hover, .site-header .hdr-tools > details > summary.icon-btn:hover { background: rgba(243,198,119,.15); color: #fff; }
+
+/* ---- Compact menu: two columns, never taller than the screen ---- */
+.menu-sheet { display: grid; grid-template-columns: 1fr 1fr; gap: 0 4px; width: 340px; padding: 8px; top: 48px;
+  max-height: calc(100vh - 110px); max-height: calc(100dvh - 110px); overflow-y: auto; overscroll-behavior: contain; }
+.menu-sheet a { padding: 6px 10px; font-size: 14.5px; line-height: 1.35; }
+.menu-sheet hr, .menu-sheet .theme-switch { grid-column: 1 / -1; }
+.menu-sheet hr { margin: 4px; }
+@media (max-width: 400px) { .menu-sheet { width: calc(100vw - 24px); right: -8px; } }
