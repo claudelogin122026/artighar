@@ -474,3 +474,24 @@ html[data-mode="dark"] .pc-abhijit dd b{color:#8FD694} html[data-mode="dark"] .p
 .pc-pick input{font:inherit;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text)}
 @media (max-width:860px){.pc-grid{grid-template-columns:1fr}.pc-dl>div{grid-template-columns:120px 1fr}}
 .hero-side .hero-fill{display:flex;flex-direction:column}
+
+/* ---- Maroon highlight (temple-door brown) ---- */
+:root { --maroon: #571908; --maroon-2: #6E2410; --maroon-gold: #F3C677;
+  --maroon-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18'%3E%3Cpath d='M9 1 17 9 9 17 1 9z' fill='none' stroke='%23F3C677' stroke-opacity='.09'/%3E%3C/svg%3E"); }
+.logo b[lang="sa"] { font-family: var(--font-hi); font-size: 25px; font-weight: 700; color: var(--maroon); letter-spacing: 0; line-height: 1.05; }
+.logo b[lang="sa"] + span { font-family: var(--font-hi); font-size: 12.5px; color: var(--accent); letter-spacing: .02em; }
+html[data-mode="dark"] .logo b[lang="sa"] { color: var(--maroon-gold); }
+html[data-mode="dark"] .logo-mark path[stroke] { stroke: var(--maroon-gold); }
+.mantra-card { background: var(--maroon) var(--maroon-pattern) !important; color: #FBE7C6; border: 0 !important; border-top: 3px solid var(--maroon-gold) !important; }
+.mantra-card .muted, .mantra-card .small { color: #F3C677 !important; }
+.mantra-card svg circle { fill: rgba(243,198,119,.18); }
+.mantra-card svg text { fill: #FFE2A6; }
+.tn-date, .ev-date { background: var(--maroon) var(--maroon-pattern) !important; color: #F1D3AE !important; }
+.tn-date b, .ev-date b { color: #FFE2A6 !important; }
+.ev-date small { color: #F1D3AE; }
+.ev-ekadashi .ev-date b, .ev-amavasya .ev-date b { color: #FFE2A6 !important; }
+.eyebrow, .page-hero .eyebrow { color: var(--maroon); }
+.btn-primary, .btn.primary { background: var(--maroon); border-color: var(--maroon); }
+footer.footer { background: var(--maroon) var(--maroon-pattern); color: #F1D3AE; }
+footer.footer a { color: #FFE2A6; }
+footer.footer .small, footer.footer .muted { color: #E8C9A2; }

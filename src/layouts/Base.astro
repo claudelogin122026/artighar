@@ -67,7 +67,7 @@ const tabs = [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 
   <div class="ann" data-ann hidden><div class="wrap"><span data-ann-text></span><button type="button" class="ann-x" aria-label="Close" data-ann-x><Icon name="close" size={16} /></button></div></div>
   <header class="site-header">
     <div class="wrap">
-      <a href="/" class="logo"><Logo size={34} /><span><b>ArtiGhar</b><span>आरती घर</span></span></a>
+      <a href="/" class="logo" aria-label="ArtiGhar — home"><Logo size={38} /><span><b lang="sa">आरतीगृहम्</b><span lang="sa">तमसो मा ज्योतिर्गमय</span></span></a>
       <nav class="nav" aria-label="Main">
         {nav.map(([href, label, key]) => <a href={href} aria-current={active === key ? 'page' : undefined}>{label}</a>)}
       </nav>
@@ -105,7 +105,7 @@ const tabs = [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 
   <footer class="footer">
     <div class="deco" style="text-align:center;padding-top:14px"><Diya size={44} class="footer-diya" /></div>
     <div class="wrap">
-      <span>ArtiGhar · आरती घर · Live aarti and darshan from India's temples<br /><span class="small">Owned and operated by <a href="https://nexbid.uk/" rel="noopener">NEXBID</a> · <a href="mailto:sales@nexbid.uk">sales@nexbid.uk</a></span></span>
+      <span><b lang="sa" style="font-family:var(--font-hi);font-size:18px">आरतीगृहम्</b> · Live aarti and darshan from India's temples<br /><span class="small">Owned and operated by <a href="https://nexbid.uk/" rel="noopener">NEXBID</a> · <a href="mailto:sales@nexbid.uk">sales@nexbid.uk</a></span></span>
       <nav aria-label="Footer">
         <a href="/yatra/12-jyotirlinga/">12 Jyotirlinga</a><a href="/yatra/char-dham/">Char Dham</a><a href="/yatra/chota-char-dham/">Uttarakhand Char Dham</a><a href="/yatra/shakti-peeth/">Shakti Peeth</a><a href="/yatra/divya-desam/">Divya Desam</a><a href="/temples/of/shiva/">Shiva temples</a><a href="/temples/of/krishna/">Krishna temples</a><a href="/temples/of/hanuman/">Hanuman temples</a><a href="/temples/in/rajasthan/">Rajasthan temples</a><a href="/ekadashi/2027/">Ekadashi 2027</a><a href="/festivals/2027/">Festivals 2027</a><a href="/panchang/">Aaj ka Panchang</a><a href="/sanatan/hanuman-chalisa/">Hanuman Chalisa</a>
       </nav>

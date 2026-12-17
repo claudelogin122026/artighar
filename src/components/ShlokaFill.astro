@@ -33,6 +33,7 @@ const S = {
 (function () {
   document.querySelectorAll('.shloka-fill').forEach(function (box) {
     var S = JSON.parse(box.dataset.shlokas), card = box.parentElement, i = 0, timer;
+    box.hidden = false;
     var LBL = { morning: 'प्रातः स्मरण · Morning', day: 'दिन का श्लोक · Daytime', evening: 'सन्ध्या · Evening', night: 'शयन · Night' };
     function slot() { var h = new Date(Date.now() + 330 * 60000).getUTCHours(); return h >= 4 && h < 11 ? 'morning' : h < 16 ? 'day' : h < 20 ? 'evening' : 'night'; }
     function render() {
@@ -42,34 +43,39 @@ const S = {
       box.querySelector('[data-sf-en]').textContent = x[1];
       box.querySelector('[data-sf-src]').textContent = x[2];
     }
-    function free() {
-      // space between the last visible child (other than this box) and the card's bottom padding
-      box.hidden = true;
-      var kids = [].slice.call(card.querySelectorAll(':scope > *')).filter(function (k) { return k !== box && k.offsetParent; });
-      var last = kids.reduce(function (m, k) { return Math.max(m, k.getBoundingClientRect().bottom); }, card.getBoundingClientRect().top);
-      var pad = parseFloat(getComputedStyle(card).paddingBottom) || 0;
-      return card.getBoundingClientRect().bottom - pad - last;
-    }
+    function over() { return box.scrollHeight > box.clientHeight + 1; }
     function fit() {
-      var room = free(); if (room < 96) { box.hidden = true; return; }
-      render(); box.hidden = false; box.style.maxHeight = (room - 8) + 'px';
-      box.classList.remove('sf-compact'); if (box.scrollHeight > box.clientHeight + 1) { box.classList.add('sf-compact'); if (box.scrollHeight > box.clientHeight + 1) box.hidden = true; } else box.classList.remove('sf-compact');
+      // The box takes exactly the card's spare height (flex: 1 1 0), so it never grows the card.
+      // Keep it on screen: try the current shloka in full, then shorter ones, then Sanskrit-only.
+      box.hidden = false;
+      if (box.clientHeight < 70) { box.classList.add('sf-gone'); return; }
+      box.classList.remove('sf-gone');
+      var list = S[slot()], n = list.length;
+      for (var pass = 0; pass < 2; pass++) {
+        box.classList.toggle('sf-compact', pass === 1);
+        for (var k = 0; k < n; k++) { render(); if (!over()) return; i++; }
+      }
+      box.classList.add('sf-gone');
     }
-    function cycle() { box.classList.add('sf-fade'); setTimeout(function () { i++; fit(); box.classList.remove('sf-fade'); }, 400); }
+    function cycle() { box.classList.add('sf-fade'); setTimeout(function () { i++; fit(); box.classList.remove('sf-fade'); }, 600); }
     fit(); window.addEventListener('resize', fit);
-    setTimeout(fit, 1500); setTimeout(fit, 4000); // after live rows and tithi box settle
+    setTimeout(fit, 1500); setTimeout(fit, 4000);
+    var rows = card.querySelector('[data-next]'); if (rows && window.MutationObserver) new MutationObserver(function () { setTimeout(fit, 50); }).observe(rows, { childList: true, subtree: true, attributes: true });
     clearInterval(timer); timer = setInterval(cycle, 12000);
   });
 })();
 </script>
 <style is:global>
-  .shloka-fill { margin: auto 0 0; padding: 16px 18px; border-radius: 16px; background: linear-gradient(160deg, var(--glow), var(--soft)); border: 1px solid var(--line-2); text-align: center; overflow: hidden; transition: opacity .4s; }
+  .shloka-fill { flex: 1 1 0; min-height: 0; margin: 14px 0 0; padding: 16px 20px; border-radius: 16px; background: var(--maroon) var(--maroon-pattern); color: #FBE7C6; text-align: center; overflow: hidden; display: flex; flex-direction: column; justify-content: center; transition: opacity .6s; box-shadow: inset 0 0 0 1px rgba(243,198,119,.25); }
   .shloka-fill.sf-fade { opacity: 0; }
-  .sf-label { margin: 0 0 6px; font-size: 12.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
-  .sf-sa { margin: 0; font-family: var(--font-hi); font-size: 19px; line-height: 1.65; color: var(--text); }
+  .shloka-fill.sf-gone { visibility: hidden; }
+  .sf-label { margin: 0 0 8px; font-size: 12.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #F3C677; }
+  .sf-label::before, .sf-label::after { content: "❖"; margin: 0 8px; opacity: .6; font-size: 10px; }
+  .sf-sa { margin: 0; font-family: var(--font-hi); font-size: 20px; line-height: 1.7; color: #FFE2A6; }
   .shloka-fill figcaption { margin-top: 8px; }
-  .sf-en { display: block; font-size: 14px; color: var(--muted); line-height: 1.45; }
-  .sf-src { display: block; margin-top: 4px; font-size: 12px; color: var(--accent); font-weight: 600; }
+  .sf-en { display: block; font-size: 14px; color: #F1D3AE; line-height: 1.45; }
+  .sf-src { display: block; margin-top: 5px; font-size: 12px; color: #F3C677; font-weight: 600; }
   .sf-compact .sf-en { display: none; }
   .sf-compact .sf-sa { font-size: 17px; }
+  @media (max-width: 960px) { .shloka-fill { flex: none; } }
 </style>
