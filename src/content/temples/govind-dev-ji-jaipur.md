@@ -6,6 +6,8 @@ city: Jaipur
 state: Rajasthan
 deity: Krishna
 group: Rajasthan Dhams
+youtube_video_id: "ol5ARncDgek"
+youtube_channel_id: "UCGqf8XY3-ONj_M9tf1DdckA"
 official_live_url: https://www.govinddevji.net/live.htm
 aartis:
   - { name: Mangla Aarti, time: "05:00" }
