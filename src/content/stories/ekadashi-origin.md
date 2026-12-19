@@ -61,8 +61,8 @@ versions:
       पांडवों में सबसे बलवान और सबसे अधिक भूखे रहने वाले भीम अपने भाइयों और द्रौपदी की तरह सभी चौबीस एकादशी व्रत नहीं रख पाते थे। व्याकुल होकर उन्होंने व्यास ऋषि से उपाय पूछा।
 
       व्यास ने उन्हें ज्येष्ठ की केवल एक एकादशी बिना जल के रखने को कहा, जिससे बाकी सब का पुण्य मिलेगा। यही निर्जला एकादशी है, जिसे भीमसेनी या पांडव एकादशी भी कहते हैं, और वह वर्ष के सबसे गर्म महीने में रखी जाती है।
-    differs: A practical answer for someone who cannot fast often: one very hard fast instead of many.
-    differs_hi: बार-बार व्रत न रख पाने वाले के लिए व्यावहारिक उपाय: अनेक के बजाय एक कठिन व्रत।
+    differs: "A practical answer for someone who cannot fast often: one very hard fast instead of many."
+    differs_hi: "बार-बार व्रत न रख पाने वाले के लिए व्यावहारिक उपाय: अनेक के बजाय एक कठिन व्रत।"
 compare:
   - aspect: What the story explains
     aspect_hi: कथा क्या समझाती है

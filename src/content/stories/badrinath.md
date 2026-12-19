@@ -62,8 +62,8 @@ versions:
       ध्यान-मुद्रा में बैठे बद्रीनारायण की काले पत्थर की मूर्ति को सुरक्षा के लिए नारद कुंड में छिपाया गया था। हिमालय की यात्रा पर आए आदि शंकराचार्य ने उसे निकालकर मंदिर में स्थापित किया।
 
       उन्होंने केरल के पुजारियों, रावलों, को सेवा का दायित्व भी दिया, जो परंपरा आज भी चलती है। सर्दियों में मंदिर बंद होता है, और पूजा नीचे ज्योतिर्मठ चली जाती है।
-    differs: Not about the god's arrival but about the image's: found, restored and served by priests from the far south.
-    differs_hi: भगवान के आने की नहीं, मूर्ति की कथा: जो मिली, स्थापित हुई, और सुदूर दक्षिण के पुजारियों द्वारा सेवित है।
+    differs: "Not about the god's arrival but about the image's: found, restored and served by priests from the far south."
+    differs_hi: "भगवान के आने की नहीं, मूर्ति की कथा: जो मिली, स्थापित हुई, और सुदूर दक्षिण के पुजारियों द्वारा सेवित है।"
 compare:
   - aspect: Who does penance here
     aspect_hi: यहाँ तप किसने किया
