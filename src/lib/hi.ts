@@ -60,3 +60,6 @@ export const SOURCE_HI: Record<string, string> = {
   'Jain Ramayana, in Prakrit': 'जैन रामायण, प्राकृत में',
 };
 export const sourceHi = (s: string) => SOURCE_HI[s] ?? s;
+
+export const GROUP_HI: Record<string, string> = { '12 Jyotirlingas': 'बारह ज्योतिर्लिंग', 'Char Dham': 'चार धाम', 'Rajasthan Dhams': 'राजस्थान के धाम' };
+export const groupHi = (g: string) => GROUP_HI[g] ?? g;

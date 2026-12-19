@@ -8,7 +8,7 @@ import StoryCardHi from '../../../components/StoryCardHi.astro';
 import { getCollection, getEntry } from 'astro:content';
 import { marked } from 'marked';
 import { publishedTemples } from '../../../lib/aartis';
-import { stateHi, deityHi, aartiHi, timeHi } from '../../../lib/hi';
+import { stateHi, deityHi, aartiHi, timeHi, groupHi } from '../../../lib/hi';
 
 export async function getStaticPaths() {
   const temples = (await publishedTemples()).filter((t) => t.data.name_hi && t.data.about_hi);
@@ -28,7 +28,7 @@ const desc = `${nm}, ${d.city} (${stateHi(d.state)}): ${hasLive ? 'लाइव 
 const faqs = [
   rows.length && { q: `${nm} में आरती का समय क्या है?`, a: `${nm}, ${d.city} में प्रतिदिन की आरतियाँ: ${rows.map((a) => `${aartiHi(a.name)} ${timeHi(a.time)}`).join('; ')} (भारतीय समय)। त्योहारों और मौसम के अनुसार समय बदल सकता है।` },
   { q: `क्या ${nm} के लाइव दर्शन ऑनलाइन हो सकते हैं?`, a: hasLive ? `हाँ। आरती घर पर ${nm} के आधिकारिक यूट्यूब चैनल से लाइव दर्शन और आरती दिखाई जाती है।` : `${nm} का आधिकारिक लाइव प्रसारण अभी उपलब्ध नहीं है। मंदिर की जानकारी और आरती का समय इस पेज पर है।` },
-  { q: `${nm} में किस देवता की पूजा होती है?`, a: `${nm} ${d.city}, ${stateHi(d.state)} में ${deityHi(d.deity)} का मंदिर है${d.group ? ` और ${d.group} में से एक है` : ''}।` },
+  { q: `${nm} में किस देवता की पूजा होती है?`, a: `${nm} ${d.city}, ${stateHi(d.state)} में ${deityHi(d.deity)} का मंदिर है${d.group ? ` और ${groupHi(d.group)} में से एक है` : ''}।` },
 ].filter(Boolean);
 const here = new URL(Astro.url.pathname, Astro.site).href;
 const ld = [
@@ -49,7 +49,7 @@ const ld = [
             {d.official_live_url && <p style="margin:10px 0 0"><a class="btn" href={d.official_live_url} target="_blank" rel="noopener">लाइव दर्शन देखें ↗</a></p>}
           </>}
           <h1 style="margin-top:20px;font-family:var(--font-hi);font-weight:500">{nm}</h1>
-          <p class="muted" style="margin:4px 0 0">{d.city}, {stateHi(d.state)} · {deityHi(d.deity)}{d.group && ` · ${d.group}`}</p>
+          <p class="muted" style="margin:4px 0 0">{d.city}, {stateHi(d.state)} · {deityHi(d.deity)}{d.group && ` · ${groupHi(d.group)}`}</p>
         </div>
         <aside class="card" style="flex:1 1 300px;min-width:0;padding:20px">
           <h2 style="font-size:22px;font-family:var(--font-hi);font-weight:500">आरती का समय</h2>

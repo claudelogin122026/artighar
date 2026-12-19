@@ -186,8 +186,9 @@ const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/calendar/', 'कैल�
         var e = up[0]; if (!e) return;
         var n = Math.round((Date.parse(e.d) - Date.parse(today)) / 864e5);
         if (n > 4) return;
-        var when = n === 0 ? 'today' : n === 1 ? 'tomorrow' : 'in ' + n + ' days';
-        ann.querySelector('[data-ann-text]').innerHTML = '🪔 <b>' + e.n + '</b> — ' + when + ' · <a href="' + e.u + '">Know more →</a>';
+        var HIL = document.documentElement.lang === 'hi';
+        var when = HIL ? (n === 0 ? 'आज' : n === 1 ? 'कल' : n + ' दिन में') : (n === 0 ? 'today' : n === 1 ? 'tomorrow' : 'in ' + n + ' days');
+        ann.querySelector('[data-ann-text]').innerHTML = '🪔 <b>' + (HIL && e.h ? e.h : e.n) + '</b> — ' + when + ' · <a href="' + e.u + '">' + (HIL ? 'और जानें →' : 'Know more →') + '</a>';
         ann.hidden = false;
       });
       var x = document.querySelector('[data-ann-x]'); x && x.addEventListener('click', function () { ann.hidden = true; try { sessionStorage.setItem('ag-ann', '1'); } catch (e) {} });
