@@ -4,7 +4,7 @@ import Base from '../../../layouts/Base.astro';
 import StoryCardHi from '../../../components/StoryCardHi.astro';
 import { getCollection, getEntry } from 'astro:content';
 import { marked } from 'marked';
-import { TYPE_HI, KIND_HI, sourceHi } from '../../../lib/hi';
+import { TYPE_HI, KIND_HI, sourceHi, cityHi } from '../../../lib/hi';
 
 export async function getStaticPaths() {
   const stories = await getCollection('stories', ({ data }) => data.published && !!data.body_hi);
@@ -58,7 +58,7 @@ const title = `${d.title_hi} – ${V.length ? `${V.length} रूपों म�
     )}
     {temple && (
       <div style="background:var(--soft);border-radius:18px;padding:24px;margin-top:24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
-        <span><strong>{temple.data.name_hi ?? temple.data.name} के लाइव दर्शन</strong><br /><span class="small muted">{temple.data.city}</span></span>
+        <span><strong>{temple.data.name_hi ?? temple.data.name} के लाइव दर्शन</strong><br /><span class="small muted">{cityHi(temple.data.city)}</span></span>
         <a class="btn" href={`/hi/temples/${temple.id}/`}>दर्शन करें</a>
       </div>
     )}

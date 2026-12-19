@@ -1,0 +1,12 @@
+---
+import { hasPage } from '../lib/calendar';
+import { shortDateHi, subHi, CAL_TYPE_HI } from '../lib/hi';
+const { e } = Astro.props;
+const d = new Date(e.date + 'T00:00:00Z');
+const href = hasPage(e) ? `/hi/calendar/${e.slug}/` : undefined;
+const Tag = href ? 'a' : 'div';
+---
+<Tag href={href} class={`ev-card ev-${e.type}`} data-d={e.date} data-t={e.type} lang="hi">
+  <span class="ev-date"><b>{d.getUTCDate()}</b><small>{shortDateHi(e.date).split(' ')[1]}</small></span>
+  <span class="ev-body"><b style="font-family:var(--font-hi);font-weight:500;font-size:17px">{e.hi}</b><span class="small muted">{subHi(e.sub)}</span><span class="small" style="color:var(--accent)">{CAL_TYPE_HI[e.type]}</span></span>
+</Tag>

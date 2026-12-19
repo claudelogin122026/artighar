@@ -1,0 +1,22 @@
+---
+import Base from '../../../layouts/Base.astro';
+import sanatan from '../../../data/sanatan.json';
+import hi from '../../../data/sanatan-hi.json';
+const topics = sanatan.topics.filter((t) => hi[t.slug]);
+---
+<Base lang="hi" alt={{ en: '/sanatan/' }} title="सनातन धर्म: ॐ, वेद, गीता, उपनिषद, संस्कार और पुराण" description="सनातन धर्म को सरल भाषा में समझें: ॐ का अर्थ, चार वेद, उपनिषद, भगवद्गीता, सोलह संस्कार, अठारह पुराण, दस अवतार, तीर्थ यात्रा और हनुमान चालीसा।" active="sanatan">
+  <section class="page-hero" lang="hi">
+    <div class="wrap">
+      <p class="eyebrow">शाश्वत मार्ग</p>
+      <h1 style="font-family:var(--font-hi);font-weight:500">सनातन धर्म</h1>
+      <p class="muted" style="max-width:720px;margin:8px 0 0;font-size:18px">सनातन धर्म, यानी 'शाश्वत मार्ग', हिंदू परंपरा का अपना नाम है। ॐ की पहली ध्वनि से मोक्ष के लक्ष्य तक, यहाँ इसकी नींव सरल भाषा में, मूल संस्कृत के साथ।</p>
+    </div>
+  </section>
+  <div class="wrap section" lang="hi">
+    <div class="s-grid">{topics.map((t) => <a class="s-tile" href={`/hi/sanatan/${t.slug}/`}><span class="s-big">{t.big}</span><span class="s-sk">{t.sk}</span><h3 style="font-family:var(--font-hi);font-weight:500">{hi[t.slug].title}</h3><p>{hi[t.slug].teaser}</p><span class="s-go">{hi[t.slug].cta} →</span></a>)}
+      <a class="s-tile" href="/hi/sanatan/hanuman-chalisa/"><span class="s-big">चालीसा</span><span class="s-sk">गोस्वामी तुलसीदास</span><h3 style="font-family:var(--font-hi);font-weight:500">श्री हनुमान चालीसा</h3><p>सभी 40 चौपाइयाँ और दोहे, पाठ के समय के साथ।</p><span class="s-go">पाठ करें →</span></a>
+      <a class="s-tile" href="/hi/aarti-lyrics/"><span class="s-big">आरती</span><span class="s-sk">आरती संग्रह</span><h3 style="font-family:var(--font-hi);font-weight:500">आरती संग्रह</h3><p>ओम जय जगदीश हरे से आरती कुंजबिहारी की तक, सभी आरतियाँ हिंदी में।</p><span class="s-go">आरतियाँ देखें →</span></a>
+      <a class="s-tile" href="/hi/calendar/"><span class="s-big">पंचांग</span><span class="s-sk">तिथि · व्रत · त्योहार</span><h3 style="font-family:var(--font-hi);font-weight:500">त्योहार और व्रत कैलेंडर</h3><p>हर एकादशी, पूर्णिमा, अमावस्या और त्योहार की तिथि।</p><span class="s-go">कैलेंडर देखें →</span></a>
+    </div>
+  </div>
+</Base>

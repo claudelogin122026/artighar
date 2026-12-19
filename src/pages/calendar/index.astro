@@ -12,7 +12,7 @@ for (const e of events) {
 const years = [...new Set(events.map((e) => e.date.slice(0, 4)))];
 const ld = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Hindu festival and vrat calendar', itemListElement: events.filter((e) => e.type === 'festival').slice(0, 60).map((e, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Event', name: e.name, startDate: e.date, endDate: e.date, eventAttendanceMode: 'https://schema.org/MixedEventAttendanceMode', eventStatus: 'https://schema.org/EventScheduled', location: { '@type': 'Place', name: 'India', address: { '@type': 'PostalAddress', addressCountry: 'IN' } }, description: e.sub } })) };
 ---
-<Base title={`Hindu Calendar ${years.join('–')}: Festivals, Ekadashi, Purnima & Vrat Dates`} description={`Hindu festival and vrat calendar ${years.join('–')}: Ekadashi, Purnima, Amavasya, Sankranti, Pradosh and all major festivals, with dates for New Delhi.`} active="calendar">
+<Base alt={{ hi: "/hi/calendar/" }} title={`Hindu Calendar ${years.join('–')}: Festivals, Ekadashi, Purnima & Vrat Dates`} description={`Hindu festival and vrat calendar ${years.join('–')}: Ekadashi, Purnima, Amavasya, Sankranti, Pradosh and all major festivals, with dates for New Delhi.`} active="calendar">
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <section class="page-hero">
     <div class="wrap">

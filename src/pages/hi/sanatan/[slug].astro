@@ -1,0 +1,40 @@
+---
+import Base from '../../../layouts/Base.astro';
+import sanatan from '../../../data/sanatan.json';
+import hi from '../../../data/sanatan-hi.json';
+export function getStaticPaths() { return sanatan.topics.filter((t) => hi[t.slug]).map((t) => ({ params: { slug: t.slug }, props: { t } })); }
+const { t } = Astro.props;
+const h = hi[t.slug];
+const others = sanatan.topics.filter((x) => x.slug !== t.slug && hi[x.slug]);
+const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: h.title, alternativeHeadline: t.title, description: h.seo, inLanguage: 'hi', author: { '@type': 'Organization', name: 'ArtiGhar' }, publisher: { '@type': 'Organization', name: 'ArtiGhar', logo: { '@type': 'ImageObject', url: 'https://artighar.com/favicon-512.png' } }, image: 'https://artighar.com/og-default.png?v=4', mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href };
+---
+<Base lang="hi" alt={{ en: `/sanatan/${t.slug}/` }} title={`${h.title} | सनातन धर्म`} description={h.seo} active="sanatan">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="page-hero" lang="hi">
+    <div class="wrap" style="max-width:860px">
+      <p class="small muted" style="margin:0 0 12px"><a href="/hi/">होम</a> › <a href="/hi/sanatan/">सनातन धर्म</a> › {h.title}</p>
+      <p class="s-big" style="font-family:var(--font-hi);font-size:56px;color:var(--accent);margin:0;line-height:1.1">{t.big}</p>
+      <h1 style="font-family:var(--font-hi);font-weight:500">{h.title}</h1>
+      <p style="font-size:20px;margin:4px 0 0;color:var(--accent)">{t.sk}</p>
+    </div>
+  </section>
+  <article class="wrap section prose-wide hi-body" style="max-width:860px" lang="hi">
+    {h.sections.map((s, si) => { const src = t.sections[si] || {}; return (
+      <section style="margin-bottom:30px">
+        <h2 style="font-family:var(--font-hi);font-weight:500">{s.h}</h2>
+        {(s.p || []).map((p) => <p>{p}</p>)}
+        {s.list && <ul class="observe">{s.list.map((li) => <li>{li}</li>)}</ul>}
+        {s.links && <ul class="observe">{s.links.map(([href, label]) => <li><a href={href}>{label}</a></li>)}</ul>}
+        {src.verses && src.verses.map((v, vi) => (
+          <figure class="verse">
+            <figcaption>{v.ref}</figcaption>
+            <p class="verse-sa" lang="sa">{v.sa.split('\n').map((l) => <span>{l}<br /></span>)}</p>
+            {s.verses_hi && s.verses_hi[vi] && <p class="verse-en">{s.verses_hi[vi]}</p>}
+          </figure>
+        ))}
+      </section>
+    ); })}
+    <h2 style="margin-top:20px;font-family:var(--font-hi);font-weight:500">और जानें</h2>
+    <div class="chips" style="margin-top:12px">{others.map((o) => <a class="chip" href={`/hi/sanatan/${o.slug}/`}>{hi[o.slug].title}</a>)}<a class="chip" href="/hi/sanatan/hanuman-chalisa/">हनुमान चालीसा</a></div>
+  </article>
+</Base>

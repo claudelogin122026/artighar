@@ -12,7 +12,7 @@ const groupOf = (t) => {
 const thumb = (t) => t.data.youtube_video_id ? `https://i.ytimg.com/vi/${t.data.youtube_video_id}/hqdefault.jpg` : t.data.cover;
 const groups = [...new Set(live.map(groupOf))];
 ---
-<Base title="Live Darshan Today: Watch Temple Aarti Live Online" description={`Watch live darshan and aarti online from ${live.length} temples' official streams: Somnath, Kashi Vishwanath, Shrinathji, Salasar Balaji, Govind Dev Ji and more.`} active="live">
+<Base alt={{ hi: "/hi/live/" }} title="Live Darshan Today: Watch Temple Aarti Live Online" description={`Watch live darshan and aarti online from ${live.length} temples' official streams: Somnath, Kashi Vishwanath, Shrinathji, Salasar Balaji, Govind Dev Ji and more.`} active="live">
   <section class="page-hero">
     <div class="wrap">
       <p class="eyebrow">Darshan from anywhere · घर बैठे दर्शन</p>

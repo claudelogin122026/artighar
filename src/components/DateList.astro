@@ -17,7 +17,7 @@ const ld = [
 ];
 const desc = `${L.title} ${year} list with all ${rows.length} dates, day and tithi: ${rows.slice(0, 3).map((e) => `${e.name} (${parts(e.date).day} ${parts(e.date).mon})`).join(', ')} and more. Dates for India (New Delhi).`;
 ---
-<Base title={title} description={desc} active="calendar">
+<Base alt={{ hi: `/hi/${kind}/${year}/` }} title={title} description={desc} active="calendar">
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <section class="page-hero">
     <div class="wrap">

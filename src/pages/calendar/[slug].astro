@@ -31,7 +31,7 @@ const ld = [
 ];
 const gcal = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(e.name)}&dates=${e.date.replace(/-/g, '')}/${new Date(Date.parse(e.date) + 864e5).toISOString().slice(0, 10).replace(/-/g, '')}&details=${encodeURIComponent(e.sub + ' — artighar.com' + pageUrl(e))}`;
 ---
-<Base title={`${label}: Date, Tithi & Significance`} description={`${e.name} ${yr} is on ${longDate(e.date)}. ${e.sub}. ${i ? i.about.slice(0, 80) : ''}`} active="calendar">
+<Base alt={{ hi: `/hi/calendar/${e.slug}/` }} title={`${label}: Date, Tithi & Significance`} description={`${e.name} ${yr} is on ${longDate(e.date)}. ${e.sub}. ${i ? i.about.slice(0, 80) : ''}`} active="calendar">
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <section class="page-hero">
     <div class="wrap" style="max-width:860px">

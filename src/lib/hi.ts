@@ -63,3 +63,64 @@ export const sourceHi = (s: string) => SOURCE_HI[s] ?? s;
 
 export const GROUP_HI: Record<string, string> = { '12 Jyotirlingas': 'बारह ज्योतिर्लिंग', 'Char Dham': 'चार धाम', 'Rajasthan Dhams': 'राजस्थान के धाम' };
 export const groupHi = (g: string) => GROUP_HI[g] ?? g;
+
+// ---- Calendar in Hindi ----
+const MONTH_HI = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'];
+const WD_HI = ['रविवार', 'सोमवार', 'मंगलवार', 'बुधवार', 'गुरुवार', 'शुक्रवार', 'शनिवार'];
+export const monthHi = (m: number) => MONTH_HI[m];
+export const longDateHi = (s: string) => { const d = new Date(s + 'T00:00:00Z'); return `${WD_HI[d.getUTCDay()]}, ${d.getUTCDate()} ${MONTH_HI[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
+export const shortDateHi = (s: string) => { const d = new Date(s + 'T00:00:00Z'); return `${d.getUTCDate()} ${MONTH_HI[d.getUTCMonth()]}`; };
+
+const LUNAR_HI: Record<string, string> = { Chaitra: 'चैत्र', Vaishakha: 'वैशाख', Vaishakh: 'वैशाख', Jyeshtha: 'ज्येष्ठ', Ashadha: 'आषाढ़', Shravana: 'श्रावण', Shravan: 'श्रावण', Bhadrapada: 'भाद्रपद', Ashwin: 'आश्विन', Kartik: 'कार्तिक', Margashirsha: 'मार्गशीर्ष', Paush: 'पौष', Magh: 'माघ', Phalgun: 'फाल्गुन' };
+const RASHI_HI: Record<string, string> = { Mesha: 'मेष', Vrishabha: 'वृषभ', Mithuna: 'मिथुन', Karka: 'कर्क', Simha: 'सिंह', Kanya: 'कन्या', Tula: 'तुला', Vrishchika: 'वृश्चिक', Dhanu: 'धनु', Makara: 'मकर', Kumbha: 'कुंभ', Meena: 'मीन' };
+const SUB_HI: Record<string, string> = {
+  'Shukla Trayodashi · evening Shiva puja': 'शुक्ल त्रयोदशी · संध्या शिव पूजा', 'Krishna Trayodashi · evening Shiva puja': 'कृष्ण त्रयोदशी · संध्या शिव पूजा',
+  'Full moon · Satyanarayan katha, snan & daan': 'पूर्णिमा · सत्यनारायण कथा, स्नान और दान', 'New moon · tarpan for ancestors': 'अमावस्या · पितरों का तर्पण',
+  'Krishna Chaturdashi · night worship of Shiva': 'कृष्ण चतुर्दशी · रात्रि में शिव पूजा', 'Sun enters Makara · Uttarayan, til-gud, kite flying, Ganga snan': 'सूर्य का मकर में प्रवेश · उत्तरायण, तिल-गुड़, पतंग, गंगा स्नान',
+  'Saraswati Puja · start of spring': 'सरस्वती पूजा · वसंत का आरंभ', 'Night-long worship of Shiva · four prahar puja': 'रात भर शिव पूजा · चार प्रहर की पूजा',
+  'Bonfire on Phalgun Purnima evening': 'फाल्गुन पूर्णिमा की शाम होलिका दहन', 'Festival of colours': 'रंगों का पर्व', 'Hindu new year · Vikram Samvat begins': 'हिंदू नववर्ष · विक्रम संवत आरंभ',
+  'Birth of Shri Ram at noon': 'मध्याह्न में श्री राम का जन्म', 'Chaitra Purnima · birth of Hanuman': 'चैत्र पूर्णिमा · हनुमान जन्म',
+  'Solar new year in many regions · Baisakhi, Vishu, Puthandu, Pohela Boishakh': 'कई क्षेत्रों में सौर नववर्ष · बैसाखी, विशु, पुथांडु, पोहेला बोइशाख',
+  'Most auspicious day for new beginnings · Char Dham doors open': 'नए कार्यों के लिए सबसे शुभ दिन · चार धाम के कपाट खुलते हैं', 'Vaishakh Purnima': 'वैशाख पूर्णिमा',
+  'Descent of Maa Ganga to earth': 'माँ गंगा का धरती पर अवतरण', 'Chariot festival at Puri': 'पुरी की रथयात्रा', 'Vyasa Purnima · honour your guru': 'व्यास पूर्णिमा · गुरु का सम्मान',
+  'Shravan Shukla Tritiya · swings and green': 'श्रावण शुक्ल तृतीया · झूले और हरियाली', 'Worship of the serpent deities': 'नाग देवताओं की पूजा',
+  'Shravan Purnima · check Bhadra kaal for rakhi muhurat': 'श्रावण पूर्णिमा · राखी के मुहूर्त के लिए भद्रा काल देखें', 'Midnight birth of Shri Krishna': 'आधी रात श्री कृष्ण का जन्म',
+  'Ganeshotsav begins · 10 days': 'गणेशोत्सव आरंभ · 10 दिन', 'Birth of Shri Radha': 'श्री राधा का जन्म', 'Ganesh visarjan': 'गणेश विसर्जन', 'Last day of Pitru Paksha': 'पितृ पक्ष का अंतिम दिन',
+  'Ghatasthapana · nine nights of the Goddess': 'घटस्थापना · देवी की नौ रातें', 'Maha Ashtami · kanya pujan': 'महाअष्टमी · कन्या पूजन', 'Victory of good over evil': 'बुराई पर अच्छाई की जीत',
+  'Kheer under the full moon': 'चाँदनी में खीर', 'Fast for husbands · moonrise puja': 'पति के लिए व्रत · चंद्रोदय पर पूजा', 'Dhanvantari and Lakshmi-Kubera puja': 'धन्वंतरि और लक्ष्मी-कुबेर पूजा',
+  'Lakshmi-Ganesh puja in pradosh kaal': 'प्रदोष काल में लक्ष्मी-गणेश पूजा', 'Annakut offering to Shri Krishna': 'श्री कृष्ण को अन्नकूट', 'Yama Dwitiya': 'यम द्वितीया',
+  'Evening arghya to the setting sun': 'डूबते सूर्य को संध्या अर्घ्य', 'Ganga snan, Dev Deepawali at Kashi': 'गंगा स्नान, काशी में देव दीपावली', 'Wedding of Sita and Ram': 'सीता-राम विवाह',
+  'Day the Bhagavad Gita was spoken': 'भगवद्गीता के उपदेश का दिन', 'Birth of Lord Dattatreya': 'भगवान दत्तात्रेय का जन्म',
+};
+export const subHi = (s: string) => {
+  if (SUB_HI[s]) return SUB_HI[s];
+  let m = s.match(/^(Krishna|Shukla) Ekadashi, (Adhik )?(\w+)$/);
+  if (m) return `${m[2] ? 'अधिक ' : ''}${LUNAR_HI[m[3]] ?? m[3]} ${m[1] === 'Krishna' ? 'कृष्ण' : 'शुक्ल'} एकादशी`;
+  m = s.match(/^Sun enters (\w+)$/);
+  if (m) return `सूर्य का ${RASHI_HI[m[1]] ?? m[1]} राशि में प्रवेश`;
+  return s;
+};
+export const CAL_TYPE_HI: Record<string, string> = { festival: 'त्योहार', ekadashi: 'एकादशी', purnima: 'पूर्णिमा', amavasya: 'अमावस्या', sankranti: 'संक्रांति', vrat: 'व्रत' };
+
+const PLACE_HI: Record<string, string> = {
+  Ambaji: 'अंबाजी', Banaskantha: 'बनासकांठा', Amritsar: 'अमृतसर', Anantnag: 'अनंतनाग', Ganderbal: 'गांदरबल', Ayodhya: 'अयोध्या', Badrinath: 'बद्रीनाथ', Chamoli: 'चमोली',
+  Baijnath: 'बैजनाथ', Kangra: 'कांगड़ा', Belur: 'बेलूर', Howrah: 'हावड़ा', 'Bet Dwarka': 'बेट द्वारका', Okha: 'ओखा', Bhadrachalam: 'भद्राचलम', 'Bhadradri Kothagudem': 'भद्राद्री कोठागुडेम',
+  Bhimashankar: 'भीमाशंकर', Pune: 'पुणे', Bhubaneswar: 'भुवनेश्वर', 'Bodh Gaya': 'बोधगया', 'Chamundi Hill': 'चामुंडी पहाड़ी', Mysuru: 'मैसूरु', Chidambaram: 'चिदंबरम', Cuddalore: 'कडलूर',
+  Chintpurni: 'चिंतपूर्णी', Una: 'ऊना', Chottanikkara: 'चोट्टानिक्कारा', Ernakulam: 'एर्नाकुलम', Daarukavanam: 'दारुकावनम्', 'near Dwarka': 'द्वारका के पास', Dakor: 'डाकोर', Kheda: 'खेड़ा',
+  Dakshineswar: 'दक्षिणेश्वर', Kolkata: 'कोलकाता', Dantewada: 'दंतेवाड़ा', Datia: 'दतिया', Deoghar: 'देवघर', Deshnoke: 'देशनोक', Bikaner: 'बीकानेर', Dongargarh: 'डोंगरगढ़', Rajnandgaon: 'राजनांदगाँव',
+  Dwarka: 'द्वारका', 'Devbhumi Dwarka': 'देवभूमि द्वारका', Gandhinagar: 'गांधीनगर', Gangotri: 'गंगोत्री', Uttarkashi: 'उत्तरकाशी', Gaya: 'गया', Gokarna: 'गोकर्ण', 'Uttara Kannada': 'उत्तर कन्नड़',
+  Guruvayur: 'गुरुवायूर', Thrissur: 'त्रिशूर', Haridwar: 'हरिद्वार', Jaipur: 'जयपुर', Jammu: 'जम्मू', Jawalamukhi: 'ज्वालामुखी', Jejuri: 'जेजुरी', Kailashpuri: 'कैलाशपुरी', Udaipur: 'उदयपुर',
+  Kanchipuram: 'कांचीपुरम', Katra: 'कटरा', Reasi: 'रियासी', Kavlem: 'कवळे', Ponda: 'पोंडा', Kedarnath: 'केदारनाथ', Rudraprayag: 'रुद्रप्रयाग', Khatu: 'खाटू', Sikar: 'सीकर', Kolhapur: 'कोल्हापुर',
+  Konark: 'कोणार्क', Puri: 'पुरी', Kurukshetra: 'कुरुक्षेत्र', Madurai: 'मदुरै', Maihar: 'मैहर', Manali: 'मनाली', Kullu: 'कुल्लू', Mandaphiya: 'मंडफिया', Chittorgarh: 'चित्तौड़गढ़', Mangeshi: 'मंगेशी',
+  Mathura: 'मथुरा', Mayapur: 'मायापुर', Nadia: 'नदिया', Mehandipur: 'मेहंदीपुर', Dausa: 'दौसा', Mumbai: 'मुंबई', Murudeshwar: 'मुरुडेश्वर', 'Naina Devi': 'नैना देवी', Bilaspur: 'बिलासपुर',
+  Nartiang: 'नार्तियांग', 'West Jaintia Hills': 'पश्चिम जयंतिया हिल्स', Nathdwara: 'नाथद्वारा', Rajsamand: 'राजसमंद', 'New Delhi': 'नई दिल्ली', 'Connaught Place': 'कनॉट प्लेस', 'East of Kailash': 'ईस्ट ऑफ़ कैलाश',
+  'Nilachal Hill': 'नीलाचल पहाड़ी', Guwahati: 'गुवाहाटी', Omkareshwar: 'ओंकारेश्वर', Khandwa: 'खंडवा', Orchha: 'ओरछा', Niwari: 'निवाड़ी', Palani: 'पलनी', Dindigul: 'डिंडीगुल', Panchkula: 'पंचकूला',
+  Pandharpur: 'पंढरपुर', Solapur: 'सोलापुर', Pavagadh: 'पावागढ़', Panchmahal: 'पंचमहल', 'Prabhas Patan': 'प्रभास पाटन', Pushkar: 'पुष्कर', Ajmer: 'अजमेर', Rajrappa: 'रजरप्पा', Ramgarh: 'रामगढ़',
+  Rameswaram: 'रामेश्वरम', Ramanathapuram: 'रामनाथपुरम', Sabarimala: 'सबरीमला', Pathanamthitta: 'पत्तनमतिट्टा', Salasar: 'सालासर', Churu: 'चूरू', Secunderabad: 'सिकंदराबाद', Hyderabad: 'हैदराबाद',
+  Shirdi: 'शिरडी', Ahilyanagar: 'अहिल्यानगर', Srikalahasti: 'श्रीकालहस्ती', Tirupati: 'तिरुपति', Srirangam: 'श्रीरंगम', Tiruchirappalli: 'तिरुचिरापल्ली', Srisailam: 'श्रीशैलम', Nandyal: 'नंद्याल',
+  Subrahmanya: 'सुब्रह्मण्य', 'Dakshina Kannada': 'दक्षिण कन्नड़', Tarapith: 'तारापीठ', Birbhum: 'बीरभूम', Thanjavur: 'तंजावुर', Thiruvananthapuram: 'तिरुवनंतपुरम', Tirumala: 'तिरुमला',
+  Tiruvannamalai: 'तिरुवन्नामलै', Trimbak: 'त्र्यंबक', Nashik: 'नासिक', Tuljapur: 'तुलजापुर', Dharashiv: 'धाराशिव', Gomati: 'गोमती', Udupi: 'उडुपी', Ujjain: 'उज्जैन', Varanasi: 'वाराणसी',
+  Verul: 'वेरूळ', 'Chhatrapati Sambhajinagar': 'छत्रपति संभाजीनगर', Vijayawada: 'विजयवाड़ा', Vindhyachal: 'विंध्याचल', Mirzapur: 'मिर्ज़ापुर', Vrindavan: 'वृंदावन', Yadagirigutta: 'यादगिरिगुट्टा',
+  'Yadadri Bhuvanagiri': 'यादाद्रि भुवनगिरि', Yamunotri: 'यमुनोत्री', 'near Nathu La': 'नाथुला के पास', 'East Sikkim': 'पूर्वी सिक्किम', 'near Rishikesh': 'ऋषिकेश के पास', 'Pauri Garhwal': 'पौड़ी गढ़वाल',
+};
+export const cityHi = (c: string) => c.replace(/[^,/()]+/g, (part) => { const k = part.trim(); const v = PLACE_HI[k]; return v ? part.replace(k, v) : part; });

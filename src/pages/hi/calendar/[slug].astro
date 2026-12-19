@@ -1,0 +1,65 @@
+---
+// Hindi festival / Ekadashi page.
+import { getEntry } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import EventCardHi from '../../../components/EventCardHi.astro';
+import StoryCardHi from '../../../components/StoryCardHi.astro';
+import { events, hasPage } from '../../../lib/calendar';
+import { longDateHi, subHi, monthHi } from '../../../lib/hi';
+import info from '../../../data/festival-info-hi.json';
+export async function getStaticPaths() {
+  return events.filter(hasPage).map((e) => ({ params: { slug: e.slug }, props: { e } }));
+}
+const { e } = Astro.props;
+const yr = e.date.slice(0, 4);
+const dupYear = events.some((x) => x !== e && x.name === e.name && x.date.slice(0, 4) === yr);
+const label = dupYear ? `${e.hi} (${monthHi(Number(e.date.slice(5, 7)) - 1)} ${yr})` : `${e.hi} ${yr}`;
+const ekaKey = e.type === 'ekadashi' ? e.name.replace(/ Ekadashi$/, '') : null;
+const i = info[e.name] ?? (e.type === 'ekadashi' ? { ...info._ekadashi, about: (info._ekadashi_by_name[ekaKey] ? info._ekadashi_by_name[ekaKey] + ' ' : '') + info._ekadashi.about } : null);
+const STORY = { 'Holika Dahan': 'holika-prahlad', 'Holi': 'holika-prahlad', 'Diwali (Lakshmi Puja)': 'why-diwali', 'Dhanteras': 'samudra-manthan', 'Govardhan Puja · Annakut': 'govardhan', 'Krishna Janmashtami': 'krishna-birth', 'Raksha Bandhan': 'raksha-bandhan', 'Ganga Dussehra': 'ganga-descent', 'Hanuman Jayanti': 'hanuman-birth', 'Ganesh Chaturthi': 'ganesha-elephant-head', 'Maha Shivaratri': 'pillar-of-light', 'Kartik Purnima · Dev Deepawali': 'ganga-descent', 'Karwa Chauth': 'karwa-chauth', 'Jagannath Rath Yatra': 'jagannath-puri', 'Shardiya Navratri begins': 'vaishno-devi', 'Chaitra Navratri begins · Gudi Padwa · Ugadi': 'vaishno-devi' };
+const storyKey = STORY[e.name] ?? (e.type === 'ekadashi' ? 'ekadashi-origin' : undefined);
+const storyEntry = storyKey ? await getEntry('stories', storyKey) : undefined;
+const others = events.filter((x) => x.name === e.name && x.slug !== e.slug);
+const idx = events.indexOf(e);
+const around = events.slice(Math.max(0, idx - 3), idx + 5).filter((x) => x !== e && x.type !== 'vrat').slice(0, 6);
+const faqs = [
+  { q: `${e.hi} ${yr} कब है?`, a: `${e.hi} ${longDateHi(e.date)} को है। ${subHi(e.sub)}।` },
+  ...(others.length ? [{ q: `अगली बार ${e.hi} कब है?`, a: others.map((o) => longDateHi(o.date)).join('; ') + '।' }] : []),
+  ...(e.type === 'ekadashi' ? [{ q: `${e.hi} का पारण कब करें?`, a: 'व्रत का पारण अगली सुबह सूर्योदय के बाद, द्वादशी तिथि के भीतर किया जाता है। द्वादशी के पहले चौथाई भाग, हरि वासर, में पारण नहीं करना चाहिए।' }] : []),
+];
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'Event', name: label, alternateName: e.name, inLanguage: 'hi', startDate: e.date, endDate: e.date, eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/MixedEventAttendanceMode', description: i?.about ?? subHi(e.sub), location: { '@type': 'Place', name: 'भारत', address: { '@type': 'PostalAddress', addressCountry: 'IN' } }, organizer: { '@type': 'Organization', name: 'ArtiGhar', url: 'https://artighar.com/hi/' } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: 'hi', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+const gcal = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(e.hi)}&dates=${e.date.replace(/-/g, '')}/${new Date(Date.parse(e.date) + 864e5).toISOString().slice(0, 10).replace(/-/g, '')}&details=${encodeURIComponent(subHi(e.sub) + ' — artighar.com/hi/calendar/' + e.slug + '/')}`;
+---
+<Base lang="hi" alt={{ en: `/calendar/${e.slug}/` }} title={`${label} कब है: तिथि, महत्व और पूजा`} description={`${e.hi} ${yr} ${longDateHi(e.date)} को है। ${subHi(e.sub)}। ${i ? i.about.slice(0, 90) : ''}`} active="calendar">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="page-hero" lang="hi">
+    <div class="wrap" style="max-width:860px">
+      <p class="small muted" style="margin:0 0 12px"><a href="/hi/">होम</a> › <a href="/hi/calendar/">त्योहार कैलेंडर</a> › {e.hi} {yr}</p>
+      <p class="eyebrow">{e.type === 'ekadashi' ? 'एकादशी व्रत' : 'त्योहार'} · {yr}</p>
+      <h1 style="font-family:var(--font-hi);font-weight:500">{label}</h1>
+      <div class="date-hero" style="margin-top:14px"><span class="ev-date big"><b>{new Date(e.date + 'T00:00:00Z').getUTCDate()}</b><small>{monthHi(Number(e.date.slice(5, 7)) - 1)}</small></span>
+        <div><p style="margin:0;font-weight:600;font-size:20px">{longDateHi(e.date)}</p><p class="muted" style="margin:2px 0 10px">{subHi(e.sub)}</p>
+          <a class="btn ghost" href={gcal} target="_blank" rel="noopener">गूगल कैलेंडर में जोड़ें</a></div></div>
+    </div>
+  </section>
+  <div class="wrap section hi-body" style="max-width:860px" lang="hi">
+    {i && <>
+      <h2 style="font-family:var(--font-hi);font-weight:500">{e.hi} के बारे में</h2>
+      <p>{i.about}</p>
+      <h2 style="margin-top:28px;font-family:var(--font-hi);font-weight:500">कैसे मनाते हैं</h2>
+      <ul class="observe">{i.observe.map((o) => <li>{o}</li>)}</ul>
+    </>}
+    {storyEntry && storyEntry.data.body_hi && <div style="margin-top:24px;max-width:520px"><StoryCardHi s={storyEntry} /></div>}
+    <h2 style="margin-top:32px;font-family:var(--font-hi);font-weight:500">अक्सर पूछे जाने वाले प्रश्न</h2>
+    {faqs.map((f) => <details class="faq" open><summary>{f.q}</summary><p>{f.a}</p></details>)}
+    {around.length > 0 && <>
+      <h2 style="margin-top:32px;font-family:var(--font-hi);font-weight:500">इसी समय के आसपास</h2>
+      <div class="ev-grid">{around.map((x) => <EventCardHi e={x} />)}</div>
+    </>}
+    <p style="margin-top:28px"><a href="/hi/calendar/">← पूरा त्योहार और व्रत कैलेंडर</a></p>
+    <p class="small muted">तिथि नई दिल्ली के अनुसार। क्षेत्रीय और वैष्णव पंचांग में एक दिन का अंतर हो सकता है।</p>
+  </div>
+</Base>

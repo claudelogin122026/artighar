@@ -28,12 +28,12 @@ const fullTitle = title ? (title.length > 56 ? title : `${title} | ${HI ? 'आ�
 const rawDesc = description ?? 'Watch live aarti from India\'s temples, follow today\'s aarti schedule and read the stories behind each temple.';
 const desc = rawDesc.length > 160 ? rawDesc.slice(0, 157).replace(/\s+\S*$/, '') + '…' : rawDesc;
 const nav = HI ? [
-  ['/live/', 'लाइव दर्शन', 'live'],
-  ['/calendar/', 'त्योहार कैलेंडर', 'calendar'],
+  ['/hi/live/', 'लाइव दर्शन', 'live'],
+  ['/hi/calendar/', 'त्योहार कैलेंडर', 'calendar'],
   ['/schedule/', 'आज की आरती', 'schedule'],
   ['/hi/aarti-lyrics/', 'आरती', 'lyrics'],
   ['/hi/temples/', 'मंदिर', 'temples'],
-  ['/sanatan/', 'सनातन', 'sanatan'],
+  ['/hi/sanatan/', 'सनातन', 'sanatan'],
   ['/hi/stories/', 'कथाएँ', 'stories'],
 ] : [
   ['/live/', 'Live Darshan', 'live'],
@@ -48,7 +48,7 @@ const more = [
   ['/yatra/12-jyotirlinga/', '12 Jyotirlinga'], ['/yatra/char-dham/', 'Char Dham'], ['/yatra/shakti-peeth/', 'Shakti Peeth'],
   ['/sanatan/mantras/', 'Mantra & Chalisa'], ['/pujas/', 'Puja'], ['/about/', 'About'], ['/contact/', 'Contact'],
 ];
-const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/calendar/', 'कैलेंडर', 'calendar', 'calendar'], ['/live/', 'लाइव', 'live', 'live'], ['/hi/aarti-lyrics/', 'आरती', 'aarti', 'lyrics'], ['/hi/temples/', 'मंदिर', 'temple', 'temples']] : [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 'calendar'], ['/live/', 'Live', 'live', 'live'], ['/aarti-lyrics/', 'Aarti', 'aarti', 'lyrics'], ['/temples/', 'Temples', 'temple', 'temples']];
+const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/hi/calendar/', 'कैलेंडर', 'calendar', 'calendar'], ['/hi/live/', 'लाइव', 'live', 'live'], ['/hi/aarti-lyrics/', 'आरती', 'aarti', 'lyrics'], ['/hi/temples/', 'मंदिर', 'temple', 'temples']] : [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 'calendar'], ['/live/', 'Live', 'live', 'live'], ['/aarti-lyrics/', 'Aarti', 'aarti', 'lyrics'], ['/temples/', 'Temples', 'temple', 'temples']];
 ---
 <!doctype html>
 <html lang={lang} data-theme={defaultTheme}>
@@ -149,6 +149,24 @@ const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/calendar/', 'कैल�
   <nav class="tabbar" aria-label="Quick">
     {tabs.map(([href, label, icon, key]) => <a href={href} class={key === 'live' ? 'tab-live' : ''} aria-current={(active === key && key) || (!active && key === '' && Astro.url.pathname === '/') ? 'page' : undefined}><span class="tab-ic"><Icon name={icon} /></span><span>{label}</span></a>)}
   </nav>
+  {HI ? (
+  <footer class="footer" lang="hi">
+    <div class="wrap ft-grid">
+      <div class="ft-brand">
+        <a href="/hi/" class="ft-logo" aria-label="आरती घर — होम"><span class="footer-mark"><Logo size={34} /></span><span><b lang="sa">आरतीगृहम्</b><small lang="sa">तमसो मा ज्योतिर्गमय</small></span></a>
+        <p>भारत के मंदिरों के लाइव दर्शन और आरती, साथ में तिथि, त्योहार और हर मंदिर के पीछे की कथा।</p>
+        <p class="ft-own"><a href="https://nexbid.uk/" rel="noopener">NEXBID</a> द्वारा संचालित<br /><a href="mailto:sales@nexbid.uk">sales@nexbid.uk</a></p>
+      </div>
+      <nav aria-label="मंदिर"><h3>मंदिर</h3><a href="/hi/temples/">सभी मंदिर</a><a href="/hi/temples/mahakaleshwar/">महाकालेश्वर</a><a href="/hi/temples/kashi-vishwanath/">काशी विश्वनाथ</a><a href="/hi/temples/vaishno-devi/">वैष्णो देवी</a><a href="/hi/temples/kedarnath/">केदारनाथ</a><a href="/hi/live/">लाइव दर्शन</a></nav>
+      <nav aria-label="आरती और कथा"><h3>आरती और कथा</h3><a href="/hi/aarti-lyrics/">आरती संग्रह</a><a href="/hi/sanatan/hanuman-chalisa/">हनुमान चालीसा</a><a href="/hi/stories/">कथाएँ</a><a href="/hi/stories/satyanarayan-katha/">सत्यनारायण कथा</a><a href="/hi/stories/karwa-chauth/">करवा चौथ कथा</a></nav>
+      <nav aria-label="पंचांग"><h3>पंचांग</h3><a href="/hi/panchang/">आज का पंचांग</a><a href="/hi/calendar/">त्योहार कैलेंडर</a><a href="/hi/ekadashi/2027/">एकादशी 2027</a><a href="/hi/festivals/2027/">त्योहार 2027</a><a href="/hi/purnima/2027/">पूर्णिमा 2027</a></nav>
+    </div>
+    <div class="wrap ft-base">
+      <span>© 2026 NEXBID</span>
+      <nav aria-label="साइट"><a href="/about/">हमारे बारे में</a><a href="/contact/">संपर्क</a><a href="/refund-policy/">रिफ़ंड नीति</a><a href="/privacy/">गोपनीयता नीति</a><a href="/photo-credits/">फ़ोटो श्रेय</a></nav>
+    </div>
+  </footer>
+  ) : (
   <footer class="footer">
     <div class="wrap ft-grid">
       <div class="ft-brand">
@@ -165,6 +183,7 @@ const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/calendar/', 'कैल�
       <nav aria-label="Site"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/refund-policy/">Refund policy</a><a href="/privacy/">Privacy policy</a><a href="/photo-credits/">Photo credits</a></nav>
     </div>
   </footer>
+  )}
   <script src="/scripts/aarti-status.js" is:inline defer></script>
   <script is:inline>
     (function () { var d = document.documentElement, b = document.querySelectorAll('[data-set-theme]');

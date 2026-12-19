@@ -1,0 +1,44 @@
+---
+import Base from '../../../layouts/Base.astro';
+import EventCardHi from '../../../components/EventCardHi.astro';
+import { events } from '../../../lib/calendar';
+import { monthHi, CAL_TYPE_HI } from '../../../lib/hi';
+const months = [...new Set(events.map((e) => e.date.slice(0, 7)))];
+const types = ['festival', 'ekadashi', 'purnima', 'amavasya', 'sankranti', 'vrat'];
+---
+<Base lang="hi" alt={{ en: '/calendar/' }} title="हिंदू त्योहार और व्रत कैलेंडर 2026–2027" description="2026 और 2027 के सभी हिंदू त्योहार, एकादशी, पूर्णिमा, अमावस्या, संक्रांति और प्रदोष व्रत की तिथियाँ, महीने के अनुसार, नई दिल्ली के पंचांग से।" active="calendar">
+  <section class="page-hero" lang="hi">
+    <div class="wrap">
+      <p class="eyebrow">पंचांग · कैलेंडर</p>
+      <h1 style="font-family:var(--font-hi);font-weight:500">त्योहार और व्रत कैलेंडर</h1>
+      <p class="muted" style="max-width:760px;margin-top:10px;font-size:18px">हिंदू त्योहारों, एकादशी, पूर्णिमा, अमावस्या, संक्रांति और प्रदोष व्रत की तिथियाँ।</p>
+      <div class="chips" style="margin-top:14px" role="group" aria-label="प्रकार">
+        <button type="button" class="chip" data-hf="" aria-pressed="true">सभी</button>
+        {types.map((t) => <button type="button" class="chip" data-hf={t} aria-pressed="false">{CAL_TYPE_HI[t]}</button>)}
+      </div>
+      <div class="chips" style="margin-top:10px">
+        <a class="chip" href="/hi/ekadashi/2027/">एकादशी 2027</a><a class="chip" href="/hi/festivals/2027/">त्योहार 2027</a><a class="chip" href="/hi/purnima/2027/">पूर्णिमा 2027</a><a class="chip" href="/hi/amavasya/2027/">अमावस्या 2027</a><a class="chip" href="/hi/panchang/">आज का पंचांग</a>
+      </div>
+    </div>
+  </section>
+  <div class="wrap section" lang="hi">
+    {months.map((m) => (
+      <section class="hcal-month" data-m={m} style="margin-bottom:34px">
+        <h2 style="font-size:26px;margin-bottom:14px;font-family:var(--font-hi);font-weight:500">{monthHi(Number(m.slice(5, 7)) - 1)} {m.slice(0, 4)}</h2>
+        <div class="ev-grid">{events.filter((e) => e.date.startsWith(m)).map((e) => <EventCardHi e={e} />)}</div>
+      </section>
+    ))}
+  </div>
+  <script is:inline>
+  (function () {
+    var today = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10);
+    document.querySelectorAll('.ev-card[data-d]').forEach(function (c) { if (c.dataset.d < today) c.classList.add('past'); });
+    function apply(t) {
+      document.querySelectorAll('.ev-card[data-d]').forEach(function (c) { c.hidden = c.classList.contains('past') || (t && c.dataset.t !== t); });
+      document.querySelectorAll('.hcal-month').forEach(function (s) { s.hidden = !s.querySelector('.ev-card:not([hidden])'); });
+    }
+    document.querySelectorAll('[data-hf]').forEach(function (b) { b.addEventListener('click', function () { document.querySelectorAll('[data-hf]').forEach(function (x) { x.setAttribute('aria-pressed', x === b); }); apply(b.dataset.hf); }); });
+    apply('');
+  })();
+  </script>
+</Base>

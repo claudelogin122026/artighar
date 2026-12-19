@@ -30,7 +30,7 @@ const ld = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base title="Aaj Ka Panchang: Today's Tithi, Nakshatra, Rahu Kaal & Muhurat" description="Aaj ka panchang (आज का पंचांग) for New Delhi: today's tithi, nakshatra, yoga, karana, sunrise, sunset, Rahu Kaal, Abhijit Muhurat and upcoming festivals. Updated daily." active="calendar">
+<Base alt={{ hi: "/hi/panchang/" }} title="Aaj Ka Panchang: Today's Tithi, Nakshatra, Rahu Kaal & Muhurat" description="Aaj ka panchang (आज का पंचांग) for New Delhi: today's tithi, nakshatra, yoga, karana, sunrise, sunset, Rahu Kaal, Abhijit Muhurat and upcoming festivals. Updated daily." active="calendar">
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <section class="page-hero">
     <div class="wrap">

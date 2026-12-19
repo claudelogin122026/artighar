@@ -1,0 +1,35 @@
+---
+import Base from '../../../layouts/Base.astro';
+import m from '../../../data/mantras.json';
+const c = m.chalisa;
+const ld = [{ '@context': 'https://schema.org', '@type': 'CreativeWork', name: 'श्री हनुमान चालीसा', alternateName: 'Shri Hanuman Chalisa', author: { '@type': 'Person', name: 'गोस्वामी तुलसीदास' }, inLanguage: 'hi', description: 'गोस्वामी तुलसीदास रचित श्री हनुमान चालीसा, सभी दोहे और 40 चौपाइयाँ।' },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: 'hi', mainEntity: [
+    { '@type': 'Question', name: 'हनुमान चालीसा किसने लिखी?', acceptedAnswer: { '@type': 'Answer', text: 'हनुमान चालीसा 16वीं शताब्दी के संत-कवि गोस्वामी तुलसीदास ने लिखी, जिन्होंने रामचरितमानस भी रचा। यह अवधी भाषा में है।' } },
+    { '@type': 'Question', name: 'हनुमान चालीसा में कितनी चौपाइयाँ हैं?', acceptedAnswer: { '@type': 'Answer', text: 'इसमें 40 चौपाइयाँ हैं, जिनसे इसका नाम चालीसा पड़ा, और आरंभ में दो तथा अंत में एक दोहा है।' } },
+    { '@type': 'Question', name: 'हनुमान चालीसा का पाठ कब करें?', acceptedAnswer: { '@type': 'Answer', text: 'इसका पाठ रोज़ किया जाता है, विशेषकर मंगलवार और शनिवार को। कई भक्त विशेष अवसरों पर 7, 11 या 108 बार पाठ करते हैं।' } } ] }];
+---
+<Base lang="hi" alt={{ en: '/sanatan/hanuman-chalisa/' }} title="हनुमान चालीसा लिरिक्स हिंदी में – पूरी चालीसा" description="गोस्वामी तुलसीदास रचित श्री हनुमान चालीसा हिंदी में: सभी दोहे और 40 चौपाइयाँ, और पाठ कब और कैसे करें।" active="sanatan">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="page-hero" lang="hi">
+    <div class="wrap" style="max-width:860px">
+      <p class="small muted" style="margin:0 0 12px"><a href="/hi/">होम</a> › <a href="/hi/sanatan/">सनातन धर्म</a> › हनुमान चालीसा</p>
+      <h1 style="font-family:var(--font-hi);font-weight:500">श्री हनुमान चालीसा</h1>
+      <p class="muted" style="margin:6px 0 0;font-size:18px">गोस्वामी तुलसीदास कृत · अवधी</p>
+    </div>
+  </section>
+  <article class="wrap section" style="max-width:860px" lang="hi">
+    <div class="chalisa chalisa-hi">
+      {c.blocks.map((b) => (
+        <section class={`ch-${b.kind.toLowerCase()}`}>
+          <p class="eyebrow">{b.kind === 'Doha' ? 'दोहा' : 'चौपाई'}</p>
+          {b.kind === 'Doha'
+            ? <div class="ch-doha-box">{b.lines.map((l) => <p><span class="ch-hi">{l.hi}</span></p>)}</div>
+            : <ol class="ch-list">{b.lines.map((l) => <li><span class="ch-hi">{l.hi}</span></li>)}</ol>}
+        </section>
+      ))}
+    </div>
+    <h2 style="margin-top:32px;font-family:var(--font-hi);font-weight:500">पाठ कब करें</h2>
+    <p style="font-size:18px">हनुमान चालीसा का पाठ रोज़ किया जाता है, विशेषकर मंगलवार और शनिवार को। कई भक्त विशेष अवसरों पर 7, 11 या 108 बार पाठ करते हैं।</p>
+    <p><a class="btn ghost" href="/hi/temples/sankat-mochan-varanasi/">हनुमान मंदिरों के लाइव दर्शन →</a></p>
+  </article>
+</Base>

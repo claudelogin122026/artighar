@@ -6,7 +6,7 @@ const { t } = Astro.props;
 const others = sanatan.topics.filter((x) => x.slug !== t.slug);
 const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: t.title, alternativeHeadline: t.sk, description: t.seo, author: { '@type': 'Organization', name: 'ArtiGhar' }, publisher: { '@type': 'Organization', name: 'ArtiGhar', logo: { '@type': 'ImageObject', url: 'https://artighar.com/favicon-512.png' } }, image: 'https://artighar.com/og-default.png?v=4', mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href };
 ---
-<Base title={`${t.title} | Sanatan Dharma`} description={t.seo} active="sanatan">
+<Base alt={{ hi: `/hi/sanatan/${t.slug}/` }} title={`${t.title} | Sanatan Dharma`} description={t.seo} active="sanatan">
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <section class="page-hero">
     <div class="wrap" style="max-width:860px">

@@ -1,0 +1,54 @@
+---
+// Hindi version of a year's date list (Ekadashi, Purnima, ...).
+import Base from '../layouts/Base.astro';
+import { events, hasPage } from '../lib/calendar';
+import { longDateHi, shortDateHi, subHi } from '../lib/hi';
+import lists from '../data/date-lists.json';
+const { kind, year } = Astro.props;
+const L = lists[kind];
+const rows = events.filter((e) => e.date.startsWith(String(year)) && (L.filter === 'pradosh' ? /Pradosh/.test(e.name) : e.type === L.filter));
+const years = [...new Set(events.map((e) => e.date.slice(0, 4)))];
+const name = L.title === 'Hindu Festivals' ? 'हिंदू त्योहार' : L.hi;
+const title = `${name} ${year} लिस्ट: सभी तिथियाँ`;
+const WD = ['रवि', 'सोम', 'मंगल', 'बुध', 'गुरु', 'शुक्र', 'शनि'];
+const faqs = [
+  { q: `${year} में कितनी ${name} हैं?`, a: `${year} में ${rows.length} ${name} हैं: ${rows[0] ? `${rows[0].hi} (${longDateHi(rows[0].date)})` : ''} से ${rows.at(-1) ? `${rows.at(-1).hi} (${longDateHi(rows.at(-1).date)})` : ''} तक।` },
+  { q: 'ये तिथियाँ किस स्थान के लिए हैं?', a: 'ये तिथियाँ सूर्य और चंद्रमा की स्थिति से नई दिल्ली के लिए निकाली गई हैं। स्थानीय और वैष्णव पंचांग में एक दिन का अंतर हो सकता है।' },
+];
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: title, inLanguage: 'hi', itemListElement: rows.map((e, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Event', name: `${e.hi} ${year}`, startDate: e.date, endDate: e.date, eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/MixedEventAttendanceMode', location: { '@type': 'Place', name: 'भारत', address: { '@type': 'PostalAddress', addressCountry: 'IN' } } } })) },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: 'hi', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+const desc = `${name} ${year} की पूरी सूची, सभी ${rows.length} तिथियाँ, दिन और तिथि के साथ: ${rows.slice(0, 3).map((e) => `${e.hi} (${shortDateHi(e.date)})`).join(', ')} और अन्य।`;
+---
+<Base lang="hi" alt={{ en: `/${kind}/${year}/` }} title={title} description={desc} active="calendar">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="page-hero" lang="hi">
+    <div class="wrap">
+      <p class="small muted" style="margin:0 0 12px"><a href="/hi/">होम</a> › <a href="/hi/calendar/">त्योहार कैलेंडर</a> › {name} {year}</p>
+      <p class="eyebrow">पंचांग</p>
+      <h1 style="font-family:var(--font-hi);font-weight:500">{name} {year}: पूरी सूची</h1>
+      <p class="muted" style="max-width:780px;margin:8px 0 0;font-size:18px">{L.intro_hi}</p>
+      <div class="chips" style="margin-top:14px">{years.map((y) => <a class="chip" href={`/hi/${kind}/${y}/`} aria-pressed={String(y) === String(year) ? 'true' : 'false'}>{name} {y}</a>)}</div>
+    </div>
+  </section>
+  <div class="wrap section" style="max-width:1000px" lang="hi">
+    <div class="dl-table" role="table" aria-label={title}>
+      <div class="dl-row dl-head" role="row"><span role="columnheader">तिथि</span><span role="columnheader">नाम</span><span role="columnheader">विवरण</span></div>
+      {rows.map((e) => { const d = new Date(e.date + 'T00:00:00Z'); const href = hasPage(e) ? `/hi/calendar/${e.slug}/` : undefined; return (
+        <div class="dl-row" role="row" data-date={e.date}>
+          <span role="cell" class="dl-date"><b>{shortDateHi(e.date)}</b><small>{WD[d.getUTCDay()]}वार</small></span>
+          <span role="cell">{href ? <a href={href}><b>{e.hi}</b></a> : <b>{e.hi}</b>}</span>
+          <span role="cell" class="muted">{subHi(e.sub)}</span>
+        </div>); })}
+    </div>
+    <h2 style="margin-top:36px;font-family:var(--font-hi);font-weight:500">अक्सर पूछे जाने वाले प्रश्न</h2>
+    {faqs.map((f) => <details class="faq" open><summary>{f.q}</summary><p>{f.a}</p></details>)}
+    <h2 style="margin-top:32px;font-family:var(--font-hi);font-weight:500">और तिथि सूचियाँ</h2>
+    <div class="chips" style="margin-top:12px">{Object.entries(lists).filter(([k]) => k !== kind).map(([k, x]) => <a class="chip" href={`/hi/${k}/${year}/`}>{x.title === 'Hindu Festivals' ? 'हिंदू त्योहार' : x.hi} {year}</a>)}<a class="chip" href="/hi/calendar/">पूरा कैलेंडर</a><a class="chip" href="/hi/panchang/">आज का पंचांग</a></div>
+  </div>
+  <script is:inline>
+    (function () { var t = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10), done = false;
+      document.querySelectorAll('.dl-row[data-date]').forEach(function (r) { if (r.dataset.date < t) r.classList.add('past'); else if (!done) { r.classList.add('next'); done = true; } }); })();
+  </script>
+</Base>

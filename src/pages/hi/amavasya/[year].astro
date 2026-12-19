@@ -1,0 +1,7 @@
+---
+import DateListHi from '../../../components/DateListHi.astro';
+import { events } from '../../../lib/calendar';
+export function getStaticPaths() { return [...new Set(events.map((e) => e.date.slice(0, 4)))].map((year) => ({ params: { year } })); }
+const { year } = Astro.params;
+---
+<DateListHi kind="amavasya" year={year} />
