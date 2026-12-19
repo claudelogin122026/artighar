@@ -1,0 +1,25 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { deityHi } from '../../../lib/hi';
+const all = await getCollection('lyrics', ({ data }) => data.published && (data.language === 'Hindi' || data.language === 'Sanskrit'));
+const deities = [...new Set(all.map((l) => l.data.deity))];
+---
+<Base lang="hi" alt={{ en: '/aarti-lyrics/' }} title={`आरती संग्रह – ${all.length} आरतियाँ हिंदी में`} description={`ओम जय जगदीश हरे, जय गणेश देवा, ओम जय शिव ओंकारा, आरती कुंजबिहारी की और ${all.length} पारंपरिक आरतियाँ हिंदी में, देवता के अनुसार।`} active="lyrics">
+  <section class="page-hero" lang="hi">
+    <div class="wrap">
+      <p class="eyebrow">आरती संग्रह</p>
+      <h1 style="font-family:var(--font-hi);font-weight:500">आरती संग्रह हिंदी में</h1>
+      <p class="muted" style="max-width:760px;margin-top:10px;font-size:18px">{all.length} पारंपरिक आरतियाँ, देवता के अनुसार।</p>
+      <div class="chips" style="margin-top:14px">{deities.map((x) => <a class="chip" href={`#${x.replace(/\s+/g, '-')}`}>{deityHi(x)}</a>)}</div>
+    </div>
+  </section>
+  <div class="wrap section" lang="hi">
+    {deities.map((x) => (
+      <section id={x.replace(/\s+/g, '-')} style="margin-bottom:36px;scroll-margin-top:90px">
+        <h2 style="font-size:26px;margin-bottom:14px;font-family:var(--font-hi);font-weight:500">{deityHi(x)} की आरतियाँ</h2>
+        <div class="grid">{all.filter((l) => l.data.deity === x).map((l) => <a href={`/hi/aarti-lyrics/${l.id}/`} class="card" style="padding:16px;color:var(--text)"><span style="font-size:20px;font-family:var(--font-hi)">{l.data.title_hi}</span>{l.data.summary_hi && <><br /><span class="small muted">{l.data.summary_hi.slice(0, 80)}{l.data.summary_hi.length > 80 ? '…' : ''}</span></>}</a>)}</div>
+      </section>
+    ))}
+  </div>
+</Base>

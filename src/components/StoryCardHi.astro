@@ -1,0 +1,12 @@
+---
+import { TYPE_HI, sourceHi } from '../lib/hi';
+const { s } = Astro.props;
+const V = s.data.versions ?? [];
+---
+<a href={`/hi/stories/${s.id}/`} class={`story-card${V.length ? ' has-tellings' : ''}`} lang="hi">
+  {V.length > 0 ? <span class="sc-badge">{V.length} रूप</span> : <span class="sc-badge plain">{TYPE_HI[s.data.type] ?? s.data.type}</span>}
+  <h3 style="font-family:var(--font-hi);font-weight:500">{s.data.title_hi ?? s.data.title}</h3>
+  {s.data.summary_hi && <p class="sc-sum">{s.data.summary_hi.split('। फिर')[0].replace(/।?$/, '।')}</p>}
+  {V.length > 0 && <ul class="sc-src">{V.map((v) => <li>{sourceHi(v.source)}</li>)}</ul>}
+  <span class="sc-go">कथा पढ़ें →</span>
+</a>

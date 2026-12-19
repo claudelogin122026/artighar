@@ -1,0 +1,26 @@
+---
+import Base from '../../../layouts/Base.astro';
+import StoryCardHi from '../../../components/StoryCardHi.astro';
+import { getCollection } from 'astro:content';
+import { TYPE_HI } from '../../../lib/hi';
+const stories = await getCollection('stories', ({ data }) => data.published && !!data.body_hi);
+const order = ['Deity story', 'Temple story', 'Festival story', 'Vrat katha'];
+const groups = order.map((t) => [t, stories.filter((s) => s.data.type === t)]).filter(([, l]) => l.length);
+---
+<Base lang="hi" alt={{ en: '/stories/' }} title="पौराणिक कथाएँ, व्रत कथा और मंदिरों की कहानियाँ" description="गणेश, हनुमान, शिव, कृष्ण और देवी की पौराणिक कथाएँ, बारह ज्योतिर्लिंगों की कहानियाँ, व्रत कथाएँ और त्योहारों के पीछे की कथाएँ, हर कथा पुराणों और लोक परंपरा के अलग-अलग रूपों के साथ।" active="stories">
+  <section class="page-hero" lang="hi">
+    <div class="wrap">
+      <p class="eyebrow">कथा</p>
+      <h1 style="font-family:var(--font-hi);font-weight:500">कथाएँ · एक कथा, अनेक रूप</h1>
+      <p class="muted" style="max-width:760px;margin-top:10px;font-size:18px">भारत के मंदिरों और त्योहारों के पीछे की कथाएँ। बहुत सी कथाएँ अलग-अलग पुराणों, महाकाव्यों, जैन ग्रंथों और लोक परंपरा में अलग ढंग से कही जाती हैं, और हम उन सब रूपों को साथ-साथ दिखाते हैं।</p>
+    </div>
+  </section>
+  <div class="wrap section" lang="hi">
+    {groups.map(([t, list]) => (
+      <section style="margin-bottom:44px">
+        <h2 style="font-size:26px;margin-bottom:16px;font-family:var(--font-hi);font-weight:500">{TYPE_HI[t]}</h2>
+        <div class="story-grid">{list.map((s) => <StoryCardHi s={s} />)}</div>
+      </section>
+    ))}
+  </div>
+</Base>

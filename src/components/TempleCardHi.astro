@@ -1,0 +1,21 @@
+---
+// Hindi temple card for the /hi/ pages.
+import { stateHi, deityHi } from '../lib/hi';
+const { t } = Astro.props;
+const d = t.data;
+const live = !!(d.youtube_channel_id || d.youtube_video_id || d.official_live_url);
+---
+<a href={`/hi/temples/${t.id}/`} class="card temple-card" lang="hi">
+  {d.cover
+    ? <img src={d.cover.replace('/960px-', '/500px-')} srcset={d.cover.includes('/960px-') ? `${d.cover.replace('/960px-', '/500px-')} 500w, ${d.cover} 960w` : undefined} sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 290px" width="500" height="281" alt={`${d.name_hi ?? d.name}, ${d.city}`} style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block" loading="lazy" decoding="async" referrerpolicy="no-referrer" title={d.cover_credit} />
+    : <div class="temple-tile" aria-hidden="true"><span class="tile-hi">{d.name_hi ?? d.name}</span></div>}
+  <div style="padding:14px 16px 16px">
+    <p style="margin:0;font-weight:600;line-height:1.35;font-size:17px">{d.name_hi ?? d.name}</p>
+    <p class="small muted" style="margin:4px 0 0">{d.city}, {stateHi(d.state)}</p>
+    <p class="small" style="margin:8px 0 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+      <span class="tag">{deityHi(d.deity)}</span>
+      {d.aartis.length > 0 && <span class="muted">रोज़ {d.aartis.length} आरतियाँ</span>}
+      {live && <span class="badge-live" style="font-size:11px;padding:2px 8px">लाइव</span>}
+    </p>
+  </div>
+</a>

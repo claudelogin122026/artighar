@@ -38,7 +38,7 @@ const totalTemples = (await publishedTemples()).length;
 const totalLyrics = (await getCollection('lyrics', ({ data }) => data.published)).length;
 const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' });
 ---
-<Base>
+<Base alt={{ hi: "/hi/" }}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify([
     { '@context': 'https://schema.org', '@type': 'WebSite', name: 'ArtiGhar', alternateName: ['आरती घर', 'Arti Ghar'], url: 'https://artighar.com/', inLanguage: ['en-IN', 'hi-IN'] },
     { '@context': 'https://schema.org', '@type': 'Organization', name: 'ArtiGhar', url: 'https://artighar.com/', logo: 'https://artighar.com/og-default.png', email: 'sales@nexbid.uk', telephone: '+44 7380 518041', parentOrganization: { '@type': 'Organization', name: 'NEXBID', url: 'https://nexbid.uk/' } },

@@ -6,19 +6,36 @@ import Icon from '../components/Icon.astro';
 import home from '../data/home.json';
 const defaultTheme = home.theme === 'saffron' ? 'saffron' : 'ganga';
 
-interface Props { title?: string; description?: string; active?: string; image?: string; keywords?: string; noindex?: boolean; crumbs?: boolean; }
-const { title, description, active = '', image, keywords, noindex = false, crumbs = true } = Astro.props;
+interface Props { title?: string; description?: string; active?: string; image?: string; keywords?: string; noindex?: boolean; crumbs?: boolean; lang?: 'en' | 'hi'; alt?: { en?: string; hi?: string }; }
+const { title, description, active = '', image, keywords, noindex = false, crumbs = true, lang = 'en', alt = {} } = Astro.props;
+const HI = lang === 'hi';
+// Language pairs: each page names its English and Hindi addresses so Google can show the right one.
+const altEn = HI ? alt.en : Astro.url.pathname;
+const altHi = HI ? Astro.url.pathname : alt.hi;
+const abs = (p?: string) => (p ? new URL(p, Astro.site).href : undefined);
 // Breadcrumb structured data from the URL: only sections that have their own index page are listed.
+const SECTIONS_HI: Record<string, string> = { temples: 'मंदिर', 'aarti-lyrics': 'आरती संग्रह', stories: 'कथाएँ' };
 const SECTIONS: Record<string, string> = { temples: 'Temples', 'aarti-lyrics': 'Aarti lyrics', calendar: 'Festival calendar', stories: 'Stories', sanatan: 'Sanatan Dharma', pujas: 'Pujas', live: 'Live darshan', panchang: 'Aaj ka Panchang', schedule: "Today's aarti" };
-const segs = Astro.url.pathname.split('/').filter(Boolean);
-const crumbItems = [{ name: 'Home', url: new URL('/', Astro.site).href }];
-if (segs.length && SECTIONS[segs[0]]) crumbItems.push({ name: SECTIONS[segs[0]], url: new URL(`/${segs[0]}/`, Astro.site).href });
+const segs0 = Astro.url.pathname.split('/').filter(Boolean);
+const segs = HI ? segs0.slice(1) : segs0;
+const pre = HI ? '/hi' : '';
+const SEC = HI ? SECTIONS_HI : SECTIONS;
+const crumbItems = [{ name: HI ? 'होम' : 'Home', url: new URL(`${pre}/`, Astro.site).href }];
+if (segs.length && SEC[segs[0]]) crumbItems.push({ name: SEC[segs[0]], url: new URL(`${pre}/${segs[0]}/`, Astro.site).href });
 if (segs.length > 1 && title) crumbItems.push({ name: title.replace(/\s*\|\s*ArtiGhar.*$/, ''), url: new URL(Astro.url.pathname, Astro.site).href });
 const crumbLd = crumbs && segs.length && crumbItems.length > 1 ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbItems.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url })) } : null;
-const fullTitle = title ? (title.length > 56 ? title : `${title} | ArtiGhar`) : 'ArtiGhar · Live Aarti, Darshan & Puja';
+const fullTitle = title ? (title.length > 56 ? title : `${title} | ${HI ? 'आरती घर' : 'ArtiGhar'}`) : 'ArtiGhar · Live Aarti, Darshan & Puja';
 const rawDesc = description ?? 'Watch live aarti from India\'s temples, follow today\'s aarti schedule and read the stories behind each temple.';
 const desc = rawDesc.length > 160 ? rawDesc.slice(0, 157).replace(/\s+\S*$/, '') + '…' : rawDesc;
-const nav = [
+const nav = HI ? [
+  ['/live/', 'लाइव दर्शन', 'live'],
+  ['/calendar/', 'त्योहार कैलेंडर', 'calendar'],
+  ['/schedule/', 'आज की आरती', 'schedule'],
+  ['/hi/aarti-lyrics/', 'आरती', 'lyrics'],
+  ['/hi/temples/', 'मंदिर', 'temples'],
+  ['/sanatan/', 'सनातन', 'sanatan'],
+  ['/hi/stories/', 'कथाएँ', 'stories'],
+] : [
   ['/live/', 'Live Darshan', 'live'],
   ['/calendar/', 'Calendar', 'calendar'],
   ['/schedule/', "Today's Aarti", 'schedule'],
@@ -31,10 +48,10 @@ const more = [
   ['/yatra/12-jyotirlinga/', '12 Jyotirlinga'], ['/yatra/char-dham/', 'Char Dham'], ['/yatra/shakti-peeth/', 'Shakti Peeth'],
   ['/sanatan/mantras/', 'Mantra & Chalisa'], ['/pujas/', 'Puja'], ['/about/', 'About'], ['/contact/', 'Contact'],
 ];
-const tabs = [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 'calendar'], ['/live/', 'Live', 'live', 'live'], ['/aarti-lyrics/', 'Aarti', 'aarti', 'lyrics'], ['/temples/', 'Temples', 'temple', 'temples']];
+const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/calendar/', 'कैलेंडर', 'calendar', 'calendar'], ['/live/', 'लाइव', 'live', 'live'], ['/hi/aarti-lyrics/', 'आरती', 'aarti', 'lyrics'], ['/hi/temples/', 'मंदिर', 'temple', 'temples']] : [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 'calendar'], ['/live/', 'Live', 'live', 'live'], ['/aarti-lyrics/', 'Aarti', 'aarti', 'lyrics'], ['/temples/', 'Temples', 'temple', 'temples']];
 ---
 <!doctype html>
-<html lang="en" data-theme={defaultTheme}>
+<html lang={lang} data-theme={defaultTheme}>
 <head>
   <!-- Google tag (GTM-KVK6D225) -->
   <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-KVK6D225"></script>
@@ -53,13 +70,16 @@ const tabs = [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
   <meta name="theme-color" content="#571908" />
   <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+  {altEn && altHi && <link rel="alternate" hreflang="en" href={abs(altEn)} />}
+  {altEn && altHi && <link rel="alternate" hreflang="hi" href={abs(altHi)} />}
+  {altEn && altHi && <link rel="alternate" hreflang="x-default" href={abs(altEn)} />}
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={desc} />
   <meta property="og:image" content={image ?? new URL('/og-default.png', Astro.site).href} />
   <meta property="og:type" content="website" />
   <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
   <meta property="og:site_name" content="ArtiGhar" />
-  <meta property="og:locale" content="en_IN" />
+  <meta property="og:locale" content={HI ? "hi_IN" : "en_IN"} />
   <meta name="twitter:card" content="summary_large_image" />
   {keywords && <meta name="keywords" content={keywords} />}
   {noindex && <meta name="robots" content="noindex, follow" />}
@@ -76,11 +96,11 @@ const tabs = [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 
   <slot name="head" />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Poppins:wght@500;600&family=Hind:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
 </head>
-<body>
+<body data-alt-en={altHi ? altEn : undefined} data-alt-hi={altEn ? altHi : undefined}>
   <div class="ann" data-ann hidden><div class="wrap"><span data-ann-text></span><button type="button" class="ann-x" aria-label="Close" data-ann-x><Icon name="close" size={16} /></button></div></div>
   <header class="site-header">
     <div class="wrap">
-      <a href="/" class="logo notranslate" translate="no" aria-label="ArtiGhar — home"><Logo size={38} /><span><b lang="sa">आरतीगृहम्</b><span lang="sa">तमसो मा ज्योतिर्गमय</span></span></a>
+      <a href={HI ? "/hi/" : "/"} class="logo notranslate" translate="no" aria-label="ArtiGhar — home"><Logo size={38} /><span><b lang="sa">आरतीगृहम्</b><span lang="sa">तमसो मा ज्योतिर्गमय</span></span></a>
       <nav class="nav" aria-label="Main">
         {nav.map(([href, label, key]) => <a href={href} aria-current={active === key ? 'page' : undefined}>{label}</a>)}
       </nav>
@@ -119,6 +139,9 @@ const tabs = [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 
       <div class="search-res" data-search-res></div>
     </div>
   </div>
+  {altEn && altHi && (
+    <div class="wrap lang-pair notranslate" translate="no">{HI ? <a href={altEn} hreflang="en" lang="en">Read in English →</a> : <a href={altHi} hreflang="hi" lang="hi">यह पेज हिन्दी में पढ़ें →</a>}</div>
+  )}
   <main><slot /></main>
   <nav class="tabbar" aria-label="Quick">
     {tabs.map(([href, label, icon, key]) => <a href={href} class={key === 'live' ? 'tab-live' : ''} aria-current={(active === key && key) || (!active && key === '' && Astro.url.pathname === '/') ? 'page' : undefined}><span class="tab-ic"><Icon name={icon} /></span><span>{label}</span></a>)}
@@ -191,7 +214,8 @@ const tabs = [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 
   </script>
 <script is:inline>
 (function () {
-  var M = document.cookie.match(/(?:^|; )googtrans=\/en\/([a-z-]+)/i), cur = M ? M[1] : 'en';
+  var PL = document.documentElement.lang || 'en', B = document.body.dataset, ALT_EN = B.altEn, ALT_HI = B.altHi;
+  var M = document.cookie.match(/(?:^|; )googtrans=\/([a-z-]+)\/([a-z-]+)/i), cur = M ? M[2] : PL;
   var SUP = ['hi','bn','mr','gu','pa','ta','te','kn','ml','or','as','ur','sa','ne','kok'];
   var chosen = false; try { chosen = localStorage.getItem('ag-lang-chosen') === '1'; } catch (e) {}
   var auto = false;
@@ -201,24 +225,36 @@ const tabs = [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 
     for (var li = 0; li < langs.length; li++) {
       var code = String(langs[li]).toLowerCase().split('-')[0];
       if (code === 'en') break;
+      if (code === 'hi' && PL === 'en' && ALT_HI) { location.replace(ALT_HI); return; }
+      if (code === PL) break;
       if (code === 'mai' || code === 'bho' || code === 'raj') code = 'hi';
       if (SUP.indexOf(code) > -1) { cur = code; auto = true; break; }
     }
   }
   function setCookie(v) {
-    var h = location.hostname, exp = v ? '' : '; expires=Thu, 01 Jan 1970 00:00:00 GMT', val = v ? '/en/' + v : '';
+    var h = location.hostname, exp = v ? '' : '; expires=Thu, 01 Jan 1970 00:00:00 GMT', val = v ? '/' + PL + '/' + v : '';
     document.cookie = 'googtrans=' + val + '; path=/' + exp;
     document.cookie = 'googtrans=' + val + '; path=/; domain=' + h + exp;
     document.cookie = 'googtrans=' + val + '; path=/; domain=.' + h.replace(/^www\./, '') + exp;
   }
   document.querySelectorAll('[data-lang]').forEach(function (b) {
     if (b.dataset.lang === cur) { b.setAttribute('aria-current', 'true'); var n = document.querySelector('[data-lang-now]'); if (n && cur !== 'en') n.textContent = b.dataset.abbr; }
-    b.addEventListener('click', function () { try { localStorage.setItem('ag-lang-chosen', '1'); } catch (e) {} setCookie(b.dataset.lang === 'en' ? '' : b.dataset.lang); try { window.dataLayer && dataLayer.push({ event: 'language_change', language: b.dataset.lang }); } catch (e) {} location.reload(); });
+    b.addEventListener('click', function () {
+      var L = b.dataset.lang; try { localStorage.setItem('ag-lang-chosen', '1'); } catch (e) {}
+      try { window.dataLayer && dataLayer.push({ event: 'language_change', language: L }); } catch (e) {}
+      // A real page in that language exists: go there instead of machine-translating.
+      if (L === 'hi' && PL !== 'hi' && ALT_HI) { setCookie(''); location.href = ALT_HI; return; }
+      if (L === 'en' && PL === 'hi') { setCookie(''); location.href = ALT_EN || '/'; return; }
+      setCookie(L === PL ? '' : L); location.reload();
+    });
   });
   var dd = document.querySelectorAll('.hdr-tools details');
   dd.forEach(function (x) { x.addEventListener('toggle', function () { if (x.open) dd.forEach(function (y) { if (y !== x) y.open = false; }); }); });
   document.addEventListener('click', function (e) { dd.forEach(function (x) { if (x.open && !x.contains(e.target)) x.open = false; }); });
-  if (cur === 'en') return;
+  // Came here with Hindi chosen and this page has a real Hindi version.
+  if (cur === 'hi' && PL === 'en' && ALT_HI) { location.replace(ALT_HI); return; }
+  if (cur === PL) return;
+  if (M && M[1] !== PL) setCookie(cur); // cookie was set on a page in the other language
   if (auto) {
     setCookie(cur);
     var nm = document.querySelector('[data-lang="' + cur + '"]'), bar = document.createElement('div');
@@ -226,13 +262,14 @@ const tabs = [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 
     bar.innerHTML = '<span><b class="notranslate" translate="no">' + (nm ? nm.textContent : cur) + '</b> · Shown in your phone\'s language</span><button type="button" data-keep>OK</button><button type="button" data-en>Show in English</button>';
     document.body.appendChild(bar);
     bar.querySelector('[data-keep]').onclick = function () { try { localStorage.setItem('ag-lang-chosen', '1'); } catch (e) {} bar.remove(); };
-    bar.querySelector('[data-en]').onclick = function () { try { localStorage.setItem('ag-lang-chosen', '1'); } catch (e) {} setCookie(''); location.reload(); };
+    bar.querySelector('[data-en]').onclick = function () { try { localStorage.setItem('ag-lang-chosen', '1'); } catch (e) {} setCookie(''); if (PL === 'hi') location.href = ALT_EN || '/'; else location.reload(); };
     var ab = document.querySelector('[data-lang="' + cur + '"]'); if (ab) { ab.setAttribute('aria-current', 'true'); var n2 = document.querySelector('[data-lang-now]'); if (n2) n2.textContent = ab.dataset.abbr; }
   }
   // Keep scripture, verses and Sanskrit/Hindi text in the original; translate the rest.
-  document.querySelectorAll('[lang="sa"], [lang="hi"], .verse, .chalisa, .sf-sa, .prose-hi, .lang-local, .hero-mantra').forEach(function (el) { el.classList.add('notranslate'); el.setAttribute('translate', 'no'); });
+  if (PL === 'en') document.querySelectorAll('[lang="hi"]').forEach(function (el) { el.classList.add('notranslate'); el.setAttribute('translate', 'no'); });
+  document.querySelectorAll('[lang="sa"], .verse, .chalisa, .sf-sa, .prose-hi, .lang-local, .hero-mantra').forEach(function (el) { el.classList.add('notranslate'); el.setAttribute('translate', 'no'); });
   var d = document.createElement('div'); d.id = 'google_translate_element'; d.style.display = 'none'; document.body.appendChild(d);
-  window.agTranslateInit = function () { new google.translate.TranslateElement({ pageLanguage: 'en', autoDisplay: false }, 'google_translate_element'); };
+  window.agTranslateInit = function () { new google.translate.TranslateElement({ pageLanguage: PL, autoDisplay: false }, 'google_translate_element'); };
   var s = document.createElement('script'); s.src = 'https://translate.google.com/translate_a/element.js?cb=agTranslateInit'; s.async = true; document.body.appendChild(s);
 })();
 </script>

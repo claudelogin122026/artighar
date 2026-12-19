@@ -1,0 +1,87 @@
+---
+// Hindi version of a story page.
+import Base from '../../../layouts/Base.astro';
+import StoryCardHi from '../../../components/StoryCardHi.astro';
+import { getCollection, getEntry } from 'astro:content';
+import { marked } from 'marked';
+import { TYPE_HI, KIND_HI, sourceHi } from '../../../lib/hi';
+
+export async function getStaticPaths() {
+  const stories = await getCollection('stories', ({ data }) => data.published && !!data.body_hi);
+  return stories.map((s) => ({ params: { slug: s.id }, props: { s } }));
+}
+const { s } = Astro.props;
+const d = s.data;
+const V = d.versions.filter((v) => v.body_hi);
+const paras = (t) => t.trim().split(/\n\s*\n/).map((x) => x.trim());
+const temple = d.temple ? await getEntry('temples', d.temple) : undefined;
+const related = (await getCollection('stories', ({ data }) => data.published && !!data.body_hi)).filter((x) => x.id !== s.id && (x.data.deity === d.deity || x.data.type === d.type)).slice(0, 3);
+const here = new URL(Astro.url.pathname, Astro.site).href;
+const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: d.title_hi, alternativeHeadline: d.title, description: d.summary_hi ?? d.summary, inLanguage: 'hi', url: here, mainEntityOfPage: here,
+  datePublished: (d.date ?? new Date('2026-12-18')).toISOString().slice(0, 10), dateModified: new Date().toISOString().slice(0, 10), articleSection: TYPE_HI[d.type],
+  image: temple?.data.cover ?? new URL('/og-default.png', Astro.site).href, author: { '@type': 'Organization', name: 'आरती घर (ArtiGhar)' },
+  publisher: { '@type': 'Organization', name: 'ArtiGhar', logo: { '@type': 'ImageObject', url: new URL('/og-default.png', Astro.site).href } } };
+const title = `${d.title_hi} – ${V.length ? `${V.length} रूपों में कथा` : TYPE_HI[d.type]}`;
+---
+<Base lang="hi" alt={{ en: `/stories/${s.id}/` }} title={title} description={d.summary_hi ?? d.summary} active="stories" image={temple?.data.cover}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="page-hero" lang="hi">
+    <div class="wrap">
+      <p class="small muted" style="margin:0 0 16px"><a href="/hi/">होम</a> › <a href="/hi/stories/">कथाएँ</a> › {TYPE_HI[d.type]}</p>
+      <p class="eyebrow">{TYPE_HI[d.type]}{V.length > 0 && ` · ${V.map((v) => sourceHi(v.source)).slice(0, 3).join(' · ')}`}</p>
+      <h1 style="max-width:860px;font-family:var(--font-hi);font-weight:500">{d.title_hi}</h1>
+      {d.summary_hi && <p class="muted" style="font-size:20px;max-width:900px;margin-top:8px">{d.summary_hi}</p>}
+    </div>
+  </section>
+  <article class="wrap section" style="max-width:1200px;padding-top:28px" lang="hi">
+    <div class="prose prose-hi hi-body" style="max-width:860px;font-family:var(--font-hi)" set:html={marked.parse(d.body_hi)} />
+    {V.length > 0 && (
+      <section class="tl" id="tellings" aria-labelledby="tl-h">
+        <div class="tl-head">
+          <p class="eyebrow" style="margin:0">एक कथा, अनेक रूप</p>
+          <h2 id="tl-h" style="font-family:var(--font-hi);font-weight:500">यह कथा {V.length} रूपों में</h2>
+          <p class="muted">यही कथा अलग-अलग पुराणों, महाकाव्यों और लोक परंपराओं में अलग ढंग से कही जाती है। कोई भी रूप चुनें।</p>
+        </div>
+        <div class="tl-tabs" role="tablist" aria-label="कथा के रूप">
+          {V.map((v, n) => <button type="button" role="tab" id={`tab-${v.id}`} aria-controls={`v-${v.id}`} aria-selected={n === 0 ? 'true' : 'false'} data-tl={v.id}><span class={`tl-kind k-${v.kind.toLowerCase().replace(/\s+/g, '-')}`}>{KIND_HI[v.kind]}</span><b>{sourceHi(v.source)}</b></button>)}
+        </div>
+        {V.map((v) => (
+          <article class="tl-panel" id={`v-${v.id}`} role="tabpanel" aria-labelledby={`tab-${v.id}`} data-tl-panel={v.id}>
+            <p class="tl-src"><span class={`tl-kind k-${v.kind.toLowerCase().replace(/\s+/g, '-')}`}>{KIND_HI[v.kind]}</span> {sourceHi(v.source)}</p>
+            <h3 style="font-family:var(--font-hi);font-weight:500">{v.title_hi ?? v.title}</h3>
+            {paras(v.body_hi).map((p) => <p style="font-size:18px;line-height:1.85">{p}</p>)}
+            {v.differs_hi && <div class="tl-diff" style="grid-template-columns:1fr"><p><b>क्या अलग है:</b> {v.differs_hi}</p></div>}
+          </article>
+        ))}
+        <p class="tl-note small muted">आरतीगृहम् द्वारा अपने शब्दों में पुनर्कथित। पुराणों के अलग-अलग संस्करणों में अध्याय और विवरण कुछ भिन्न हो सकते हैं, और लोक परंपरा से आई कथाओं को हमने स्पष्ट रूप से चिह्नित किया है।</p>
+      </section>
+    )}
+    {temple && (
+      <div style="background:var(--soft);border-radius:18px;padding:24px;margin-top:24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+        <span><strong>{temple.data.name_hi ?? temple.data.name} के लाइव दर्शन</strong><br /><span class="small muted">{temple.data.city}</span></span>
+        <a class="btn" href={`/hi/temples/${temple.id}/`}>दर्शन करें</a>
+      </div>
+    )}
+    {related.length > 0 && (
+      <section style="margin-top:40px">
+        <h2 style="font-size:24px;margin-bottom:14px;font-family:var(--font-hi);font-weight:500">और कथाएँ</h2>
+        <div class="story-grid">{related.map((x) => <StoryCardHi s={x} />)}</div>
+      </section>
+    )}
+  </article>
+  <script is:inline>
+  (function () {
+    var tabs = document.querySelectorAll('[data-tl]'); if (!tabs.length) return;
+    var panels = document.querySelectorAll('[data-tl-panel]');
+    function show(id, focus) {
+      tabs.forEach(function (t) { var on = t.dataset.tl === id; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; if (on && focus) t.focus(); });
+      panels.forEach(function (p) { p.hidden = p.dataset.tlPanel !== id; });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { show(t.dataset.tl); history.replaceState(null, '', '#' + t.dataset.tl); });
+      t.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { e.preventDefault(); show(tabs[(i + d + tabs.length) % tabs.length].dataset.tl, true); } });
+    });
+    var h = location.hash.slice(1); show([].some.call(tabs, function (t) { return t.dataset.tl === h; }) ? h : tabs[0].dataset.tl);
+  })();
+  </script>
+</Base>

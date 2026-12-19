@@ -1,0 +1,49 @@
+---
+// Hindi version of an aarti lyrics page (Hindi and Sanskrit aartis).
+import Base from '../../../layouts/Base.astro';
+import { getCollection, getEntry } from 'astro:content';
+import { marked } from 'marked';
+import { deityHi } from '../../../lib/hi';
+
+export async function getStaticPaths() {
+  const all = await getCollection('lyrics', ({ data }) => data.published && (data.language === 'Hindi' || data.language === 'Sanskrit'));
+  return all.map((l) => ({ params: { slug: l.id }, props: { l } }));
+}
+const { l } = Astro.props;
+const d = l.data;
+const temple = d.temple ? await getEntry('temples', d.temple) : undefined;
+const more = (await getCollection('lyrics', (x) => x.data.published && x.id !== l.id && (x.data.language === 'Hindi' || x.data.language === 'Sanskrit')))
+  .sort((a, b) => (b.data.deity === d.deity ? 1 : 0) - (a.data.deity === d.deity ? 1 : 0)).slice(0, 6);
+const here = new URL(Astro.url.pathname, Astro.site).href;
+const desc = `${d.title_hi} – पूरी आरती हिंदी में।${d.summary_hi ? ' ' + d.summary_hi : ''}`;
+const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: `${d.title_hi} – आरती लिरिक्स`, alternativeHeadline: d.title, description: desc, inLanguage: 'hi', url: here,
+  image: temple?.data.cover ?? new URL('/og-default.png', Astro.site).href, author: { '@type': 'Organization', name: 'पारंपरिक' },
+  publisher: { '@type': 'Organization', name: 'ArtiGhar', logo: { '@type': 'ImageObject', url: new URL('/og-default.png', Astro.site).href } } };
+---
+<Base lang="hi" alt={{ en: `/aarti-lyrics/${l.id}/` }} title={`${d.title_hi} – आरती लिरिक्स हिंदी में`} description={desc} active="lyrics" image={temple?.data.cover}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="page-hero" lang="hi">
+    <div class="wrap">
+      <p class="small muted" style="margin:0 0 16px"><a href="/hi/">होम</a> › <a href="/hi/aarti-lyrics/">आरती संग्रह</a> › {deityHi(d.deity)}</p>
+      <h1 style="font-size:clamp(32px,5vw,46px);font-family:var(--font-hi);font-weight:500">{d.title_hi}</h1>
+      <p style="margin:6px 0 0;font-size:19px">आरती लिरिक्स हिंदी में{d.language === 'Sanskrit' && ' (संस्कृत)'}</p>
+      {d.summary_hi && <p class="muted" style="max-width:900px;margin:8px 0 0;font-size:18px">{d.summary_hi}</p>}
+    </div>
+  </section>
+  <article class="wrap section" style="max-width:900px;padding-top:28px" lang="hi">
+    <div class="prose prose-hi hi-body lyrics-hi" style="font-family:var(--font-hi);font-size:20px;line-height:1.9" set:html={marked.parse(d.body_hi)} />
+    <p class="small muted" style="margin-top:14px">पारंपरिक आरतियों के शब्द परिवारों और क्षेत्रों के अनुसार थोड़े भिन्न हो सकते हैं।</p>
+    {temple && (
+      <div style="background:var(--soft);border-radius:18px;padding:24px;margin-top:20px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+        <span><strong>लाइव आरती के साथ गाएँ</strong><br /><span class="small muted">{temple.data.name_hi ?? temple.data.name}</span></span>
+        <a class="btn" href={`/hi/temples/${temple.id}/`}>दर्शन करें</a>
+      </div>
+    )}
+    {more.length > 0 && (
+      <section style="margin-top:40px">
+        <h2 style="font-size:24px;margin-bottom:14px;font-family:var(--font-hi);font-weight:500">और आरतियाँ</h2>
+        <div class="grid">{more.map((m) => <a href={`/hi/aarti-lyrics/${m.id}/`} class="card" style="padding:16px;color:var(--text)"><span style="font-size:20px;font-family:var(--font-hi)">{m.data.title_hi}</span><br /><span class="small muted">{deityHi(m.data.deity)}</span></a>)}</div>
+      </section>
+    )}
+  </article>
+</Base>

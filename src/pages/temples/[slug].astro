@@ -51,7 +51,7 @@ const ld = [
 const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.city, state: d.state, deity: d.deity }))
   .sort((a, b) => a.time.localeCompare(b.time));
 ---
-<Base crumbs={false} title={d.seo_title ?? `${d.name} live darshan & aarti timings`} description={d.seo_description ?? autoDesc} active="temples" image={d.cover} keywords={kw.join(', ')}>
+<Base crumbs={false} alt={d.name_hi && d.about_hi ? { hi: `/hi/temples/${t.id}/` } : {}} title={d.seo_title ?? `${d.name} live darshan & aarti timings`} description={d.seo_description ?? autoDesc} active="temples" image={d.cover} keywords={kw.join(', ')}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <section class="page-hero">
     <div class="wrap" >

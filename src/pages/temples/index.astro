@@ -13,7 +13,7 @@ const states = [...new Set(temples.map((t) => t.data.state))]
 const deities = [...new Set(temples.map((t) => t.data.deity))].sort((a, b) => (a === 'Other') - (b === 'Other') || a.localeCompare(b));
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 ---
-<Base title="Temples – live darshan & aarti timings" description="Live darshan and aarti timings from India's great temples, state by state." active="temples">
+<Base alt={{ hi: "/hi/temples/" }} title="Temples – live darshan & aarti timings" description="Live darshan and aarti timings from India's great temples, state by state." active="temples">
   <section class="page-hero">
     <div class="wrap" >
       <p class="eyebrow">Darshan · दर्शन</p>

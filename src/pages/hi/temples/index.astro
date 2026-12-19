@@ -1,0 +1,26 @@
+---
+import Base from '../../../layouts/Base.astro';
+import TempleCardHi from '../../../components/TempleCardHi.astro';
+import { publishedTemples } from '../../../lib/aartis';
+import { stateHi } from '../../../lib/hi';
+const temples = (await publishedTemples()).filter((t) => t.data.name_hi && t.data.about_hi);
+const states = [...new Set(temples.map((t) => t.data.state))].sort((a, b) => temples.filter((t) => t.data.state === b).length - temples.filter((t) => t.data.state === a).length);
+---
+<Base lang="hi" alt={{ en: '/temples/' }} title={`भारत के ${temples.length} प्रसिद्ध मंदिर – लाइव दर्शन और आरती का समय`} description={`भारत के ${temples.length} प्रसिद्ध मंदिरों के लाइव दर्शन, आरती का समय, पौराणिक कथा और इतिहास: ज्योतिर्लिंग, शक्तिपीठ, चार धाम, कृष्ण, हनुमान और गणेश मंदिर, राज्य के अनुसार।`} active="temples">
+  <section class="page-hero" lang="hi">
+    <div class="wrap">
+      <p class="eyebrow">मंदिर</p>
+      <h1 style="font-family:var(--font-hi);font-weight:500">भारत के प्रसिद्ध मंदिर</h1>
+      <p class="muted" style="max-width:760px;margin-top:10px;font-size:18px">{temples.length} मंदिरों के लाइव दर्शन, आरती का समय और उनकी पौराणिक कथाएँ, राज्य के अनुसार।</p>
+      <div class="chips" style="margin-top:14px">{states.map((s) => <a class="chip" href={`#${encodeURIComponent(s)}`}>{stateHi(s)}</a>)}</div>
+    </div>
+  </section>
+  <div class="wrap section" lang="hi">
+    {states.map((s) => (
+      <section id={encodeURIComponent(s)} style="margin-bottom:40px;scroll-margin-top:90px">
+        <h2 style="font-size:26px;margin-bottom:16px;font-family:var(--font-hi);font-weight:500">{stateHi(s)}</h2>
+        <div class="grid grid-4">{temples.filter((t) => t.data.state === s).map((t) => <TempleCardHi t={t} />)}</div>
+      </section>
+    ))}
+  </div>
+</Base>

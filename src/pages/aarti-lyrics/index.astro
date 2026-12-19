@@ -8,7 +8,7 @@ const states = [...new Set(all.map((l) => l.data.state))].sort((a, b) => (a === 
 const deities = [...new Set(all.map((l) => l.data.deity))];
 const fonts = [...new Set(all.map((l) => fontHref(l.data.language)).filter(Boolean))];
 ---
-<Base title="Aarti Lyrics by State & Deity | आरती संग्रह" description="Aarti lyrics from every state of India in their own language, with English transliteration and meaning." active="lyrics">
+<Base alt={{ hi: "/hi/aarti-lyrics/" }} title="Aarti Lyrics by State & Deity | आरती संग्रह" description="Aarti lyrics from every state of India in their own language, with English transliteration and meaning." active="lyrics">
   {fonts.map((f) => <link slot="head" href={f} rel="stylesheet" />)}
   <section class="page-hero">
     <div class="wrap" >

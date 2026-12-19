@@ -641,3 +641,15 @@ font[style] { background: transparent !important; box-shadow: none !important; }
 .lang-bar button { border: 0; border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer; background: rgba(255,226,166,.16); color: #FFE2A6; }
 .lang-bar button[data-en] { background: #FFE2A6; color: #571908; }
 @media (max-width: 640px) { .lang-bar { bottom: 84px; } }
+
+/* language pair link */
+.lang-pair { display: flex; justify-content: flex-end; padding-top: 8px; padding-bottom: 0; position: relative; z-index: 2; }
+.lang-pair a { font-size: 14px; font-weight: 600; color: var(--accent); padding: 4px 12px; border-radius: 999px; background: var(--soft); }
+.lang-pair a[lang="hi"] { font-family: var(--font-hi); font-size: 15px; }
+
+html[lang="hi"] .prose, html[lang="hi"] .hi-body { font-size: 18.5px; line-height: 1.85; }
+
+.hi-aartis { list-style: none; margin: 6px 0 0; padding: 0; }
+.hi-aartis li { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--line-2); font-size: 17px; }
+.hi-aartis li b { color: var(--accent); font-weight: 600; white-space: nowrap; }
+html[lang="hi"] .faq summary, html[lang="hi"] .faq p { font-size: 17px; }

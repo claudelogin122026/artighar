@@ -1,0 +1,93 @@
+---
+// Hindi version of a temple page.
+import Base from '../../../layouts/Base.astro';
+import LivePlayer from '../../../components/LivePlayer.astro';
+import TemplePhoto from '../../../components/TemplePhoto.astro';
+import TempleCardHi from '../../../components/TempleCardHi.astro';
+import StoryCardHi from '../../../components/StoryCardHi.astro';
+import { getCollection, getEntry } from 'astro:content';
+import { marked } from 'marked';
+import { publishedTemples } from '../../../lib/aartis';
+import { stateHi, deityHi, aartiHi, timeHi } from '../../../lib/hi';
+
+export async function getStaticPaths() {
+  const temples = (await publishedTemples()).filter((t) => t.data.name_hi && t.data.about_hi);
+  return temples.map((t) => ({ params: { slug: t.id }, props: { t } }));
+}
+const { t } = Astro.props;
+const d = t.data;
+const nm = d.name_hi ?? d.name;
+const hasLive = !!(d.youtube_video_id || d.youtube_channel_id);
+const rows = [...d.aartis].sort((a, b) => a.time.localeCompare(b.time));
+const story = d.story ? await getEntry('stories', d.story) : undefined;
+const stories = (await getCollection('stories', ({ data }) => data.published && !!data.body_hi)).filter((x) => x.data.temple === t.id || x.id === d.story || x.data.deity === d.deity)
+  .sort((a, b) => (b.data.temple === t.id || b.id === d.story ? 1 : 0) - (a.data.temple === t.id || a.id === d.story ? 1 : 0)).slice(0, 3);
+const more = (await publishedTemples()).filter((x) => x.id !== t.id && x.data.deity === d.deity && x.data.name_hi && x.data.about_hi).slice(0, 4);
+const firstPara = d.about_hi.replace(/[*_#>]/g, '').trim().split(/\n\s*\n/)[0];
+const desc = `${nm}, ${d.city} (${stateHi(d.state)}): ${hasLive ? 'लाइव दर्शन, ' : ''}आरती का समय${rows.length ? ` (${rows.slice(0, 2).map((a) => aartiHi(a.name)).join(', ')})` : ''}, पौराणिक कथा और इतिहास। ${firstPara}`;
+const faqs = [
+  rows.length && { q: `${nm} में आरती का समय क्या है?`, a: `${nm}, ${d.city} में प्रतिदिन की आरतियाँ: ${rows.map((a) => `${aartiHi(a.name)} ${timeHi(a.time)}`).join('; ')} (भारतीय समय)। त्योहारों और मौसम के अनुसार समय बदल सकता है।` },
+  { q: `क्या ${nm} के लाइव दर्शन ऑनलाइन हो सकते हैं?`, a: hasLive ? `हाँ। आरती घर पर ${nm} के आधिकारिक यूट्यूब चैनल से लाइव दर्शन और आरती दिखाई जाती है।` : `${nm} का आधिकारिक लाइव प्रसारण अभी उपलब्ध नहीं है। मंदिर की जानकारी और आरती का समय इस पेज पर है।` },
+  { q: `${nm} में किस देवता की पूजा होती है?`, a: `${nm} ${d.city}, ${stateHi(d.state)} में ${deityHi(d.deity)} का मंदिर है${d.group ? ` और ${d.group} में से एक है` : ''}।` },
+].filter(Boolean);
+const here = new URL(Astro.url.pathname, Astro.site).href;
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'HinduTemple', name: nm, alternateName: d.name, description: desc, image: d.cover, url: here, inLanguage: 'hi', isAccessibleForFree: true, publicAccess: true,
+    address: { '@type': 'PostalAddress', addressLocality: d.city, addressRegion: stateHi(d.state), addressCountry: 'IN' } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: 'hi', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base lang="hi" alt={{ en: `/temples/${t.id}/` }} title={`${nm} – ${hasLive ? 'लाइव दर्शन, ' : ''}आरती का समय`} description={desc} active="temples" image={d.cover}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="page-hero" lang="hi">
+    <div class="wrap">
+      <p class="small muted" style="margin:0 0 16px"><a href="/hi/">होम</a> › <a href="/hi/temples/">मंदिर</a> › {stateHi(d.state)} › {nm}</p>
+      <div style="display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start">
+        <div style="flex:2 1 540px;min-width:0">
+          {hasLive || !d.cover ? <LivePlayer t={t} autoplay={true} /> : <>
+            <TemplePhoto d={d} eager={true} />
+            {d.official_live_url && <p style="margin:10px 0 0"><a class="btn" href={d.official_live_url} target="_blank" rel="noopener">लाइव दर्शन देखें ↗</a></p>}
+          </>}
+          <h1 style="margin-top:20px;font-family:var(--font-hi);font-weight:500">{nm}</h1>
+          <p class="muted" style="margin:4px 0 0">{d.city}, {stateHi(d.state)} · {deityHi(d.deity)}{d.group && ` · ${d.group}`}</p>
+        </div>
+        <aside class="card" style="flex:1 1 300px;min-width:0;padding:20px">
+          <h2 style="font-size:22px;font-family:var(--font-hi);font-weight:500">आरती का समय</h2>
+          {rows.length ? (
+            <ul class="hi-aartis">{rows.map((a) => <li><span>{aartiHi(a.name)}</span><b>{timeHi(a.time)}</b></li>)}</ul>
+          ) : <p style="margin:0">समय जल्द ही जोड़ा जाएगा।</p>}
+          <p class="small muted" style="margin:12px 0 0">भारतीय समय। त्योहारों और मौसम के अनुसार समय बदल सकता है।</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+  <section class="wrap section" lang="hi" style="display:flex;flex-direction:column;gap:32px;max-width:1000px">
+    <div>
+      <h2 style="font-size:26px;margin-bottom:10px;font-family:var(--font-hi);font-weight:500">मंदिर के बारे में</h2>
+      {hasLive && d.cover && <div style="margin:4px 0 18px"><TemplePhoto d={d} /></div>}
+      <div class="prose prose-hi hi-body" style="font-family:var(--font-hi)" set:html={marked.parse(d.about_hi)} />
+    </div>
+    {d.legend_hi && (
+      <div>
+        <h2 style="font-size:26px;margin-bottom:10px;font-family:var(--font-hi);font-weight:500">पौराणिक कथा</h2>
+        <div class="hi-body" style="font-family:var(--font-hi)">{d.legend_hi.split(/\n\n+/).map((p) => <p>{p}</p>)}</div>
+      </div>
+    )}
+    {stories.length > 0 && (
+      <div>
+        <h2 style="font-size:26px;margin-bottom:14px;font-family:var(--font-hi);font-weight:500">कथाएँ</h2>
+        <div class="story-grid">{stories.map((x) => <StoryCardHi s={x} />)}</div>
+      </div>
+    )}
+    <div>
+      <h2 style="font-size:26px;margin-bottom:10px;font-family:var(--font-hi);font-weight:500">अक्सर पूछे जाने वाले प्रश्न</h2>
+      {faqs.map((f) => <details class="faq" open><summary>{f.q}</summary><p>{f.a}</p></details>)}
+    </div>
+    {more.length > 0 && (
+      <div>
+        <h2 style="font-size:26px;margin-bottom:14px;font-family:var(--font-hi);font-weight:500">{deityHi(d.deity)} के और मंदिर</h2>
+        <div class="grid grid-4">{more.map((x) => <TempleCardHi t={x} />)}</div>
+      </div>
+    )}
+  </section>
+</Base>

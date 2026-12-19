@@ -1,0 +1,38 @@
+---
+// Hindi home page.
+import Base from '../../layouts/Base.astro';
+import TempleCardHi from '../../components/TempleCardHi.astro';
+import StoryCardHi from '../../components/StoryCardHi.astro';
+import { getCollection } from 'astro:content';
+import { publishedTemples } from '../../lib/aartis';
+const temples = (await publishedTemples()).filter((t) => t.data.name_hi && t.data.about_hi);
+const featured = temples.filter((t) => t.data.featured).concat(temples.filter((t) => !t.data.featured)).slice(0, 8);
+const stories = (await getCollection('stories', ({ data }) => data.published && !!data.body_hi)).sort((a, b) => b.data.versions.length - a.data.versions.length).slice(0, 6);
+const lyrics = (await getCollection('lyrics', ({ data }) => data.published && data.language === 'Hindi')).slice(0, 8);
+const ld = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'आरती घर', alternateName: 'ArtiGhar', url: new URL('/hi/', Astro.site).href, inLanguage: 'hi' };
+---
+<Base lang="hi" alt={{ en: '/' }} title="मंदिरों के लाइव दर्शन, आरती और कथाएँ" description="भारत के प्रसिद्ध मंदिरों के लाइव दर्शन और आरती, आरती का समय, आरती लिरिक्स हिंदी में, पौराणिक कथाएँ, व्रत कथा और आज का पंचांग।">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="page-hero" lang="hi">
+    <div class="wrap">
+      <p class="eyebrow">आरती घर · आरतीगृहम्</p>
+      <h1 style="font-family:var(--font-hi);font-weight:500;max-width:900px">भारत के पावन मंदिरों के लाइव दर्शन, आरती और कथाएँ</h1>
+      <p class="muted" style="max-width:760px;margin-top:10px;font-size:19px">मंदिरों के अपने आधिकारिक चैनलों से लाइव आरती देखें, आरती का समय जानें, आरती के शब्द पढ़ें, और हर मंदिर के पीछे की पौराणिक कथा।</p>
+      <div class="chips" style="margin-top:16px">
+        <a class="chip" href="/live/">लाइव दर्शन</a><a class="chip" href="/hi/temples/">मंदिर</a><a class="chip" href="/hi/aarti-lyrics/">आरती संग्रह</a><a class="chip" href="/hi/stories/">कथाएँ</a><a class="chip" href="/panchang/">आज का पंचांग</a><a class="chip" href="/calendar/">त्योहार कैलेंडर</a>
+      </div>
+    </div>
+  </section>
+  <section class="wrap section" lang="hi">
+    <div class="mini-head" style="margin-bottom:16px"><h2 style="font-size:28px;font-family:var(--font-hi);font-weight:500">प्रसिद्ध मंदिर</h2><a href="/hi/temples/">सभी मंदिर →</a></div>
+    <div class="grid grid-4">{featured.map((t) => <TempleCardHi t={t} />)}</div>
+  </section>
+  <section class="wrap section" lang="hi" style="padding-top:0">
+    <div class="mini-head" style="margin-bottom:16px"><h2 style="font-size:28px;font-family:var(--font-hi);font-weight:500">कथाएँ · एक कथा, अनेक रूप</h2><a href="/hi/stories/">सभी कथाएँ →</a></div>
+    <div class="story-grid">{stories.map((s) => <StoryCardHi s={s} />)}</div>
+  </section>
+  <section class="wrap section" lang="hi" style="padding-top:0">
+    <div class="mini-head" style="margin-bottom:16px"><h2 style="font-size:28px;font-family:var(--font-hi);font-weight:500">आरती संग्रह</h2><a href="/hi/aarti-lyrics/">सभी आरतियाँ →</a></div>
+    <div class="grid grid-4">{lyrics.map((l) => <a href={`/hi/aarti-lyrics/${l.id}/`} class="card" style="padding:18px;color:var(--text)"><span style="font-size:20px;font-family:var(--font-hi)">{l.data.title_hi}</span></a>)}</div>
+  </section>
+</Base>

@@ -8,7 +8,7 @@ const multi = stories.filter((s) => s.data.versions.length);
 const rest = stories.filter((s) => !s.data.versions.length);
 const types = [...new Set(rest.map((s) => s.data.type))];
 ---
-<Base title="Stories & Vrat Katha" description="Stories behind India's temples, vrat kathas and festival stories, retold simply." active="stories">
+<Base alt={{ hi: "/hi/stories/" }} title="Stories & Vrat Katha" description="Stories behind India's temples, vrat kathas and festival stories, retold simply." active="stories">
   <section class="page-hero">
     <div class="wrap" >
       <p class="eyebrow">Katha · कथा</p>
