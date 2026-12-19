@@ -27,7 +27,7 @@ const ld = [
     { '@type': 'ListItem', position: 3, name: d.title } ] },
 ];
 ---
-<Base title={(() => { const en = `${d.title} Aarti Lyrics${d.language !== 'Hindi' ? ` in ${d.language}` : ''}`; return d.title_hi && (en.length + d.title_hi.length) < 56 ? `${en} | ${d.title_hi}` : en; })()} description={`${d.summary} ${d.summary_hi ?? ''}`} active="lyrics" image={temple?.data.cover}>
+<Base crumbs={false} title={(() => { const en = `${d.title} Aarti Lyrics${d.language !== 'Hindi' ? ` in ${d.language}` : ''}`; return d.title_hi && (en.length + d.title_hi.length) < 56 ? `${en} | ${d.title_hi}` : en; })()} description={`${d.summary} ${d.summary_hi ?? ''}`} active="lyrics" image={temple?.data.cover}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   {font && <link slot="head" href={font} rel="stylesheet" />}
   <section class="page-hero">

@@ -13,7 +13,7 @@ const ld = [
 ];
 const img = temples.find((t) => t.data.cover)?.data.cover;
 ---
-<Base title={title} description={description} active="temples" image={img}>
+<Base crumbs={false} title={title} description={description} active="temples" image={img}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <section class="page-hero">
     <div class="wrap" style="max-width:980px">

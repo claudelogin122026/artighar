@@ -6,8 +6,15 @@ import Icon from '../components/Icon.astro';
 import home from '../data/home.json';
 const defaultTheme = home.theme === 'saffron' ? 'saffron' : 'ganga';
 
-interface Props { title?: string; description?: string; active?: string; image?: string; keywords?: string; noindex?: boolean; }
-const { title, description, active = '', image, keywords, noindex = false } = Astro.props;
+interface Props { title?: string; description?: string; active?: string; image?: string; keywords?: string; noindex?: boolean; crumbs?: boolean; }
+const { title, description, active = '', image, keywords, noindex = false, crumbs = true } = Astro.props;
+// Breadcrumb structured data from the URL: only sections that have their own index page are listed.
+const SECTIONS: Record<string, string> = { temples: 'Temples', 'aarti-lyrics': 'Aarti lyrics', calendar: 'Festival calendar', stories: 'Stories', sanatan: 'Sanatan Dharma', pujas: 'Pujas', live: 'Live darshan', panchang: 'Aaj ka Panchang', schedule: "Today's aarti" };
+const segs = Astro.url.pathname.split('/').filter(Boolean);
+const crumbItems = [{ name: 'Home', url: new URL('/', Astro.site).href }];
+if (segs.length && SECTIONS[segs[0]]) crumbItems.push({ name: SECTIONS[segs[0]], url: new URL(`/${segs[0]}/`, Astro.site).href });
+if (segs.length > 1 && title) crumbItems.push({ name: title.replace(/\s*\|\s*ArtiGhar.*$/, ''), url: new URL(Astro.url.pathname, Astro.site).href });
+const crumbLd = crumbs && segs.length && crumbItems.length > 1 ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbItems.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url })) } : null;
 const fullTitle = title ? (title.length > 56 ? title : `${title} | ArtiGhar`) : 'ArtiGhar · Live Aarti, Darshan & Puja';
 const rawDesc = description ?? 'Watch live aarti from India\'s temples, follow today\'s aarti schedule and read the stories behind each temple.';
 const desc = rawDesc.length > 160 ? rawDesc.slice(0, 157).replace(/\s+\S*$/, '') + '…' : rawDesc;
@@ -56,6 +63,7 @@ const tabs = [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 
   <meta name="twitter:card" content="summary_large_image" />
   {keywords && <meta name="keywords" content={keywords} />}
   {noindex && <meta name="robots" content="noindex, follow" />}
+  {crumbLd && <script type="application/ld+json" set:html={JSON.stringify(crumbLd)} />}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <script is:inline define:vars={{ defaultTheme }}>

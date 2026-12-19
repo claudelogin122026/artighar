@@ -12,7 +12,7 @@ const { Content } = await render(s);
 const V = s.data.versions;
 const mdP = (t) => t.trim().split(/\n\s*\n/).map((x) => x.trim());
 const temple = s.data.temple ? await getEntry('temples', s.data.temple) : undefined;
-const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: s.data.title, alternativeHeadline: s.data.title_hi, description: s.data.summary, url: new URL(Astro.url.pathname, Astro.site).href,
+const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: s.data.title, inLanguage: ['en', 'hi'], datePublished: (s.data.date ?? new Date('2026-12-18')).toISOString().slice(0, 10), dateModified: new Date().toISOString().slice(0, 10), mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href, articleSection: s.data.type, about: s.data.versions.map((v) => ({ '@type': 'CreativeWork', name: v.source })), alternativeHeadline: s.data.title_hi, description: s.data.summary, url: new URL(Astro.url.pathname, Astro.site).href,
   image: temple?.data.cover ?? new URL('/og-default.png', Astro.site).href, author: { '@type': 'Organization', name: 'ArtiGhar' },
   publisher: { '@type': 'Organization', name: 'ArtiGhar', logo: { '@type': 'ImageObject', url: new URL('/og-default.png', Astro.site).href } } };
 ---
