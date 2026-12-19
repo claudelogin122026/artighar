@@ -64,6 +64,7 @@ const tabs = [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 
   {keywords && <meta name="keywords" content={keywords} />}
   {noindex && <meta name="robots" content="noindex, follow" />}
   {crumbLd && <script type="application/ld+json" set:html={JSON.stringify(crumbLd)} />}
+  <link rel="preconnect" href="https://upload.wikimedia.org" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <script is:inline define:vars={{ defaultTheme }}>
