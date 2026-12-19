@@ -665,3 +665,4 @@ html[lang="hi"] .faq summary, html[lang="hi"] .faq p { font-size: 17px; }
 .lang-page[lang="hi"] { font-family: var(--font-hi); font-size: 16px; }
 @media (min-width: 641px) { .lang-page { display: none; } }
 @media (max-width: 640px) { .hdr-lang { display: none !important; } }
+@media (max-width: 640px) { .lang-sheet { position: fixed; left: 12px; right: 12px; top: 64px; width: auto; } }
