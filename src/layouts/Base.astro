@@ -133,6 +133,9 @@ const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/hi/calendar/', 'कै�
             </div>
           </div>
         </details>
+        {altEn && altHi && (HI
+          ? <a class="hdr-lang notranslate" translate="no" href={altEn} hreflang="en" lang="en"><span class="hl-long">Read in English →</span><span class="hl-short">EN</span></a>
+          : <a class="hdr-lang notranslate" translate="no" href={altHi} hreflang="hi" lang="hi"><span class="hl-long">यह पेज हिन्दी में पढ़ें →</span><span class="hl-short">हिन्दी</span></a>)}
       </div>
     </div>
   </header>
@@ -142,9 +145,6 @@ const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/hi/calendar/', 'कै�
       <div class="search-res" data-search-res></div>
     </div>
   </div>
-  {altEn && altHi && (
-    <div class="wrap lang-pair notranslate" translate="no">{HI ? <a href={altEn} hreflang="en" lang="en">Read in English →</a> : <a href={altHi} hreflang="hi" lang="hi">यह पेज हिन्दी में पढ़ें →</a>}</div>
-  )}
   <main><slot /></main>
   <nav class="tabbar" aria-label="Quick">
     {tabs.map(([href, label, icon, key]) => <a href={href} class={key === 'live' ? 'tab-live' : ''} aria-current={(active === key && key) || (!active && key === '' && Astro.url.pathname === '/') ? 'page' : undefined}><span class="tab-ic"><Icon name={icon} /></span><span>{label}</span></a>)}
@@ -240,7 +240,7 @@ const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/hi/calendar/', 'कै�
   var PL = document.documentElement.lang || 'en', B = document.body.dataset, ALT_EN = B.altEn, ALT_HI = B.altHi;
   var M = document.cookie.match(/(?:^|; )googtrans=\/([a-z-]+)\/([a-z-]+)/i), cur = M ? M[2] : PL;
   // Following the "Read in English / हिन्दी में पढ़ें" link is a choice: remember it so we never redirect back.
-  document.querySelectorAll('.lang-pair a').forEach(function (a) { a.addEventListener('click', function () { try { localStorage.setItem('ag-lang-chosen', '1'); } catch (e) {} }); });
+  document.querySelectorAll('.hdr-lang').forEach(function (a) { a.addEventListener('click', function () { try { localStorage.setItem('ag-lang-chosen', '1'); } catch (e) {} }); });
   var SUP = ['hi','bn','mr','gu','pa','ta','te','kn','ml','or','as','ur','sa','ne','kok'];
   var chosen = false; try { chosen = localStorage.getItem('ag-lang-chosen') === '1'; } catch (e) {}
   var auto = false;

@@ -653,3 +653,10 @@ html[lang="hi"] .prose, html[lang="hi"] .hi-body { font-size: 18.5px; line-heigh
 .hi-aartis li { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--line-2); font-size: 17px; }
 .hi-aartis li b { color: var(--accent); font-weight: 600; white-space: nowrap; }
 html[lang="hi"] .faq summary, html[lang="hi"] .faq p { font-size: 17px; }
+
+/* page-language link in the header */
+.hdr-lang { margin-left: 6px; display: inline-flex; align-items: center; white-space: nowrap; padding: 7px 14px; border-radius: 999px; background: rgba(255,226,166,.14); border: 1px solid rgba(243,198,119,.45); color: #FFE2A6 !important; font-size: 14px; font-weight: 600; text-decoration: none; }
+.hdr-lang[lang="hi"] { font-family: var(--font-hi); font-size: 15px; }
+.hdr-lang:hover { background: rgba(255,226,166,.26); color: #fff !important; }
+.hdr-lang .hl-short { display: none; }
+@media (max-width: 1280px) { .hdr-lang .hl-long { display: none; } .hdr-lang .hl-short { display: inline; } .hdr-lang { padding: 6px 11px; } }
