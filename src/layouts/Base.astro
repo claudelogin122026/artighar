@@ -113,6 +113,9 @@ const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/hi/calendar/', 'कै�
           <summary class="icon-btn lang-btn" aria-label="Language / भाषा" title="भाषा · Language"><span class="lang-glyph" data-lang-now>अ</span><svg class="lang-caret" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
           <div class="lang-sheet" role="menu">
             <p class="lang-head">भाषा चुनें · Choose language</p>
+            {altEn && altHi && (HI
+              ? <a class="lang-page hdr-lang-m" href={altEn} hreflang="en" lang="en">Read this page in English →</a>
+              : <a class="lang-page hdr-lang-m" href={altHi} hreflang="hi" lang="hi">यह पेज हिन्दी में पढ़ें →</a>)}
             {[['en','English','EN'],['hi','हिन्दी','हि'],['bn','বাংলা','বা'],['mr','मराठी','म'],['gu','ગુજરાતી','ગુ'],['pa','ਪੰਜਾਬੀ','ਪੰ'],['ta','தமிழ்','த'],['te','తెలుగు','తె'],['kn','ಕನ್ನಡ','ಕ'],['ml','മലയാളം','മ'],['or','ଓଡ଼ିଆ','ଓ'],['as','অসমীয়া','অ'],['ur','اردو','ار'],['sa','संस्कृतम्','सं'],['ne','नेपाली','ने'],['kok','कोंकणी','को']].map(([c, n, a]) => <button type="button" role="menuitem" data-lang={c} data-abbr={a}>{n}</button>)}
             <p class="lang-note">Automatic translation by Google. Shlokas and aartis stay in the original.</p>
           </div>
@@ -240,7 +243,7 @@ const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/hi/calendar/', 'कै�
   var PL = document.documentElement.lang || 'en', B = document.body.dataset, ALT_EN = B.altEn, ALT_HI = B.altHi;
   var M = document.cookie.match(/(?:^|; )googtrans=\/([a-z-]+)\/([a-z-]+)/i), cur = M ? M[2] : PL;
   // Following the "Read in English / हिन्दी में पढ़ें" link is a choice: remember it so we never redirect back.
-  document.querySelectorAll('.hdr-lang').forEach(function (a) { a.addEventListener('click', function () { try { localStorage.setItem('ag-lang-chosen', '1'); } catch (e) {} }); });
+  document.querySelectorAll('.hdr-lang, .hdr-lang-m').forEach(function (a) { a.addEventListener('click', function () { try { localStorage.setItem('ag-lang-chosen', '1'); } catch (e) {} }); });
   var SUP = ['hi','bn','mr','gu','pa','ta','te','kn','ml','or','as','ur','sa','ne','kok'];
   var chosen = false; try { chosen = localStorage.getItem('ag-lang-chosen') === '1'; } catch (e) {}
   var auto = false;

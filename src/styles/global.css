@@ -660,3 +660,8 @@ html[lang="hi"] .faq summary, html[lang="hi"] .faq p { font-size: 17px; }
 .hdr-lang:hover { background: rgba(255,226,166,.26); color: #fff !important; }
 .hdr-lang .hl-short { display: none; }
 @media (max-width: 1280px) { .hdr-lang .hl-long { display: none; } .hdr-lang .hl-short { display: inline; } .hdr-lang { padding: 6px 11px; } }
+
+.lang-page { grid-column: 1 / -1; margin: 0 2px 6px; padding: 9px 12px; border-radius: 10px; background: var(--maroon) var(--maroon-pattern); color: #FFE2A6 !important; font-weight: 600; text-decoration: none; }
+.lang-page[lang="hi"] { font-family: var(--font-hi); font-size: 16px; }
+@media (min-width: 641px) { .lang-page { display: none; } }
+@media (max-width: 640px) { .hdr-lang { display: none !important; } }
