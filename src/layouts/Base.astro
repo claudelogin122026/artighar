@@ -217,6 +217,8 @@ const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/calendar/', 'कैल�
 (function () {
   var PL = document.documentElement.lang || 'en', B = document.body.dataset, ALT_EN = B.altEn, ALT_HI = B.altHi;
   var M = document.cookie.match(/(?:^|; )googtrans=\/([a-z-]+)\/([a-z-]+)/i), cur = M ? M[2] : PL;
+  // Following the "Read in English / हिन्दी में पढ़ें" link is a choice: remember it so we never redirect back.
+  document.querySelectorAll('.lang-pair a').forEach(function (a) { a.addEventListener('click', function () { try { localStorage.setItem('ag-lang-chosen', '1'); } catch (e) {} }); });
   var SUP = ['hi','bn','mr','gu','pa','ta','te','kn','ml','or','as','ur','sa','ne','kok'];
   var chosen = false; try { chosen = localStorage.getItem('ag-lang-chosen') === '1'; } catch (e) {}
   var auto = false;
