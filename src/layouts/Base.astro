@@ -222,8 +222,8 @@ const tabs = [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 
   if (auto) {
     setCookie(cur);
     var nm = document.querySelector('[data-lang="' + cur + '"]'), bar = document.createElement('div');
-    bar.className = 'lang-bar notranslate'; bar.setAttribute('translate', 'no');
-    bar.innerHTML = '<span>' + (nm ? nm.textContent : cur) + ' · your phone\'s language</span><button type="button" data-keep>OK</button><button type="button" data-en>Show in English</button>';
+    bar.className = 'lang-bar';
+    bar.innerHTML = '<span><b class="notranslate" translate="no">' + (nm ? nm.textContent : cur) + '</b> · Shown in your phone\'s language</span><button type="button" data-keep>OK</button><button type="button" data-en>Show in English</button>';
     document.body.appendChild(bar);
     bar.querySelector('[data-keep]').onclick = function () { try { localStorage.setItem('ag-lang-chosen', '1'); } catch (e) {} bar.remove(); };
     bar.querySelector('[data-en]').onclick = function () { try { localStorage.setItem('ag-lang-chosen', '1'); } catch (e) {} setCookie(''); location.reload(); };
