@@ -41,7 +41,7 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
 <Base alt={{ hi: "/hi/" }}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify([
     { '@context': 'https://schema.org', '@type': 'WebSite', name: 'ArtiGhar', alternateName: ['आरती घर', 'Arti Ghar'], url: 'https://artighar.com/', inLanguage: ['en-IN', 'hi-IN'] },
-    { '@context': 'https://schema.org', '@type': 'Organization', name: 'ArtiGhar', url: 'https://artighar.com/', logo: 'https://artighar.com/og-default.png', email: 'sales@nexbid.uk', telephone: '+44 7380 518041', parentOrganization: { '@type': 'Organization', name: 'NEXBID', url: 'https://nexbid.uk/' } },
+    { '@context': 'https://schema.org', '@type': 'Organization', name: 'ArtiGhar', url: 'https://artighar.com/', logo: 'https://artighar.com/favicon-512.png', image: 'https://artighar.com/og-default.png?v=4', alternateName: ['आरती घर', 'आरतीगृहम्'], email: 'sales@nexbid.uk', telephone: '+44 7380 518041', parentOrganization: { '@type': 'Organization', name: 'NEXBID', url: 'https://nexbid.uk/' } },
   ])} />
   <section class="hero-bg" style="background:var(--soft);position:relative">
     <div class="deco"><Diya size={66} class="hero-diya l" /><Diya size={66} class="hero-diya r" /></div>

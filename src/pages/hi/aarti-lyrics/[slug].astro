@@ -17,8 +17,8 @@ const more = (await getCollection('lyrics', (x) => x.data.published && x.id !== 
 const here = new URL(Astro.url.pathname, Astro.site).href;
 const desc = `${d.title_hi} – पूरी आरती हिंदी में।${d.summary_hi ? ' ' + d.summary_hi : ''}`;
 const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: `${d.title_hi} – आरती लिरिक्स`, alternativeHeadline: d.title, description: desc, inLanguage: 'hi', url: here,
-  image: temple?.data.cover ?? new URL('/og-default.png', Astro.site).href, author: { '@type': 'Organization', name: 'पारंपरिक' },
-  publisher: { '@type': 'Organization', name: 'ArtiGhar', logo: { '@type': 'ImageObject', url: new URL('/og-default.png', Astro.site).href } } };
+  image: temple?.data.cover ?? new URL('/og-default.png?v=4', Astro.site).href, author: { '@type': 'Organization', name: 'पारंपरिक' },
+  publisher: { '@type': 'Organization', name: 'ArtiGhar', logo: { '@type': 'ImageObject', url: new URL('/favicon-512.png', Astro.site).href } } };
 ---
 <Base lang="hi" alt={{ en: `/aarti-lyrics/${l.id}/` }} title={`${d.title_hi} – आरती लिरिक्स हिंदी में`} description={desc} active="lyrics" image={temple?.data.cover}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />

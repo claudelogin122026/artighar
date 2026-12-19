@@ -4,7 +4,7 @@ import sanatan from '../../data/sanatan.json';
 export function getStaticPaths() { return sanatan.topics.map((t) => ({ params: { slug: t.slug }, props: { t } })); }
 const { t } = Astro.props;
 const others = sanatan.topics.filter((x) => x.slug !== t.slug);
-const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: t.title, alternativeHeadline: t.sk, description: t.seo, author: { '@type': 'Organization', name: 'ArtiGhar' }, publisher: { '@type': 'Organization', name: 'ArtiGhar', logo: { '@type': 'ImageObject', url: 'https://artighar.com/og-default.png' } }, image: 'https://artighar.com/og-default.png', mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href };
+const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: t.title, alternativeHeadline: t.sk, description: t.seo, author: { '@type': 'Organization', name: 'ArtiGhar' }, publisher: { '@type': 'Organization', name: 'ArtiGhar', logo: { '@type': 'ImageObject', url: 'https://artighar.com/favicon-512.png' } }, image: 'https://artighar.com/og-default.png?v=4', mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href };
 ---
 <Base title={`${t.title} | Sanatan Dharma`} description={t.seo} active="sanatan">
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />

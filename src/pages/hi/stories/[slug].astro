@@ -19,8 +19,8 @@ const related = (await getCollection('stories', ({ data }) => data.published && 
 const here = new URL(Astro.url.pathname, Astro.site).href;
 const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: d.title_hi, alternativeHeadline: d.title, description: d.summary_hi ?? d.summary, inLanguage: 'hi', url: here, mainEntityOfPage: here,
   datePublished: (d.date ?? new Date('2026-12-18')).toISOString().slice(0, 10), dateModified: new Date().toISOString().slice(0, 10), articleSection: TYPE_HI[d.type],
-  image: temple?.data.cover ?? new URL('/og-default.png', Astro.site).href, author: { '@type': 'Organization', name: 'आरती घर (ArtiGhar)' },
-  publisher: { '@type': 'Organization', name: 'ArtiGhar', logo: { '@type': 'ImageObject', url: new URL('/og-default.png', Astro.site).href } } };
+  image: temple?.data.cover ?? new URL('/og-default.png?v=4', Astro.site).href, author: { '@type': 'Organization', name: 'आरती घर (ArtiGhar)' },
+  publisher: { '@type': 'Organization', name: 'ArtiGhar', logo: { '@type': 'ImageObject', url: new URL('/favicon-512.png', Astro.site).href } } };
 const title = `${d.title_hi} – ${V.length ? `${V.length} रूपों में कथा` : TYPE_HI[d.type]}`;
 ---
 <Base lang="hi" alt={{ en: `/stories/${s.id}/` }} title={title} description={d.summary_hi ?? d.summary} active="stories" image={temple?.data.cover}>
