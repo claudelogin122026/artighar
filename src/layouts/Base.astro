@@ -61,9 +61,9 @@ const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/hi/calendar/', 'कै�
     gtag('js', new Date());
   </script>
   <script is:inline>
-    // Engagement events for GA4 (sent to the dataLayer; the GTM container forwards them).
+    // Engagement events for GA4, sent through the Google tag (G-TLC07N2RL7).
     (function () {
-      function push(e) { try { window.dataLayer.push({ event: e }); } catch (_) {} }
+      function push(e) { try { gtag('event', e); } catch (_) {} }
       var path = location.pathname;
       var kind = /\/aarti-lyrics\/[^/]+\/$/.test(path) ? 'lyrics_read' : /\/stories\/[^/]+\/$/.test(path) ? 'story_read' : null;
       if (kind) {
@@ -292,7 +292,7 @@ const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/hi/calendar/', 'कै�
     if (b.dataset.lang === cur) { b.setAttribute('aria-current', 'true'); var n = document.querySelector('[data-lang-now]'); if (n && cur !== 'en') n.textContent = b.dataset.abbr; }
     b.addEventListener('click', function () {
       var L = b.dataset.lang; try { localStorage.setItem('ag-lang-chosen', '1'); } catch (e) {}
-      try { window.dataLayer && dataLayer.push({ event: 'language_change', language: L }); } catch (e) {}
+      try { window.gtag && gtag('event', 'language_change', { language: L }); } catch (e) {}
       // A real page in that language exists: go there instead of machine-translating.
       if (L === 'hi' && PL !== 'hi' && ALT_HI) { setCookie(''); location.href = ALT_HI; return; }
       if (L === 'en' && PL === 'hi') { setCookie(''); location.href = ALT_EN || '/'; return; }
