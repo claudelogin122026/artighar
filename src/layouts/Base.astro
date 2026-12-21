@@ -60,6 +60,29 @@ const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/hi/calendar/', 'कै�
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
   </script>
+  <script is:inline>
+    // Engagement events for GA4 (sent to the dataLayer; the GTM container forwards them).
+    (function () {
+      function push(e) { try { window.dataLayer.push({ event: e }); } catch (_) {} }
+      var path = location.pathname;
+      var kind = /\/aarti-lyrics\/[^/]+\/$/.test(path) ? 'lyrics_read' : /\/stories\/[^/]+\/$/.test(path) ? 'story_read' : null;
+      if (kind) {
+        var t0 = Date.now(), done = false;
+        var check = function () {
+          if (done) return;
+          var h = document.documentElement.scrollHeight || 1;
+          if ((window.scrollY + window.innerHeight) / h > 0.6 && Date.now() - t0 > 15000) { done = true; push(kind); }
+        };
+        addEventListener('scroll', check, { passive: true });
+        setInterval(check, 5000);
+      }
+      var played = false;
+      addEventListener('blur', function () {
+        var a = document.activeElement;
+        if (!played && a && a.tagName === 'IFRAME' && /youtube/.test(a.src || '')) { played = true; push('live_play'); }
+      });
+    })();
+  </script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{fullTitle}</title>
