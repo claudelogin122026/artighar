@@ -16,9 +16,17 @@ const temple = d.temple ? await getEntry('temples', d.temple) : undefined;
 const more = (await getCollection('lyrics', (x) => x.data.published && x.id !== l.id))
   .map((x) => ({ x, score: (x.data.deity === d.deity ? 2 : 0) + (x.data.state === d.state ? 1 : 0) }))
   .sort((a, b) => b.score - a.score || a.x.data.title.localeCompare(b.x.data.title)).slice(0, 6).map((o) => o.x);
+const baseName = d.title.replace(/\s*\(.*?\)\s*$/, '');
+const noun = /aarti|arati|stotram|ashtak|chalisa|vandana|stuti|ashtakam/i.test(d.title) ? '' : ' Aarti';
+const regional = !['Hindi', 'Sanskrit'].includes(d.language);
+const pageTitle = regional
+  ? `${baseName}${noun} Lyrics in ${d.language} & English with Meaning`
+  : `${baseName}${noun} Lyrics in ${d.language === 'Sanskrit' ? 'Sanskrit' : 'Hindi'} with Meaning`;
+const pageDesc = `${d.title} lyrics in ${d.language}${regional ? ' script' : ''}, in English letters (transliteration) and its meaning in English. ${d.summary}`;
+const kwList = [`${baseName} lyrics`, `${baseName} lyrics in ${d.language.toLowerCase()}`, `${baseName} lyrics in english`, `${baseName} meaning`, regional && `${baseName} ${d.language.toLowerCase()} translation`, d.title_hi && `${d.title_hi} lyrics`].filter(Boolean);
 const here = new URL(Astro.url.pathname, Astro.site).href;
 const ld = [
-  { '@context': 'https://schema.org', '@type': 'Article', headline: `${d.title} Aarti Lyrics`, alternativeHeadline: d.title_hi, description: d.summary, inLanguage: L?.code ?? 'hi', url: here,
+  { '@context': 'https://schema.org', '@type': 'Article', headline: pageTitle, alternativeHeadline: d.title_hi, description: d.summary, inLanguage: L?.code ?? 'hi', url: here,
     image: temple?.data.cover ?? new URL('/og-default.png?v=4', Astro.site).href, author: d.author ? { '@type': 'Person', name: d.author } : { '@type': 'Organization', name: 'Traditional' },
     publisher: { '@type': 'Organization', name: 'ArtiGhar', logo: { '@type': 'ImageObject', url: new URL('/favicon-512.png', Astro.site).href } }, about: d.deity, keywords: [`${d.title} aarti`, `${d.title} aarti lyrics`, d.title_hi, `${d.deity} aarti`, d.language && `${d.language} aarti`].filter(Boolean).join(', ') },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -27,7 +35,7 @@ const ld = [
     { '@type': 'ListItem', position: 3, name: d.title } ] },
 ];
 ---
-<Base crumbs={false} alt={d.language === 'Hindi' || d.language === 'Sanskrit' ? { hi: `/hi/aarti-lyrics/${l.id}/` } : {}} title={(() => { const en = `${d.title} Aarti Lyrics${d.language !== 'Hindi' ? ` in ${d.language}` : ''}`; return d.title_hi && (en.length + d.title_hi.length) < 56 ? `${en} | ${d.title_hi}` : en; })()} description={`${d.summary} ${d.summary_hi ?? ''}`} active="lyrics" image={temple?.data.cover}>
+<Base crumbs={false} alt={d.language === 'Hindi' || d.language === 'Sanskrit' ? { hi: `/hi/aarti-lyrics/${l.id}/` } : {}} title={pageTitle} description={pageDesc} keywords={kwList.join(', ')} active="lyrics" image={temple?.data.cover}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   {font && <link slot="head" href={font} rel="stylesheet" />}
   <section class="page-hero">
@@ -42,7 +50,7 @@ const ld = [
   </section>
   <article class="wrap section" style="max-width:1200px;padding-top:28px">
     <div style="margin-top:24px">
-      <Bilingual id="lyrics" language={d.language} hi={d.body_hi} hiTitle={d.title_hi} enTitle="Transliteration & meaning"><Content /></Bilingual>
+      <Bilingual id="lyrics" language={d.language} hi={d.body_hi} hiTitle={d.title_hi} enTitle="In English letters & meaning"><Content /></Bilingual>
     </div>
     <p class="small muted" style="margin-top:12px">Words of traditional aartis vary slightly between families and regions.</p>
     {temple && (
