@@ -6,7 +6,10 @@ city: "New Delhi (Connaught Place)"
 state: Delhi
 deity: Hanuman
 festivals: ["Hanuman Jayanti", "Every Tuesday and Saturday"]
-opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
+aartis:
+  - { name: "Mangla Aarti", time: "05:30" }
+  - { name: "Sandhya Aarti", time: "19:00" }
+opening_hours: "About 5:00 AM to 1:00 PM and 3:00 PM to 11:00 PM. On Tuesdays and Saturdays the temple stays open through the day and late into the night."
 how_to_reach: "On Baba Kharak Singh Marg near Connaught Place; Rajiv Chowk metro station is nearby."
 cover: https://upload.wikimedia.org/wikipedia/commons/b/b6/Hanuman_Mandir%2C_Connaught_Place.JPG
 cover_credit: "Photo: Nvvchar, CC BY-SA 3.0, via Wikimedia Commons"

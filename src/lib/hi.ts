@@ -20,6 +20,7 @@ const AARTI_WORDS: Record<string, string> = {
   Aarti: 'आरती', Sandhya: 'संध्या', Mangla: 'मंगला', Mangala: 'मंगला', Shayan: 'शयन', Shringar: 'श्रृंगार', Darshan: 'दर्शन',
   Bhog: 'भोग', Rajbhog: 'राजभोग', Raj: 'राज', Pratah: 'प्रातः', Kakad: 'काकड़', Shej: 'शेज', Madhyan: 'मध्याह्न', Gwal: 'ग्वाल',
   Naivedya: 'नैवेद्य', Sapt: 'सप्त', Rishi: 'ऋषि', Bhasma: 'भस्म', Dadhyodak: 'दध्योदक', Utthapan: 'उत्थापन', Dhoop: 'धूप',
+  Evening: 'सायं', Maha: 'महा', Pooja: 'पूजा', Puja: 'पूजा', Ratri: 'रात्रि', Ushakala: 'उषःकाल', Uchikala: 'उच्चिकाल', Sayaraksha: 'सायंरक्षा', Go: 'गो', Suprabhatam: 'सुप्रभातम्', Maa: 'माँ', Dhumavati: 'धूमावती', Bhupali: 'भूपाली', '&': 'व',
 };
 export const aartiHi = (name: string) => name.replace(/[A-Za-z]+/g, (w) => AARTI_WORDS[w] ?? w);
 

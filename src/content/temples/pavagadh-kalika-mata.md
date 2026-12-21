@@ -6,7 +6,10 @@ city: "Pavagadh, Panchmahal"
 state: Gujarat
 deity: Devi Maa
 festivals: ["Chaitra Navratri", "Sharadiya Navratri"]
-opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
+aartis:
+  - { name: "Pratah Aarti", time: "05:00" }
+  - { name: "Sandhya Aarti", time: "18:30" }
+opening_hours: "About 5:00 AM to 7:00 PM; ropeway about 6:00 AM to 6:00 PM. Timings change during Navratri."
 how_to_reach: "About 50 km from Vadodara. A ropeway runs from Machi to near the hilltop."
 cover: https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Kalika_Mata_Temple%2C_Pavagarh.jpg/960px-Kalika_Mata_Temple%2C_Pavagarh.jpg
 cover_credit: "Photo: Kridha20, CC BY-SA 4.0, via Wikimedia Commons"

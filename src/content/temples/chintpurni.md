@@ -6,7 +6,10 @@ city: "Chintpurni, Una"
 state: Himachal Pradesh
 deity: Devi Maa
 festivals: ["Chaitra Navratri", "Sharadiya Navratri", "Shravan Ashtami mela"]
-opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
+aartis:
+  - { name: "Pratah Aarti", time: "06:00" }
+  - { name: "Sandhya Aarti", time: "20:00" }
+opening_hours: "Summer about 4:00 AM to 10:00 PM; winter about 5:30 AM to 9:30 PM."
 how_to_reach: "About 50 km from Una; Amb Andaura railway station is about 20 km away."
 cover: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Chintpurni.jpg/960px-Chintpurni.jpg
 cover_credit: "Photo: Hemant banswal, CC BY-SA 4.0, via Wikimedia Commons"

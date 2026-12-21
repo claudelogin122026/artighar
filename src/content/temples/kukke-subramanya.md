@@ -6,7 +6,10 @@ city: "Subrahmanya, Dakshina Kannada"
 state: Karnataka
 deity: Other
 festivals: ["Champa Shashthi", "Sarpa Samskara (year-round)"]
-opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
+aartis:
+  - { name: "Ushakala Pooja", time: "05:30" }
+  - { name: "Ratri Maha Pooja", time: "19:00" }
+opening_hours: "Darshan about 6:00 AM to 1:30 PM and 3:30 PM to 8:30 PM; temple gates open about 5:00 AM."
 how_to_reach: "About 100 km from Mangaluru; Subrahmanya Road railway station is about 7 km away."
 cover: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Kukke_Subramanya_Swami.jpg/960px-Kukke_Subramanya_Swami.jpg
 cover_credit: "Photo: C21Ktalk, Public domain, via Wikimedia Commons"

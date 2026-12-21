@@ -6,7 +6,11 @@ city: "Jejuri, Pune"
 state: Maharashtra
 deity: Shiva
 festivals: ["Champa Shashthi", "Somvati Amavasya", "Dussehra"]
-opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
+aartis:
+  - { name: "Bhupali & Kakad Aarti", time: "05:00" }
+  - { name: "Madhyan Aarti", time: "12:00" }
+  - { name: "Shej Aarti", time: "21:00" }
+opening_hours: "Temple about 5:00 AM to 9:00 PM; darshan 6:30 AM–12:00 noon and 1:00–8:45 PM."
 how_to_reach: "About 50 km from Pune; Jejuri station is on the Pune\u2013Miraj line."
 cover: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Khandoba_temple_Pune.jpg/960px-Khandoba_temple_Pune.jpg
 cover_credit: "Photo: PKharote, CC BY-SA 4.0, via Wikimedia Commons"

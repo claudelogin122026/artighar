@@ -7,7 +7,9 @@ state: Andhra Pradesh
 deity: Shiva
 group: "12 Jyotirlingas"
 festivals: ["Maha Shivratri Brahmotsavam", "Ugadi", "Kartika month"]
-opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
+aartis:
+  - { name: "Suprabhatam", time: "05:00" }
+opening_hours: "Temple about 4:30 AM to 3:30 PM and 4:30 PM to 10:00 PM. Free darshan about 6:00 AM–3:30 PM and 6:00–10:00 PM; temple cleaning about 4:00–5:30 PM. Sparsha darshan slots change on weekends."
 how_to_reach: "About 230 km from Hyderabad by road through the Nallamala forest."
 cover: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Srisailam-temple-entrance.jpg/960px-Srisailam-temple-entrance.jpg
 cover_credit: "Photo: Chintohere, Public domain, via Wikimedia Commons"

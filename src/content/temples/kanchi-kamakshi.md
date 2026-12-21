@@ -6,7 +6,11 @@ city: "Kanchipuram"
 state: Tamil Nadu
 deity: Devi Maa
 festivals: ["Navaratri", "Brahmotsavam (Masi)"]
-opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
+aartis:
+  - { name: "Go Pooja", time: "05:30" }
+  - { name: "Uchikala Pooja", time: "10:30" }
+  - { name: "Sayaraksha Pooja", time: "16:30" }
+opening_hours: "About 5:30 AM to 12:15 PM and 4:00 PM to 8:15 PM; Fridays till about 9:30 PM and Pournami till about 10:30 PM."
 how_to_reach: "About 2 km from Kanchipuram railway station; Chennai is about 75 km."
 cover: https://upload.wikimedia.org/wikipedia/commons/9/90/Kanchipuram.in_Kamakshi-Amman_Temple_-_panoramio_-_SINHA_%28cropped%29.jpg
 cover_credit: "Photo: SINHA, CC BY-SA 3.0, via Wikimedia Commons"

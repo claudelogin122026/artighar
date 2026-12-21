@@ -6,7 +6,12 @@ city: "Mathura"
 state: Uttar Pradesh
 deity: Krishna
 festivals: ["Janmashtami", "Holi", "Radhashtami"]
-opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
+aartis:
+  - { name: "Mangla Aarti", time: "06:30" }
+  - { name: "Rajbhog Aarti", time: "11:10" }
+  - { name: "Sandhya Aarti", time: "19:00" }
+  - { name: "Shayan Aarti", time: "20:25" }
+opening_hours: "Winter about 5:30 AM to 12:00 noon and 3:00 PM to 8:30 PM; summer about 5:00 AM to 12:00 noon and 4:00 PM to 9:30 PM. Aarti times shown are winter times; in summer the evening aarti is about 8:00 PM and shayan aarti about 8:55 PM."
 how_to_reach: "About 2 km from Mathura Junction railway station; Vrindavan is 12 km away."
 cover: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Mathura_Temple-Mathura-India0002.JPG/960px-Mathura_Temple-Mathura-India0002.JPG
 cover_credit: "Photo: Diego Delso, CC BY-SA 3.0, via Wikimedia Commons"

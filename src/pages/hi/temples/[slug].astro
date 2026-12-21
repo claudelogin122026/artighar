@@ -25,6 +25,8 @@ const stories = (await getCollection('stories', ({ data }) => data.published && 
 const more = (await publishedTemples()).filter((x) => x.id !== t.id && x.data.deity === d.deity && x.data.name_hi && x.data.about_hi).slice(0, 4);
 const firstPara = d.about_hi.replace(/[*_#>]/g, '').trim().split(/\n\s*\n/)[0];
 const desc = `${nm}, ${cityHi(d.city)} (${stateHi(d.state)}): ${hasLive ? 'लाइव दर्शन, ' : ''}आरती का समय${rows.length ? ` (${rows.slice(0, 2).map((a) => aartiHi(a.name)).join(', ')})` : ''}, पौराणिक कथा और इतिहास। ${firstPara}`;
+const hiTitle = `${nm} का समय आज – दर्शन, आरती${hasLive ? ' व लाइव' : ''}`;
+const hiDesc = `${nm}, ${cityHi(d.city)} – आज का समय: ${rows.length ? rows.map((a) => `${aartiHi(a.name)} ${timeHi(a.time)}`).join(', ') + '।' : 'दर्शन का समय इस पेज पर।'} ${hasLive ? 'लाइव दर्शन, ' : ''}पौराणिक कथा, इतिहास और कैसे पहुँचें।`;
 const faqs = [
   rows.length && { q: `${nm} में आरती का समय क्या है?`, a: `${nm}, ${cityHi(d.city)} में प्रतिदिन की आरतियाँ: ${rows.map((a) => `${aartiHi(a.name)} ${timeHi(a.time)}`).join('; ')} (भारतीय समय)। त्योहारों और मौसम के अनुसार समय बदल सकता है।` },
   { q: `क्या ${nm} के लाइव दर्शन ऑनलाइन हो सकते हैं?`, a: hasLive ? `हाँ। आरती घर पर ${nm} के आधिकारिक यूट्यूब चैनल से लाइव दर्शन और आरती दिखाई जाती है।` : `${nm} का आधिकारिक लाइव प्रसारण अभी उपलब्ध नहीं है। मंदिर की जानकारी और आरती का समय इस पेज पर है।` },
@@ -32,12 +34,12 @@ const faqs = [
 ].filter(Boolean);
 const here = new URL(Astro.url.pathname, Astro.site).href;
 const ld = [
-  { '@context': 'https://schema.org', '@type': 'HinduTemple', name: nm, alternateName: d.name, description: desc, image: d.cover, url: here, inLanguage: 'hi', isAccessibleForFree: true, publicAccess: true,
+  { '@context': 'https://schema.org', '@type': 'HinduTemple', name: nm, alternateName: d.name, description: hiDesc, image: d.cover, url: here, inLanguage: 'hi', isAccessibleForFree: true, publicAccess: true,
     address: { '@type': 'PostalAddress', addressLocality: cityHi(d.city), addressRegion: stateHi(d.state), addressCountry: 'IN' } },
   { '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: 'hi', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base lang="hi" alt={{ en: `/temples/${t.id}/` }} title={`${nm} – ${hasLive ? 'लाइव दर्शन, ' : ''}आरती का समय`} description={desc} active="temples" image={d.cover}>
+<Base lang="hi" alt={{ en: `/temples/${t.id}/` }} title={hiTitle} description={hiDesc} active="temples" image={d.cover}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <section class="page-hero" lang="hi">
     <div class="wrap">
@@ -52,7 +54,8 @@ const ld = [
           <p class="muted" style="margin:4px 0 0">{cityHi(d.city)}, {stateHi(d.state)} · {deityHi(d.deity)}{d.group && ` · ${groupHi(d.group)}`}</p>
         </div>
         <aside class="card" style="flex:1 1 300px;min-width:0;padding:20px">
-          <h2 style="font-size:22px;font-family:var(--font-hi);font-weight:500">आरती का समय</h2>
+          <h2 style="font-size:22px;font-family:var(--font-hi);font-weight:500">आज दर्शन व आरती का समय</h2>
+          {rows.length > 0 && d.opening_hours && <p class="small" style="margin:0 0 10px" lang="en"><strong>Darshan:</strong> {d.opening_hours}</p>}
           {rows.length ? (
             <ul class="hi-aartis">{rows.map((a) => <li><span>{aartiHi(a.name)}</span><b>{timeHi(a.time)}</b></li>)}</ul>
           ) : <p style="margin:0">समय जल्द ही जोड़ा जाएगा।</p>}

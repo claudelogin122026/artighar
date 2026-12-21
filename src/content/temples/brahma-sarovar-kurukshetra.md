@@ -6,7 +6,9 @@ city: "Kurukshetra"
 state: Haryana
 deity: Other
 festivals: ["Solar eclipse snan", "International Gita Mahotsav (Margashirsha)", "Gita Jayanti"]
-opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
+aartis:
+  - { name: "Sandhya Maha Aarti", time: "18:00" }
+opening_hours: "The sarovar ghats are open at all hours. The evening Maha Aarti at the Aarti Sthal is held around sunset, about 6:00 PM in winter."
 how_to_reach: "About 3 km from Kurukshetra Junction railway station; about 160 km from Delhi."
 cover: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Holy_pic_kkr.jpg/960px-Holy_pic_kkr.jpg
 cover_credit: "Photo: Sid Sharma5911, CC BY 4.0, via Wikimedia Commons"

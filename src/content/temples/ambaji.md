@@ -6,7 +6,11 @@ city: "Ambaji, Banaskantha"
 state: Gujarat
 deity: Devi Maa
 festivals: ["Bhadarvi Poonam Mela", "Navratri", "Chaitra Navratri"]
-opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
+aartis:
+  - { name: "Mangla Aarti", time: "07:30" }
+  - { name: "Rajbhog Aarti", time: "12:00" }
+  - { name: "Sandhya Aarti", time: "18:30" }
+opening_hours: "Winter schedule announced by the temple trust (from 15 Nov 2026): morning aarti 7:30–8:00 AM, darshan 8:00–11:30 AM, Rajbhog at noon, darshan 12:30–4:15 PM, evening aarti about 6:30 PM, then darshan till 9:00 PM. The trust changes timings with the season and on festivals."
 how_to_reach: "About 65 km from Palanpur and 45 km from Abu Road railway station."
 featured: true
 cover: https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/0081323_Arasuri_Ambaji_mandir%2C_Shakti_Peeth%2C_north_Gujarat_037.jpg/960px-0081323_Arasuri_Ambaji_mandir%2C_Shakti_Peeth%2C_north_Gujarat_037.jpg

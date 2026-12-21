@@ -6,7 +6,10 @@ city: "Dongargarh, Rajnandgaon"
 state: Chhattisgarh
 deity: Devi Maa
 festivals: ["Chaitra Navratri", "Sharadiya Navratri"]
-opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
+aartis:
+  - { name: "Pratah Aarti", time: "06:00" }
+  - { name: "Sandhya Aarti", time: "19:00" }
+opening_hours: "About 5:00 AM to 10:00 PM. Ropeway about 7:00 AM–1:00 PM and 3:00–7:00 PM. Open round the clock during Navratri."
 how_to_reach: "Dongargarh railway station is about 1 km from the foot of the hill; there are steps and a ropeway."
 cover: https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Way_to_bimbleswari.JPG/960px-Way_to_bimbleswari.JPG
 cover_credit: "Photo: Dvellakat, CC BY-SA 4.0, via Wikimedia Commons"

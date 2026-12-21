@@ -6,7 +6,10 @@ city: "Ujjain"
 state: Madhya Pradesh
 deity: Shiva
 festivals: ["Kaal Bhairav Ashtami", "Maha Shivratri"]
-opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
+aartis:
+  - { name: "Pratah Aarti", time: "07:00" }
+  - { name: "Sandhya Aarti", time: "18:00" }
+opening_hours: "About 6:00 AM to 10:00 PM."
 how_to_reach: "About 5 km from the Mahakaleshwar temple, near the Shipra river."
 cover: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Kal_Bhairav_temple_Ujjain.jpg/960px-Kal_Bhairav_temple_Ujjain.jpg
 cover_credit: "Photo: Utcursch, CC BY-SA 4.0, via Wikimedia Commons"

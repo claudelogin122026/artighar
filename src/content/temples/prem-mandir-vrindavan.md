@@ -6,7 +6,12 @@ city: "Vrindavan"
 state: Uttar Pradesh
 deity: Krishna
 festivals: ["Janmashtami", "Radhashtami", "Holi"]
-opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
+aartis:
+  - { name: "Mangla Aarti", time: "05:30" }
+  - { name: "Darshan Aarti", time: "08:30" }
+  - { name: "Evening Aarti", time: "16:30" }
+  - { name: "Shayan Aarti", time: "20:10" }
+opening_hours: "About 8:30 AM to 12:00 noon and 4:30 PM to 8:30 PM. Mangla aarti and parikrama start about 5:30 AM. The musical fountain runs about 7:00 PM in winter and 7:30 PM in summer."
 how_to_reach: "About 12 km from Mathura Junction, on the Chhatikara road at the edge of Vrindavan."
 cover: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/PremMandirSideViewFromCanteen.jpg/960px-PremMandirSideViewFromCanteen.jpg
 cover_credit: "Photo: KuwarOnline, CC BY-SA 3.0, via Wikimedia Commons"

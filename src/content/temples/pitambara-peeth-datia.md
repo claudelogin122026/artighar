@@ -6,7 +6,13 @@ city: "Datia"
 state: Madhya Pradesh
 deity: Devi Maa
 festivals: ["Navratri", "Baglamukhi Jayanti"]
-opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
+aartis:
+  - { name: "Pratah Aarti", time: "07:00" }
+  - { name: "Maa Dhumavati Aarti", time: "08:00" }
+  - { name: "Sandhya Aarti", time: "19:00" }
+  - { name: "Maa Dhumavati Sandhya Aarti", time: "20:00" }
+  - { name: "Shayan Aarti", time: "21:00" }
+opening_hours: "About 5:00 AM to 12:00 noon and 2:00 PM to 9:00 PM; the sanctum rests from about 12 to 2 PM."
 how_to_reach: "About 3 km from Datia railway station; Gwalior is about 75 km."
 cover: https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Shri_Peetambra_Peetha%2C_Datia_entrance_gate.jpg/960px-Shri_Peetambra_Peetha%2C_Datia_entrance_gate.jpg
 cover_credit: "Photo: Suyash Dwivedi, CC BY-SA 4.0, via Wikimedia Commons"

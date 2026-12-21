@@ -6,7 +6,13 @@ city: "New Delhi"
 state: Delhi
 deity: Devi Maa
 festivals: ["Navratri", "Shravan month"]
-opening_hours: "Darshan timings change with the season and on festival days. Please confirm with the temple before you travel."
+aartis:
+  - { name: "Mangla Aarti", time: "05:30" }
+  - { name: "Shringar Aarti", time: "09:30" }
+  - { name: "Bhog Aarti", time: "12:00" }
+  - { name: "Sandhya Aarti", time: "19:30" }
+  - { name: "Shayan Aarti", time: "22:00" }
+opening_hours: "Summer about 5:00 AM to 1:00 PM and 4:00 PM to 10:00 PM; winter about 5:30 AM to 1:00 PM and 4:00 PM to 9:30 PM (Mangal aarti about 6:00 AM in winter). Open round the clock during Navratri."
 how_to_reach: "Near Jhandewalan metro station (Blue Line) in Karol Bagh."
 cover: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Jhandewali_Devi_Mandir%2C_Delhi_by_Ashish05.jpg/960px-Jhandewali_Devi_Mandir%2C_Delhi_by_Ashish05.jpg
 cover_credit: "Photo: आशीष भटनागर, Public domain, via Wikimedia Commons"
