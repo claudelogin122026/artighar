@@ -42,7 +42,7 @@ const ld = [
     <div class="wrap">
     <p class="small muted" style="margin:0 0 16px"><a href="/aarti-lyrics/">Aarti Lyrics</a> › <a href={`/aarti-lyrics/state/${stateSlug(d.state)}/`}>{d.state}</a> › {d.deity}</p>
     <h1 lang={L.code} style={`font-size:clamp(32px,5vw,46px);font-family:${L.family};font-weight:500`}>{d.title_hi}</h1>
-    <p style="margin:4px 0 8px;font-family:var(--font-head);font-weight:600;font-size:24px">{d.title} · Aarti Lyrics</p>
+    <p style="margin:4px 0 8px;font-family:var(--font-head);font-weight:600;font-size:24px">{d.title} · {d.kind ? `${d.kind} Lyrics` : "Lyrics"}</p>
     <p class="muted" style="max-width:900px;margin:0">{d.summary}</p>
     {d.summary_hi && <p lang={L.code} class="muted" style={`max-width:900px;margin:4px 0 0;font-size:18px;font-family:${L.family}`}>{d.summary_hi}</p>}
     <p class="small muted" style="margin:10px 0 0">{d.language} · {d.state}{d.author && ` · ${d.author}`}</p>
