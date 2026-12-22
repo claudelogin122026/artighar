@@ -10,10 +10,10 @@ summary_hi: "भक्तिविनोद ठाकुर का राधा-
 author: "Bhaktivinoda Thakur (Gitavali, 1893)"
 temple: iskcon-vrindavan
 body_hi: |
-  জয় রাধা-মাধব কুঞ্জবিহারী।
+  জয় রাধা-মাধব কুঞ্জবিহারী।  
   গোপীজনবল্লভ গিরিবরধারী॥
 
-  যশোদানন্দন ব্রজজনরঞ্জন।
+  যশোদানন্দন ব্রজজনরঞ্জন।  
   যামুনতীরবনচারী॥
 ---
 Jaya Radha-Madhava kunja-bihari  
