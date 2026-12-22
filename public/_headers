@@ -1,2 +1,5 @@
 /admin/*
   X-Robots-Tag: noindex
+
+/cal.json
+  X-Robots-Tag: noindex
