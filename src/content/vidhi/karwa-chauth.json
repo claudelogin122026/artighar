@@ -1,0 +1,118 @@
+{
+ "order": 8,
+ "title": "Karwa Chauth Puja Vidhi: Sargi, Evening Puja and Moon Arghya",
+ "title_hi": "करवा चौथ पूजा विधि: सरगी, शाम की पूजा और चंद्र अर्घ्य",
+ "short": "Karwa Chauth",
+ "short_hi": "करवा चौथ",
+ "event": "Karwa Chauth",
+ "deity": "Shiva",
+ "story": "karwa-chauth",
+ "summary": "How married women keep the Karwa Chauth fast: sargi before sunrise, the evening puja of Gauri, Shiva and Ganesh with the karwa, hearing the katha, and breaking the fast after offering arghya to the moon.",
+ "summary_hi": "सुहागिनें करवा चौथ का व्रत कैसे रखें: सूर्योदय से पहले सरगी, शाम को करवे के साथ गौरी, शिव और गणेश की पूजा, कथा सुनना, और चंद्रमा को अर्घ्य देकर व्रत खोलना।",
+ "when": "Kartik Krishna Chaturthi (four days after Sharad Purnima). Puja is in the evening; the fast ends at moonrise.",
+ "when_hi": "कार्तिक कृष्ण चतुर्थी (शरद पूर्णिमा के चार दिन बाद)। पूजा शाम को होती है और चंद्रोदय पर व्रत खुलता है।",
+ "samagri": [
+  {
+   "en": "Clay or metal karwa (spouted pot) with lid",
+   "hi": "ढक्कन वाला मिट्टी या धातु का करवा"
+  },
+  {
+   "en": "Picture of Chauth Mata / Gauri with Shiva, Ganesh and Kartikeya",
+   "hi": "चौथ माता / गौरी, शिव, गणेश और कार्तिकेय का चित्र"
+  },
+  {
+   "en": "Puja thali with diya, roli, rice, sweets",
+   "hi": "दीया, रोली, चावल और मिठाई वाली पूजा थाली"
+  },
+  {
+   "en": "Sieve (chhalni) to view the moon",
+   "hi": "चंद्र दर्शन के लिए छलनी"
+  },
+  {
+   "en": "Water lota for arghya",
+   "hi": "अर्घ्य के लिए जल का लोटा"
+  },
+  {
+   "en": "Shringar items, red chunri, mehndi",
+   "hi": "श्रृंगार सामग्री, लाल चुनरी, मेहंदी"
+  },
+  {
+   "en": "Baya (gift of sweets, fruit, clothes) for the mother-in-law",
+   "hi": "सास के लिए बया (मिठाई, फल, वस्त्र)"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Eat the sargi",
+   "t_hi": "सरगी",
+   "d": "Before sunrise, eat the sargi, usually sent by the mother-in-law: fruit, dry fruit, sweets and mathri. The fast begins after this.",
+   "d_hi": "सूर्योदय से पहले सास द्वारा दी गई सरगी (फल, मेवे, मिठाई, मठरी) खाएँ। इसके बाद व्रत शुरू होता है।"
+  },
+  {
+   "t": "Keep the fast",
+   "t_hi": "निर्जल व्रत",
+   "d": "The traditional fast is without food or water until moonrise. Those with health conditions may keep a lighter fast.",
+   "d_hi": "परंपरागत व्रत चंद्रोदय तक बिना अन्न-जल के होता है। स्वास्थ्य कारणों से हल्का व्रत भी रख सकते हैं।"
+  },
+  {
+   "t": "Prepare for the evening puja",
+   "t_hi": "शाम की तैयारी",
+   "d": "Dress in bridal finery, set up the picture of Chauth Mata, fill the karwa with water and place it with the thali.",
+   "d_hi": "सोलह श्रृंगार करें, चौथ माता का चित्र स्थापित करें, करवे में जल भरकर थाली के साथ रखें।"
+  },
+  {
+   "t": "Puja and katha",
+   "t_hi": "पूजा और कथा",
+   "d": "Women gather in the evening, worship Gauri, Shiva and Ganesh, and hear the Karwa Chauth katha of Veeravati, passing their thalis around the circle (thali feri).",
+   "d_hi": "महिलाएँ शाम को एकत्र होकर गौरी, शिव और गणेश की पूजा करती हैं, वीरावती की करवा चौथ कथा सुनती हैं और थाली घुमाती हैं (थाली फेरी)।"
+  },
+  {
+   "t": "Give the baya",
+   "t_hi": "बया देना",
+   "d": "Touch the feet of the mother-in-law or an elder woman and give her the baya.",
+   "d_hi": "सास या किसी बड़ी महिला के पैर छूकर उन्हें बया दें।"
+  },
+  {
+   "t": "Offer arghya to the moon",
+   "t_hi": "चंद्र अर्घ्य",
+   "d": "When the moon rises, look at it through the sieve, offer water from the karwa or lota, and pray for the husband's long life. Then look at the husband through the sieve.",
+   "d_hi": "चंद्रमा उदय होने पर छलनी से दर्शन करें, करवे या लोटे से जल का अर्घ्य दें और पति की दीर्घायु की प्रार्थना करें। फिर छलनी से पति को देखें।"
+  },
+  {
+   "t": "Break the fast",
+   "t_hi": "व्रत खोलना",
+   "d": "The husband offers the first sip of water and a bite of sweet, and the fast is broken.",
+   "d_hi": "पति पहला घूँट जल और मिठाई खिलाते हैं और व्रत पूरा होता है।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "मम सुखसौभाग्य पुत्रपौत्रादि सुस्थिर श्री प्राप्तये करक चतुर्थी व्रतमहं करिष्ये।",
+   "roman": "Mama sukha-saubhagya putra-pautradi susthira shri praptaye karaka chaturthi vratam aham karishye.",
+   "meaning": "The sankalp: I will keep the Karaka Chaturthi fast for happiness, good fortune, family and lasting prosperity.",
+   "meaning_hi": "संकल्प: सुख, सौभाग्य, संतान और स्थिर समृद्धि के लिए मैं करक चतुर्थी का व्रत करूँगी।"
+  },
+  {
+   "dev": "ॐ सोमाय नमः",
+   "roman": "Om somaya namah",
+   "meaning": "Salutations to Soma, the moon, said while offering arghya.",
+   "meaning_hi": "चंद्रदेव को नमस्कार, अर्घ्य देते समय।"
+  }
+ ],
+ "aarti": [
+  "jai-parvati-mata",
+  "om-jai-shiv-omkara",
+  "jai-ganesh-deva"
+ ],
+ "note": "Moonrise time differs by city by up to an hour, so check the local time. Pregnant women and those on medication should speak to their doctor before a waterless fast.",
+ "note_hi": "चंद्रोदय का समय शहर के अनुसार एक घंटे तक बदलता है, इसलिए स्थानीय समय देखें। गर्भवती महिलाएँ और दवा लेने वाली महिलाएँ निर्जल व्रत से पहले डॉक्टर से सलाह लें।",
+ "faqs": [
+  {
+   "q": "Can unmarried girls keep Karwa Chauth?",
+   "a": "Some unmarried girls keep it for a good husband; they often look at the stars instead of the moon and keep a lighter fast. Follow family custom.",
+   "q_hi": "क्या कुंवारी लड़कियाँ करवा चौथ रख सकती हैं?",
+   "a_hi": "कुछ कुंवारी लड़कियाँ अच्छे वर की कामना से रखती हैं; वे प्रायः चंद्रमा के बजाय तारों को अर्घ्य देती हैं और हल्का व्रत रखती हैं। पारिवारिक परंपरा मानें।"
+  }
+ ],
+ "published": true
+}

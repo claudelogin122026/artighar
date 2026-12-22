@@ -1,0 +1,97 @@
+{
+ "order": 3,
+ "title": "Dhanteras Puja Vidhi: Dhanvantari Puja and Yam Deepdaan",
+ "title_hi": "धनतेरस पूजा विधि: धन्वंतरि पूजन और यम दीपदान",
+ "short": "Dhanteras",
+ "short_hi": "धनतेरस",
+ "event": "Dhanteras",
+ "deity": "Lakshmi",
+ "story": "samudra-manthan",
+ "summary": "How Dhanteras is observed: worship of Lord Dhanvantari and Kuber, buying a new utensil or metal, and the evening lamp for Yamaraj at the doorstep.",
+ "summary_hi": "धनतेरस कैसे मनाएँ: भगवान धन्वंतरि और कुबेर की पूजा, नया बर्तन या धातु खरीदना, और संध्या को द्वार पर यमराज के लिए दीपदान।",
+ "when": "Kartik Krishna Trayodashi, two days before Diwali. Puja and deepdaan are done in the evening, in pradosh kaal.",
+ "when_hi": "कार्तिक कृष्ण त्रयोदशी, दीवाली से दो दिन पहले। पूजा और दीपदान संध्या को प्रदोष काल में होते हैं।",
+ "samagri": [
+  {
+   "en": "Picture of Dhanvantari, Lakshmi and Kuber",
+   "hi": "धन्वंतरि, लक्ष्मी और कुबेर का चित्र"
+  },
+  {
+   "en": "The new utensil or coin bought that day",
+   "hi": "उस दिन खरीदा नया बर्तन या सिक्का"
+  },
+  {
+   "en": "Roli, akshat, flowers, incense",
+   "hi": "रोली, अक्षत, फूल, धूप"
+  },
+  {
+   "en": "Sweets, fruit and dhania (coriander seeds) with jaggery",
+   "hi": "मिठाई, फल और गुड़ के साथ साबुत धनिया"
+  },
+  {
+   "en": "A four-wick clay lamp (chaumukha diya) with mustard oil",
+   "hi": "सरसों के तेल वाला चौमुखा मिट्टी का दीपक"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Buy something new",
+   "t_hi": "नई वस्तु की खरीद",
+   "d": "It is customary to buy a new utensil, silver or gold on this day. Bring it home and place it at the puja.",
+   "d_hi": "इस दिन नया बर्तन, चाँदी या सोना खरीदने की परंपरा है। उसे घर लाकर पूजा में रखें।"
+  },
+  {
+   "t": "Worship Dhanvantari",
+   "t_hi": "धन्वंतरि पूजन",
+   "d": "In the evening, set up the pictures, light a diya and incense, and offer roli, akshat, flowers and sweets to Lord Dhanvantari, who rose from the churning of the ocean with the pot of nectar. Pray for good health.",
+   "d_hi": "संध्या को चित्र स्थापित कर दीपक व धूप जलाएँ और समुद्र मंथन से अमृत कलश लेकर प्रकट हुए भगवान धन्वंतरि को रोली, अक्षत, फूल और मिठाई अर्पित करें। अच्छे स्वास्थ्य की प्रार्थना करें।"
+  },
+  {
+   "t": "Worship Lakshmi and Kuber",
+   "t_hi": "लक्ष्मी और कुबेर पूजन",
+   "d": "Place the new purchase before Lakshmi and Kuber, offer kumkum and flowers, and offer coriander seeds with jaggery.",
+   "d_hi": "नई वस्तु लक्ष्मी और कुबेर के सामने रखें, कुमकुम व फूल चढ़ाएँ और गुड़ के साथ धनिया अर्पित करें।"
+  },
+  {
+   "t": "Light the lamp for Yamaraj",
+   "t_hi": "यम दीपदान",
+   "d": "After sunset, light the four-wick mustard-oil lamp and place it outside the main door facing south, praying to Yamaraj that no one in the family meets an untimely death.",
+   "d_hi": "सूर्यास्त के बाद सरसों के तेल का चौमुखा दीपक जलाकर मुख्य द्वार के बाहर दक्षिण दिशा की ओर रखें और यमराज से परिवार की अकाल मृत्यु से रक्षा की प्रार्थना करें।"
+  },
+  {
+   "t": "Aarti",
+   "t_hi": "आरती",
+   "d": "Do the aarti of Lakshmi and Dhanvantari and share the prasad.",
+   "d_hi": "लक्ष्मी और धन्वंतरि की आरती करें और प्रसाद बाँटें।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "ॐ धन्वन्तरये नमः",
+   "roman": "Om dhanvantaraye namah",
+   "meaning": "Salutations to Lord Dhanvantari, physician of the gods.",
+   "meaning_hi": "देवताओं के वैद्य भगवान धन्वंतरि को नमस्कार।"
+  },
+  {
+   "dev": "मृत्युना पाशदण्डाभ्यां कालेन श्यामया सह।\nत्रयोदश्यां दीपदानात् सूर्यजः प्रीयतां मम॥",
+   "roman": "Mrityuna pasha-dandabhyam kalena shyamaya saha, trayodashyam deepadanat suryajah priyatam mama.",
+   "meaning": "By this lamp offered on Trayodashi, may Yama, son of Surya, who comes with noose and rod, with Time and his consort, be pleased with me.",
+   "meaning_hi": "त्रयोदशी को किए इस दीपदान से पाश और दंड धारण करने वाले, काल और श्यामा सहित सूर्यपुत्र यम मुझ पर प्रसन्न हों।"
+  }
+ ],
+ "aarti": [
+  "om-jai-lakshmi-mata",
+  "om-jai-yaksha-kuber-hare"
+ ],
+ "note": "In many places Dhanteras is also called Dhanvantari Jayanti and is observed by Ayurveda practitioners as National Ayurveda Day.",
+ "note_hi": "कई स्थानों पर धनतेरस को धन्वंतरि जयंती भी कहते हैं, और आयुर्वेद से जुड़े लोग इसे राष्ट्रीय आयुर्वेद दिवस के रूप में मनाते हैं।",
+ "faqs": [
+  {
+   "q": "Why is a lamp lit for Yama on Dhanteras?",
+   "a": "A story tells of a prince fated to die on the fourth night of his marriage; his wife kept lamps and her jewellery at the door, and Yama, dazzled, turned back. Lighting a south-facing lamp for Yama is a prayer against untimely death.",
+   "q_hi": "धनतेरस पर यम के लिए दीपक क्यों जलाते हैं?",
+   "a_hi": "एक कथा के अनुसार एक राजकुमार की विवाह के चौथे दिन मृत्यु निश्चित थी; उसकी पत्नी ने द्वार पर दीपक और आभूषण रख दिए और यमराज लौट गए। दक्षिण दिशा में यम का दीपक अकाल मृत्यु से रक्षा की प्रार्थना है।"
+  }
+ ],
+ "published": true
+}

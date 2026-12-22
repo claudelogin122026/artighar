@@ -1,0 +1,70 @@
+{
+ "order": 13,
+ "title": "Bhai Dooj Puja Vidhi: Tilak Muhurat and Rituals",
+ "title_hi": "भाई दूज पूजा विधि: तिलक की विधि",
+ "short": "Bhai Dooj",
+ "short_hi": "भाई दूज",
+ "event": "Bhai Dooj",
+ "deity": "Yama",
+ "summary": "How sisters do Bhai Dooj tilak: the chowk, tilak with roli and rice, kalava, aarti, a meal for the brother, and the story of Yama and Yamuna.",
+ "summary_hi": "बहनें भाई दूज का तिलक कैसे करें: चौक, रोली-चावल का तिलक, कलावा, आरती, भाई को भोजन, और यम-यमुना की कथा।",
+ "when": "Kartik Shukla Dwitiya, two days after Diwali, in the afternoon (aparahna).",
+ "when_hi": "कार्तिक शुक्ल द्वितीया, दीवाली के दो दिन बाद, अपराह्न में।",
+ "samagri": [
+  {
+   "en": "Thali with roli, rice, kalava, a diya, sweets",
+   "hi": "रोली, चावल, कलावा, दीया और मिठाई वाली थाली"
+  },
+  {
+   "en": "Flour or rice paste to draw a chowk",
+   "hi": "चौक बनाने के लिए आटा या चावल का घोल"
+  },
+  {
+   "en": "Coconut (gola), paan, supari",
+   "hi": "गोला, पान, सुपारी"
+  },
+  {
+   "en": "A meal cooked for the brother",
+   "hi": "भाई के लिए बना भोजन"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Draw the chowk",
+   "t_hi": "चौक बनाना",
+   "d": "Draw a square chowk with flour or rice paste and seat the brother on a stool on it, facing north or east.",
+   "d_hi": "आटे या चावल के घोल से चौक बनाकर उस पर पीढ़ा रखें और भाई को उत्तर या पूर्व की ओर मुँह करके बैठाएँ।"
+  },
+  {
+   "t": "Tilak",
+   "t_hi": "तिलक",
+   "d": "Apply tilak of roli and rice, tie kalava on the wrist and place the gola, paan and supari in his hands.",
+   "d_hi": "रोली-चावल का तिलक लगाएँ, कलाई पर कलावा बाँधें और हाथों में गोला, पान, सुपारी दें।"
+  },
+  {
+   "t": "Aarti and sweets",
+   "t_hi": "आरती और मिठाई",
+   "d": "Do aarti with the diya, feed him a sweet and pray for his long life.",
+   "d_hi": "दीये से आरती उतारें, मिठाई खिलाएँ और उसकी दीर्घायु की प्रार्थना करें।"
+  },
+  {
+   "t": "Meal and gifts",
+   "t_hi": "भोजन और उपहार",
+   "d": "The brother eats at the sister's home and gives her a gift, as Yama did when he visited his sister Yamuna on this day.",
+   "d_hi": "भाई बहन के घर भोजन करता है और उपहार देता है, जैसे इसी दिन यमराज अपनी बहन यमुना के घर गए थे।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "ॐ यमाय नमः",
+   "roman": "Om yamaya namah",
+   "meaning": "Salutations to Yama.",
+   "meaning_hi": "यमराज को नमस्कार।"
+  }
+ ],
+ "aarti": [],
+ "note": "Called Bhau Beej in Maharashtra and Bhai Phonta in Bengal, where the sister applies a sandal tilak with her little finger.",
+ "note_hi": "महाराष्ट्र में इसे भाऊबीज और बंगाल में भाई फोंटा कहते हैं, जहाँ बहन छोटी उँगली से चंदन का तिलक लगाती है।",
+ "faqs": [],
+ "published": true
+}

@@ -1,4 +1,5 @@
 ---
+import { vidhiForEvent } from '../../../lib/vidhi';
 // Hindi festival / Ekadashi page.
 import { getEntry } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
@@ -11,6 +12,7 @@ export async function getStaticPaths() {
   return events.filter(hasPage).map((e) => ({ params: { slug: e.slug }, props: { e } }));
 }
 const { e } = Astro.props;
+const vidhi = await vidhiForEvent(e.name, e.type);
 const yr = e.date.slice(0, 4);
 const dupYear = events.some((x) => x !== e && x.name === e.name && x.date.slice(0, 4) === yr);
 const label = dupYear ? `${e.hi} (${monthHi(Number(e.date.slice(5, 7)) - 1)} ${yr})` : `${e.hi} ${yr}`;
@@ -52,6 +54,7 @@ const gcal = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=$
       <h2 style="margin-top:28px;font-family:var(--font-hi);font-weight:500">कैसे मनाते हैं</h2>
       <ul class="observe">{i.observe.map((o) => <li>{o}</li>)}</ul>
     </>}
+    {vidhi && <a href={`/hi/puja-vidhi/${vidhi.id}/`} class="card" style="margin-top:24px;max-width:620px;padding:18px 22px;display:flex;justify-content:space-between;gap:16px;align-items:center;color:var(--text);border-left:4px solid var(--accent)"><span><span class="small muted">पूजा विधि</span><br /><strong style="font-size:19px;font-family:var(--font-hi);font-weight:500">{vidhi.data.short_hi} की पूजा घर पर कैसे करें</strong><br /><span class="small muted">पूजा सामग्री, क्रम से विधि, मंत्र और आरती</span></span><span class="btn" style="flex:0 0 auto">पढ़ें →</span></a>}
     {storyEntry && storyEntry.data.body_hi && <div style="margin-top:24px;max-width:520px"><StoryCardHi s={storyEntry} /></div>}
     <h2 style="margin-top:32px;font-family:var(--font-hi);font-weight:500">अक्सर पूछे जाने वाले प्रश्न</h2>
     {faqs.map((f) => <details class="faq" open><summary>{f.q}</summary><p>{f.a}</p></details>)}

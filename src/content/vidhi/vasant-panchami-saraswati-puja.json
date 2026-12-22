@@ -1,0 +1,83 @@
+{
+ "order": 14,
+ "title": "Saraswati Puja Vidhi on Vasant Panchami",
+ "title_hi": "वसंत पंचमी सरस्वती पूजा विधि",
+ "short": "Vasant Panchami",
+ "short_hi": "वसंत पंचमी",
+ "event": "Vasant Panchami",
+ "deity": "Saraswati",
+ "summary": "How to do Saraswati Puja on Vasant Panchami: yellow clothes and offerings, placing books and instruments before the Devi, the puja, and starting children's learning (vidyarambh).",
+ "summary_hi": "वसंत पंचमी पर सरस्वती पूजा कैसे करें: पीले वस्त्र और भोग, पुस्तकें और वाद्य माँ के सामने रखना, पूजा, और बच्चों का विद्यारंभ।",
+ "when": "Magha Shukla Panchami, in the morning, during the purvahna (forenoon).",
+ "when_hi": "माघ शुक्ल पंचमी, सुबह पूर्वाह्न में।",
+ "samagri": [
+  {
+   "en": "Picture or idol of Saraswati",
+   "hi": "सरस्वती जी का चित्र या प्रतिमा"
+  },
+  {
+   "en": "Yellow or white cloth, yellow flowers (marigold, mustard)",
+   "hi": "पीला या सफ़ेद कपड़ा, पीले फूल (गेंदा, सरसों)"
+  },
+  {
+   "en": "Books, pens, musical instruments",
+   "hi": "पुस्तकें, कलम, वाद्य यंत्र"
+  },
+  {
+   "en": "Yellow sweets: kesar rice, boondi, besan laddoo; ber fruit",
+   "hi": "पीली मिठाई: केसरिया चावल, बूँदी, बेसन लड्डू; बेर"
+  },
+  {
+   "en": "Haldi, chandan, akshat, diya, incense",
+   "hi": "हल्दी, चंदन, अक्षत, दीया, धूप"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Wear yellow",
+   "t_hi": "पीले वस्त्र",
+   "d": "Bathe and wear yellow or white, the colours of spring and of Saraswati.",
+   "d_hi": "स्नान कर वसंत और सरस्वती के रंग पीले या सफ़ेद वस्त्र पहनें।"
+  },
+  {
+   "t": "Set up the Devi",
+   "t_hi": "स्थापना",
+   "d": "Place Saraswati on a yellow cloth with books, pens and instruments in front of her. These are not used for the rest of the day in many homes.",
+   "d_hi": "पीले कपड़े पर सरस्वती जी को विराजित करें और सामने पुस्तकें, कलम और वाद्य रखें। कई घरों में उस दिन इन्हें फिर उपयोग नहीं करते।"
+  },
+  {
+   "t": "Worship",
+   "t_hi": "पूजन",
+   "d": "After Ganesh vandana, offer haldi, chandan, akshat, yellow flowers, ber and yellow sweets, and recite Ya Kundendu.",
+   "d_hi": "गणेश वंदना के बाद हल्दी, चंदन, अक्षत, पीले फूल, बेर और पीली मिठाई अर्पित करें और \"या कुन्देन्दु\" पढ़ें।"
+  },
+  {
+   "t": "Vidyarambh",
+   "t_hi": "विद्यारंभ",
+   "d": "Small children are helped to write their first letters, often \"Om\" or the alphabet, on a slate or in rice.",
+   "d_hi": "छोटे बच्चों से स्लेट या चावल पर पहला अक्षर, प्रायः \"ॐ\" या वर्णमाला, लिखवाया जाता है।"
+  },
+  {
+   "t": "Aarti",
+   "t_hi": "आरती",
+   "d": "Sing Jai Saraswati Mata and share the prasad.",
+   "d_hi": "\"जय सरस्वती माता\" गाएँ और प्रसाद बाँटें।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "ॐ ऐं सरस्वत्यै नमः",
+   "roman": "Om aim sarasvatyai namah",
+   "meaning": "Salutations to Saraswati; \"aim\" is her seed sound.",
+   "meaning_hi": "सरस्वती को नमस्कार; \"ऐं\" उनका बीज मंत्र है।"
+  }
+ ],
+ "aarti": [
+  "jai-saraswati-mata",
+  "ya-kundendu-saraswati-vandana"
+ ],
+ "note": "In Bengal, Odisha and Assam, Saraswati Puja is a major festival in schools and homes with clay idols; in Punjab the day is marked by kite flying.",
+ "note_hi": "बंगाल, ओडिशा और असम में सरस्वती पूजा स्कूलों और घरों में मिट्टी की प्रतिमाओं के साथ बड़ा उत्सव है; पंजाब में पतंगबाज़ी होती है।",
+ "faqs": [],
+ "published": true
+}

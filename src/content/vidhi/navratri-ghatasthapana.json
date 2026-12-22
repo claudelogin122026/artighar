@@ -1,0 +1,118 @@
+{
+ "order": 5,
+ "title": "Navratri Puja Vidhi: Ghatasthapana, Daily Puja and Kanya Pujan",
+ "title_hi": "नवरात्रि पूजा विधि: घटस्थापना, नौ दिन की पूजा और कन्या पूजन",
+ "short": "Navratri",
+ "short_hi": "नवरात्रि",
+ "event": "Shardiya Navratri begins",
+ "deity": "Durga",
+ "story": "vaishno-devi",
+ "summary": "How to do Navratri at home: ghatasthapana and sowing barley on day one, the akhand jyoti, worship of the nine forms of Durga, and kanya pujan on Ashtami or Navami.",
+ "summary_hi": "घर पर नवरात्रि कैसे करें: पहले दिन घटस्थापना और जौ बोना, अखंड ज्योति, माँ दुर्गा के नौ रूपों की पूजा, और अष्टमी या नवमी पर कन्या पूजन।",
+ "when": "Ashwin Shukla Pratipada (Shardiya) and Chaitra Shukla Pratipada (Chaitra Navratri). Ghatasthapana is done in the morning muhurat or in Abhijit muhurat.",
+ "when_hi": "आश्विन शुक्ल प्रतिपदा (शारदीय) और चैत्र शुक्ल प्रतिपदा (चैत्र नवरात्रि)। घटस्थापना सुबह के मुहूर्त या अभिजीत मुहूर्त में की जाती है।",
+ "samagri": [
+  {
+   "en": "Wide clay pot, clean soil and barley (jau) seeds",
+   "hi": "चौड़ा मिट्टी का पात्र, साफ़ मिट्टी और जौ"
+  },
+  {
+   "en": "Kalash with Ganga water, coin, supari, mango leaves",
+   "hi": "गंगाजल, सिक्का, सुपारी और आम के पत्तों वाला कलश"
+  },
+  {
+   "en": "Coconut wrapped in red chunri and tied with mauli",
+   "hi": "लाल चुनरी में लिपटा, मौली से बंधा नारियल"
+  },
+  {
+   "en": "Picture or idol of Durga, red chunri, shringar items",
+   "hi": "दुर्गा जी का चित्र या प्रतिमा, लाल चुनरी, श्रृंगार सामग्री"
+  },
+  {
+   "en": "Ghee and a large lamp for akhand jyoti",
+   "hi": "अखंड ज्योति के लिए घी और बड़ा दीपक"
+  },
+  {
+   "en": "Red flowers, roli, akshat, cloves, cardamom",
+   "hi": "लाल फूल, रोली, अक्षत, लौंग, इलायची"
+  },
+  {
+   "en": "For kanya pujan: halwa, puri, black chana, gifts",
+   "hi": "कन्या पूजन के लिए हलवा, पूरी, काले चने, उपहार"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Sow the barley",
+   "t_hi": "जौ बोना",
+   "d": "Fill the clay pot with soil, sprinkle barley seeds, add a little more soil and water lightly. The green shoots (jawara) grow through the nine days.",
+   "d_hi": "मिट्टी के पात्र में मिट्टी भरकर जौ बोएँ, ऊपर थोड़ी मिट्टी डालकर हल्का पानी दें। नौ दिनों में हरे जवारे उगते हैं।"
+  },
+  {
+   "t": "Establish the kalash (ghatasthapana)",
+   "t_hi": "घटस्थापना",
+   "d": "Fill the kalash with water and Ganga jal, add a coin, supari and akshat, set mango leaves at the mouth and the chunri-wrapped coconut on top. Place it on the pot of barley.",
+   "d_hi": "कलश में जल व गंगाजल भरें, सिक्का, सुपारी और अक्षत डालें, मुख पर आम के पत्ते और ऊपर चुनरी में लिपटा नारियल रखें। कलश को जौ वाले पात्र पर स्थापित करें।"
+  },
+  {
+   "t": "Light the akhand jyoti",
+   "t_hi": "अखंड ज्योति",
+   "d": "Many families light a ghee lamp that is kept burning day and night for all nine days. Only take this vow if someone can look after it.",
+   "d_hi": "कई परिवार घी का दीपक जलाते हैं जो नौ दिन दिन-रात जलता है। यह संकल्प तभी लें जब कोई उसकी देखभाल कर सके।"
+  },
+  {
+   "t": "Invoke the Devi",
+   "t_hi": "देवी आवाहन",
+   "d": "Place Durga's picture beside the kalash, offer the red chunri, shringar, flowers and roli, and invite her to stay for the nine nights.",
+   "d_hi": "कलश के पास दुर्गा जी का चित्र रखें, लाल चुनरी, श्रृंगार, फूल और रोली अर्पित कर नौ रातों के लिए माँ का आवाहन करें।"
+  },
+  {
+   "t": "Daily puja for nine days",
+   "t_hi": "नौ दिन की पूजा",
+   "d": "Each morning and evening, worship the form of the day: Shailputri, Brahmacharini, Chandraghanta, Kushmanda, Skandamata, Katyayani, Kalaratri, Mahagauri and Siddhidatri. Read the Durga Saptashati or Durga Chalisa and do aarti.",
+   "d_hi": "हर सुबह-शाम उस दिन के रूप की पूजा करें: शैलपुत्री, ब्रह्मचारिणी, चंद्रघंटा, कूष्मांडा, स्कंदमाता, कात्यायनी, कालरात्रि, महागौरी और सिद्धिदात्री। दुर्गा सप्तशती या दुर्गा चालीसा पढ़ें और आरती करें।"
+  },
+  {
+   "t": "Kanya pujan",
+   "t_hi": "कन्या पूजन",
+   "d": "On Ashtami or Navami, invite nine young girls (and one boy as Bhairav), wash their feet, apply tilak, tie mauli, feed them halwa-puri-chana and give gifts, honouring them as the Devi.",
+   "d_hi": "अष्टमी या नवमी को नौ कन्याओं (और भैरव रूप में एक बालक) को बुलाएँ, पैर धोकर तिलक लगाएँ, मौली बाँधें, हलवा-पूरी-चना खिलाएँ और उपहार दें, उन्हें देवी रूप मानकर।"
+  },
+  {
+   "t": "Close the Navratri",
+   "t_hi": "समापन",
+   "d": "On Navami or Dashami, do a final aarti, take the jawara as a blessing and immerse the remains respectfully. Many end with a small havan.",
+   "d_hi": "नवमी या दशमी को अंतिम आरती करें, जवारे आशीर्वाद रूप में लें और शेष सामग्री सम्मान से विसर्जित करें। कई लोग छोटे हवन से समापन करते हैं।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता।\nनमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥",
+   "roman": "Ya devi sarva-bhuteshu shakti-rupena samsthita, namas tasyai namas tasyai namas tasyai namo namah.",
+   "meaning": "To the Goddess who dwells in all beings as power, salutations again and again.",
+   "meaning_hi": "जो देवी सब प्राणियों में शक्ति रूप से स्थित हैं, उन्हें बार-बार नमस्कार।"
+  },
+  {
+   "dev": "ॐ दुं दुर्गायै नमः",
+   "roman": "Om dum durgayai namah",
+   "meaning": "Salutations to Durga; \"dum\" is her seed sound.",
+   "meaning_hi": "दुर्गा को नमस्कार; \"दुं\" उनका बीज मंत्र है।"
+  }
+ ],
+ "aarti": [
+  "jai-ambe-gauri",
+  "durge-durghat-bhari",
+  "jai-adhya-shakti"
+ ],
+ "note": "In Bengal and eastern India the main worship is Durga Puja from Shashthi to Dashami in community pandals; in Gujarat the nights are celebrated with garba around the garbo lamp.",
+ "note_hi": "बंगाल और पूर्वी भारत में मुख्य पूजा षष्ठी से दशमी तक पंडालों में होने वाली दुर्गा पूजा है; गुजरात में रातें गरबो दीपक के चारों ओर गरबा से मनाई जाती हैं।",
+ "faqs": [
+  {
+   "q": "Can Navratri be done without the akhand jyoti?",
+   "a": "Yes. The akhand jyoti is a vow some families take. Lighting a lamp at each morning and evening puja is enough.",
+   "q_hi": "क्या अखंड ज्योति के बिना नवरात्रि कर सकते हैं?",
+   "a_hi": "हाँ। अखंड ज्योति कुछ परिवारों का संकल्प है। सुबह-शाम की पूजा में दीपक जलाना पर्याप्त है।"
+  }
+ ],
+ "published": true
+}

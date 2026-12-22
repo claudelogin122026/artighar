@@ -1,0 +1,144 @@
+{
+ "order": 2,
+ "title": "Diwali Lakshmi Puja Vidhi: Step-by-Step at Home",
+ "title_hi": "दीवाली लक्ष्मी पूजा विधि: घर पर पूजा कैसे करें",
+ "short": "Diwali Lakshmi Puja",
+ "short_hi": "दीवाली लक्ष्मी पूजा",
+ "event": "Diwali (Lakshmi Puja)",
+ "deity": "Lakshmi",
+ "story": "why-diwali",
+ "summary": "How to do Ganesh–Lakshmi puja on Diwali night: preparing the chowki and kalash, the puja during pradosh kaal, Kuber and account-book worship, aarti and lighting the house.",
+ "summary_hi": "दीवाली की रात गणेश-लक्ष्मी पूजा कैसे करें: चौकी और कलश की तैयारी, प्रदोष काल में पूजा, कुबेर व बही-खाता पूजन, आरती और घर में दीप जलाना।",
+ "when": "Kartik Amavasya. The puja is done after sunset, in pradosh kaal, preferably during the fixed (sthir) lagna. Check the local muhurat for your city.",
+ "when_hi": "कार्तिक अमावस्या। पूजा सूर्यास्त के बाद प्रदोष काल में, संभव हो तो स्थिर लग्न में की जाती है। अपने शहर का मुहूर्त देख लें।",
+ "samagri": [
+  {
+   "en": "Chowki with red cloth",
+   "hi": "लाल कपड़ा बिछी चौकी"
+  },
+  {
+   "en": "Idols or picture of Ganesh and Lakshmi",
+   "hi": "गणेश और लक्ष्मी की प्रतिमा या चित्र"
+  },
+  {
+   "en": "Kalash with water, mango leaves and a coconut",
+   "hi": "जल, आम के पत्ते और नारियल वाला कलश"
+  },
+  {
+   "en": "Roli, haldi, akshat, sindoor",
+   "hi": "रोली, हल्दी, अक्षत, सिंदूर"
+  },
+  {
+   "en": "Lotus or red flowers, marigold garlands",
+   "hi": "कमल या लाल फूल, गेंदे की माला"
+  },
+  {
+   "en": "Coins or silver coin, and new account book (bahi-khata)",
+   "hi": "सिक्के या चाँदी का सिक्का, नई बही-खाता"
+  },
+  {
+   "en": "Kheel-batashe, sweets, fruits, paan and supari",
+   "hi": "खील-बताशे, मिठाई, फल, पान और सुपारी"
+  },
+  {
+   "en": "Large ghee diya that burns through the night, plus small diyas",
+   "hi": "रात भर जलने वाला बड़ा घी का दीपक और छोटे दीये"
+  },
+  {
+   "en": "Panchamrit (milk, curd, ghee, honey, sugar)",
+   "hi": "पंचामृत (दूध, दही, घी, शहद, शक्कर)"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Clean and decorate the house",
+   "t_hi": "घर की सफ़ाई और सजावट",
+   "d": "Lakshmi is welcomed into a clean home. Make rangoli at the entrance and small footprints of Lakshmi walking inward.",
+   "d_hi": "लक्ष्मी जी स्वच्छ घर में आती हैं। द्वार पर रंगोली बनाएँ और अंदर की ओर आते लक्ष्मी के पदचिह्न बनाएँ।"
+  },
+  {
+   "t": "Set up the chowki and kalash",
+   "t_hi": "चौकी और कलश स्थापना",
+   "d": "Spread red cloth on the chowki, make a small heap of rice, and place Ganesh and Lakshmi on it. Place the kalash with mango leaves and coconut beside them.",
+   "d_hi": "चौकी पर लाल कपड़ा बिछाकर थोड़े चावल की ढेरी बनाएँ और उस पर गणेश-लक्ष्मी विराजित करें। पास में आम के पत्ते और नारियल वाला कलश रखें।"
+  },
+  {
+   "t": "Purify and take the sankalp",
+   "t_hi": "शुद्धि और संकल्प",
+   "d": "Sprinkle water on yourself and the items. With water, rice and a flower in your hand, state your name, gotra and the wish for the household's wellbeing.",
+   "d_hi": "अपने और सामग्री पर जल छिड़कें। हाथ में जल, अक्षत और फूल लेकर अपना नाम, गोत्र और परिवार के कल्याण की कामना बोलें।"
+  },
+  {
+   "t": "Worship Ganesh first",
+   "t_hi": "पहले गणेश पूजन",
+   "d": "Offer tilak, flowers, durva grass and a sweet to Ganesh and recite the Vakratunda shloka.",
+   "d_hi": "गणेश जी को तिलक, फूल, दूर्वा और मिठाई अर्पित कर वक्रतुण्ड श्लोक पढ़ें।"
+  },
+  {
+   "t": "Worship Mahalakshmi",
+   "t_hi": "महालक्ष्मी पूजन",
+   "d": "Bathe the idol or coin with panchamrit and then water (or sprinkle it on a picture). Offer kumkum, red flowers, lotus, sindoor, clothes or chunri, kheel-batashe, sweets and fruit while chanting \"Om Mahalakshmyai Namah\".",
+   "d_hi": "प्रतिमा या सिक्के को पंचामृत और फिर जल से स्नान कराएँ (चित्र हो तो छींटे दें)। \"ॐ महालक्ष्म्यै नमः\" बोलते हुए कुमकुम, लाल फूल, कमल, सिंदूर, चुनरी, खील-बताशे, मिठाई और फल अर्पित करें।"
+  },
+  {
+   "t": "Worship Kuber and the account books",
+   "t_hi": "कुबेर और बही-खाता पूजन",
+   "d": "Traders and families place their new account book, pen, cash box or safe before the deities, draw a swastik with roli and write \"Shubh Labh\". Pray to Kuber, the treasurer of the gods.",
+   "d_hi": "व्यापारी और परिवार नई बही, कलम, गल्ला या तिजोरी देवताओं के सामने रखकर रोली से स्वस्तिक बनाते हैं और \"शुभ लाभ\" लिखते हैं। देवताओं के कोषाध्यक्ष कुबेर जी की प्रार्थना करें।"
+  },
+  {
+   "t": "Aarti and lamps",
+   "t_hi": "आरती और दीपदान",
+   "d": "Sing Om Jai Lakshmi Mata and Ganesh aarti together as a family. Then light diyas from the puja lamp and place them in every room, at the door, by the water source and on the terrace.",
+   "d_hi": "परिवार के साथ \"ॐ जय लक्ष्मी माता\" और गणेश जी की आरती गाएँ। फिर पूजा के दीपक से दीये जलाकर हर कमरे, द्वार, जल-स्थान और छत पर रखें।"
+  },
+  {
+   "t": "Keep the lamp burning",
+   "t_hi": "अखंड दीप",
+   "d": "Keep the large ghee lamp burning through the night if you can, and leave the door slightly open as a welcome to Lakshmi.",
+   "d_hi": "संभव हो तो बड़ा घी का दीपक रात भर जलने दें और लक्ष्मी जी के स्वागत के भाव से द्वार थोड़ा खुला रखें।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+   "roman": "Vakratunda mahakaya suryakoti samaprabha, nirvighnam kuru me deva sarva-karyeshu sarvada.",
+   "meaning": "O Lord with the curved trunk and mighty body, bright as a million suns, remove all obstacles from every task I begin.",
+   "meaning_hi": "हे वक्रतुण्ड, विशाल शरीर वाले, करोड़ों सूर्यों के समान तेजस्वी देव, मेरे सभी कार्य सदा बिना विघ्न के पूरे करें।"
+  },
+  {
+   "dev": "ॐ श्रीं महालक्ष्म्यै नमः",
+   "roman": "Om shreem mahalakshmyai namah",
+   "meaning": "Salutations to Mahalakshmi; \"shreem\" is her seed sound.",
+   "meaning_hi": "महालक्ष्मी को नमस्कार; \"श्रीं\" उनका बीज मंत्र है।"
+  },
+  {
+   "dev": "ॐ यक्षाय कुबेराय वैश्रवणाय धनधान्याधिपतये नमः",
+   "roman": "Om yakshaya kuberaya vaishravanaya dhana-dhanyadhipataye namah",
+   "meaning": "Salutations to Kuber, son of Vishravas, lord of wealth and grain.",
+   "meaning_hi": "विश्रवा के पुत्र, धन-धान्य के स्वामी यक्षराज कुबेर को नमस्कार।"
+  }
+ ],
+ "aarti": [
+  "om-jai-lakshmi-mata",
+  "jai-ganesh-deva",
+  "om-jai-yaksha-kuber-hare"
+ ],
+ "note": "In Bengal, Odisha and Assam the same night is Kali Puja, and in many homes of western India Lakshmi puja includes worship of the account books (Chopda Pujan). The order of offerings varies by family.",
+ "note_hi": "बंगाल, ओडिशा और असम में यही रात काली पूजा की होती है, और पश्चिम भारत के कई घरों में लक्ष्मी पूजा के साथ चोपड़ा पूजन होता है। उपचारों का क्रम हर परिवार में थोड़ा अलग होता है।",
+ "faqs": [
+  {
+   "q": "What time is Lakshmi Puja done on Diwali?",
+   "a": "After sunset in pradosh kaal, ideally when Vrishabha (a fixed lagna) is rising. Exact times change every year and by city, so check the muhurat for your place.",
+   "q_hi": "दीवाली पर लक्ष्मी पूजा किस समय करें?",
+   "a_hi": "सूर्यास्त के बाद प्रदोष काल में, संभव हो तो वृषभ (स्थिर) लग्न में। समय हर वर्ष और हर शहर में बदलता है, इसलिए अपने स्थान का मुहूर्त देखें।"
+  },
+  {
+   "q": "Why are Ganesh and Lakshmi worshipped together?",
+   "a": "Lakshmi brings wealth and Ganesh brings the wisdom to keep it and the removal of obstacles, so they are worshipped as a pair, with Ganesh first.",
+   "q_hi": "गणेश और लक्ष्मी की पूजा साथ क्यों होती है?",
+   "a_hi": "लक्ष्मी धन देती हैं और गणेश उसे सँभालने की बुद्धि देते हैं व विघ्न दूर करते हैं, इसलिए दोनों की साथ पूजा होती है और पहले गणेश की।"
+  }
+ ],
+ "published": true
+}

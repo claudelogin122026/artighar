@@ -90,6 +90,25 @@ const pujas = defineCollection({
   }),
 });
 
+
+const vidhi = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: './src/content/vidhi' }),
+  schema: z.object({
+    order: z.number().default(99),
+    title: z.string(), title_hi: z.string(), short: z.string(), short_hi: z.string(),
+    event: z.string().optional(), event_type: z.string().optional(),
+    deity: z.string(), story: z.string().optional(),
+    summary: z.string(), summary_hi: z.string(), when: z.string(), when_hi: z.string(),
+    samagri: z.array(z.object({ en: z.string(), hi: z.string() })),
+    steps: z.array(z.object({ t: z.string(), t_hi: z.string(), d: z.string(), d_hi: z.string() })),
+    mantras: z.array(z.object({ dev: z.string(), roman: z.string(), meaning: z.string(), meaning_hi: z.string() })).default([]),
+    aarti: z.array(z.string()).default([]),
+    note: z.string().optional(), note_hi: z.string().optional(),
+    faqs: z.array(z.object({ q: z.string(), a: z.string(), q_hi: z.string(), a_hi: z.string() })).default([]),
+    published: z.boolean().default(true),
+  }),
+});
+
 const pages = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/pages' }),
   schema: z.object({ title: z.string(), description: z.string().optional() }),
@@ -113,4 +132,4 @@ const lyrics = defineCollection({
   }),
 });
 
-export const collections = { temples, stories, pujas, pages, lyrics };
+export const collections = { temples, stories, pujas, pages, lyrics, vidhi };

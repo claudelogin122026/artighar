@@ -1,0 +1,77 @@
+{
+ "order": 15,
+ "title": "Ram Navami Puja Vidhi: Midday Ram Janma Puja",
+ "title_hi": "राम नवमी पूजा विधि: मध्याह्न राम जन्म पूजा",
+ "short": "Ram Navami",
+ "short_hi": "राम नवमी",
+ "event": "Ram Navami",
+ "deity": "Ram",
+ "summary": "How to celebrate Ram Navami at home: the fast, the midday birth puja of Ram Lalla, panchamrit, offering panjiri and fruit, reading the Ramcharitmanas, and aarti.",
+ "summary_hi": "घर पर राम नवमी कैसे मनाएँ: व्रत, मध्याह्न में रामलला की जन्म पूजा, पंचामृत, पंजीरी और फल का भोग, रामचरितमानस पाठ और आरती।",
+ "when": "Chaitra Shukla Navami, the last day of Chaitra Navratri. The puja is at midday (madhyahna), the hour of Ram's birth.",
+ "when_hi": "चैत्र शुक्ल नवमी, चैत्र नवरात्रि का अंतिम दिन। पूजा मध्याह्न में, श्रीराम के जन्म के समय।",
+ "samagri": [
+  {
+   "en": "Picture of Ram Darbar or a small Ram Lalla idol and cradle",
+   "hi": "राम दरबार का चित्र या रामलला की छोटी प्रतिमा और पालना"
+  },
+  {
+   "en": "Panchamrit, Ganga jal, tulsi",
+   "hi": "पंचामृत, गंगाजल, तुलसी"
+  },
+  {
+   "en": "Yellow cloth, flowers, chandan, akshat",
+   "hi": "पीला वस्त्र, फूल, चंदन, अक्षत"
+  },
+  {
+   "en": "Panjiri, kheer, fruits, panakam (jaggery drink) in the south",
+   "hi": "पंजीरी, खीर, फल; दक्षिण में पानकम (गुड़ का पेय)"
+  },
+  {
+   "en": "Ramcharitmanas or Ramayana",
+   "hi": "रामचरितमानस या रामायण"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Fast and read",
+   "t_hi": "व्रत और पाठ",
+   "d": "Keep a fruit fast and read the Bal Kand of the Ramcharitmanas or Sundar Kand through the morning.",
+   "d_hi": "फलाहार व्रत रखें और सुबह रामचरितमानस का बालकांड या सुंदरकांड पढ़ें।"
+  },
+  {
+   "t": "Birth at midday",
+   "t_hi": "मध्याह्न जन्म",
+   "d": "At midday, ring the bell and blow the conch, bathe Ram Lalla with panchamrit and water, dress him in yellow and place him in the cradle.",
+   "d_hi": "मध्याह्न में घंटी और शंख बजाएँ, रामलला को पंचामृत और जल से स्नान कराएँ, पीले वस्त्र पहनाकर पालने में विराजित करें।"
+  },
+  {
+   "t": "Offerings",
+   "t_hi": "अर्पण",
+   "d": "Offer chandan, akshat, flowers, tulsi, panjiri, kheer and fruit; in the south, panakam and neer mor (spiced buttermilk).",
+   "d_hi": "चंदन, अक्षत, फूल, तुलसी, पंजीरी, खीर और फल अर्पित करें; दक्षिण में पानकम और नीर मोर (मसाला छाछ)।"
+  },
+  {
+   "t": "Aarti and bhajans",
+   "t_hi": "आरती और भजन",
+   "d": "Sing Shri Ramchandra Kripalu and the Ramayan aarti, and swing the cradle.",
+   "d_hi": "\"श्री रामचंद्र कृपालु\" और रामायण जी की आरती गाएँ और पालना झुलाएँ।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "श्री राम जय राम जय जय राम",
+   "roman": "Shri Ram jai Ram jai jai Ram",
+   "meaning": "The thirteen-syllable Ram mantra.",
+   "meaning_hi": "तेरह अक्षरों का राम मंत्र।"
+  }
+ ],
+ "aarti": [
+  "shri-ramchandra-kripalu",
+  "aarti-shri-ramayan-ji-ki"
+ ],
+ "note": "In the south the day is marked by Sita-Rama Kalyanam, the celestial wedding, as at Bhadrachalam.",
+ "note_hi": "दक्षिण में इस दिन सीता-राम कल्याणम (दिव्य विवाह) होता है, जैसे भद्राचलम में।",
+ "faqs": [],
+ "published": true
+}

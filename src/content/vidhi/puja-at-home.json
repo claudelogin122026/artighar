@@ -1,0 +1,136 @@
+{
+ "order": 1,
+ "title": "How to Do Puja at Home: Simple Step-by-Step Vidhi",
+ "title_hi": "घर पर पूजा कैसे करें: सरल विधि",
+ "short": "Daily puja at home",
+ "short_hi": "घर पर दैनिक पूजा",
+ "deity": "All",
+ "summary": "A simple five-offering (panchopachar) puja you can do every day or adapt for any festival: cleaning, sankalp, invoking Ganesh, the offerings, aarti and prasad.",
+ "summary_hi": "रोज़ या किसी भी त्योहार पर की जा सकने वाली सरल पंचोपचार पूजा: शुद्धि, संकल्प, गणेश वंदना, पाँच उपचार, आरती और प्रसाद।",
+ "when": "Any day, ideally in the morning after bathing, and again at dusk with a lamp.",
+ "when_hi": "कोई भी दिन; सुबह स्नान के बाद और संध्या के समय दीपक के साथ।",
+ "samagri": [
+  {
+   "en": "Clean cloth (red or yellow) for the altar",
+   "hi": "चौकी के लिए लाल या पीला साफ़ कपड़ा"
+  },
+  {
+   "en": "Image or idol of your deity",
+   "hi": "इष्ट देव की प्रतिमा या चित्र"
+  },
+  {
+   "en": "Diya with ghee or oil, and cotton wick",
+   "hi": "घी या तेल का दीपक और रुई की बाती"
+  },
+  {
+   "en": "Incense (agarbatti or dhoop)",
+   "hi": "अगरबत्ती या धूप"
+  },
+  {
+   "en": "Roli or kumkum, haldi, akshat (unbroken rice)",
+   "hi": "रोली/कुमकुम, हल्दी, अक्षत (साबुत चावल)"
+  },
+  {
+   "en": "Fresh flowers",
+   "hi": "ताज़े फूल"
+  },
+  {
+   "en": "Water in a kalash or lota",
+   "hi": "कलश या लोटे में जल"
+  },
+  {
+   "en": "Naivedya: fruit, sweets or jaggery",
+   "hi": "नैवेद्य: फल, मिठाई या गुड़"
+  },
+  {
+   "en": "Bell and camphor (kapoor) for aarti",
+   "hi": "घंटी और आरती के लिए कपूर"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Purify yourself and the space",
+   "t_hi": "शुद्धि",
+   "d": "Bathe, wear clean clothes, and wipe the altar. Sprinkle a few drops of water on yourself and the puja items while remembering the Lord.",
+   "d_hi": "स्नान कर स्वच्छ वस्त्र पहनें और पूजा-स्थान साफ़ करें। भगवान का स्मरण करते हुए अपने ऊपर और पूजा-सामग्री पर जल के छींटे दें।"
+  },
+  {
+   "t": "Light the lamp",
+   "t_hi": "दीप प्रज्वलन",
+   "d": "Light the diya and incense. The lamp is kept burning through the puja as the witness of worship.",
+   "d_hi": "दीपक और धूप जलाएँ। दीपक पूरी पूजा के दौरान साक्षी के रूप में जलता रहता है।"
+  },
+  {
+   "t": "Take the sankalp",
+   "t_hi": "संकल्प",
+   "d": "Hold a little water, rice and a flower in your right hand and say, in your own words, your name, the day, and why you are doing the puja. Release it on the ground or in a plate.",
+   "d_hi": "दाहिने हाथ में थोड़ा जल, अक्षत और फूल लेकर अपने शब्दों में अपना नाम, दिन और पूजा का उद्देश्य कहें, फिर उसे भूमि या थाली में छोड़ दें।"
+  },
+  {
+   "t": "Remember Lord Ganesh first",
+   "t_hi": "प्रथम गणेश वंदना",
+   "d": "Every puja begins with Ganesh, the remover of obstacles. Offer a flower and recite the Vakratunda shloka.",
+   "d_hi": "हर पूजा विघ्नहर्ता गणेश जी से शुरू होती है। फूल अर्पित कर वक्रतुण्ड श्लोक पढ़ें।"
+  },
+  {
+   "t": "Make the five offerings",
+   "t_hi": "पंचोपचार",
+   "d": "Offer to your deity, one after another: gandh (tilak of roli or sandal), pushp (flowers), dhoop (incense), deep (wave the lamp) and naivedya (food). Say \"Om … namah\" with the deity's name at each offering.",
+   "d_hi": "अपने इष्ट को क्रम से अर्पित करें: गंध (रोली या चंदन का तिलक), पुष्प, धूप, दीप और नैवेद्य। हर उपचार पर देवता के नाम से \"ॐ … नमः\" कहें।"
+  },
+  {
+   "t": "Chant and pray",
+   "t_hi": "जप और प्रार्थना",
+   "d": "Chant the deity's mantra 11 or 108 times, or read a chalisa or stotra.",
+   "d_hi": "इष्ट देव का मंत्र 11 या 108 बार जपें, या चालीसा या स्तोत्र पढ़ें।"
+  },
+  {
+   "t": "Do the aarti",
+   "t_hi": "आरती",
+   "d": "Light camphor or the ghee lamp in the aarti plate and wave it clockwise before the deity while singing the aarti, ringing the bell.",
+   "d_hi": "आरती की थाली में कपूर या घी का दीपक जलाकर घंटी बजाते हुए, आरती गाते हुए भगवान के सामने घड़ी की दिशा में घुमाएँ।"
+  },
+  {
+   "t": "Ask forgiveness and share prasad",
+   "t_hi": "क्षमा प्रार्थना और प्रसाद",
+   "d": "Fold your hands and ask forgiveness for any mistake in the worship. Then share the prasad with the family.",
+   "d_hi": "हाथ जोड़कर पूजा में हुई किसी भूल के लिए क्षमा माँगें। फिर परिवार में प्रसाद बाँटें।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+   "roman": "Vakratunda mahakaya suryakoti samaprabha, nirvighnam kuru me deva sarva-karyeshu sarvada.",
+   "meaning": "O Lord with the curved trunk and mighty body, bright as a million suns, remove all obstacles from every task I begin.",
+   "meaning_hi": "हे वक्रतुण्ड, विशाल शरीर वाले, करोड़ों सूर्यों के समान तेजस्वी देव, मेरे सभी कार्य सदा बिना विघ्न के पूरे करें।"
+  },
+  {
+   "dev": "ॐ सर्वेभ्यो देवेभ्यो नमः",
+   "roman": "Om sarvebhyo devebhyo namah",
+   "meaning": "Salutations to all the gods.",
+   "meaning_hi": "सभी देवताओं को नमस्कार।"
+  }
+ ],
+ "aarti": [
+  "om-jai-jagdish-hare",
+  "jai-ganesh-deva",
+  "karpur-gauram"
+ ],
+ "note": "This is the short panchopachar form. The fuller shodashopachar puja has sixteen offerings, including invocation (avahan), seat, washing of the feet, bath, clothes and sacred thread. Families follow their own customs, so follow what your elders or family priest advise.",
+ "note_hi": "यह संक्षिप्त पंचोपचार पूजा है। विस्तृत षोडशोपचार पूजा में आवाहन, आसन, पाद्य, स्नान, वस्त्र, यज्ञोपवीत आदि सोलह उपचार होते हैं। हर परिवार की अपनी परंपरा होती है, इसलिए बड़ों या कुल-पुरोहित की सलाह मानें।",
+ "faqs": [
+  {
+   "q": "Which direction should I face during puja?",
+   "a": "Most traditions face east or north while doing puja, so the deity faces west or south. If that is not possible at home, worship with a calm mind wherever the altar is.",
+   "q_hi": "पूजा करते समय किस दिशा में मुँह करें?",
+   "a_hi": "अधिकतर परंपराओं में पूजा करते समय पूर्व या उत्तर की ओर मुँह करते हैं। घर में यह संभव न हो तो शांत मन से जहाँ मंदिर हो वहीं पूजा करें।"
+  },
+  {
+   "q": "Can I do puja without a priest?",
+   "a": "Yes. A simple home puja done with devotion needs no priest. A priest is usually called for larger rituals such as griha pravesh, havan or katha.",
+   "q_hi": "क्या बिना पंडित के पूजा कर सकते हैं?",
+   "a_hi": "हाँ। श्रद्धा से की गई सरल घरेलू पूजा के लिए पंडित की आवश्यकता नहीं होती। गृह प्रवेश, हवन या कथा जैसे बड़े अनुष्ठानों के लिए प्रायः पुरोहित बुलाए जाते हैं।"
+  }
+ ],
+ "published": true
+}

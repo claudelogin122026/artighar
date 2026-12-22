@@ -1,0 +1,101 @@
+{
+ "order": 9,
+ "title": "Chhath Puja Vidhi: Nahay Khay to Usha Arghya",
+ "title_hi": "छठ पूजा विधि: नहाय-खाय से उषा अर्घ्य तक",
+ "short": "Chhath Puja",
+ "short_hi": "छठ पूजा",
+ "event": "Chhath Puja",
+ "deity": "Surya",
+ "summary": "The four days of Chhath: Nahay Khay, Kharna, the evening arghya to the setting sun and the dawn arghya to the rising sun, with the thekua and soop offerings.",
+ "summary_hi": "छठ के चार दिन: नहाय-खाय, खरना, डूबते सूर्य को संध्या अर्घ्य और उगते सूर्य को उषा अर्घ्य, ठेकुआ और सूप के साथ।",
+ "when": "Kartik Shukla Chaturthi to Saptami, six days after Diwali. The main arghya is on Shashthi evening and Saptami dawn.",
+ "when_hi": "कार्तिक शुक्ल चतुर्थी से सप्तमी, दीवाली के छह दिन बाद। मुख्य अर्घ्य षष्ठी की शाम और सप्तमी की सुबह।",
+ "samagri": [
+  {
+   "en": "Bamboo soop (winnowing tray) and daura (basket)",
+   "hi": "बाँस का सूप और दौरा"
+  },
+  {
+   "en": "Thekua, rice laddoo (kasar)",
+   "hi": "ठेकुआ, चावल के लड्डू (कसार)"
+  },
+  {
+   "en": "Sugarcane, coconut, banana bunch, citrus (nimbu/gagal), sweet potato, radish, turmeric plant",
+   "hi": "गन्ना, नारियल, केले का घौद, डाभ नींबू, शकरकंद, मूली, हल्दी का पौधा"
+  },
+  {
+   "en": "Ghee diya, sindoor, new clothes for the vrati",
+   "hi": "घी का दीया, सिंदूर, व्रती के नए वस्त्र"
+  },
+  {
+   "en": "Raw milk and water for arghya, brass or copper lota",
+   "hi": "अर्घ्य के लिए कच्चा दूध और जल, पीतल या तांबे का लोटा"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Day 1 – Nahay Khay",
+   "t_hi": "पहला दिन – नहाय-खाय",
+   "d": "The vrati bathes, preferably in a river, cleans the house and eats one pure meal of lauki (bottle gourd), chana dal and rice cooked without onion or garlic.",
+   "d_hi": "व्रती नदी में (या घर पर) स्नान करती हैं, घर साफ़ करती हैं और बिना लहसुन-प्याज़ के लौकी, चने की दाल और भात का एक सात्त्विक भोजन करती हैं।"
+  },
+  {
+   "t": "Day 2 – Kharna",
+   "t_hi": "दूसरा दिन – खरना",
+   "d": "A fast through the day; in the evening the vrati cooks gur-kheer (rasiya) and roti on a new chulha, offers it to Chhathi Maiya and eats it. A 36-hour waterless fast begins after this.",
+   "d_hi": "दिन भर उपवास; शाम को व्रती नए चूल्हे पर गुड़ की खीर (रसियाव) और रोटी बनाकर छठी मैया को भोग लगाती हैं और ग्रहण करती हैं। इसके बाद 36 घंटे का निर्जल व्रत शुरू होता है।"
+  },
+  {
+   "t": "Prepare the soop",
+   "t_hi": "सूप सजाना",
+   "d": "On Shashthi, prepare thekua and kasar and arrange the fruits, sugarcane and offerings in the soop and daura.",
+   "d_hi": "षष्ठी को ठेकुआ और कसार बनाकर फल, गन्ना और प्रसाद सूप व दौरे में सजाएँ।"
+  },
+  {
+   "t": "Day 3 – Sandhya Arghya",
+   "t_hi": "तीसरा दिन – संध्या अर्घ्य",
+   "d": "The family goes to the ghat. Standing in the water, the vrati holds up the soop and offers arghya of milk and water to the setting sun while songs of Chhathi Maiya are sung.",
+   "d_hi": "परिवार घाट जाता है। पानी में खड़ी होकर व्रती सूप उठाती हैं और छठी मैया के गीतों के बीच डूबते सूर्य को दूध और जल का अर्घ्य देती हैं।"
+  },
+  {
+   "t": "Day 4 – Usha Arghya",
+   "t_hi": "चौथा दिन – उषा अर्घ्य",
+   "d": "Before dawn, return to the ghat and offer arghya to the rising sun in the same way.",
+   "d_hi": "भोर से पहले फिर घाट पर जाकर उसी प्रकार उगते सूर्य को अर्घ्य दें।"
+  },
+  {
+   "t": "Parana",
+   "t_hi": "पारण",
+   "d": "The vrati breaks the fast with prasad and water, and thekua is shared with everyone.",
+   "d_hi": "व्रती प्रसाद और जल से व्रत खोलती हैं और सबको ठेकुआ बाँटा जाता है।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "ॐ घृणि सूर्याय नमः",
+   "roman": "Om ghrini suryaya namah",
+   "meaning": "Salutations to the radiant Sun.",
+   "meaning_hi": "प्रकाशमान सूर्यदेव को नमस्कार।"
+  },
+  {
+   "dev": "एहि सूर्य सहस्रांशो तेजोराशे जगत्पते।\nअनुकम्पय मां भक्त्या गृहाणार्घ्यं दिवाकर॥",
+   "roman": "Ehi surya sahasramsho tejorashe jagatpate, anukampaya mam bhaktya grihanarghyam divakara.",
+   "meaning": "Come, O Sun of a thousand rays, mass of light, lord of the world; be kind to me and accept this arghya offered with devotion.",
+   "meaning_hi": "हे सहस्र किरणों वाले, तेज के भंडार, जगत के स्वामी सूर्यदेव, कृपा कर भक्ति से दिया यह अर्घ्य स्वीकार करें।"
+  }
+ ],
+ "aarti": [
+  "om-jai-kashyap-nandan"
+ ],
+ "note": "Chhath is observed mainly in Bihar, Jharkhand, eastern Uttar Pradesh and by their communities everywhere. Purity of the kitchen and offerings is taken very seriously; families follow strict household rules.",
+ "note_hi": "छठ मुख्य रूप से बिहार, झारखंड, पूर्वी उत्तर प्रदेश और वहाँ के लोगों द्वारा हर जगह मनाया जाता है। रसोई और प्रसाद की शुद्धता का बहुत ध्यान रखा जाता है; परिवार कड़े नियम मानते हैं।",
+ "faqs": [
+  {
+   "q": "Can Chhath arghya be given at home?",
+   "a": "Yes. Where there is no river or pond, families fill a tub or small tank on the terrace or in the courtyard and offer arghya standing in it.",
+   "q_hi": "क्या छठ का अर्घ्य घर पर दे सकते हैं?",
+   "a_hi": "हाँ। जहाँ नदी या तालाब न हो, वहाँ परिवार छत या आँगन में टब या छोटा हौज़ भरकर उसमें खड़े होकर अर्घ्य देते हैं।"
+  }
+ ],
+ "published": true
+}

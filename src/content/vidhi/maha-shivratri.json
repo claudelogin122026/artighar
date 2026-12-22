@@ -1,0 +1,119 @@
+{
+ "order": 7,
+ "title": "Maha Shivratri Puja Vidhi: Abhishek and Four Prahar Puja",
+ "title_hi": "महाशिवरात्रि पूजा विधि: अभिषेक और चार प्रहर पूजा",
+ "short": "Maha Shivratri",
+ "short_hi": "महाशिवरात्रि",
+ "event": "Maha Shivaratri",
+ "deity": "Shiva",
+ "story": "pillar-of-light",
+ "summary": "How to keep the Maha Shivratri fast and worship the Shivling: jal and panchamrit abhishek, bilva patra, the four prahar puja through the night, and parana the next morning.",
+ "summary_hi": "महाशिवरात्रि का व्रत और शिवलिंग पूजा कैसे करें: जल व पंचामृत अभिषेक, बिल्व पत्र, रात भर चार प्रहर की पूजा, और अगली सुबह पारण।",
+ "when": "Phalguna Krishna Chaturdashi (Magha in the amanta calendar). The main worship is at night, especially nishita kaal near midnight.",
+ "when_hi": "फाल्गुन कृष्ण चतुर्दशी (अमांत पंचांग में माघ)। मुख्य पूजा रात में, विशेषकर मध्यरात्रि के निशीथ काल में होती है।",
+ "samagri": [
+  {
+   "en": "Shivling (or visit a temple)",
+   "hi": "शिवलिंग (या मंदिर जाएँ)"
+  },
+  {
+   "en": "Water, raw milk, curd, ghee, honey, sugar, Ganga jal",
+   "hi": "जल, कच्चा दूध, दही, घी, शहद, शक्कर, गंगाजल"
+  },
+  {
+   "en": "Bilva (bel) leaves, three-leaved and unbroken",
+   "hi": "बिल्व पत्र, तीन पत्तियों वाले और साबुत"
+  },
+  {
+   "en": "Dhatura, aak flowers, white flowers",
+   "hi": "धतूरा, आक के फूल, सफ़ेद फूल"
+  },
+  {
+   "en": "Bhasma or white chandan, akshat",
+   "hi": "भस्म या सफ़ेद चंदन, अक्षत"
+  },
+  {
+   "en": "Ber fruit, bhang leaves (optional), sweets",
+   "hi": "बेर, भांग के पत्ते (वैकल्पिक), मिठाई"
+  },
+  {
+   "en": "Ghee lamp, incense, rudraksha mala",
+   "hi": "घी का दीपक, धूप, रुद्राक्ष माला"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Take the vow",
+   "t_hi": "व्रत संकल्प",
+   "d": "After a morning bath, take the sankalp for the fast and night vigil. Many keep a fruit-only or waterless fast.",
+   "d_hi": "सुबह स्नान के बाद व्रत और रात्रि जागरण का संकल्प लें। कई लोग फलाहार या निर्जल व्रत रखते हैं।"
+  },
+  {
+   "t": "Jal abhishek",
+   "t_hi": "जलाभिषेक",
+   "d": "Pour water slowly over the Shivling from a copper lota while chanting \"Om Namah Shivaya\".",
+   "d_hi": "\"ॐ नमः शिवाय\" बोलते हुए तांबे के लोटे से शिवलिंग पर धीरे-धीरे जल चढ़ाएँ।"
+  },
+  {
+   "t": "Panchamrit abhishek",
+   "t_hi": "पंचामृत अभिषेक",
+   "d": "Bathe the Shivling with milk, curd, ghee, honey and sugar in turn, washing with water after each, then with Ganga jal.",
+   "d_hi": "शिवलिंग को क्रम से दूध, दही, घी, शहद और शक्कर से स्नान कराएँ, हर बार बाद में जल से धोएँ, फिर गंगाजल चढ़ाएँ।"
+  },
+  {
+   "t": "Offer bilva and flowers",
+   "t_hi": "बिल्व पत्र और पुष्प",
+   "d": "Apply chandan or bhasma, then offer bilva leaves with the smooth side touching the ling, dhatura, aak flowers, ber and akshat.",
+   "d_hi": "चंदन या भस्म लगाएँ, फिर बिल्व पत्र (चिकनी सतह लिंग की ओर), धतूरा, आक के फूल, बेर और अक्षत चढ़ाएँ।"
+  },
+  {
+   "t": "Four prahar puja",
+   "t_hi": "चार प्रहर पूजा",
+   "d": "The night is divided into four watches. In each, repeat the abhishek and offerings: traditionally milk in the first, curd in the second, ghee in the third and honey in the fourth. Keep chanting through the night.",
+   "d_hi": "रात चार प्रहरों में बँटी है। हर प्रहर में अभिषेक और अर्पण दोहराएँ: परंपरा से पहले प्रहर में दूध, दूसरे में दही, तीसरे में घी और चौथे में शहद। रात भर जप करते रहें।"
+  },
+  {
+   "t": "Aarti",
+   "t_hi": "आरती",
+   "d": "Sing Om Jai Shiv Omkara and Karpur Gauram at each prahar or at least at midnight.",
+   "d_hi": "हर प्रहर या कम से कम मध्यरात्रि में \"ॐ जय शिव ओंकारा\" और \"कर्पूरगौरं\" गाएँ।"
+  },
+  {
+   "t": "Parana",
+   "t_hi": "पारण",
+   "d": "Break the fast the next morning after a bath and puja, within Chaturdashi tithi if possible.",
+   "d_hi": "अगली सुबह स्नान और पूजा के बाद, संभव हो तो चतुर्दशी तिथि में ही, व्रत खोलें।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "ॐ नमः शिवाय",
+   "roman": "Om namah shivaya",
+   "meaning": "The five-syllable mantra: salutations to Shiva.",
+   "meaning_hi": "पंचाक्षर मंत्र: शिव को नमस्कार।"
+  },
+  {
+   "dev": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्।\nउर्वारुकमिव बन्धनान् मृत्योर्मुक्षीय माऽमृतात्॥",
+   "roman": "Om tryambakam yajamahe sugandhim pushti-vardhanam, urvarukam iva bandhanan mrityor mukshiya ma amritat.",
+   "meaning": "We worship the three-eyed One, fragrant and nourishing; as a ripe cucumber parts from the vine, may He free us from death, not from immortality. (Rig Veda 7.59.12)",
+   "meaning_hi": "हम त्रिनेत्र, सुगंधित और पोषण करने वाले शिव की उपासना करते हैं; जैसे पका खरबूजा बेल से अलग होता है, वैसे ही वे हमें मृत्यु से मुक्त करें, अमृत से नहीं। (ऋग्वेद 7.59.12)"
+  }
+ ],
+ "aarti": [
+  "om-jai-shiv-omkara",
+  "karpur-gauram",
+  "shiv-panchakshar-stotram",
+  "lingashtakam"
+ ],
+ "note": "Kumkum, haldi, tulsi and ketki flowers are traditionally not offered to the Shivling. The water offered to the ling is not stepped over; devotees do a half circle (ardha parikrama) and turn back at the spout.",
+ "note_hi": "परंपरा से शिवलिंग पर कुमकुम, हल्दी, तुलसी और केतकी के फूल नहीं चढ़ाए जाते। लिंग पर चढ़ा जल लाँघा नहीं जाता; भक्त अर्ध परिक्रमा करके जलधारी से लौट आते हैं।",
+ "faqs": [
+  {
+   "q": "What should not be offered to Shiva?",
+   "a": "Traditionally tulsi, kumkum or sindoor, haldi, ketki (screw pine) flowers and broken rice are avoided in Shiva puja.",
+   "q_hi": "शिवजी को क्या नहीं चढ़ाना चाहिए?",
+   "a_hi": "परंपरा से शिव पूजा में तुलसी, कुमकुम या सिंदूर, हल्दी, केतकी के फूल और टूटे चावल नहीं चढ़ाए जाते।"
+  }
+ ],
+ "published": true
+}

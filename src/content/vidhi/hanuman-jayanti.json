@@ -1,0 +1,91 @@
+{
+ "order": 16,
+ "title": "Hanuman Jayanti Puja Vidhi",
+ "title_hi": "हनुमान जयंती पूजा विधि",
+ "short": "Hanuman Jayanti",
+ "short_hi": "हनुमान जयंती",
+ "event": "Hanuman Jayanti",
+ "deity": "Hanuman",
+ "story": "hanuman-birth",
+ "summary": "How to worship Hanuman on Hanuman Jayanti: early-morning puja, sindoor and chameli oil, red flowers and boondi, Hanuman Chalisa and Sundar Kand.",
+ "summary_hi": "हनुमान जयंती पर पूजा कैसे करें: भोर की पूजा, सिंदूर और चमेली का तेल, लाल फूल और बूँदी, हनुमान चालीसा और सुंदरकांड।",
+ "when": "Chaitra Purnima in North India, at sunrise. South India observes it on other dates (Margashirsha Amavasya in Tamil Nadu, Vaishakha in Andhra and Telangana).",
+ "when_hi": "उत्तर भारत में चैत्र पूर्णिमा, सूर्योदय के समय। दक्षिण भारत में अन्य तिथियों पर (तमिलनाडु में मार्गशीर्ष अमावस्या, आंध्र-तेलंगाना में वैशाख)।",
+ "samagri": [
+  {
+   "en": "Hanuman picture or idol",
+   "hi": "हनुमान जी का चित्र या प्रतिमा"
+  },
+  {
+   "en": "Sindoor mixed with chameli (jasmine) oil",
+   "hi": "चमेली के तेल में मिला सिंदूर"
+  },
+  {
+   "en": "Red flowers, red cloth or chola",
+   "hi": "लाल फूल, लाल वस्त्र या चोला"
+  },
+  {
+   "en": "Boondi or besan laddoo, gur-chana, banana",
+   "hi": "बूँदी या बेसन लड्डू, गुड़-चना, केला"
+  },
+  {
+   "en": "Ghee or chameli-oil lamp",
+   "hi": "घी या चमेली के तेल का दीपक"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Rise early",
+   "t_hi": "भोर में पूजा",
+   "d": "Hanuman is believed to have been born at sunrise, so bathe and begin the puja early.",
+   "d_hi": "मान्यता है कि हनुमान जी का जन्म सूर्योदय के समय हुआ, इसलिए स्नान कर जल्दी पूजा आरंभ करें।"
+  },
+  {
+   "t": "Remember Ram first",
+   "t_hi": "पहले राम स्मरण",
+   "d": "Offer a flower to Shri Ram and Sita before worshipping Hanuman, who is pleased by devotion to Ram.",
+   "d_hi": "हनुमान पूजा से पहले श्री राम-सीता को पुष्प अर्पित करें; हनुमान जी राम भक्ति से प्रसन्न होते हैं।"
+  },
+  {
+   "t": "Sindoor and chola",
+   "t_hi": "सिंदूर और चोला",
+   "d": "Apply sindoor mixed with chameli oil to the idol (or offer it before a picture), and offer the red chola and red flowers.",
+   "d_hi": "प्रतिमा पर चमेली के तेल में मिला सिंदूर लगाएँ (चित्र हो तो सामने अर्पित करें), लाल चोला और लाल फूल चढ़ाएँ।"
+  },
+  {
+   "t": "Bhog",
+   "t_hi": "भोग",
+   "d": "Offer boondi or besan laddoo, gur-chana and banana.",
+   "d_hi": "बूँदी या बेसन लड्डू, गुड़-चना और केले का भोग लगाएँ।"
+  },
+  {
+   "t": "Chalisa and Sundar Kand",
+   "t_hi": "चालीसा और सुंदरकांड",
+   "d": "Recite the Hanuman Chalisa (7, 11 or 108 times) or the Sundar Kand, then do aarti.",
+   "d_hi": "हनुमान चालीसा (7, 11 या 108 बार) या सुंदरकांड का पाठ करें, फिर आरती करें।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम्।\nवातात्मजं वानरयूथमुख्यं श्रीरामदूतं शरणं प्रपद्ये॥",
+   "roman": "Manojavam maruta-tulya-vegam jitendriyam buddhimatam varishtham, vatatmajam vanara-yutha-mukhyam shri-rama-dutam sharanam prapadye.",
+   "meaning": "I take refuge in the messenger of Shri Ram, swift as the mind and the wind, master of the senses, foremost of the wise, son of the Wind, chief of the vanaras.",
+   "meaning_hi": "मन और वायु के समान वेग वाले, जितेन्द्रिय, बुद्धिमानों में श्रेष्ठ, पवनपुत्र, वानरसेना के प्रमुख, श्रीराम के दूत की मैं शरण लेता हूँ।"
+  },
+  {
+   "dev": "ॐ हं हनुमते नमः",
+   "roman": "Om ham hanumate namah",
+   "meaning": "Salutations to Hanuman.",
+   "meaning_hi": "हनुमान जी को नमस्कार।"
+  }
+ ],
+ "aarti": [
+  "hanuman-ji-ki-aarti",
+  "sankat-mochan-hanuman-ashtak",
+  "om-jai-hanumat-veera"
+ ],
+ "note": "Women traditionally offer sindoor from a distance rather than touching the idol in many temples; follow local temple custom.",
+ "note_hi": "कई मंदिरों में महिलाएँ परंपरा से प्रतिमा को छूने के बजाय दूर से सिंदूर अर्पित करती हैं; स्थानीय मंदिर की परंपरा मानें।",
+ "faqs": [],
+ "published": true
+}

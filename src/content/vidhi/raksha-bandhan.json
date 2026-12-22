@@ -1,0 +1,90 @@
+{
+ "order": 11,
+ "title": "Raksha Bandhan Vidhi: How to Tie Rakhi",
+ "title_hi": "रक्षाबंधन विधि: राखी कैसे बाँधें",
+ "short": "Raksha Bandhan",
+ "short_hi": "रक्षाबंधन",
+ "event": "Raksha Bandhan",
+ "deity": "Vishnu",
+ "story": "raksha-bandhan",
+ "summary": "How to tie rakhi the traditional way: the thali, tilak and akshat, the rakhi mantra, aarti of the brother, sweets, and avoiding the Bhadra period.",
+ "summary_hi": "राखी पारंपरिक रूप से कैसे बाँधें: थाली, तिलक और अक्षत, रक्षा मंत्र, भाई की आरती, मिठाई, और भद्रा काल से बचना।",
+ "when": "Shravana Purnima, after Bhadra ends, ideally in the afternoon (aparahna).",
+ "when_hi": "श्रावण पूर्णिमा, भद्रा समाप्त होने के बाद, संभव हो तो अपराह्न में।",
+ "samagri": [
+  {
+   "en": "Rakhi",
+   "hi": "राखी"
+  },
+  {
+   "en": "Thali with roli, akshat, a diya",
+   "hi": "रोली, अक्षत और दीये वाली थाली"
+  },
+  {
+   "en": "Sweets",
+   "hi": "मिठाई"
+  },
+  {
+   "en": "Coconut (in some families)",
+   "hi": "नारियल (कुछ परिवारों में)"
+  },
+  {
+   "en": "Handkerchief or cloth to cover the brother's head",
+   "hi": "भाई के सिर पर रखने के लिए रूमाल"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Worship first",
+   "t_hi": "पहले पूजा",
+   "d": "Offer the first rakhi to your family deity or Krishna and Ganesh.",
+   "d_hi": "पहली राखी कुल देवता या श्रीकृष्ण और गणेश जी को अर्पित करें।"
+  },
+  {
+   "t": "Seat the brother",
+   "t_hi": "भाई को बैठाना",
+   "d": "The brother sits facing east with his head covered; the sister faces west.",
+   "d_hi": "भाई सिर ढककर पूर्व की ओर मुँह करके बैठे; बहन पश्चिम की ओर मुँह करे।"
+  },
+  {
+   "t": "Tilak and akshat",
+   "t_hi": "तिलक और अक्षत",
+   "d": "Apply roli tilak and akshat on the brother's forehead.",
+   "d_hi": "भाई के माथे पर रोली का तिलक और अक्षत लगाएँ।"
+  },
+  {
+   "t": "Tie the rakhi",
+   "t_hi": "राखी बाँधना",
+   "d": "Tie the rakhi on the right wrist while saying the Yena Baddho mantra.",
+   "d_hi": "\"येन बद्धो\" मंत्र बोलते हुए दाहिनी कलाई पर राखी बाँधें।"
+  },
+  {
+   "t": "Aarti and sweets",
+   "t_hi": "आरती और मिठाई",
+   "d": "Wave the diya in aarti, feed him a sweet. The brother gives a gift and promises protection.",
+   "d_hi": "दीये से आरती उतारें और मिठाई खिलाएँ। भाई उपहार देकर रक्षा का वचन देता है।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "येन बद्धो बली राजा दानवेन्द्रो महाबलः।\nतेन त्वामपि बध्नामि रक्षे मा चल मा चल॥",
+   "roman": "Yena baddho bali raja danavendro mahabalah, tena tvam api badhnami rakshe ma chala ma chala.",
+   "meaning": "With the thread that bound the mighty King Bali, lord of the danavas, I bind you; O protective thread, stay firm, do not waver.",
+   "meaning_hi": "जिस रक्षासूत्र से महाबली दानवराज बलि बाँधे गए थे, उसी से मैं तुम्हें बाँधती हूँ; हे रक्षे, स्थिर रहना, विचलित मत होना।"
+  }
+ ],
+ "aarti": [
+  "om-jai-jagdish-hare"
+ ],
+ "note": "On the same day, Brahmin families change their sacred thread (Upakarma, Shravani), and in coastal Maharashtra it is Narali Purnima, when coconuts are offered to the sea.",
+ "note_hi": "इसी दिन ब्राह्मण परिवार जनेऊ बदलते हैं (उपाकर्म, श्रावणी), और तटीय महाराष्ट्र में नारली पूर्णिमा मनाई जाती है जब समुद्र को नारियल अर्पित होता है।",
+ "faqs": [
+  {
+   "q": "Why is rakhi not tied during Bhadra?",
+   "a": "Bhadra is considered inauspicious for auspicious acts. A popular belief holds that Ravana's sister tied him a rakhi in Bhadra and he lost his kingdom, so families wait until Bhadra ends.",
+   "q_hi": "भद्रा में राखी क्यों नहीं बाँधते?",
+   "a_hi": "भद्रा शुभ कार्यों के लिए अशुभ मानी जाती है। लोक मान्यता है कि शूर्पणखा ने रावण को भद्रा में राखी बाँधी और उसका राज्य नष्ट हुआ, इसलिए भद्रा समाप्त होने की प्रतीक्षा की जाती है।"
+  }
+ ],
+ "published": true
+}

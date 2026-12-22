@@ -1,4 +1,5 @@
 ---
+import { vidhiForEvent } from '../../lib/vidhi';
 import { getEntry } from 'astro:content';
 import StoryCard from '../../components/StoryCard.astro';
 import Base from '../../layouts/Base.astro';
@@ -9,6 +10,7 @@ export async function getStaticPaths() {
   return events.filter(hasPage).map((e) => ({ params: { slug: e.slug }, props: { e } }));
 }
 const { e } = Astro.props;
+const vidhi = await vidhiForEvent(e.name, e.type);
 const yr = e.date.slice(0, 4);
 const dupYear = events.some((x) => x !== e && x.name === e.name && x.date.slice(0, 4) === yr);
 const label = dupYear ? `${e.name} (${longDate(e.date).split(' ').slice(2).join(' ')})` : `${e.name} ${yr}`;
@@ -51,6 +53,7 @@ const gcal = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=$
       <h2 style="margin-top:28px">How it is observed</h2>
       <ul class="observe">{i.observe.map((o) => <li>{o}</li>)}</ul>
     </>}
+    {vidhi && <a href={`/puja-vidhi/${vidhi.id}/`} class="card" style="margin-top:24px;max-width:620px;padding:18px 22px;display:flex;justify-content:space-between;gap:16px;align-items:center;color:var(--text);border-left:4px solid var(--accent)"><span><span class="small muted">Puja vidhi · पूजा विधि</span><br /><strong style="font-size:19px">How to do {vidhi.data.short}{/puja/i.test(vidhi.data.short) ? '' : ' puja'} at home</strong><br /><span class="small muted">Samagri, step-by-step vidhi, mantras and aarti</span></span><span class="btn" style="flex:0 0 auto">Read →</span></a>}
     {storyEntry && <div style="margin-top:24px;max-width:520px"><StoryCard s={storyEntry} /></div>}
     {e.link && <p style="margin-top:20px"><a class="btn" href={e.link}>Related temples & darshan →</a></p>}
     <h2 style="margin-top:32px">Frequently asked questions</h2>

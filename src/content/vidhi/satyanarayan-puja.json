@@ -1,0 +1,94 @@
+{
+ "order": 17,
+ "title": "Satyanarayan Puja Vidhi: Katha and Prasad at Home",
+ "title_hi": "सत्यनारायण पूजा विधि: घर पर कथा और प्रसाद",
+ "short": "Satyanarayan Puja",
+ "short_hi": "सत्यनारायण पूजा",
+ "event_type": "purnima",
+ "deity": "Vishnu",
+ "story": "satyanarayan-katha",
+ "summary": "How to do Satyanarayan Puja on Purnima or any special occasion: the mandap of banana leaves, kalash, worship of Ganesh, the navagrahas and Satyanarayan, the five chapters of katha, and sheera prasad.",
+ "summary_hi": "पूर्णिमा या किसी शुभ अवसर पर सत्यनारायण पूजा कैसे करें: केले के पत्तों का मंडप, कलश, गणेश, नवग्रह और सत्यनारायण पूजन, कथा के पाँच अध्याय और शीरा प्रसाद।",
+ "when": "Any Purnima, or on occasions such as a housewarming, birthday or new job, usually in the evening.",
+ "when_hi": "किसी भी पूर्णिमा पर, या गृह प्रवेश, जन्मदिन, नई नौकरी जैसे अवसरों पर, प्रायः शाम को।",
+ "samagri": [
+  {
+   "en": "Chowki, yellow cloth, banana stems or leaves for a mandap",
+   "hi": "चौकी, पीला कपड़ा, मंडप के लिए केले के तने या पत्ते"
+  },
+  {
+   "en": "Picture of Satyanarayan (Vishnu), shaligram if available",
+   "hi": "सत्यनारायण (विष्णु) का चित्र, हो तो शालिग्राम"
+  },
+  {
+   "en": "Kalash, coconut, mango leaves",
+   "hi": "कलश, नारियल, आम के पत्ते"
+  },
+  {
+   "en": "Panchamrit and tulsi leaves",
+   "hi": "पंचामृत और तुलसी दल"
+  },
+  {
+   "en": "Prasad (sheera / panjiri): suji or wheat flour, ghee, sugar, banana, milk,, in sapada (one-and-a-quarter) measure",
+   "hi": "प्रसाद (शीरा/पंजीरी): सूजी या आटा, घी, शक्कर, केला, दूध, सवाया मात्रा में"
+  },
+  {
+   "en": "Fruits, flowers, roli, akshat, mauli, paan, supari",
+   "hi": "फल, फूल, रोली, अक्षत, मौली, पान, सुपारी"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Build the mandap",
+   "t_hi": "मंडप बनाना",
+   "d": "Place the chowki with yellow cloth and tie banana stems at the corners to form a small mandap. Place the picture of Satyanarayan in the centre.",
+   "d_hi": "पीले कपड़े वाली चौकी के कोनों पर केले के तने बाँधकर छोटा मंडप बनाएँ और बीच में सत्यनारायण का चित्र रखें।"
+  },
+  {
+   "t": "Kalash, Ganesh and Navagraha",
+   "t_hi": "कलश, गणेश और नवग्रह",
+   "d": "Establish the kalash, worship Ganesh, and place nine small heaps of rice for the navagrahas and worship them.",
+   "d_hi": "कलश स्थापित करें, गणेश पूजा करें, और नवग्रहों के लिए चावल की नौ ढेरियाँ बनाकर उनकी पूजा करें।"
+  },
+  {
+   "t": "Worship Satyanarayan",
+   "t_hi": "सत्यनारायण पूजन",
+   "d": "Offer panchamrit, chandan, yellow flowers, tulsi, fruit and the prasad to the Lord, chanting his names.",
+   "d_hi": "भगवान को पंचामृत, चंदन, पीले फूल, तुलसी, फल और प्रसाद अर्पित करें और नाम जप करें।"
+  },
+  {
+   "t": "Hear the katha",
+   "t_hi": "कथा श्रवण",
+   "d": "Read or listen to the five chapters of the Satyanarayan katha from the Skanda Purana, with the family seated together.",
+   "d_hi": "परिवार साथ बैठकर स्कंद पुराण की सत्यनारायण कथा के पाँच अध्याय पढ़ें या सुनें।"
+  },
+  {
+   "t": "Aarti and prasad",
+   "t_hi": "आरती और प्रसाद",
+   "d": "Do the aarti Om Jai Lakshmi Ramana, then everyone takes the prasad; the katha teaches that prasad must never be refused.",
+   "d_hi": "\"ॐ जय लक्ष्मी रमणा\" आरती करें, फिर सब प्रसाद लें; कथा सिखाती है कि प्रसाद कभी अस्वीकार नहीं करना चाहिए।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "ॐ नमो भगवते वासुदेवाय",
+   "roman": "Om namo bhagavate vasudevaya",
+   "meaning": "Salutations to Lord Vasudeva.",
+   "meaning_hi": "भगवान वासुदेव को नमस्कार।"
+  },
+  {
+   "dev": "ॐ श्री सत्यनारायणाय नमः",
+   "roman": "Om shri satyanarayanaya namah",
+   "meaning": "Salutations to Satyanarayan, the Lord as Truth.",
+   "meaning_hi": "सत्य स्वरूप भगवान सत्यनारायण को नमस्कार।"
+  }
+ ],
+ "aarti": [
+  "jai-lakshmi-ramana",
+  "om-jai-jagdish-hare"
+ ],
+ "note": "The prasad is traditionally made in sapada measure, one and a quarter units of each ingredient.",
+ "note_hi": "प्रसाद परंपरा से सवाया मात्रा में बनाया जाता है, यानी हर सामग्री सवा गुना।",
+ "faqs": [],
+ "published": true
+}

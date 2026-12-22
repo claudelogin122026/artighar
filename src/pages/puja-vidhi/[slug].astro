@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import VidhiPage from '../../components/VidhiPage.astro';
+import { allVidhi } from '../../lib/vidhi';
+export async function getStaticPaths() { return (await allVidhi()).map((v) => ({ params: { slug: v.id }, props: { v } })); }
+const { v } = Astro.props;
+const d = v.data;
+const here = new URL(Astro.url.pathname, Astro.site).href;
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'Article', headline: d.title, alternativeHeadline: d.title_hi, description: d.summary, inLanguage: 'en-IN', url: here, mainEntityOfPage: here, datePublished: '2026-12-22', dateModified: new Date().toISOString().slice(0, 10), image: new URL('/og-default.png?v=4', Astro.site).href, author: { '@type': 'Organization', name: 'ArtiGhar' }, publisher: { '@type': 'Organization', name: 'ArtiGhar', logo: { '@type': 'ImageObject', url: new URL('/favicon-512.png', Astro.site).href } } },
+  ...(d.faqs.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
+];
+---
+<Base alt={{ hi: `/hi/puja-vidhi/${v.id}/` }} title={d.title} description={d.summary} keywords={`${d.short} puja vidhi, ${d.short} puja at home, ${d.short} samagri, ${d.short_hi} पूजा विधि`} active="puja-vidhi">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <VidhiPage v={v} />
+</Base>

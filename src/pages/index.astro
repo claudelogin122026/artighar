@@ -12,11 +12,12 @@ import Diya from '../components/Diya.astro';
 import Ornament from '../components/Ornament.astro';
 import Icon from '../components/Icon.astro';
 import EventCard from '../components/EventCard.astro';
-import { events } from '../lib/calendar';
+import { events, longDate } from '../lib/calendar';
 import sanatan from '../data/sanatan.json';
 import { getEntry, getCollection } from 'astro:content';
 import { allAartis, publishedTemples } from '../lib/aartis';
 import home from '../data/home.json';
+import { allVidhi, vidhiDates } from '../lib/vidhi';
 const lyrics = (await getCollection('lyrics', ({ data }) => data.published)).slice(0, 4);
 
 const aartis = await allAartis();
@@ -34,6 +35,7 @@ const buildDay = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10);
 const upcoming = events.filter((e) => e.date >= buildDay && e.type !== 'vrat').slice(0, 16);
 const bigNext = events.filter((e) => e.date >= buildDay && (e.type === 'festival' || e.type === 'ekadashi')).slice(0, 12);
 const quick = [['/live/', 'Live Darshan', 'live'], ['/calendar/', 'Calendar', 'calendar'], ['/schedule/', "Today's Aarti", 'aarti'], ['/aarti-lyrics/', 'Aarti Lyrics', 'book'], ['/sanatan/mantras/', 'Mantra & Chalisa', 'mantra'], ['/temples/', 'Temples', 'temple'], ['/yatra/12-jyotirlinga/', 'Tirth Yatra', 'yatra'], ['/sanatan/', 'Sanatan', 'om']];
+const vidhiList = (await allVidhi()).map((v) => ({ v, next: vidhiDates(v.data).find((x) => x.type !== 'purnima') })).sort((a, b) => (a.next?.date ?? '9999').localeCompare(b.next?.date ?? '9999')).slice(0, 6);
 const totalTemples = (await publishedTemples()).length;
 const totalLyrics = (await getCollection('lyrics', ({ data }) => data.published)).length;
 const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' });
@@ -116,6 +118,21 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
       </div>
     </section>
   )}
+
+  <section class="wrap section" style="padding-bottom:12px">
+    <div class="sec-head">
+      <div><p class="eyebrow">Puja vidhi · पूजा विधि</p><h2>How to do the puja for coming festivals</h2></div>
+      <a href="/puja-vidhi/">All puja vidhi →</a>
+    </div>
+    <div class="hscroll">{vidhiList.map(({ v, next }) => (
+      <a class="card" href={`/puja-vidhi/${v.id}/`} style="flex:0 0 260px;padding:18px;display:flex;flex-direction:column;gap:6px;color:var(--text)">
+        {next && <span class="small" style="align-self:flex-start;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--glow);color:#571908">{longDate(next.date).split(', ')[1]}</span>}
+        <strong style="font-size:19px">{v.data.short}</strong>
+        <span class="hi" lang="hi" style="color:var(--accent)">{v.data.short_hi} पूजा विधि</span>
+        <span class="small muted">Samagri, vidhi, mantras &amp; aarti</span>
+      </a>
+    ))}</div>
+  </section>
 
   <section class="wrap section">
     <div class="sec-head">

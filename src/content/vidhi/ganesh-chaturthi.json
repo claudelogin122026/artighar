@@ -1,0 +1,124 @@
+{
+ "order": 4,
+ "title": "Ganesh Chaturthi Puja Vidhi: Sthapana to Visarjan",
+ "title_hi": "गणेश चतुर्थी पूजा विधि: स्थापना से विसर्जन तक",
+ "short": "Ganesh Chaturthi",
+ "short_hi": "गणेश चतुर्थी",
+ "event": "Ganesh Chaturthi",
+ "deity": "Ganesh",
+ "story": "ganesha-elephant-head",
+ "summary": "How to welcome Ganpati home: choosing the idol, pran-pratishtha at midday, the 21 durva and modak offering, daily aarti, and visarjan on the 1st, 3rd, 5th, 7th or 10th day.",
+ "summary_hi": "गणपति को घर कैसे लाएँ: मूर्ति चुनना, मध्याह्न में प्राण-प्रतिष्ठा, 21 दूर्वा और मोदक का भोग, रोज़ की आरती, और डेढ़, तीन, पाँच, सात या दस दिन बाद विसर्जन।",
+ "when": "Bhadrapada Shukla Chaturthi. The sthapana is done in the madhyahna (midday) muhurat, as Ganesh is believed to have been born at midday.",
+ "when_hi": "भाद्रपद शुक्ल चतुर्थी। स्थापना मध्याह्न मुहूर्त में की जाती है, क्योंकि मान्यता है कि गणेश जी का जन्म दोपहर में हुआ था।",
+ "samagri": [
+  {
+   "en": "Clay (shadu) Ganesh idol",
+   "hi": "मिट्टी (शाडू) की गणेश प्रतिमा"
+  },
+  {
+   "en": "Chowki with red or yellow cloth",
+   "hi": "लाल या पीले कपड़े वाली चौकी"
+  },
+  {
+   "en": "Kalash, mango leaves, coconut",
+   "hi": "कलश, आम के पत्ते, नारियल"
+  },
+  {
+   "en": "21 blades of durva grass, red hibiscus, shami leaves",
+   "hi": "21 दूर्वा, लाल गुड़हल, शमी पत्र"
+  },
+  {
+   "en": "Modak (21 if possible) and laddoo",
+   "hi": "मोदक (संभव हो तो 21) और लड्डू"
+  },
+  {
+   "en": "Red sandal, sindoor, janeu (sacred thread), akshat",
+   "hi": "लाल चंदन, सिंदूर, जनेऊ, अक्षत"
+  },
+  {
+   "en": "Panchamrit, paan, supari, fruits",
+   "hi": "पंचामृत, पान, सुपारी, फल"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Bring the idol home",
+   "t_hi": "मूर्ति का आगमन",
+   "d": "Bring a clay idol home with its face covered, to chants of \"Ganpati Bappa Morya\". Place it on the decorated chowki facing west or north.",
+   "d_hi": "\"गणपति बप्पा मोरया\" के जयघोष के साथ मिट्टी की मूर्ति ढककर घर लाएँ और सजी हुई चौकी पर पश्चिम या उत्तर की ओर मुख करके रखें।"
+  },
+  {
+   "t": "Sankalp and kalash",
+   "t_hi": "संकल्प और कलश",
+   "d": "Establish the kalash beside the idol and take the sankalp, naming for how many days you will keep Ganpati.",
+   "d_hi": "मूर्ति के पास कलश स्थापित करें और संकल्प में बताएँ कि गणपति कितने दिन विराजेंगे।"
+  },
+  {
+   "t": "Pran-pratishtha",
+   "t_hi": "प्राण-प्रतिष्ठा",
+   "d": "Uncover the face and invite Ganesh to reside in the idol, touching its heart with a flower or durva while chanting. In many homes a priest does this step.",
+   "d_hi": "मुख से वस्त्र हटाएँ और मंत्र पढ़ते हुए फूल या दूर्वा से हृदय-स्पर्श कर गणेश जी का मूर्ति में आवाहन करें। कई घरों में यह पुरोहित करते हैं।"
+  },
+  {
+   "t": "Shodashopachar puja",
+   "t_hi": "षोडशोपचार पूजा",
+   "d": "Offer water, panchamrit (sprinkled on a clay idol), clothes, janeu, red sandal, sindoor, flowers, 21 durva, shami leaves, incense and lamp.",
+   "d_hi": "जल, पंचामृत (मिट्टी की मूर्ति पर छींटे), वस्त्र, जनेऊ, लाल चंदन, सिंदूर, फूल, 21 दूर्वा, शमी पत्र, धूप और दीप अर्पित करें।"
+  },
+  {
+   "t": "Offer modak",
+   "t_hi": "मोदक का भोग",
+   "d": "Offer modak and laddoo, Ganesh's favourite sweets, with paan, supari and fruit.",
+   "d_hi": "गणेश जी के प्रिय मोदक और लड्डू, पान, सुपारी और फल का भोग लगाएँ।"
+  },
+  {
+   "t": "Aarti morning and evening",
+   "t_hi": "सुबह-शाम आरती",
+   "d": "Sing Sukhakarta Dukhaharta or Jai Ganesh Deva every morning and evening while Ganpati stays.",
+   "d_hi": "गणपति के रहने तक हर सुबह और शाम \"सुखकर्ता दुखहर्ता\" या \"जय गणेश देवा\" आरती गाएँ।"
+  },
+  {
+   "t": "Uttarpuja and visarjan",
+   "t_hi": "उत्तरपूजा और विसर्जन",
+   "d": "On the last day, do a final puja and aarti, offer curd-rice or modak, ask Ganpati to return next year, and immerse the clay idol in a bucket or tank at home or a designated pond.",
+   "d_hi": "अंतिम दिन उत्तरपूजा और आरती करें, दही-चावल या मोदक का भोग लगाएँ, अगले वर्ष फिर आने की प्रार्थना करें और मिट्टी की मूर्ति घर में बाल्टी/टब या निर्धारित कुंड में विसर्जित करें।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+   "roman": "Vakratunda mahakaya suryakoti samaprabha, nirvighnam kuru me deva sarva-karyeshu sarvada.",
+   "meaning": "O Lord with the curved trunk and mighty body, bright as a million suns, remove all obstacles from every task I begin.",
+   "meaning_hi": "हे वक्रतुण्ड, विशाल शरीर वाले, करोड़ों सूर्यों के समान तेजस्वी देव, मेरे सभी कार्य सदा बिना विघ्न के पूरे करें।"
+  },
+  {
+   "dev": "ॐ गं गणपतये नमः",
+   "roman": "Om gam ganapataye namah",
+   "meaning": "Salutations to Ganapati; \"gam\" is his seed sound.",
+   "meaning_hi": "गणपति को नमस्कार; \"गं\" उनका बीज मंत्र है।"
+  }
+ ],
+ "aarti": [
+  "sukhakarta-dukhaharta",
+  "jai-ganesh-deva",
+  "shendur-lal-chadhayo"
+ ],
+ "note": "Avoid looking at the moon on Ganesh Chaturthi night; tradition says it brings false blame. A clay idol immersed at home keeps rivers and lakes clean.",
+ "note_hi": "गणेश चतुर्थी की रात चंद्र दर्शन न करें; मान्यता है कि इससे मिथ्या कलंक लगता है। घर में विसर्जित मिट्टी की मूर्ति नदियों और तालाबों को स्वच्छ रखती है।",
+ "faqs": [
+  {
+   "q": "Why are 21 durva offered to Ganesh?",
+   "a": "A story tells that Ganesh swallowed the fiery demon Analasura and felt a burning inside; sages placed bunches of durva grass on his head and the heat calmed. Durva has been his favourite offering since.",
+   "q_hi": "गणेश जी को 21 दूर्वा क्यों चढ़ाते हैं?",
+   "a_hi": "कथा है कि गणेश जी ने अग्निमय असुर अनलासुर को निगल लिया तो उनके पेट में जलन होने लगी; ऋषियों ने उनके सिर पर दूर्वा रखी तो जलन शांत हुई। तभी से दूर्वा उन्हें प्रिय है।"
+  },
+  {
+   "q": "For how many days is Ganpati kept at home?",
+   "a": "Families keep Ganpati for one and a half, three, five, seven or ten days, ending on Anant Chaturdashi. Choose what your family tradition follows.",
+   "q_hi": "गणपति कितने दिन घर में रखते हैं?",
+   "a_hi": "परिवार अपनी परंपरा के अनुसार डेढ़, तीन, पाँच, सात या दस दिन गणपति रखते हैं; दसवाँ दिन अनंत चतुर्दशी होता है।"
+  }
+ ],
+ "published": true
+}

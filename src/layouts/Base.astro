@@ -14,8 +14,8 @@ const altEn = HI ? alt.en : Astro.url.pathname;
 const altHi = HI ? Astro.url.pathname : alt.hi;
 const abs = (p?: string) => (p ? new URL(p, Astro.site).href : undefined);
 // Breadcrumb structured data from the URL: only sections that have their own index page are listed.
-const SECTIONS_HI: Record<string, string> = { temples: 'मंदिर', 'aarti-lyrics': 'आरती संग्रह', stories: 'कथाएँ' };
-const SECTIONS: Record<string, string> = { temples: 'Temples', 'aarti-lyrics': 'Aarti lyrics', calendar: 'Festival calendar', stories: 'Stories', sanatan: 'Sanatan Dharma', pujas: 'Pujas', live: 'Live darshan', panchang: 'Aaj ka Panchang', schedule: "Today's aarti" };
+const SECTIONS_HI: Record<string, string> = { temples: 'मंदिर', 'aarti-lyrics': 'आरती संग्रह', stories: 'कथाएँ', 'puja-vidhi': 'पूजा विधि' };
+const SECTIONS: Record<string, string> = { temples: 'Temples', 'aarti-lyrics': 'Aarti lyrics', calendar: 'Festival calendar', stories: 'Stories', sanatan: 'Sanatan Dharma', 'puja-vidhi': 'Puja Vidhi', pujas: 'Pujas', live: 'Live darshan', panchang: 'Aaj ka Panchang', schedule: "Today's aarti" };
 const segs0 = Astro.url.pathname.split('/').filter(Boolean);
 const segs = HI ? segs0.slice(1) : segs0;
 const pre = HI ? '/hi' : '';
@@ -35,6 +35,7 @@ const nav = HI ? [
   ['/hi/temples/', 'मंदिर', 'temples'],
   ['/hi/sanatan/', 'सनातन', 'sanatan'],
   ['/hi/stories/', 'कथाएँ', 'stories'],
+  ['/hi/puja-vidhi/', 'पूजा विधि', 'puja-vidhi'],
 ] : [
   ['/live/', 'Live Darshan', 'live'],
   ['/calendar/', 'Calendar', 'calendar'],
@@ -43,10 +44,11 @@ const nav = HI ? [
   ['/temples/', 'Temples', 'temples'],
   ['/sanatan/', 'Sanatan', 'sanatan'],
   ['/stories/', 'Stories', 'stories'],
+  ['/puja-vidhi/', 'Puja Vidhi', 'puja-vidhi'],
 ];
 const more = [
   ['/yatra/12-jyotirlinga/', '12 Jyotirlinga'], ['/yatra/char-dham/', 'Char Dham'], ['/yatra/shakti-peeth/', 'Shakti Peeth'],
-  ['/sanatan/mantras/', 'Mantra & Chalisa'], ['/pujas/', 'Puja'], ['/about/', 'About'], ['/contact/', 'Contact'],
+  ['/sanatan/mantras/', 'Mantra & Chalisa'], ['/puja-vidhi/', 'Puja Vidhi'], ['/about/', 'About'], ['/contact/', 'Contact'],
 ];
 const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/hi/calendar/', 'कैलेंडर', 'calendar', 'calendar'], ['/hi/live/', 'लाइव', 'live', 'live'], ['/hi/aarti-lyrics/', 'आरती', 'aarti', 'lyrics'], ['/hi/temples/', 'मंदिर', 'temple', 'temples']] : [['/', 'Home', 'home', ''], ['/calendar/', 'Calendar', 'calendar', 'calendar'], ['/live/', 'Live', 'live', 'live'], ['/aarti-lyrics/', 'Aarti', 'aarti', 'lyrics'], ['/temples/', 'Temples', 'temple', 'temples']];
 ---

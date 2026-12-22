@@ -1,0 +1,100 @@
+{
+ "order": 10,
+ "title": "Holika Dahan Puja Vidhi: How to Worship Holika",
+ "title_hi": "होलिका दहन पूजा विधि",
+ "short": "Holika Dahan",
+ "short_hi": "होलिका दहन",
+ "event": "Holika Dahan",
+ "deity": "Vishnu",
+ "story": "holika-prahlad",
+ "summary": "How Holika is worshipped before the bonfire on Phalguna Purnima: tying raw cotton thread around the pyre, offerings of water, roli, gulal and new grain, parikrama, and roasting the wheat ears.",
+ "summary_hi": "फाल्गुन पूर्णिमा पर होलिका दहन से पहले पूजा कैसे करें: होली के चारों ओर कच्चा सूत लपेटना, जल, रोली, गुलाल और नए अन्न का अर्पण, परिक्रमा और गेहूँ की बालियाँ भूनना।",
+ "when": "Phalguna Purnima, after sunset, when Bhadra is not in effect. Check the local muhurat.",
+ "when_hi": "फाल्गुन पूर्णिमा, सूर्यास्त के बाद, भद्रा रहित समय में। स्थानीय मुहूर्त देखें।",
+ "samagri": [
+  {
+   "en": "Lota of water",
+   "hi": "जल का लोटा"
+  },
+  {
+   "en": "Roli, akshat, flowers, gulal",
+   "hi": "रोली, अक्षत, फूल, गुलाल"
+  },
+  {
+   "en": "Raw cotton thread (kacha soot) or mauli",
+   "hi": "कच्चा सूत या मौली"
+  },
+  {
+   "en": "Whole turmeric, moong, batashe",
+   "hi": "साबुत हल्दी, मूँग, बताशे"
+  },
+  {
+   "en": "Coconut, new wheat or barley ears (bali)",
+   "hi": "नारियल, गेहूँ या जौ की नई बालियाँ"
+  },
+  {
+   "en": "Gobar ki mala (dung-cake garland, badkulla) where customary",
+   "hi": "जहाँ परंपरा हो, गोबर की माला (बड़कुल्ले)"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Gather at the pyre",
+   "t_hi": "होली स्थल",
+   "d": "Women and families go to the prepared pyre before the dahan, facing east or north.",
+   "d_hi": "दहन से पहले महिलाएँ और परिवार तैयार होली के पास पूर्व या उत्तर की ओर मुख करके एकत्र होते हैं।"
+  },
+  {
+   "t": "Worship Narasimha and Prahlad",
+   "t_hi": "नृसिंह और प्रह्लाद स्मरण",
+   "d": "Remember Lord Narasimha and the devotion of Prahlad, offer roli, akshat and flowers to the pyre.",
+   "d_hi": "भगवान नृसिंह और भक्त प्रह्लाद का स्मरण कर होली पर रोली, अक्षत और फूल चढ़ाएँ।"
+  },
+  {
+   "t": "Tie the thread",
+   "t_hi": "सूत लपेटना",
+   "d": "Walk around the pyre three or seven times, winding the raw cotton thread around it.",
+   "d_hi": "होली की तीन या सात परिक्रमा करते हुए कच्चा सूत लपेटें।"
+  },
+  {
+   "t": "Offer water and grain",
+   "t_hi": "जल और अन्न अर्पण",
+   "d": "Pour water at the base and offer turmeric, moong, batashe, coconut, gulal and the badkulla garland.",
+   "d_hi": "नीचे जल चढ़ाएँ और हल्दी, मूँग, बताशे, नारियल, गुलाल और बड़कुल्ले की माला अर्पित करें।"
+  },
+  {
+   "t": "Dahan and roasting the ears",
+   "t_hi": "दहन और बालियाँ भूनना",
+   "d": "After the fire is lit at the muhurat, roast the new wheat or barley ears in it and take them home as prasad. Many take embers home to light the household fire.",
+   "d_hi": "मुहूर्त पर होली जलने के बाद नई गेहूँ या जौ की बालियाँ उसमें भूनकर प्रसाद रूप में घर लाएँ। कई लोग घर की अग्नि जलाने के लिए अंगारे भी लाते हैं।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "अहकूटा भयत्रस्तैः कृता त्वं होलि बालिशैः।\nअतस्त्वां पूजयिष्यामि भूते भूतिप्रदा भव॥",
+   "roman": "Ahakuta bhaya-trastaih krita tvam holi balishaih, atas tvam pujayishyami bhute bhuti-prada bhava.",
+   "meaning": "O Holika, you were made by frightened children; so I worship you: be a giver of wellbeing.",
+   "meaning_hi": "हे होलिके, भयभीत बालकों ने तुम्हें बनाया है; इसलिए मैं तुम्हारी पूजा करता हूँ, तुम कल्याण देने वाली बनो।"
+  },
+  {
+   "dev": "ॐ नृसिंहाय नमः",
+   "roman": "Om nrisimhaya namah",
+   "meaning": "Salutations to Lord Narasimha, protector of Prahlad.",
+   "meaning_hi": "प्रह्लाद के रक्षक भगवान नृसिंह को नमस्कार।"
+  }
+ ],
+ "aarti": [
+  "om-jai-jagdish-hare"
+ ],
+ "note": "Customs vary widely: in Braj, the festival runs for weeks; in Maharashtra it is Shimga; in Bengal the full moon is Dol Purnima.",
+ "note_hi": "परंपराएँ बहुत अलग हैं: ब्रज में यह उत्सव कई सप्ताह चलता है; महाराष्ट्र में शिमगा; बंगाल में पूर्णिमा डोल पूर्णिमा है।",
+ "faqs": [
+  {
+   "q": "Why is Holika Dahan not done during Bhadra?",
+   "a": "Bhadra (Vishti karana) is considered inauspicious for beginning rites, so the bonfire is lit after Bhadra ends, even if that is late at night.",
+   "q_hi": "भद्रा में होलिका दहन क्यों नहीं करते?",
+   "a_hi": "भद्रा (विष्टि करण) शुभ कार्य आरंभ करने के लिए अशुभ मानी जाती है, इसलिए होलिका भद्रा समाप्त होने के बाद जलाई जाती है, चाहे देर रात हो।"
+  }
+ ],
+ "published": true
+}

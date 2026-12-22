@@ -1,0 +1,114 @@
+{
+ "order": 6,
+ "title": "Janmashtami Puja Vidhi: Midnight Krishna Janma Puja",
+ "title_hi": "जन्माष्टमी पूजा विधि: मध्यरात्रि कृष्ण जन्म पूजा",
+ "short": "Krishna Janmashtami",
+ "short_hi": "कृष्ण जन्माष्टमी",
+ "event": "Krishna Janmashtami",
+ "deity": "Krishna",
+ "story": "krishna-birth",
+ "summary": "How to keep the Janmashtami fast and do the midnight birth puja of Laddu Gopal: decorating the jhoola, panchamrit abhishek at 12, dressing, bhog of makhan-mishri and panjiri, and breaking the fast.",
+ "summary_hi": "जन्माष्टमी का व्रत और लड्डू गोपाल की मध्यरात्रि जन्म पूजा कैसे करें: झूला सजाना, 12 बजे पंचामृत अभिषेक, श्रृंगार, माखन-मिश्री और पंजीरी का भोग, और पारण।",
+ "when": "Bhadrapada Krishna Ashtami. The janma puja is done at nishita kaal, around midnight.",
+ "when_hi": "भाद्रपद कृष्ण अष्टमी। जन्म पूजा निशीथ काल, लगभग मध्यरात्रि में होती है।",
+ "samagri": [
+  {
+   "en": "Laddu Gopal (bal Krishna) idol and a small cradle (jhoola)",
+   "hi": "लड्डू गोपाल की प्रतिमा और छोटा झूला"
+  },
+  {
+   "en": "Panchamrit, Ganga jal, a conch for the bath",
+   "hi": "पंचामृत, गंगाजल, स्नान के लिए शंख"
+  },
+  {
+   "en": "New clothes, peacock feather, flute, small crown",
+   "hi": "नए वस्त्र, मोरपंख, बांसुरी, छोटा मुकुट"
+  },
+  {
+   "en": "Tulsi leaves (offer in every bhog)",
+   "hi": "तुलसी दल (हर भोग में)"
+  },
+  {
+   "en": "Makhan-mishri, dhaniya panjiri, panchamrit, fruits",
+   "hi": "माखन-मिश्री, धनिया पंजीरी, पंचामृत, फल"
+  },
+  {
+   "en": "Ghee lamp, incense, bell",
+   "hi": "घी का दीपक, धूप, घंटी"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Keep the fast",
+   "t_hi": "व्रत",
+   "d": "Devotees fast through the day, either without grain (phalahar) or without water, until the midnight puja.",
+   "d_hi": "भक्त मध्यरात्रि की पूजा तक दिन भर फलाहार या निर्जल व्रत रखते हैं।"
+  },
+  {
+   "t": "Decorate the jhoola",
+   "t_hi": "झूला सजाना",
+   "d": "Decorate the cradle and the puja place with flowers and lights. Many homes make a small Gokul or jail scene.",
+   "d_hi": "झूले और पूजा-स्थल को फूलों और रोशनी से सजाएँ। कई घरों में छोटा गोकुल या कारागार दृश्य बनाते हैं।"
+  },
+  {
+   "t": "Evening kirtan",
+   "t_hi": "संध्या कीर्तन",
+   "d": "Spend the evening singing bhajans and reading the story of Krishna's birth from the Bhagavata.",
+   "d_hi": "संध्या भजन-कीर्तन और भागवत से कृष्ण जन्म कथा पढ़ते हुए बिताएँ।"
+  },
+  {
+   "t": "Abhishek at midnight",
+   "t_hi": "मध्यरात्रि अभिषेक",
+   "d": "At midnight, ring the bell and blow the conch to announce the birth. Bathe Laddu Gopal with panchamrit and then Ganga jal, poured from a conch.",
+   "d_hi": "मध्यरात्रि में घंटी और शंख बजाकर जन्म की घोषणा करें। लड्डू गोपाल को शंख से पंचामृत और फिर गंगाजल से स्नान कराएँ।"
+  },
+  {
+   "t": "Shringar",
+   "t_hi": "श्रृंगार",
+   "d": "Wipe the idol, dress him in new clothes, add the crown, peacock feather and flute, apply chandan and place him in the jhoola.",
+   "d_hi": "प्रतिमा पोंछकर नए वस्त्र पहनाएँ, मुकुट, मोरपंख और बांसुरी लगाएँ, चंदन लगाकर झूले में विराजित करें।"
+  },
+  {
+   "t": "Bhog and aarti",
+   "t_hi": "भोग और आरती",
+   "d": "Offer makhan-mishri, panjiri and panchamrit with tulsi leaves, gently swing the jhoola and sing Aarti Kunj Bihari Ki.",
+   "d_hi": "तुलसी दल के साथ माखन-मिश्री, पंजीरी और पंचामृत का भोग लगाएँ, झूला धीरे झुलाएँ और \"आरती कुंज बिहारी की\" गाएँ।"
+  },
+  {
+   "t": "Break the fast",
+   "t_hi": "पारण",
+   "d": "Break the fast with the prasad after the puja, or the next morning after sunrise, as your tradition follows.",
+   "d_hi": "अपनी परंपरा के अनुसार पूजा के बाद प्रसाद से या अगली सुबह सूर्योदय के बाद व्रत खोलें।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "ॐ नमो भगवते वासुदेवाय",
+   "roman": "Om namo bhagavate vasudevaya",
+   "meaning": "Salutations to Lord Vasudeva (Krishna).",
+   "meaning_hi": "भगवान वासुदेव (श्रीकृष्ण) को नमस्कार।"
+  },
+  {
+   "dev": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे।\nहरे राम हरे राम राम राम हरे हरे॥",
+   "roman": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare, Hare Rama Hare Rama Rama Rama Hare Hare.",
+   "meaning": "The maha-mantra, calling on Hari, Krishna and Rama.",
+   "meaning_hi": "हरि, कृष्ण और राम के नामों वाला महामंत्र।"
+  }
+ ],
+ "aarti": [
+  "aarti-kunj-bihari-ki",
+  "madhurashtakam",
+  "om-jai-jagdish-hare"
+ ],
+ "note": "Smarta and Vaishnava traditions sometimes keep Janmashtami on different days when Ashtami and Rohini nakshatra fall apart. In Maharashtra, Dahi Handi is celebrated the next day.",
+ "note_hi": "जब अष्टमी तिथि और रोहिणी नक्षत्र अलग दिन पड़ते हैं तो स्मार्त और वैष्णव परंपराएँ कभी-कभी अलग दिन जन्माष्टमी मनाती हैं। महाराष्ट्र में अगले दिन दही हांडी होती है।",
+ "faqs": [
+  {
+   "q": "Why is Janmashtami sometimes on two days?",
+   "a": "Smarta households follow the Ashtami tithi at midnight, while Vaishnava (ISKCON and others) often follow the day of Ashtami with Rohini or the sunrise tithi. Follow your own sampradaya.",
+   "q_hi": "जन्माष्टमी कभी दो दिन क्यों होती है?",
+   "a_hi": "स्मार्त परिवार मध्यरात्रि की अष्टमी तिथि मानते हैं, जबकि वैष्णव (इस्कॉन आदि) प्रायः उदया तिथि या रोहिणी युक्त अष्टमी मानते हैं। अपने संप्रदाय के अनुसार मनाएँ।"
+  }
+ ],
+ "published": true
+}

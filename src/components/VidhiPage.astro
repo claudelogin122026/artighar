@@ -1,0 +1,101 @@
+---
+// One festival puja guide, in English or Hindi. Both pages read the same data file.
+import { getCollection, getEntry } from 'astro:content';
+import { vidhiDates } from '../lib/vidhi';
+import { longDate, hasPage } from '../lib/calendar';
+import { longDateHi } from '../lib/hi';
+const { v, lang = 'en' } = Astro.props;
+const HI = lang === 'hi';
+const d = v.data;
+const L = (en: string, hi: string) => (HI ? hi : en);
+const pre = HI ? '/hi' : '';
+const dates = vidhiDates(d).slice(0, 2);
+const lyrics = (await Promise.all(d.aarti.map((id: string) => getEntry('lyrics', id)))).filter(Boolean);
+const story = d.story ? await getEntry('stories', d.story) : undefined;
+const storyHref = story ? (HI && story.data.body_hi ? `/hi/stories/${story.id}/` : `/stories/${story.id}/`) : '';
+const others = (await getCollection('vidhi', ({ data }) => data.published)).filter((x) => x.id !== v.id).sort((a, b) => a.data.order - b.data.order).slice(0, 6);
+const calHref = (e) => `${pre}/calendar/${e.slug}/`;
+---
+<section class="page-hero" lang={lang}>
+  <div class="wrap" style="max-width:900px">
+    <p class="small muted" style="margin:0 0 14px"><a href={`${pre}/`}>{L('Home', 'होम')}</a> › <a href={`${pre}/puja-vidhi/`}>{L('Puja Vidhi', 'पूजा विधि')}</a> › {HI ? d.short_hi : d.short}</p>
+    <p class="eyebrow">{L('Puja vidhi · पूजा विधि', 'पूजा विधि')}</p>
+    <h1 style={HI ? 'font-family:var(--font-hi);font-weight:500' : ''}>{HI ? d.title_hi : d.title}</h1>
+    {!HI && <p class="hi" lang="hi" style="margin:6px 0 0;font-size:22px">{d.title_hi}</p>}
+    <p class="muted" style="font-size:19px;margin-top:12px">{HI ? d.summary_hi : d.summary}</p>
+    {dates.length > 0 && (
+      <div class="vd-dates">{dates.map((e) => { const Tag = hasPage(e) ? 'a' : 'span'; return <Tag class="vd-date" href={hasPage(e) ? calHref(e) : undefined}><b>{HI ? e.hi : e.name}</b><span>{HI ? longDateHi(e.date) : longDate(e.date)}</span></Tag>; })}</div>
+    )}
+  </div>
+</section>
+<article class="wrap section vd" lang={lang} style="max-width:900px;padding-top:24px">
+  <div class="vd-when card"><b>{L('When', 'कब करें')}</b><p>{HI ? d.when_hi : d.when}</p></div>
+
+  <h2>{L('Puja samagri (what you need)', 'पूजा सामग्री')}</h2>
+  <ul class="vd-samagri">{d.samagri.map((s) => <li><span>{HI ? s.hi : s.en}</span>{!HI && <span class="hi" lang="hi">{s.hi}</span>}</li>)}</ul>
+
+  <h2>{L('Step-by-step vidhi', 'पूजा की विधि, क्रम से')}</h2>
+  <ol class="vd-steps">
+    {d.steps.map((s) => (
+      <li>
+        <h3>{HI ? s.t_hi : s.t}{!HI && <span class="hi" lang="hi"> · {s.t_hi}</span>}</h3>
+        <p>{HI ? s.d_hi : s.d}</p>
+      </li>
+    ))}
+  </ol>
+
+  {d.mantras.length > 0 && (<>
+    <h2>{L('Mantras', 'मंत्र')}</h2>
+    <div class="vd-mantras">{d.mantras.map((m) => (
+      <div class="card vd-mantra">
+        <p class="vd-dev" lang="sa" set:html={m.dev.replace(/\n/g, '<br>')} />
+        {!HI && <p class="vd-roman">{m.roman}</p>}
+        <p class="small muted" style="margin:0">{HI ? m.meaning_hi : m.meaning}</p>
+      </div>
+    ))}</div>
+  </>)}
+
+  {(lyrics.length > 0 || story) && (<>
+    <h2>{L('Aarti and katha for this puja', 'इस पूजा की आरती और कथा')}</h2>
+    <div class="vd-links">
+      {lyrics.map((l) => <a class="card" href={`${HI && ['Hindi', 'Sanskrit'].includes(l.data.language) ? '/hi' : ''}/aarti-lyrics/${l.id}/`}><span class="hi" lang="hi">{l.data.title_hi}</span><small>{L('Aarti lyrics', 'आरती पढ़ें')} →</small></a>)}
+      {story && <a class="card" href={storyHref}><span>{HI ? (story.data.title_hi ?? story.data.title) : story.data.title}</span><small>{L('Read the katha', 'कथा पढ़ें')} →</small></a>}
+    </div>
+  </>)}
+
+  {(HI ? d.note_hi : d.note) && <div class="vd-note"><b>{L('Regional customs', 'क्षेत्रीय परंपराएँ')}</b><p>{HI ? d.note_hi : d.note}</p></div>}
+
+  {d.faqs.length > 0 && (<>
+    <h2>{L('Questions people ask', 'अक्सर पूछे जाने वाले प्रश्न')}</h2>
+    {d.faqs.map((f) => <details class="vd-faq"><summary>{HI ? f.q_hi : f.q}</summary><p>{HI ? f.a_hi : f.a}</p></details>)}
+  </>)}
+
+  <p class="small muted vd-disc">{L('This is a general guide to how the puja is commonly done at home. Customs differ by region, community and family; where your elders or family priest do it differently, follow them. Check the local muhurat for your city.', 'यह घर पर प्रचलित पूजा विधि की सामान्य जानकारी है। क्षेत्र, समुदाय और परिवार के अनुसार परंपराएँ अलग होती हैं; जहाँ आपके बड़े या कुल-पुरोहित अलग विधि बताएँ, उन्हीं का पालन करें। अपने शहर का मुहूर्त अवश्य देखें।')}</p>
+
+  <h2>{L('More puja vidhi', 'अन्य पूजा विधि')}</h2>
+  <div class="vd-more">{others.map((o) => <a class="chip" href={`${pre}/puja-vidhi/${o.id}/`}>{HI ? o.data.short_hi : o.data.short}</a>)}<a class="chip" href={`${pre}/puja-vidhi/`}>{L('All →', 'सभी →')}</a></div>
+</article>
+<style>
+  .vd-dates { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px }
+  .vd-date { display:flex; flex-direction:column; padding:10px 16px; border-radius:12px; background:var(--card, #fff); border:1px solid var(--line-2, #eadfcf); color:var(--text) }
+  .vd-date span { font-size:14px; color:var(--muted) }
+  .vd h2 { margin:36px 0 14px; font-size:26px }
+  .vd-when { padding:16px 20px } .vd-when p { margin:4px 0 0 }
+  .vd-samagri { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:8px }
+  .vd-samagri li { padding:10px 14px; border:1px solid var(--line-2, #eadfcf); border-radius:10px; display:flex; flex-direction:column; gap:2px }
+  .vd-samagri li .hi { font-size:15px; color:var(--muted) }
+  .vd-steps { counter-reset:s; list-style:none; padding:0; margin:0 }
+  .vd-steps li { counter-increment:s; position:relative; padding:0 0 20px 56px }
+  .vd-steps li::before { content:counter(s); position:absolute; left:0; top:0; width:38px; height:38px; border-radius:50%; background:var(--accent); color:#fff; display:grid; place-items:center; font-weight:600 }
+  .vd-steps h3 { font-size:19px; margin:6px 0 6px } .vd-steps h3 .hi { color:var(--muted); font-weight:400 }
+  .vd-steps p { margin:0; line-height:1.7 }
+  .vd-mantras { display:grid; gap:12px }
+  .vd-mantra { padding:18px 20px } .vd-dev { font-family:var(--font-hi); font-size:21px; line-height:1.7; margin:0 0 6px }
+  .vd-roman { font-style:italic; margin:0 0 6px }
+  .vd-links { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:10px }
+  .vd-links a { padding:14px 16px; display:flex; flex-direction:column; gap:4px; color:var(--text) } .vd-links small { color:var(--accent); font-weight:600 }
+  .vd-note { margin-top:28px; padding:16px 20px; border-left:4px solid var(--accent); background:var(--soft); border-radius:0 12px 12px 0 } .vd-note p { margin:4px 0 0 }
+  .vd-faq { border-bottom:1px solid var(--line-2, #eadfcf); padding:12px 0 } .vd-faq summary { font-weight:600; cursor:pointer } .vd-faq p { margin:8px 0 0 }
+  .vd-disc { margin-top:28px }
+  .vd-more { display:flex; flex-wrap:wrap; gap:10px }
+</style>

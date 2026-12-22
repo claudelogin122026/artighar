@@ -1,0 +1,90 @@
+{
+ "order": 12,
+ "title": "Govardhan Puja Vidhi: Annakut and Parikrama",
+ "title_hi": "गोवर्धन पूजा विधि: अन्नकूट और परिक्रमा",
+ "short": "Govardhan Puja",
+ "short_hi": "गोवर्धन पूजा",
+ "event": "Govardhan Puja · Annakut",
+ "deity": "Krishna",
+ "story": "govardhan",
+ "summary": "How to do Govardhan Puja the day after Diwali: making Govardhan from cow dung, the Annakut of many dishes, worship of cows, and parikrama.",
+ "summary_hi": "दीवाली के अगले दिन गोवर्धन पूजा कैसे करें: गोबर से गोवर्धन बनाना, छप्पन भोग का अन्नकूट, गौ पूजा और परिक्रमा।",
+ "when": "Kartik Shukla Pratipada, the day after Diwali. Puja is usually in the morning or afternoon muhurat.",
+ "when_hi": "कार्तिक शुक्ल प्रतिपदा, दीवाली के अगले दिन। पूजा प्रायः सुबह या दोपहर के मुहूर्त में होती है।",
+ "samagri": [
+  {
+   "en": "Cow dung (or clay) to shape Govardhan",
+   "hi": "गोवर्धन बनाने के लिए गोबर (या मिट्टी)"
+  },
+  {
+   "en": "Flowers, roli, akshat, kheel-batashe",
+   "hi": "फूल, रोली, अक्षत, खील-बताशे"
+  },
+  {
+   "en": "Annakut: many dishes, especially kadhi-chawal, bajra, mixed vegetables, sweets",
+   "hi": "अन्नकूट: कई पकवान, विशेषकर कढ़ी-चावल, बाजरा, मिली-जुली सब्ज़ी, मिठाई"
+  },
+  {
+   "en": "Milk, curd, a diya, incense",
+   "hi": "दूध, दही, दीया, धूप"
+  },
+  {
+   "en": "Small Krishna idol",
+   "hi": "श्रीकृष्ण की छोटी प्रतिमा"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Shape Govardhan",
+   "t_hi": "गोवर्धन बनाना",
+   "d": "In the courtyard, shape a small hill or a reclining figure of Govardhan from cow dung, with cows, calves and cowherds around it, and decorate it with flowers.",
+   "d_hi": "आँगन में गोबर से गोवर्धन पर्वत या लेटे हुए गोवर्धन महाराज की आकृति बनाएँ, आसपास गाय, बछड़े और ग्वाले बनाएँ और फूलों से सजाएँ।"
+  },
+  {
+   "t": "Worship",
+   "t_hi": "पूजन",
+   "d": "Offer roli, akshat, flowers, kheel-batashe, milk and curd; place a diya in the navel of the figure.",
+   "d_hi": "रोली, अक्षत, फूल, खील-बताशे, दूध और दही चढ़ाएँ; आकृति की नाभि में दीया रखें।"
+  },
+  {
+   "t": "Offer the Annakut",
+   "t_hi": "अन्नकूट भोग",
+   "d": "Arrange the many dishes as a \"mountain of food\" before Govardhan and Krishna, remembering how he lifted the hill to protect Braj from Indra's rains.",
+   "d_hi": "इंद्र की वर्षा से ब्रज की रक्षा के लिए श्रीकृष्ण के पर्वत उठाने का स्मरण करते हुए गोवर्धन और कृष्ण के सामने पकवानों का \"अन्न का पर्वत\" सजाएँ।"
+  },
+  {
+   "t": "Parikrama",
+   "t_hi": "परिक्रमा",
+   "d": "Walk around the Govardhan figure seven times, sprinkling water or milk and singing.",
+   "d_hi": "गोवर्धन की सात परिक्रमा करें, जल या दूध की धार देते और गाते हुए।"
+  },
+  {
+   "t": "Worship cows",
+   "t_hi": "गौ पूजा",
+   "d": "Bathe and decorate cows and calves, apply tilak and feed them.",
+   "d_hi": "गायों और बछड़ों को नहलाकर सजाएँ, तिलक लगाएँ और भोजन कराएँ।"
+  },
+  {
+   "t": "Aarti and prasad",
+   "t_hi": "आरती और प्रसाद",
+   "d": "Sing the Govardhan aarti and share the Annakut as prasad.",
+   "d_hi": "गोवर्धन जी की आरती गाएँ और अन्नकूट प्रसाद बाँटें।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "गोवर्धन धराधार गोकुल त्राणकारक।\nविष्णुबाहु कृतोच्छ्राय गवां कोटिप्रदो भव॥",
+   "roman": "Govardhana dharadhara gokula tranakaraka, vishnu-bahu kritochchhraya gavam koti-prado bhava.",
+   "meaning": "O Govardhan, support of the earth and saviour of Gokul, raised high by Vishnu's arm, grant us cows in plenty.",
+   "meaning_hi": "हे पृथ्वी के आधार, गोकुल के रक्षक, विष्णु की भुजा से उठाए गए गोवर्धन, हमें असंख्य गौएँ प्रदान करो।"
+  }
+ ],
+ "aarti": [
+  "shri-govardhan-maharaj",
+  "aarti-kunj-bihari-ki"
+ ],
+ "note": "In Gujarat this day is the New Year (Bestu Varas), and in Maharashtra and the south it is Bali Pratipada, honouring King Bali.",
+ "note_hi": "गुजरात में यह दिन नववर्ष (बेसतू वरस) है, और महाराष्ट्र व दक्षिण में राजा बलि के सम्मान में बलि प्रतिपदा।",
+ "faqs": [],
+ "published": true
+}
