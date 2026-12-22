@@ -59,6 +59,13 @@ const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/hi/calendar/', 'कै�
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
+    // Owner/test browsers: open any page with ?ag_internal=1 once (or =0 to undo); GA4's Internal Traffic filter drops these visits.
+    try {
+      var qi = new URLSearchParams(location.search).get('ag_internal');
+      if (qi === '1') localStorage.setItem('ag-internal', '1');
+      if (qi === '0') localStorage.removeItem('ag-internal');
+      if (localStorage.getItem('ag-internal') === '1') gtag('set', { traffic_type: 'internal' });
+    } catch (e) {}
   </script>
   <script is:inline>
     // Engagement events for GA4, sent through the Google tag (G-TLC07N2RL7).
