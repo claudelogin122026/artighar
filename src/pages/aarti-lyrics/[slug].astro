@@ -17,7 +17,7 @@ const more = (await getCollection('lyrics', (x) => x.data.published && x.id !== 
   .map((x) => ({ x, score: (x.data.deity === d.deity ? 2 : 0) + (x.data.state === d.state ? 1 : 0) }))
   .sort((a, b) => b.score - a.score || a.x.data.title.localeCompare(b.x.data.title)).slice(0, 6).map((o) => o.x);
 const baseName = d.title.replace(/\s*\(.*?\)\s*$/, '');
-const noun = d.kind ? ` ${d.kind}` : /aarti|arati|stotram|ashtak|chalisa|vandana|stuti|ashtakam|pushpanjali/i.test(d.title) ? '' : ' Aarti';
+const noun = d.kind ? ` ${d.kind}` : /aarti|arati|stotram|ashtak|chalisa|vandana|stuti|ashtakam|pushpanjali|kavasam|suprabhatam/i.test(d.title) ? '' : ' Aarti';
 const regional = !['Hindi', 'Sanskrit'].includes(d.language);
 const pageTitle = regional
   ? `${baseName}${noun} Lyrics in ${d.language} & English with Meaning`
