@@ -108,6 +108,7 @@ const lyrics = defineCollection({
     state: z.string().default('All India'),
     language: z.string().default('Hindi'),
     temple: z.string().optional(),
+    kind: z.string().optional(),
     published: z.boolean().default(true),
   }),
 });
