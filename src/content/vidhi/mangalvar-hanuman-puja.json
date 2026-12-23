@@ -1,0 +1,71 @@
+{
+ "order": 111,
+ "group": "weekly",
+ "title": "Tuesday (Mangalvar) Hanuman Puja Vidhi",
+ "title_hi": "मंगलवार हनुमान पूजा विधि",
+ "short": "Tuesday Hanuman puja",
+ "short_hi": "मंगलवार हनुमान पूजा",
+ "deity": "Hanuman",
+ "summary": "How to worship Hanuman on Tuesday: a lamp of chameli oil or ghee, sindoor, red flowers, gur-chana or boondi, and the Hanuman Chalisa.",
+ "summary_hi": "मंगलवार को हनुमान जी की पूजा कैसे करें: चमेली के तेल या घी का दीपक, सिंदूर, लाल फूल, गुड़-चना या बूँदी, और हनुमान चालीसा।",
+ "when": "Every Tuesday (and Saturday), morning or evening.",
+ "when_hi": "हर मंगलवार (और शनिवार), सुबह या शाम।",
+ "samagri": [
+  {
+   "en": "Ghee or chameli-oil diya",
+   "hi": "घी या चमेली के तेल का दीया"
+  },
+  {
+   "en": "Sindoor, red flowers",
+   "hi": "सिंदूर, लाल फूल"
+  },
+  {
+   "en": "Gur-chana, boondi or banana",
+   "hi": "गुड़-चना, बूँदी या केला"
+  },
+  {
+   "en": "Hanuman Chalisa",
+   "hi": "हनुमान चालीसा"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Light the lamp",
+   "t_hi": "दीपक",
+   "d": "Light the diya before Hanuman ji and remember Shri Ram first.",
+   "d_hi": "हनुमान जी के सामने दीया जलाएँ और पहले श्री राम का स्मरण करें।"
+  },
+  {
+   "t": "Offer",
+   "t_hi": "अर्पण",
+   "d": "Offer sindoor, red flowers and the bhog of gur-chana or boondi.",
+   "d_hi": "सिंदूर, लाल फूल और गुड़-चने या बूँदी का भोग अर्पित करें।"
+  },
+  {
+   "t": "Recite",
+   "t_hi": "पाठ",
+   "d": "Recite the Hanuman Chalisa once, seven or eleven times, or the Bajrang Baan or Sundar Kand.",
+   "d_hi": "हनुमान चालीसा एक, सात या ग्यारह बार, या बजरंग बाण या सुंदरकांड पढ़ें।"
+  },
+  {
+   "t": "Aarti",
+   "t_hi": "आरती",
+   "d": "Do the Hanuman aarti and share the prasad.",
+   "d_hi": "हनुमान जी की आरती करें और प्रसाद बाँटें।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "ॐ हं हनुमते नमः",
+   "roman": "Om ham hanumate namah",
+   "meaning": "Salutations to Hanuman.",
+   "meaning_hi": "हनुमान जी को नमस्कार।"
+  }
+ ],
+ "aarti": [
+  "hanuman-ji-ki-aarti",
+  "sankat-mochan-hanuman-ashtak"
+ ],
+ "faqs": [],
+ "published": true
+}

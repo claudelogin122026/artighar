@@ -1,0 +1,71 @@
+{
+ "order": 112,
+ "group": "weekly",
+ "title": "Thursday (Guruvar) Brihaspati and Vishnu Puja Vidhi",
+ "title_hi": "गुरुवार बृहस्पति और विष्णु पूजा विधि",
+ "short": "Thursday Brihaspati puja",
+ "short_hi": "गुरुवार बृहस्पति पूजा",
+ "deity": "Vishnu",
+ "summary": "How the Thursday vrat is kept: yellow clothes and offerings, worship of Vishnu and the banana plant, chana dal and jaggery, the Brihaspati katha.",
+ "summary_hi": "गुरुवार व्रत कैसे रखें: पीले वस्त्र और भोग, विष्णु और केले के पौधे की पूजा, चने की दाल और गुड़, बृहस्पति कथा।",
+ "when": "Every Thursday morning; many start the vow in a Shukla paksha.",
+ "when_hi": "हर गुरुवार सुबह; कई लोग शुक्ल पक्ष से व्रत आरंभ करते हैं।",
+ "samagri": [
+  {
+   "en": "Yellow cloth and yellow flowers",
+   "hi": "पीला कपड़ा और पीले फूल"
+  },
+  {
+   "en": "Haldi, chana dal, jaggery, raisins",
+   "hi": "हल्दी, चने की दाल, गुड़, किशमिश"
+  },
+  {
+   "en": "Lota of water for the banana plant",
+   "hi": "केले के पौधे के लिए जल का लोटा"
+  },
+  {
+   "en": "Ghee diya",
+   "hi": "घी का दीया"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Wear yellow",
+   "t_hi": "पीले वस्त्र",
+   "d": "Bathe and wear yellow; take the sankalp if fasting.",
+   "d_hi": "स्नान कर पीले वस्त्र पहनें; व्रत हो तो संकल्प लें।"
+  },
+  {
+   "t": "Worship Vishnu",
+   "t_hi": "विष्णु पूजन",
+   "d": "Offer haldi, yellow flowers, chana dal and jaggery to Vishnu or Brihaspati Dev.",
+   "d_hi": "विष्णु या बृहस्पति देव को हल्दी, पीले फूल, चने की दाल और गुड़ अर्पित करें।"
+  },
+  {
+   "t": "Banana plant",
+   "t_hi": "केले के पौधे की पूजा",
+   "d": "Offer water mixed with haldi at the root of a banana plant, with chana dal and jaggery, and light a diya.",
+   "d_hi": "केले के पौधे की जड़ में हल्दी मिला जल, चने की दाल और गुड़ चढ़ाएँ और दीया जलाएँ।"
+  },
+  {
+   "t": "Katha and aarti",
+   "t_hi": "कथा और आरती",
+   "d": "Read the Brihaspati vrat katha and sing Om Jai Brihaspati Deva. Those fasting eat one yellow meal without salt.",
+   "d_hi": "बृहस्पति व्रत कथा पढ़ें और \"ॐ जय बृहस्पति देवा\" गाएँ। व्रती बिना नमक का एक पीला भोजन करते हैं।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "ॐ बृं बृहस्पतये नमः",
+   "roman": "Om brim brihaspataye namah",
+   "meaning": "Salutations to Brihaspati, guru of the gods.",
+   "meaning_hi": "देवगुरु बृहस्पति को नमस्कार।"
+  }
+ ],
+ "aarti": [
+  "om-jai-brihaspati-deva",
+  "om-jai-jagdish-hare"
+ ],
+ "faqs": [],
+ "published": true
+}

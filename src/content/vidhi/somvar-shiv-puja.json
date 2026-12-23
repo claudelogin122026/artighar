@@ -1,0 +1,71 @@
+{
+ "order": 110,
+ "group": "weekly",
+ "title": "Monday (Somvar) Shiva Puja and Vrat Vidhi",
+ "title_hi": "सोमवार शिव पूजा और व्रत विधि",
+ "short": "Monday Shiva puja",
+ "short_hi": "सोमवार शिव पूजा",
+ "deity": "Shiva",
+ "summary": "How to do the Monday Shiva puja: jal abhishek, bilva leaves, Om Namah Shivaya, and the Somvar vrat, especially in Shravan and the 16-Monday vow.",
+ "summary_hi": "सोमवार की शिव पूजा कैसे करें: जलाभिषेक, बिल्व पत्र, ॐ नमः शिवाय, और सोमवार व्रत, विशेषकर सावन और सोलह सोमवार।",
+ "when": "Every Monday morning; Shravan Mondays are especially observed.",
+ "when_hi": "हर सोमवार सुबह; सावन के सोमवार विशेष माने जाते हैं।",
+ "samagri": [
+  {
+   "en": "Water or raw milk in a copper lota",
+   "hi": "तांबे के लोटे में जल या कच्चा दूध"
+  },
+  {
+   "en": "Bilva leaves, white flowers, dhatura",
+   "hi": "बिल्व पत्र, सफ़ेद फूल, धतूरा"
+  },
+  {
+   "en": "White chandan, akshat",
+   "hi": "सफ़ेद चंदन, अक्षत"
+  },
+  {
+   "en": "Diya, incense, a sweet or fruit",
+   "hi": "दीया, धूप, मिठाई या फल"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Sankalp",
+   "t_hi": "संकल्प",
+   "d": "After bathing, take the sankalp if you are keeping the fast.",
+   "d_hi": "स्नान के बाद, व्रत रख रहे हों तो संकल्प लें।"
+  },
+  {
+   "t": "Abhishek",
+   "t_hi": "अभिषेक",
+   "d": "At home or in a temple, pour water (or milk, then water) over the Shivling chanting Om Namah Shivaya.",
+   "d_hi": "घर या मंदिर में \"ॐ नमः शिवाय\" बोलते हुए शिवलिंग पर जल (या दूध, फिर जल) चढ़ाएँ।"
+  },
+  {
+   "t": "Offerings",
+   "t_hi": "अर्पण",
+   "d": "Offer chandan, bilva leaves, white flowers, akshat and a sweet, and light the diya.",
+   "d_hi": "चंदन, बिल्व पत्र, सफ़ेद फूल, अक्षत और मिठाई चढ़ाएँ और दीया जलाएँ।"
+  },
+  {
+   "t": "Katha and aarti",
+   "t_hi": "कथा और आरती",
+   "d": "Read the Somvar vrat katha and sing the Shiva aarti. The fast is usually broken in the evening with one meal.",
+   "d_hi": "सोमवार व्रत कथा पढ़ें और शिव आरती गाएँ। व्रत प्रायः शाम को एक समय भोजन से खोला जाता है।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "ॐ नमः शिवाय",
+   "roman": "Om namah shivaya",
+   "meaning": "Salutations to Shiva.",
+   "meaning_hi": "शिव को नमस्कार।"
+  }
+ ],
+ "aarti": [
+  "om-jai-shiv-omkara",
+  "karpur-gauram"
+ ],
+ "faqs": [],
+ "published": true
+}

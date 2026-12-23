@@ -96,7 +96,8 @@ const vidhi = defineCollection({
   schema: z.object({
     order: z.number().default(99),
     title: z.string(), title_hi: z.string(), short: z.string(), short_hi: z.string(),
-    event: z.string().optional(), event_type: z.string().optional(),
+    group: z.enum(['festival', 'daily', 'weekly', 'vrat', 'occasion']).default('festival'),
+    event: z.string().optional(), event_type: z.string().optional(), event_match: z.string().optional(),
     deity: z.string(), story: z.string().optional(),
     summary: z.string(), summary_hi: z.string(), when: z.string(), when_hi: z.string(),
     samagri: z.array(z.object({ en: z.string(), hi: z.string() })),

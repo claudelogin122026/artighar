@@ -1,0 +1,64 @@
+{
+ "order": 113,
+ "group": "weekly",
+ "title": "Friday (Shukravar) Lakshmi Puja Vidhi",
+ "title_hi": "शुक्रवार लक्ष्मी पूजा विधि",
+ "short": "Friday Lakshmi puja",
+ "short_hi": "शुक्रवार लक्ष्मी पूजा",
+ "deity": "Lakshmi",
+ "summary": "A short Friday puja of Mahalakshmi: a ghee lamp, red flowers, kheer or white sweets, and the Lakshmi aarti.",
+ "summary_hi": "शुक्रवार की महालक्ष्मी की छोटी पूजा: घी का दीपक, लाल फूल, खीर या सफ़ेद मिठाई, और लक्ष्मी आरती।",
+ "when": "Every Friday, morning or evening.",
+ "when_hi": "हर शुक्रवार, सुबह या शाम।",
+ "samagri": [
+  {
+   "en": "Lakshmi picture, red cloth",
+   "hi": "लक्ष्मी जी का चित्र, लाल कपड़ा"
+  },
+  {
+   "en": "Kumkum, akshat, red flowers or lotus",
+   "hi": "कुमकुम, अक्षत, लाल फूल या कमल"
+  },
+  {
+   "en": "Kheer, makhane or white sweets",
+   "hi": "खीर, मखाने या सफ़ेद मिठाई"
+  },
+  {
+   "en": "Ghee diya",
+   "hi": "घी का दीया"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Set up",
+   "t_hi": "स्थापना",
+   "d": "Place Lakshmi on the red cloth and light the ghee diya.",
+   "d_hi": "लाल कपड़े पर लक्ष्मी जी को रखें और घी का दीया जलाएँ।"
+  },
+  {
+   "t": "Offer",
+   "t_hi": "अर्पण",
+   "d": "Offer kumkum, akshat, red flowers and the kheer or sweets, chanting Om Shreem Mahalakshmyai Namah.",
+   "d_hi": "\"ॐ श्रीं महालक्ष्म्यै नमः\" बोलते हुए कुमकुम, अक्षत, लाल फूल और खीर या मिठाई अर्पित करें।"
+  },
+  {
+   "t": "Aarti",
+   "t_hi": "आरती",
+   "d": "Sing Om Jai Lakshmi Mata and share the prasad, especially with girls of the house.",
+   "d_hi": "\"ॐ जय लक्ष्मी माता\" गाएँ और प्रसाद बाँटें, विशेषकर घर की कन्याओं को।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "ॐ श्रीं महालक्ष्म्यै नमः",
+   "roman": "Om shreem mahalakshmyai namah",
+   "meaning": "Salutations to Mahalakshmi.",
+   "meaning_hi": "महालक्ष्मी को नमस्कार।"
+  }
+ ],
+ "aarti": [
+  "om-jai-lakshmi-mata"
+ ],
+ "faqs": [],
+ "published": true
+}

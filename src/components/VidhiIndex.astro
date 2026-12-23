@@ -1,5 +1,5 @@
 ---
-import { allVidhi, vidhiDates } from '../lib/vidhi';
+import { allVidhi, vidhiDates, GROUPS } from '../lib/vidhi';
 import { longDate } from '../lib/calendar';
 import { shortDateHi } from '../lib/hi';
 const { lang = 'en' } = Astro.props;
@@ -12,14 +12,17 @@ list.sort((a, b) => (a.next?.date ?? '9999') .localeCompare(b.next?.date ?? '999
 <section class="page-hero" lang={lang}>
   <div class="wrap">
     <p class="eyebrow">{HI ? 'पूजा विधि' : 'Puja vidhi · पूजा विधि'}</p>
-    <h1 style={HI ? 'font-family:var(--font-hi);font-weight:500' : ''}>{HI ? 'त्योहारों की पूजा विधि' : 'How to do puja for every festival'}</h1>
+    <h1 style={HI ? 'font-family:var(--font-hi);font-weight:500' : ''}>{HI ? 'त्योहारों की पूजा विधि' : 'Puja vidhi for every festival and every day'}</h1>
     {!HI && <p class="hi" lang="hi" style="margin:4px 0 0;font-size:22px">त्योहारों की पूजा विधि</p>}
-    <p class="muted" style="font-size:18px;max-width:820px">{HI ? 'हर त्योहार की पूजा घर पर कैसे करें: पूजा सामग्री, क्रम से विधि, मंत्र, आरती और कथा। आने वाले त्योहार पहले दिखाए गए हैं।' : 'Step-by-step guides to doing each festival puja at home: the samagri list, the vidhi in order, mantras, the aarti and the katha. Coming festivals are shown first.'}</p>
+    <p class="muted" style="font-size:18px;max-width:820px">{HI ? 'त्योहारों की पूजा, एकादशी-प्रदोष जैसे मासिक व्रत, वार के अनुसार पूजा और घर की रोज़ की छोटी पूजा: पूजा सामग्री, क्रम से विधि, मंत्र, आरती और कथा।' : 'Step-by-step guides for festival pujas, monthly vrats like Ekadashi and Pradosh, weekday pujas and small daily pujas at home: the samagri, the vidhi in order, mantras, aarti and katha.'}</p>
   </div>
 </section>
 <div class="wrap section" lang={lang}>
+  <nav class="vi-jump">{GROUPS.filter(([g]) => list.some((x) => x.v.data.group === g)).map(([g, en, hi]) => <a class="chip" href={`#${g}`}>{HI ? hi : en}</a>)}</nav>
+  {GROUPS.filter(([g]) => list.some((x) => x.v.data.group === g)).map(([g, en, hi]) => (<>
+  <h2 id={g} class="vi-h">{HI ? hi : en}{!HI && <span class="hi" lang="hi"> · {hi}</span>}</h2>
   <div class="vi-grid">
-    {list.map(({ v, next }) => (
+    {list.filter((x) => x.v.data.group === g).map(({ v, next }) => (
       <a class="card vi-card" href={`${pre}/puja-vidhi/${v.id}/`}>
         {next && <span class="vi-next">{HI ? shortDateHi(next.date) : longDate(next.date).split(', ')[1]}</span>}
         <h2>{HI ? v.data.short_hi : v.data.short}</h2>
@@ -29,8 +32,11 @@ list.sort((a, b) => (a.next?.date ?? '9999') .localeCompare(b.next?.date ?? '999
       </a>
     ))}
   </div>
+  </>))}
 </div>
 <style>
+  .vi-jump { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:8px }
+  .vi-h { margin:34px 0 14px; font-size:26px; scroll-margin-top:90px } .vi-h .hi { color:var(--muted); font-weight:400; font-size:20px }
   .vi-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:16px }
   .vi-card { padding:22px; display:flex; flex-direction:column; gap:6px; color:var(--text); position:relative }
   .vi-card h2 { font-size:21px; margin:0 } .vi-card .hi { font-size:18px; color:var(--accent) }

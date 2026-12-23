@@ -1,0 +1,68 @@
+{
+ "order": 121,
+ "group": "vrat",
+ "event_match": "Pradosh Vrat",
+ "title": "Pradosh Vrat Vidhi: Evening Shiva Puja on Trayodashi",
+ "title_hi": "प्रदोष व्रत विधि: त्रयोदशी की संध्या शिव पूजा",
+ "short": "Pradosh vrat",
+ "short_hi": "प्रदोष व्रत",
+ "deity": "Shiva",
+ "summary": "How to keep the Pradosh fast on Trayodashi: the day fast, Shiva abhishek in the twilight hour (pradosh kaal), the katha and aarti.",
+ "summary_hi": "त्रयोदशी पर प्रदोष व्रत कैसे रखें: दिन का उपवास, संध्या के प्रदोष काल में शिव अभिषेक, कथा और आरती।",
+ "when": "Trayodashi of each fortnight; the puja is in pradosh kaal, about 1.5 hours around sunset. The weekday gives it its name (Som, Bhaum, Shani Pradosh and so on).",
+ "when_hi": "हर पक्ष की त्रयोदशी; पूजा प्रदोष काल में, सूर्यास्त के आसपास लगभग डेढ़ घंटे। वार के अनुसार नाम होता है (सोम, भौम, शनि प्रदोष आदि)।",
+ "samagri": [
+  {
+   "en": "Water, milk, curd, honey for abhishek",
+   "hi": "अभिषेक के लिए जल, दूध, दही, शहद"
+  },
+  {
+   "en": "Bilva leaves, white flowers, dhatura",
+   "hi": "बिल्व पत्र, सफ़ेद फूल, धतूरा"
+  },
+  {
+   "en": "Chandan, akshat, diya, incense",
+   "hi": "चंदन, अक्षत, दीया, धूप"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Fast through the day",
+   "t_hi": "दिन का उपवास",
+   "d": "Take the sankalp in the morning and fast, or eat only fruit, until the evening puja.",
+   "d_hi": "सुबह संकल्प लेकर शाम की पूजा तक उपवास या फलाहार रखें।"
+  },
+  {
+   "t": "Bathe again at dusk",
+   "t_hi": "संध्या स्नान",
+   "d": "Bathe or wash before sunset and sit for the puja facing north-east.",
+   "d_hi": "सूर्यास्त से पहले फिर स्नान करें और ईशान कोण की ओर मुँह करके पूजा के लिए बैठें।"
+  },
+  {
+   "t": "Abhishek in pradosh kaal",
+   "t_hi": "प्रदोष काल में अभिषेक",
+   "d": "Bathe the Shivling with water, milk, curd and honey, then offer chandan, bilva and flowers, chanting Om Namah Shivaya.",
+   "d_hi": "\"ॐ नमः शिवाय\" बोलते हुए शिवलिंग का जल, दूध, दही और शहद से अभिषेक करें, फिर चंदन, बिल्व पत्र और फूल चढ़ाएँ।"
+  },
+  {
+   "t": "Katha and aarti",
+   "t_hi": "कथा और आरती",
+   "d": "Read the Pradosh katha for that weekday, sing the Shiva aarti, and break the fast after the puja.",
+   "d_hi": "उस वार की प्रदोष कथा पढ़ें, शिव आरती गाएँ और पूजा के बाद व्रत खोलें।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "ॐ नमः शिवाय",
+   "roman": "Om namah shivaya",
+   "meaning": "Salutations to Shiva.",
+   "meaning_hi": "शिव को नमस्कार।"
+  }
+ ],
+ "aarti": [
+  "om-jai-shiv-omkara",
+  "shiv-panchakshar-stotram"
+ ],
+ "faqs": [],
+ "published": true
+}

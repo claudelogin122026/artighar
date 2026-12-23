@@ -1,0 +1,67 @@
+{
+ "order": 124,
+ "group": "vrat",
+ "event_type": "amavasya",
+ "title": "Amavasya Puja: Peepal Lamp, Tarpan and Daan",
+ "title_hi": "अमावस्या पूजा: पीपल दीपक, तर्पण और दान",
+ "short": "Amavasya puja",
+ "short_hi": "अमावस्या पूजा",
+ "deity": "Vishnu",
+ "summary": "The simple observances of the new-moon day: water and a lamp for the ancestors, a lamp under the peepal tree, and giving food.",
+ "summary_hi": "अमावस्या के सरल नियम: पितरों के लिए जल और दीपक, पीपल के नीचे दीया, और अन्न दान।",
+ "when": "Every Amavasya (new moon). Tarpan is done in the morning; the peepal lamp in the evening.",
+ "when_hi": "हर अमावस्या। तर्पण सुबह; पीपल का दीपक शाम को।",
+ "samagri": [
+  {
+   "en": "Lota of water with black sesame",
+   "hi": "काले तिल मिला जल का लोटा"
+  },
+  {
+   "en": "Kusha grass (if available)",
+   "hi": "कुशा (मिले तो)"
+  },
+  {
+   "en": "Mustard-oil or ghee diya",
+   "hi": "सरसों के तेल या घी का दीया"
+  },
+  {
+   "en": "Food or grain for daan",
+   "hi": "दान के लिए भोजन या अनाज"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Tarpan",
+   "t_hi": "तर्पण",
+   "d": "After bathing, face south and offer water with black sesame from your joined palms, remembering your ancestors by name.",
+   "d_hi": "स्नान के बाद दक्षिण की ओर मुँह करके अंजलि से काले तिल मिला जल अर्पित करें और पितरों का नाम लेकर स्मरण करें।"
+  },
+  {
+   "t": "Feed and give",
+   "t_hi": "भोजन और दान",
+   "d": "Offer a portion of food to a cow, crow or dog, and give food or grain to someone in need.",
+   "d_hi": "भोजन का कुछ भाग गाय, कौवे या कुत्ते को दें और ज़रूरतमंद को भोजन या अनाज दान करें।"
+  },
+  {
+   "t": "Peepal lamp",
+   "t_hi": "पीपल दीपक",
+   "d": "In the evening, offer water at a peepal tree and light a lamp beneath it.",
+   "d_hi": "शाम को पीपल में जल चढ़ाएँ और उसके नीचे दीपक जलाएँ।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "ॐ पितृभ्यो नमः",
+   "roman": "Om pitribhyo namah",
+   "meaning": "Salutations to the ancestors.",
+   "meaning_hi": "पितरों को नमस्कार।"
+  }
+ ],
+ "aarti": [
+  "om-jai-jagdish-hare"
+ ],
+ "note": "Full shraddha and pind daan are usually done with a priest, especially on Mahalaya (Sarva Pitru) Amavasya.",
+ "note_hi": "पूर्ण श्राद्ध और पिंडदान प्रायः पुरोहित के साथ होता है, विशेषकर महालया (सर्वपितृ) अमावस्या पर।",
+ "faqs": [],
+ "published": true
+}

@@ -1,0 +1,81 @@
+{
+ "order": 120,
+ "group": "vrat",
+ "event_type": "ekadashi",
+ "title": "Ekadashi Vrat Vidhi: Fast, Puja and Parana",
+ "title_hi": "एकादशी व्रत विधि: उपवास, पूजा और पारण",
+ "short": "Ekadashi vrat",
+ "short_hi": "एकादशी व्रत",
+ "deity": "Vishnu",
+ "story": "ekadashi-origin",
+ "summary": "How to keep the Ekadashi fast twice a month: preparing on Dashami, the Vishnu puja with tulsi, what to eat and avoid, night jagran and breaking the fast on Dwadashi.",
+ "summary_hi": "महीने में दो बार एकादशी व्रत कैसे रखें: दशमी की तैयारी, तुलसी के साथ विष्णु पूजा, क्या खाएँ और क्या नहीं, रात्रि जागरण और द्वादशी पर पारण।",
+ "when": "The 11th day of each lunar fortnight, from sunrise to the next morning's parana.",
+ "when_hi": "हर पक्ष की ग्यारहवीं तिथि, सूर्योदय से अगली सुबह के पारण तक।",
+ "samagri": [
+  {
+   "en": "Vishnu or Krishna picture",
+   "hi": "विष्णु या कृष्ण का चित्र"
+  },
+  {
+   "en": "Tulsi leaves (picked the day before)",
+   "hi": "तुलसी दल (एक दिन पहले तोड़े हुए)"
+  },
+  {
+   "en": "Yellow flowers, chandan, panchamrit",
+   "hi": "पीले फूल, चंदन, पंचामृत"
+  },
+  {
+   "en": "Fruit and phalahar for the bhog",
+   "hi": "भोग के लिए फल और फलाहार"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Prepare on Dashami",
+   "t_hi": "दशमी की तैयारी",
+   "d": "Eat a light sattvic meal on Dashami evening and avoid rice from then on.",
+   "d_hi": "दशमी की शाम हल्का सात्त्विक भोजन करें और तब से चावल न खाएँ।"
+  },
+  {
+   "t": "Sankalp and puja",
+   "t_hi": "संकल्प और पूजा",
+   "d": "On Ekadashi morning take the sankalp and worship Vishnu with panchamrit, chandan, yellow flowers and tulsi.",
+   "d_hi": "एकादशी की सुबह संकल्प लें और पंचामृत, चंदन, पीले फूल और तुलसी से विष्णु पूजा करें।"
+  },
+  {
+   "t": "Fast",
+   "t_hi": "उपवास",
+   "d": "Keep the fast your health allows: waterless (nirjala), fruit and milk, or one phalahar meal. Grains, rice and pulses are avoided.",
+   "d_hi": "स्वास्थ्य के अनुसार व्रत रखें: निर्जल, फल-दूध, या एक बार फलाहार। अन्न, चावल और दालें नहीं खाते।"
+  },
+  {
+   "t": "Katha and jagran",
+   "t_hi": "कथा और जागरण",
+   "d": "Read the katha of that Ekadashi and chant Vishnu's names; many keep awake at night singing bhajans.",
+   "d_hi": "उस एकादशी की कथा पढ़ें और विष्णु नाम जपें; कई लोग रात में भजन गाते हुए जागरण करते हैं।"
+  },
+  {
+   "t": "Parana on Dwadashi",
+   "t_hi": "द्वादशी पर पारण",
+   "d": "Break the fast the next morning after sunrise, within Dwadashi, after offering food to Vishnu. Avoid the first quarter of Dwadashi (Hari Vasara).",
+   "d_hi": "अगली सुबह सूर्योदय के बाद, द्वादशी तिथि में, विष्णु को भोग लगाकर व्रत खोलें। द्वादशी का पहला चौथाई भाग (हरि वासर) छोड़ दें।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "ॐ नमो भगवते वासुदेवाय",
+   "roman": "Om namo bhagavate vasudevaya",
+   "meaning": "Salutations to Lord Vasudeva.",
+   "meaning_hi": "भगवान वासुदेव को नमस्कार।"
+  }
+ ],
+ "aarti": [
+  "om-jai-jagdish-hare",
+  "jai-lakshmi-ramana"
+ ],
+ "note": "Each Ekadashi has its own name and story; see the Ekadashi list for this year's dates.",
+ "note_hi": "हर एकादशी का अपना नाम और कथा है; इस वर्ष की तिथियाँ एकादशी सूची में देखें।",
+ "faqs": [],
+ "published": true
+}

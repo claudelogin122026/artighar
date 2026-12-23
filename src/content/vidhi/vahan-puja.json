@@ -1,0 +1,76 @@
+{
+ "order": 130,
+ "group": "occasion",
+ "title": "New Vehicle Puja (Vahan Puja) Vidhi",
+ "title_hi": "नए वाहन की पूजा विधि",
+ "short": "New vehicle puja",
+ "short_hi": "नए वाहन की पूजा",
+ "deity": "Ganesh",
+ "summary": "How to do a simple puja for a new car, scooter or bike: swastik, kalava, coconut, lemons under the wheels, and Ganesh aarti before the first drive.",
+ "summary_hi": "नई कार, स्कूटर या बाइक की सरल पूजा कैसे करें: स्वस्तिक, कलावा, नारियल, पहियों के नीचे नींबू, और पहली सवारी से पहले गणेश आरती।",
+ "when": "On the day of delivery, before the first drive, in a good muhurat if you can.",
+ "when_hi": "डिलीवरी वाले दिन, पहली सवारी से पहले, संभव हो तो शुभ मुहूर्त में।",
+ "samagri": [
+  {
+   "en": "Roli or kumkum, haldi, akshat",
+   "hi": "रोली या कुमकुम, हल्दी, अक्षत"
+  },
+  {
+   "en": "Kalava (mauli), flower garland",
+   "hi": "कलावा (मौली), फूलों की माला"
+  },
+  {
+   "en": "Coconut",
+   "hi": "नारियल"
+  },
+  {
+   "en": "Four lemons (for four wheels)",
+   "hi": "चार नींबू (चार पहियों के लिए)"
+  },
+  {
+   "en": "Diya, incense, sweets",
+   "hi": "दीया, धूप, मिठाई"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Clean and place",
+   "t_hi": "सफ़ाई",
+   "d": "Wipe the vehicle and park it facing east or north if possible.",
+   "d_hi": "वाहन पोंछकर, संभव हो तो पूर्व या उत्तर की ओर खड़ा करें।"
+  },
+  {
+   "t": "Swastik and kalava",
+   "t_hi": "स्वस्तिक और कलावा",
+   "d": "Draw a swastik with roli on the bonnet or front, tie kalava on the steering or handle, and put the garland on.",
+   "d_hi": "बोनट या आगे रोली से स्वस्तिक बनाएँ, स्टीयरिंग या हैंडल पर कलावा बाँधें और माला पहनाएँ।"
+  },
+  {
+   "t": "Ganesh puja and aarti",
+   "t_hi": "गणेश पूजा और आरती",
+   "d": "Offer flowers, akshat and sweets to Ganesh, wave the diya before the vehicle and sing his aarti.",
+   "d_hi": "गणेश जी को फूल, अक्षत और मिठाई अर्पित करें, वाहन के सामने दीया घुमाकर आरती गाएँ।"
+  },
+  {
+   "t": "Coconut and lemons",
+   "t_hi": "नारियल और नींबू",
+   "d": "Break the coconut, sprinkle its water, place a lemon under each wheel and drive slowly over them for the first move.",
+   "d_hi": "नारियल फोड़कर उसका जल छिड़कें, हर पहिये के नीचे नींबू रखें और पहली बार धीरे से उन पर से चलाएँ।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+   "roman": "Vakratunda mahakaya suryakoti samaprabha, nirvighnam kuru me deva sarva-karyeshu sarvada.",
+   "meaning": "O Lord with the curved trunk and mighty body, bright as a million suns, remove all obstacles from every task I begin.",
+   "meaning_hi": "हे वक्रतुण्ड, विशाल शरीर वाले, करोड़ों सूर्यों के समान तेजस्वी देव, मेरे सभी कार्य सदा बिना विघ्न के पूरे करें।"
+  }
+ ],
+ "aarti": [
+  "jai-ganesh-deva"
+ ],
+ "note": "Many people prefer to have the vehicle blessed at a temple; the same steps are done by the temple priest.",
+ "note_hi": "कई लोग वाहन की पूजा मंदिर में करवाना पसंद करते हैं; वहाँ पुरोहित यही विधि करते हैं।",
+ "faqs": [],
+ "published": true
+}

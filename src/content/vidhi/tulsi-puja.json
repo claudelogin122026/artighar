@@ -1,0 +1,73 @@
+{
+ "order": 101,
+ "group": "daily",
+ "title": "Tulsi Puja Vidhi: Daily Morning and Evening Worship",
+ "title_hi": "तुलसी पूजा विधि: रोज़ सुबह-शाम की पूजा",
+ "short": "Tulsi puja",
+ "short_hi": "तुलसी पूजा",
+ "deity": "Vishnu",
+ "summary": "How to worship the tulsi plant every day: water in the morning, a lamp at dusk, parikrama and the tulsi mantra, and the days when leaves are not plucked.",
+ "summary_hi": "रोज़ तुलसी की पूजा कैसे करें: सुबह जल, संध्या को दीपक, परिक्रमा और तुलसी मंत्र, और किन दिनों पत्ते नहीं तोड़ते।",
+ "when": "Every morning after bathing, and at dusk with a lamp.",
+ "when_hi": "रोज़ सुबह स्नान के बाद, और संध्या को दीपक के साथ।",
+ "samagri": [
+  {
+   "en": "Lota of water",
+   "hi": "जल का लोटा"
+  },
+  {
+   "en": "Ghee or oil diya",
+   "hi": "घी या तेल का दीया"
+  },
+  {
+   "en": "Roli or haldi, akshat",
+   "hi": "रोली या हल्दी, अक्षत"
+  },
+  {
+   "en": "A flower or incense stick",
+   "hi": "फूल या अगरबत्ती"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Offer water",
+   "t_hi": "जल अर्पण",
+   "d": "In the morning, pour water at the root of the tulsi plant while chanting the tulsi mantra.",
+   "d_hi": "सुबह तुलसी मंत्र बोलते हुए तुलसी की जड़ में जल चढ़ाएँ।"
+  },
+  {
+   "t": "Tilak and flower",
+   "t_hi": "तिलक और पुष्प",
+   "d": "Apply a little roli or haldi to the pot, offer akshat and a flower.",
+   "d_hi": "गमले पर थोड़ी रोली या हल्दी लगाएँ, अक्षत और फूल चढ़ाएँ।"
+  },
+  {
+   "t": "Parikrama",
+   "t_hi": "परिक्रमा",
+   "d": "Walk around the plant three or seven times with folded hands; if there is no space, turn around in place.",
+   "d_hi": "हाथ जोड़कर तीन या सात परिक्रमा करें; जगह न हो तो अपने स्थान पर ही घूम जाएँ।"
+  },
+  {
+   "t": "Evening lamp",
+   "t_hi": "संध्या दीप",
+   "d": "At dusk, light a diya beside the tulsi. Water is not offered in the evening.",
+   "d_hi": "संध्या को तुलसी के पास दीया जलाएँ। शाम को जल नहीं चढ़ाते।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "महाप्रसाद जननी सर्व सौभाग्यवर्धिनी।\nआधि व्याधि हरा नित्यं तुलसी त्वं नमोऽस्तु ते॥",
+   "roman": "Mahaprasada janani sarva saubhagya-vardhini, adhi vyadhi hara nityam tulasi tvam namostu te.",
+   "meaning": "O Tulsi, mother of the great prasad, who increases all good fortune and always removes worry and illness, salutations to you.",
+   "meaning_hi": "हे तुलसी, महाप्रसाद की जननी, सब सौभाग्य बढ़ाने वाली, मन और तन के कष्ट सदा हरने वाली, तुम्हें नमस्कार।"
+  }
+ ],
+ "aarti": [
+  "tulsi-maharani-namo-namo",
+  "tulasi-arati-bengali"
+ ],
+ "note": "By custom, tulsi leaves are not plucked on Ekadashi, Sunday, Amavasya, Dwadashi or after sunset. Leaves for Vishnu's bhog can be picked the day before.",
+ "note_hi": "परंपरा से एकादशी, रविवार, अमावस्या, द्वादशी और सूर्यास्त के बाद तुलसी के पत्ते नहीं तोड़े जाते। विष्णु भोग के पत्ते एक दिन पहले तोड़ सकते हैं।",
+ "faqs": [],
+ "published": true
+}

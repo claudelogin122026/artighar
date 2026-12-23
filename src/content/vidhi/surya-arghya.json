@@ -1,0 +1,74 @@
+{
+ "order": 102,
+ "group": "daily",
+ "title": "Surya Arghya Vidhi: How to Offer Water to the Sun",
+ "title_hi": "सूर्य अर्घ्य विधि: सूर्यदेव को जल कैसे चढ़ाएँ",
+ "short": "Surya arghya",
+ "short_hi": "सूर्य अर्घ्य",
+ "deity": "Surya",
+ "summary": "How to offer arghya to the rising sun each morning: a copper lota with water, roli and red flowers, the posture, and the mantra.",
+ "summary_hi": "रोज़ सुबह उगते सूर्य को अर्घ्य कैसे दें: तांबे के लोटे में जल, रोली और लाल फूल, खड़े होने का तरीका और मंत्र।",
+ "when": "Every morning, within about an hour of sunrise. Sunday is the Sun's own day.",
+ "when_hi": "रोज़ सुबह, सूर्योदय के लगभग एक घंटे के भीतर। रविवार सूर्यदेव का दिन है।",
+ "samagri": [
+  {
+   "en": "Copper lota",
+   "hi": "तांबे का लोटा"
+  },
+  {
+   "en": "Clean water, a pinch of roli or red sandal",
+   "hi": "साफ़ जल, चुटकी भर रोली या लाल चंदन"
+  },
+  {
+   "en": "A few grains of rice, a red flower, optional jaggery",
+   "hi": "कुछ चावल, लाल फूल, चाहें तो गुड़"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Prepare the lota",
+   "t_hi": "लोटा तैयार करना",
+   "d": "After bathing, fill the copper lota with water and add roli, rice and a red flower.",
+   "d_hi": "स्नान के बाद तांबे के लोटे में जल भरकर रोली, चावल और लाल फूल डालें।"
+  },
+  {
+   "t": "Face the sun",
+   "t_hi": "सूर्य की ओर मुख",
+   "d": "Stand facing east, holding the lota with both hands at chest height or above your head.",
+   "d_hi": "पूर्व की ओर मुँह करके खड़े हों और लोटा दोनों हाथों से छाती या सिर की ऊँचाई पर पकड़ें।"
+  },
+  {
+   "t": "Pour slowly",
+   "t_hi": "धीरे जल चढ़ाना",
+   "d": "Pour the water in a thin stream while chanting, looking at the sun through the falling water, not directly at it.",
+   "d_hi": "मंत्र बोलते हुए पतली धार में जल चढ़ाएँ और सूर्य को सीधे नहीं, गिरती धार के बीच से देखें।"
+  },
+  {
+   "t": "Bow and turn",
+   "t_hi": "प्रणाम और परिक्रमा",
+   "d": "Touch the wet ground and then your forehead, and turn around once in place.",
+   "d_hi": "भीगी भूमि को छूकर माथे से लगाएँ और अपने स्थान पर एक बार घूम जाएँ।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "ॐ घृणि सूर्याय नमः",
+   "roman": "Om ghrini suryaya namah",
+   "meaning": "Salutations to the radiant Sun.",
+   "meaning_hi": "प्रकाशमान सूर्यदेव को नमस्कार।"
+  },
+  {
+   "dev": "ॐ सूर्याय नमः। ॐ भास्कराय नमः। ॐ आदित्याय नमः॥",
+   "roman": "Om suryaya namah, om bhaskaraya namah, om adityaya namah.",
+   "meaning": "Salutations to the Sun by three of his names.",
+   "meaning_hi": "सूर्यदेव के तीन नामों से नमस्कार।"
+  }
+ ],
+ "aarti": [
+  "om-jai-kashyap-nandan"
+ ],
+ "note": "Let the water fall into a plant pot or on soil rather than a drain, so that it is not stepped on.",
+ "note_hi": "जल नाली के बजाय गमले या मिट्टी में गिरने दें, ताकि उस पर पैर न पड़े।",
+ "faqs": [],
+ "published": true
+}

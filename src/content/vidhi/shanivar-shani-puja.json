@@ -1,0 +1,66 @@
+{
+ "order": 114,
+ "group": "weekly",
+ "title": "Saturday (Shanivar) Shani Puja Vidhi",
+ "title_hi": "शनिवार शनि पूजा विधि",
+ "short": "Saturday Shani puja",
+ "short_hi": "शनिवार शनि पूजा",
+ "deity": "Shani",
+ "summary": "How Shani Dev is worshipped on Saturday: a mustard-oil lamp under a peepal tree, oil and black sesame offering, and giving to those in need.",
+ "summary_hi": "शनिवार को शनिदेव की पूजा कैसे करें: पीपल के नीचे सरसों के तेल का दीपक, तेल और काले तिल का अर्पण, और ज़रूरतमंदों को दान।",
+ "when": "Every Saturday, usually in the evening.",
+ "when_hi": "हर शनिवार, प्रायः शाम को।",
+ "samagri": [
+  {
+   "en": "Mustard oil and a clay diya",
+   "hi": "सरसों का तेल और मिट्टी का दीया"
+  },
+  {
+   "en": "Black sesame (til), black urad",
+   "hi": "काले तिल, काली उड़द"
+  },
+  {
+   "en": "Blue or black flowers if available",
+   "hi": "मिलें तो नीले या काले फूल"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Peepal lamp",
+   "t_hi": "पीपल का दीपक",
+   "d": "In the evening, light a mustard-oil diya under a peepal tree and offer water at its root.",
+   "d_hi": "शाम को पीपल के नीचे सरसों के तेल का दीया जलाएँ और जड़ में जल चढ़ाएँ।"
+  },
+  {
+   "t": "Shani offering",
+   "t_hi": "शनिदेव को अर्पण",
+   "d": "At a Shani temple, offer mustard oil, black sesame and flowers to Shani Dev.",
+   "d_hi": "शनि मंदिर में शनिदेव को सरसों का तेल, काले तिल और फूल चढ़ाएँ।"
+  },
+  {
+   "t": "Chant",
+   "t_hi": "जप",
+   "d": "Chant the Shani mantra, and many also read the Hanuman Chalisa, as Hanuman is said to protect from Shani's troubles.",
+   "d_hi": "शनि मंत्र जपें; कई लोग हनुमान चालीसा भी पढ़ते हैं, क्योंकि मान्यता है कि हनुमान जी शनि पीड़ा से रक्षा करते हैं।"
+  },
+  {
+   "t": "Daan",
+   "t_hi": "दान",
+   "d": "Give food, oil, black clothes or footwear to someone in need.",
+   "d_hi": "ज़रूरतमंद को भोजन, तेल, काले वस्त्र या जूते-चप्पल दान करें।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "ॐ शं शनैश्चराय नमः",
+   "roman": "Om sham shanaishcharaya namah",
+   "meaning": "Salutations to Shani, the slow-moving one.",
+   "meaning_hi": "धीरे चलने वाले शनिदेव को नमस्कार।"
+  }
+ ],
+ "aarti": [
+  "jai-jai-shri-shanidev"
+ ],
+ "faqs": [],
+ "published": true
+}

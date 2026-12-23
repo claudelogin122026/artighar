@@ -15,7 +15,7 @@ export const GET = async () => {
     ...lyrics.map((l) => ({ k: 'Aarti', n: l.data.title, h: l.data.title_hi ?? '', x: `${l.data.deity ?? ''} ${l.data.language ?? ''}`, u: `/aarti-lyrics/${l.id}/` })),
     ...stories.map((s) => ({ k: 'Story', n: s.data.title, h: s.data.title_hi ?? '', x: '', u: `/stories/${s.id}/` })),
     ...fest.map((e) => ({ k: 'Festival', n: e.name, h: e.hi, x: e.date.slice(0, 4), u: `/calendar/${e.slug}/` })),
-    ...vidhi.map((v) => ({ k: 'Puja vidhi', n: v.data.short + ' puja vidhi', h: v.data.short_hi + ' पूजा विधि', x: v.data.deity, u: `/puja-vidhi/${v.id}/` })),
+    ...vidhi.map((v) => ({ k: 'Puja vidhi', n: v.data.short + (/puja|vrat/i.test(v.data.short) ? ' vidhi' : ' puja vidhi'), h: v.data.short_hi + (/पूजा|व्रत/.test(v.data.short_hi) ? ' विधि' : ' पूजा विधि'), x: v.data.deity, u: `/puja-vidhi/${v.id}/` })),
     ...yatras.map((y) => ({ k: 'Yatra', n: y.h1, h: y.h1_hi, x: '', u: `/yatra/${y.slug}/` })),
   ];
   return new Response(JSON.stringify(items), { headers: { 'Content-Type': 'application/json' } });

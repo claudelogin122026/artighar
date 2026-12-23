@@ -1,0 +1,71 @@
+{
+ "order": 123,
+ "group": "vrat",
+ "title": "Sankashti Chaturthi Vrat Vidhi",
+ "title_hi": "संकष्टी चतुर्थी व्रत विधि",
+ "short": "Sankashti Chaturthi",
+ "short_hi": "संकष्टी चतुर्थी",
+ "deity": "Ganesh",
+ "summary": "How to keep the monthly Sankashti fast for Ganesh: the day fast, evening Ganesh puja with durva and modak, and breaking the fast after offering arghya to the moon.",
+ "summary_hi": "गणेश जी का मासिक संकष्टी व्रत कैसे रखें: दिन का उपवास, शाम को दूर्वा और मोदक से गणेश पूजा, और चंद्रमा को अर्घ्य देकर व्रत खोलना।",
+ "when": "Krishna Chaturthi every month (the fourth day after Purnima). It ends at moonrise. When it falls on a Tuesday it is Angarki Sankashti.",
+ "when_hi": "हर महीने कृष्ण चतुर्थी (पूर्णिमा के बाद चौथा दिन)। चंद्रोदय पर पूरा होता है। मंगलवार को पड़े तो अंगारकी संकष्टी।",
+ "samagri": [
+  {
+   "en": "Ganesh idol or picture",
+   "hi": "गणेश जी की प्रतिमा या चित्र"
+  },
+  {
+   "en": "21 durva, red flowers, sindoor",
+   "hi": "21 दूर्वा, लाल फूल, सिंदूर"
+  },
+  {
+   "en": "Modak or til-gud laddoo",
+   "hi": "मोदक या तिल-गुड़ के लड्डू"
+  },
+  {
+   "en": "Water lota for the moon arghya",
+   "hi": "चंद्र अर्घ्य के लिए जल का लोटा"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Fast",
+   "t_hi": "उपवास",
+   "d": "Take the sankalp in the morning and fast until moonrise; fruit, milk and sabudana are taken by many.",
+   "d_hi": "सुबह संकल्प लेकर चंद्रोदय तक उपवास रखें; कई लोग फल, दूध और साबूदाना लेते हैं।"
+  },
+  {
+   "t": "Evening Ganesh puja",
+   "t_hi": "शाम की गणेश पूजा",
+   "d": "Offer sindoor, red flowers, 21 durva and modak to Ganesh and read the Sankashti katha.",
+   "d_hi": "गणेश जी को सिंदूर, लाल फूल, 21 दूर्वा और मोदक अर्पित करें और संकष्टी कथा पढ़ें।"
+  },
+  {
+   "t": "Moon arghya",
+   "t_hi": "चंद्र अर्घ्य",
+   "d": "When the moon rises, offer water with a little milk and akshat to the moon.",
+   "d_hi": "चंद्रमा उदय होने पर थोड़े दूध और अक्षत मिले जल से अर्घ्य दें।"
+  },
+  {
+   "t": "Break the fast",
+   "t_hi": "व्रत खोलना",
+   "d": "Do the Ganesh aarti and break the fast with the prasad.",
+   "d_hi": "गणेश आरती करें और प्रसाद से व्रत खोलें।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+   "roman": "Vakratunda mahakaya suryakoti samaprabha, nirvighnam kuru me deva sarva-karyeshu sarvada.",
+   "meaning": "O Lord with the curved trunk and mighty body, bright as a million suns, remove all obstacles from every task I begin.",
+   "meaning_hi": "हे वक्रतुण्ड, विशाल शरीर वाले, करोड़ों सूर्यों के समान तेजस्वी देव, मेरे सभी कार्य सदा बिना विघ्न के पूरे करें।"
+  }
+ ],
+ "aarti": [
+  "sukhakarta-dukhaharta",
+  "jai-ganesh-deva"
+ ],
+ "faqs": [],
+ "published": true
+}

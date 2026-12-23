@@ -1,0 +1,68 @@
+{
+ "order": 122,
+ "group": "vrat",
+ "event_match": "Masik Shivaratri",
+ "title": "Masik Shivratri Vidhi: Monthly Night Worship of Shiva",
+ "title_hi": "मासिक शिवरात्रि पूजा विधि",
+ "short": "Masik Shivratri",
+ "short_hi": "मासिक शिवरात्रि",
+ "deity": "Shiva",
+ "summary": "The monthly Shivratri on Krishna Chaturdashi: a day fast, night abhishek and chanting, a smaller form of the Maha Shivratri worship.",
+ "summary_hi": "हर महीने कृष्ण चतुर्दशी की शिवरात्रि: दिन का उपवास, रात में अभिषेक और जप, महाशिवरात्रि पूजा का छोटा रूप।",
+ "when": "Krishna Chaturdashi every month; the main puja is at night.",
+ "when_hi": "हर महीने की कृष्ण चतुर्दशी; मुख्य पूजा रात में।",
+ "samagri": [
+  {
+   "en": "Water and milk for abhishek",
+   "hi": "अभिषेक के लिए जल और दूध"
+  },
+  {
+   "en": "Bilva leaves, white flowers",
+   "hi": "बिल्व पत्र, सफ़ेद फूल"
+  },
+  {
+   "en": "Diya, incense, rudraksha mala",
+   "hi": "दीया, धूप, रुद्राक्ष माला"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Sankalp",
+   "t_hi": "संकल्प",
+   "d": "Take the vow in the morning and keep a fruit fast.",
+   "d_hi": "सुबह संकल्प लेकर फलाहार व्रत रखें।"
+  },
+  {
+   "t": "Night abhishek",
+   "t_hi": "रात्रि अभिषेक",
+   "d": "At night, bathe the Shivling with water and milk and offer bilva and flowers.",
+   "d_hi": "रात में शिवलिंग का जल और दूध से अभिषेक कर बिल्व पत्र और फूल चढ़ाएँ।"
+  },
+  {
+   "t": "Chant",
+   "t_hi": "जप",
+   "d": "Chant Om Namah Shivaya on a rudraksha mala, 108 times or more.",
+   "d_hi": "रुद्राक्ष माला पर \"ॐ नमः शिवाय\" 108 बार या अधिक जपें।"
+  },
+  {
+   "t": "Parana",
+   "t_hi": "पारण",
+   "d": "Break the fast the next morning after puja.",
+   "d_hi": "अगली सुबह पूजा के बाद व्रत खोलें।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "ॐ नमः शिवाय",
+   "roman": "Om namah shivaya",
+   "meaning": "Salutations to Shiva.",
+   "meaning_hi": "शिव को नमस्कार।"
+  }
+ ],
+ "aarti": [
+  "om-jai-shiv-omkara",
+  "lingashtakam"
+ ],
+ "faqs": [],
+ "published": true
+}

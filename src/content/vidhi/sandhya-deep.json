@@ -1,0 +1,67 @@
+{
+ "order": 103,
+ "group": "daily",
+ "title": "Sandhya Deep: The Evening Lamp at Home",
+ "title_hi": "संध्या दीप: घर में शाम का दीपक",
+ "short": "Evening lamp (sandhya deep)",
+ "short_hi": "संध्या दीप",
+ "deity": "All",
+ "summary": "The short evening ritual many homes keep: lighting a lamp at dusk at the altar and the door, the Shubham Karoti prayer, and a moment of quiet.",
+ "summary_hi": "कई घरों की संध्या की छोटी परंपरा: शाम को मंदिर और द्वार पर दीपक जलाना, \"शुभं करोति\" प्रार्थना और कुछ पल का ध्यान।",
+ "when": "Every evening at dusk (godhuli bela), around sunset.",
+ "when_hi": "रोज़ संध्या को गोधूलि बेला में, सूर्यास्त के आसपास।",
+ "samagri": [
+  {
+   "en": "Diya with ghee or sesame oil",
+   "hi": "घी या तिल के तेल का दीया"
+  },
+  {
+   "en": "Incense stick",
+   "hi": "अगरबत्ती"
+  },
+  {
+   "en": "Bell (optional)",
+   "hi": "घंटी (वैकल्पिक)"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Freshen up",
+   "t_hi": "हाथ-मुँह धोना",
+   "d": "Wash your hands and face and sit before the home altar.",
+   "d_hi": "हाथ-मुँह धोकर घर के मंदिर के सामने बैठें।"
+  },
+  {
+   "t": "Light the lamp",
+   "t_hi": "दीपक जलाना",
+   "d": "Light the diya and incense. Many also place a lamp at the main door and by the tulsi.",
+   "d_hi": "दीया और अगरबत्ती जलाएँ। कई लोग मुख्य द्वार और तुलसी के पास भी दीया रखते हैं।"
+  },
+  {
+   "t": "Say the prayer",
+   "t_hi": "प्रार्थना",
+   "d": "Recite Shubham Karoti, then the deity's name or a short aarti.",
+   "d_hi": "\"शुभं करोति\" पढ़ें, फिर इष्ट का नाम या छोटी आरती।"
+  },
+  {
+   "t": "Sit quietly",
+   "t_hi": "शांत बैठना",
+   "d": "Sit for a minute or two; in many homes the family gathers and children say their evening prayer.",
+   "d_hi": "एक-दो मिनट शांत बैठें; कई घरों में परिवार इकट्ठा होता है और बच्चे संध्या प्रार्थना करते हैं।"
+  }
+ ],
+ "mantras": [
+  {
+   "dev": "शुभं करोति कल्याणम् आरोग्यं धनसम्पदा।\nशत्रुबुद्धिविनाशाय दीपज्योतिर्नमोऽस्तु ते॥",
+   "roman": "Shubham karoti kalyanam arogyam dhana-sampada, shatru-buddhi vinashaya deepa-jyotir namostu te.",
+   "meaning": "Salutations to the lamp's light, which brings auspiciousness, wellbeing, health and wealth, and destroys hostile thoughts.",
+   "meaning_hi": "शुभ, कल्याण, आरोग्य और धन-संपदा देने वाली, शत्रु-बुद्धि का नाश करने वाली दीप ज्योति को नमस्कार।"
+  }
+ ],
+ "aarti": [
+  "om-jai-jagdish-hare",
+  "karpur-gauram"
+ ],
+ "faqs": [],
+ "published": true
+}

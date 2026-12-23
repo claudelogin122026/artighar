@@ -11,7 +11,9 @@ const temples = (await publishedTemples()).filter((t) => t.data.name_hi && t.dat
 const featured = temples.filter((t) => t.data.featured).concat(temples.filter((t) => !t.data.featured)).slice(0, 8);
 const stories = (await getCollection('stories', ({ data }) => data.published && !!data.body_hi)).sort((a, b) => b.data.versions.length - a.data.versions.length).slice(0, 6);
 const lyrics = (await getCollection('lyrics', ({ data }) => data.published && data.language === 'Hindi')).slice(0, 8);
-const vidhiList = (await allVidhi()).map((v) => ({ v, next: vidhiDates(v.data).find((x) => x.type !== 'purnima') })).sort((a, b) => (a.next?.date ?? '9999').localeCompare(b.next?.date ?? '9999')).slice(0, 8);
+const allV = await allVidhi();
+const smallV = allV.filter((v) => v.data.group !== 'festival');
+const vidhiList = allV.filter((v) => v.data.group === 'festival').map((v) => ({ v, next: vidhiDates(v.data).find((x) => x.type !== 'purnima') })).sort((a, b) => (a.next?.date ?? '9999').localeCompare(b.next?.date ?? '9999')).slice(0, 8);
 const ld = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'आरती घर', alternateName: 'ArtiGhar', url: new URL('/hi/', Astro.site).href, inLanguage: 'hi' };
 ---
 <Base lang="hi" alt={{ en: '/' }} title="मंदिरों के लाइव दर्शन, आरती और कथाएँ" description="भारत के प्रसिद्ध मंदिरों के लाइव दर्शन और आरती, आरती का समय, आरती लिरिक्स हिंदी में, पौराणिक कथाएँ, व्रत कथा और आज का पंचांग।">
@@ -41,5 +43,6 @@ const ld = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'आर
   <section class="wrap section" lang="hi" style="padding-top:0">
     <div class="mini-head" style="margin-bottom:16px"><h2 style="font-size:28px;font-family:var(--font-hi);font-weight:500">आने वाले त्योहारों की पूजा विधि</h2><a href="/hi/puja-vidhi/">सभी पूजा विधि →</a></div>
     <div class="grid grid-4">{vidhiList.map(({ v, next }) => <a href={`/hi/puja-vidhi/${v.id}/`} class="card" style="padding:18px;color:var(--text);display:flex;flex-direction:column;gap:4px">{next && <span class="small" style="align-self:flex-start;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--glow);color:#571908">{shortDateHi(next.date)}</span>}<span style="font-size:20px;font-family:var(--font-hi)">{v.data.short_hi}</span><span class="small muted">पूजा सामग्री, विधि, मंत्र और आरती</span></a>)}</div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;align-items:center"><span class="small muted" style="font-weight:600">रोज़, वार और व्रत की पूजा:</span>{smallV.map((v) => <a class="chip" href={`/hi/puja-vidhi/${v.id}/`}>{v.data.short_hi}</a>)}</div>
   </section>
 </Base>
