@@ -1,0 +1,5 @@
+# ads.txt for artighar.com
+# Managed by Nexbid.uk
+MANAGERDOMAIN=nexbid.uk
+nexbid.uk, 2612012, DIRECT
+google.com, pub-3308584397931828, DIRECT, f08c47fec0942fa0
