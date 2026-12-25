@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Krishna Janmashtami", "Braj parikrama (Bhadrapada)"]
 opening_hours: "Open only for the fixed darshan (jhanki) times through the day."
 how_to_reach: "Kaman is about 60 km from Mathura and 35 km from Deeg; the nearest railway stations are Mathura and Bharatpur."
+cover: "https://upload.wikimedia.org/wikipedia/commons/9/98/VimalKund.jpg"
+cover_credit: "Photo: Krishna Kant Gupta, CC BY-SA 3.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:VimalKund.jpg"
 about_hi: "पूर्वी राजस्थान के ब्रज क्षेत्र में कामां 84 कोस ब्रज परिक्रमा का हिस्सा है, जहाँ पुष्टिमार्ग के दो मंदिर हैं: गोकुलचंद्रमा जी और मदन मोहन जी। प्राचीन काम्यवन ब्रज के बारह वनों में से एक है।"
 legend: "Kamyavan is described as a forest of Krishna's pastimes. The Pushtimarg images were brought here in the 17th century, when the deities of Braj were moved to safer places."
 legend_hi: "काम्यवन श्रीकृष्ण की लीलाओं का वन माना जाता है। सत्रहवीं सदी में जब ब्रज के स्वरूप सुरक्षित स्थानों पर ले जाए गए, तब ये पुष्टिमार्गीय स्वरूप यहाँ आए।"

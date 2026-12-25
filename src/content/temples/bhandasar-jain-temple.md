@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Mahavir Jayanti", "Paryushan"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "The temple is in old Bikaner, about 5 km from Bikaner Junction railway station."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Bhandasar_Jain_Temple-1.jpg/960px-Bhandasar_Jain_Temple-1.jpg"
+cover_credit: "Photo: Himanshu Yogi, CC BY-SA 3.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Bhandasar_Jain_Temple-1.jpg"
 about_hi: "पुराने बीकानेर में भांडाशाह जैन मंदिर पाँचवें तीर्थंकर सुमतिनाथ का तीन मंज़िला मंदिर है, जिसे पंद्रहवीं-सोलहवीं सदी में सेठ भांडाशाह ओसवाल ने बनवाया। इसका भीतरी भाग रंगीन चित्रों और सोने के काम से सजा है।"
 legend: "A popular story says that ghee was used in place of water in the mortar of the foundation, and that on hot days ghee still seeps from the floor."
 legend_hi: "लोकप्रिय कथा है कि नींव के गारे में पानी की जगह घी मिलाया गया था, और गर्मी के दिनों में आज भी फ़र्श से घी रिसता है।"

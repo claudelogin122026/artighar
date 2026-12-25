@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Meera Jayanti (Sharad Purnima)", "Krishna Janmashtami"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "The temple is inside Chittorgarh Fort, about 6 km from Chittorgarh railway station; the nearest airport is Udaipur."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Meera_Temple_in_Chittorgarh_fort.jpg/960px-Meera_Temple_in_Chittorgarh_fort.jpg"
+cover_credit: "Photo: Sangita Pujara, CC BY-SA 3.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Meera_Temple_in_Chittorgarh_fort.jpg"
 about_hi: "चित्तौड़गढ़ किले में कुंभ श्याम मंदिर के पास मीरा बाई का मंदिर है, जो सोलहवीं सदी की कृष्ण भक्त कवयित्री से जुड़ा है। मीरा का विवाह मेवाड़ राजपरिवार में हुआ, पर उन्होंने श्रीकृष्ण को ही अपना पति माना। उनके भजन आज भी पूरे भारत में गाए जाते हैं।"
 legend: "Meera Bai was born in the Rathore family of Merta and married Bhoj Raj, son of Rana Sanga. Tradition tells how she survived attempts on her life, the poison sent to her turning to nectar, and how she left the palace to live among sadhus, finally merging with Krishna at Dwarka."
 legend_hi: "मीरा बाई का जन्म मेड़ता के राठौड़ परिवार में हुआ और विवाह राणा सांगा के पुत्र भोजराज से। कथा है कि उन्हें भेजा गया विष अमृत बन गया, और वे महल छोड़कर साधुओं के बीच रहीं, अंत में द्वारका में श्रीकृष्ण में लीन हो गईं।"

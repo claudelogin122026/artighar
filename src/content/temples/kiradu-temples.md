@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Maha Shivaratri"]
 opening_hours: "Open from sunrise to sunset as a heritage site."
 how_to_reach: "Kiradu is about 35 km north-west of Barmer, near Hathma village; Barmer has the nearest railway station."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Kiradu_ke_Mandir_-_Barmer_-_Rajasthan_-_011.jpg/960px-Kiradu_ke_Mandir_-_Barmer_-_Rajasthan_-_011.jpg"
+cover_credit: "Photo: Akshita raina, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Kiradu_ke_Mandir_-_Barmer_-_Rajasthan_-_011.jpg"
 about_hi: "बाड़मेर के पास किराडू में ग्यारहवीं-बारहवीं सदी के सोलंकी (मारु-गुर्जर) शैली के पत्थर के मंदिर हैं, जिनमें सबसे सुंदर भगवान शिव का सोमेश्वर मंदिर है। आज ये संरक्षित धरोहर स्थल हैं और अधिकांश खंडहर अवस्था में हैं।"
 legend: "The temples were built when Kiradu (Kiratakupa) was a flourishing town under local rulers allied with the Solankis of Gujarat. Local legend tells of a curse that turned the town's people to stone and keeps visitors from staying after dark."
 legend_hi: "ये मंदिर तब बने जब किराडू (किरातकूप) गुजरात के सोलंकियों से जुड़े स्थानीय शासकों के अधीन समृद्ध नगर था। स्थानीय किंवदंती एक श्राप की बात कहती है जिससे नगर के लोग पत्थर बन गए, और लोग अँधेरा होने के बाद यहाँ नहीं रुकते।"

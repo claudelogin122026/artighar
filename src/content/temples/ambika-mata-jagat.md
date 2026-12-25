@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Navratri"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Jagat is about 55 km south-east of Udaipur."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Jagat_22-73.jpg/960px-Jagat_22-73.jpg"
+cover_credit: "Photo: Michael Gunther, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Jagat_22-73.jpg"
 about_hi: "उदयपुर के दक्षिण-पूर्व में जगत गाँव का अंबिका माता मंदिर दसवीं सदी का है और अपनी सुंदर मूर्तिकला के लिए प्रसिद्ध है। इसे \"मेवाड़ का खजुराहो\" कहा जाता है। मंदिर में आज भी माँ अंबिका (दुर्गा) की पूजा होती है।"
 legend: "Ambika, \"the mother\", is a name of the Great Goddess. The temple was built in the early medieval period, when Mewar was a centre of temple building, and has survived with much of its carving intact."
 legend_hi: "अंबिका, यानी \"माँ\", महादेवी का नाम है। यह मंदिर प्रारंभिक मध्यकाल में बना जब मेवाड़ मंदिर निर्माण का केंद्र था।"

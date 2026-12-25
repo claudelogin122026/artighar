@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Mahavir Jayanti fair and rath yatra"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Shri Mahavir Ji has its own railway station on the Delhi–Mumbai line; it is about 30 km from Hindaun City."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Shri_Mahavirji_-_Main_Temple.jpg/960px-Shri_Mahavirji_-_Main_Temple.jpg"
+cover_credit: "Photo: Pratyk321, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Shri_Mahavirji_-_Main_Temple.jpg"
 about_hi: "करौली ज़िले में श्री महावीर जी उत्तर भारत का प्रमुख जैन तीर्थ है, जहाँ चौबीसवें तीर्थंकर भगवान महावीर का मंदिर है। सभी समुदायों के लोग दर्शन करने आते हैं। महावीर जयंती पर लगने वाला मेला गंभीर नदी तक रथ यात्रा के साथ पूरा होता है।"
 legend: "A cowherd noticed that his cow emptied her milk at the same spot each day. Digging there, he found the image of Mahavir, and a temple was built for it. The cowherd's family still has a role in the rath yatra."
 legend_hi: "एक ग्वाले ने देखा कि उसकी गाय रोज़ एक ही स्थान पर दूध गिरा देती है। वहाँ खुदाई करने पर महावीर की प्रतिमा मिली और मंदिर बना। रथ यात्रा में आज भी उस ग्वाले के वंशजों की भूमिका रहती है।"

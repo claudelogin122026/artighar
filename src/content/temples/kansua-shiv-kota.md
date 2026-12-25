@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Maha Shivaratri", "Shravan Somvar"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Kansua is about 6 km from central Kota. Kota has a major railway junction; the nearest airport with regular flights is Jaipur (Kota airport has limited service)."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Shiv_temple_kansua%2C_kota.jpg/960px-Shiv_temple_kansua%2C_kota.jpg"
+cover_credit: "Photo: Ritukejai, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Shiv_temple_kansua%2C_kota.jpg"
 about_hi: "कोटा के बाहरी भाग में कंसुआ शिव मंदिर हाड़ौती क्षेत्र के सबसे पुराने मंदिरों में से एक है, जहाँ आठवीं सदी का शिलालेख है। यहाँ के शिवलिंग की आज भी पूजा होती है।"
 legend: "Tradition holds that the sage Kanva, foster-father of Shakuntala, had his ashram here, and the place is named Kansua after him."
 legend_hi: "मान्यता है कि शकुंतला के पालक पिता कण्व ऋषि का आश्रम यहाँ था और उन्हीं के नाम पर इसका नाम कंसुआ पड़ा।"
