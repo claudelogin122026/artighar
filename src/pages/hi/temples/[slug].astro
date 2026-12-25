@@ -22,11 +22,21 @@ const rows = [...d.aartis].sort((a, b) => a.time.localeCompare(b.time));
 const story = d.story ? await getEntry('stories', d.story) : undefined;
 const stories = (await getCollection('stories', ({ data }) => data.published && !!data.body_hi)).filter((x) => x.data.temple === t.id || x.id === d.story || x.data.deity === d.deity)
   .sort((a, b) => (b.data.temple === t.id || b.id === d.story ? 1 : 0) - (a.data.temple === t.id || a.id === d.story ? 1 : 0)).slice(0, 3);
-const more = (await publishedTemples()).filter((x) => x.id !== t.id && x.data.deity === d.deity && x.data.name_hi && x.data.about_hi).slice(0, 4);
+const allT = (await publishedTemples()).filter((x) => x.data.name_hi && x.data.about_hi);
+const hsh = [...t.id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+const rot = (arr) => arr.length ? arr.slice(hsh % arr.length).concat(arr.slice(0, hsh % arr.length)) : arr;
+const district = (c) => c.split(',').pop().trim();
+const sameState = allT.filter((x) => x.id !== t.id && x.data.state === d.state);
+const near = [...sameState.filter((x) => district(x.data.city) === district(d.city)), ...rot(sameState.filter((x) => district(x.data.city) !== district(d.city)))].slice(0, 8);
+const more = rot(allT.filter((x) => x.id !== t.id && x.data.deity === d.deity && x.data.state !== d.state)).slice(0, 4);
 const firstPara = d.about_hi.replace(/[*_#>]/g, '').trim().split(/\n\s*\n/)[0];
 const desc = `${nm}, ${cityHi(d.city)} (${stateHi(d.state)}): ${hasLive ? 'लाइव दर्शन, ' : ''}आरती का समय${rows.length ? ` (${rows.slice(0, 2).map((a) => aartiHi(a.name)).join(', ')})` : ''}, पौराणिक कथा और इतिहास। ${firstPara}`;
-const hiTitle = `${nm} का समय आज – दर्शन, आरती${hasLive ? ' व लाइव' : ''}`;
-const hiDesc = `${nm}, ${cityHi(d.city)} – आज का समय: ${rows.length ? rows.map((a) => `${aartiHi(a.name)} ${timeHi(a.time)}`).join(', ') + '।' : 'दर्शन का समय इस पेज पर।'} ${hasLive ? 'लाइव दर्शन, ' : ''}पौराणिक कथा, इतिहास और कैसे पहुँचें।`;
+const nmBase = nm.replace(/\s*\([^)]*\)/, '');
+const hiOpts = [`${nmBase} का समय आज – दर्शन, आरती${hasLive ? ' व लाइव' : ''}`, `${nmBase} दर्शन व आरती का समय`, `${nmBase.split(',')[0]} दर्शन व आरती का समय`, `${nmBase.split(',')[0]} दर्शन का समय`];
+const fits = (x) => x.length <= 55 || (x.length > 56 && x.length <= 62);
+const hiTitle = hiOpts.find(fits) ?? hiOpts[hiOpts.length - 1];
+const hiDesc0 = `${nm}, ${cityHi(d.city)} – आज का समय: ${rows.length ? rows.map((a) => `${aartiHi(a.name)} ${timeHi(a.time)}`).join(', ') + '।' : 'दर्शन का समय इस पेज पर।'} ${hasLive ? 'लाइव दर्शन, ' : ''}पौराणिक कथा, इतिहास और कैसे पहुँचें।`;
+const hiDesc = rows.length ? hiDesc0 : `${(d.about_hi ?? '').split('।')[0]}। दर्शन का समय, इतिहास और कैसे पहुँचें।`;
 const faqs = [
   rows.length && { q: `${nm} में आरती का समय क्या है?`, a: `${nm}, ${cityHi(d.city)} में प्रतिदिन की आरतियाँ: ${rows.map((a) => `${aartiHi(a.name)} ${timeHi(a.time)}`).join('; ')} (भारतीय समय)। त्योहारों और मौसम के अनुसार समय बदल सकता है।` },
   { q: `क्या ${nm} के लाइव दर्शन ऑनलाइन हो सकते हैं?`, a: hasLive ? `हाँ। आरती घर पर ${nm} के आधिकारिक यूट्यूब चैनल से लाइव दर्शन और आरती दिखाई जाती है।` : `${nm} का आधिकारिक लाइव प्रसारण अभी उपलब्ध नहीं है। मंदिर की जानकारी और आरती का समय इस पेज पर है।` },
@@ -86,9 +96,15 @@ const ld = [
       <h2 style="font-size:26px;margin-bottom:10px;font-family:var(--font-hi);font-weight:500">अक्सर पूछे जाने वाले प्रश्न</h2>
       {faqs.map((f) => <details class="faq" open><summary>{f.q}</summary><p>{f.a}</p></details>)}
     </div>
+    {near.length > 0 && (
+      <div>
+        <h2 style="font-size:26px;margin-bottom:14px;font-family:var(--font-hi);font-weight:500">{stateHi(d.state)} के और मंदिर</h2>
+        <div class="grid grid-4">{near.map((x) => <TempleCardHi t={x} />)}</div>
+      </div>
+    )}
     {more.length > 0 && (
       <div>
-        <h2 style="font-size:26px;margin-bottom:14px;font-family:var(--font-hi);font-weight:500">{deityHi(d.deity)} के और मंदिर</h2>
+        <h2 style="font-size:26px;margin-bottom:14px;font-family:var(--font-hi);font-weight:500">{d.deity === 'Other' ? 'और मंदिर देखें' : `देश भर में ${deityHi(d.deity)} के और मंदिर`}</h2>
         <div class="grid grid-4">{more.map((x) => <TempleCardHi t={x} />)}</div>
       </div>
     )}

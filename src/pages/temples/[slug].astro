@@ -19,7 +19,14 @@ const d = t.data;
 const { Content } = await render(t);
 const story = d.story ? await getEntry('stories', d.story) : undefined;
 const pujas = d.offer_pujas ? (await getCollection('pujas', (p) => p.data.published && p.data.temple === t.id)) : [];
-const more = (await publishedTemples()).filter((x) => x.id !== t.id && x.data.deity === d.deity).slice(0, 4);
+const allT = await publishedTemples();
+// Internal links that differ per page: rotate each list by a hash of this temple's id.
+const hsh = [...t.id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+const rot = (arr) => arr.length ? arr.slice(hsh % arr.length).concat(arr.slice(0, hsh % arr.length)) : arr;
+const district = (c) => c.split(',').pop().trim();
+const sameState = allT.filter((x) => x.id !== t.id && x.data.state === d.state);
+const near = [...sameState.filter((x) => district(x.data.city) === district(d.city)), ...rot(sameState.filter((x) => district(x.data.city) !== district(d.city)))].slice(0, 8);
+const more = rot(allT.filter((x) => x.id !== t.id && x.data.deity === d.deity && x.data.state !== d.state)).slice(0, 4);
 const sslug = (x) => x.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const stateUrl = `/temples/in/${sslug(d.state)}/`;
 const circuits = yatras.filter((y) => y.temples.includes(t.id));
@@ -38,10 +45,18 @@ const autoFaqs = [
 const faqs = [...d.faqs, ...autoFaqs.filter((f) => !d.faqs.some((x) => x.q.toLowerCase() === f.q.toLowerCase()))];
 const autoDesc = `${d.name}, ${d.city} (${d.state}): live darshan, aarti timings, history${d.festivals.length ? `, ${d.festivals.slice(0, 2).join(' & ')}` : ''}, how to reach and FAQs.`;
 const tShort = (hm) => { const [h, m] = hm.split(':').map(Number); return `${((h + 11) % 12) + 1}${m ? ':' + String(m).padStart(2, '0') : ''} ${h < 12 ? 'AM' : 'PM'}`; };
-const timingTitle = `${d.name} Timings Today – Darshan, Aarti${hasLive ? ' & Live' : ''}`;
+const baseName = d.name.replace(/\s*\([^)]*\)/, '');
+const titleOpts = [`${baseName} Timings Today – Darshan, Aarti${hasLive ? ' & Live' : ''}`, `${baseName} Timings – Darshan & Aarti`, `${baseName.split(',')[0]} Timings – Darshan & Aarti`, `${baseName.split(',')[0]} Darshan Timings`];
+const fits = (x) => x.length <= 54 || (x.length > 56 && x.length <= 62); // Base adds " | ArtiGhar" only to titles of 56 characters or fewer
+const timingTitle = titleOpts.find(fits) ?? titleOpts[titleOpts.length - 1];
 const timingDesc = (() => {
   const head = `${d.name}${d.name.includes(d.city.split(',')[0]) ? '' : `, ${d.city}`} timings today`;
   const times = sortedA.length ? `: ${sortedA.map((a) => `${a.name} ${tShort(a.time)}`).join(', ')} (IST).` : (d.opening_hours ? `: ${d.opening_hours.replace(/\.$/, '')}.` : '.');
+  // No fixed aarti times: lead with what makes this temple different (first sentence of its write-up), not generic hours.
+  if (!sortedA.length && t.body) {
+    const first = t.body.trim().split(/\n\s*\n/)[0].replace(/\s+/g, ' ').split(/(?<=\.)\s/)[0];
+    return `${first} Darshan timings, history, how to reach & FAQs.`;
+  }
   const tail = ` ${hasLive ? 'Watch live darshan, ' : 'Darshan hours, '}history, how to reach & FAQs.`;
   return head + times + tail;
 })();
@@ -152,12 +167,22 @@ const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.ci
     </div>
   </section>
 
+  {near.length > 0 && (
+    <section>
+      <div class="wrap section" style="padding-bottom:8px">
+        <div class="mini-head" style="margin-bottom:16px"><h2 style="font-size:24px">More temples in {d.state}</h2><a href={stateUrl}>All {sameState.length + 1} temples in {d.state} →</a></div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px">
+          {near.map((m) => <a href={`/temples/${m.id}/`} class="card" style="padding:16px;color:var(--text)"><strong>{m.data.name}</strong><br /><span class="small muted">{m.data.city}</span></a>)}
+        </div>
+      </div>
+    </section>
+  )}
   {more.length > 0 && (
     <section style="background:var(--soft-2)">
       <div class="wrap section">
-        <h2 style="font-size:24px;margin-bottom:16px">More {d.deity} darshan</h2>
+        <h2 style="font-size:24px;margin-bottom:16px">{d.deity === 'Other' ? 'More temples to explore' : `More ${d.deity} temples across India`}</h2>
         <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px">
-          {more.map((m) => <a href={`/temples/${m.id}/`} style="background:var(--bg);border-radius:14px;padding:16px;color:var(--text)"><strong>{m.data.name}</strong><br /><span class="small muted">{m.data.city}</span></a>)}
+          {more.map((m) => <a href={`/temples/${m.id}/`} style="background:var(--bg);border-radius:14px;padding:16px;color:var(--text)"><strong>{m.data.name}</strong><br /><span class="small muted">{m.data.city}, {m.data.state}</span></a>)}
         </div>
       </div>
     </section>
