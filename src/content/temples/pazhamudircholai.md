@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Skanda Sashti", "Thaipusam", "Vaikasi Visakam"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Pazhamudircholai is about 25 km from Madurai."
+cover: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Pazhamudhircholai.jpg"
+cover_credit: "Photo: Raji.srinivas, public domain, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Pazhamudhircholai.jpg"
 about_hi: "मदुरै के पास वनाच्छादित अलगर पहाड़ियों में पळमुदिरचोलै मुरुगन का छठा धाम है, जहाँ वे वल्ली और देवयानी के साथ पूजे जाते हैं। यह अलगर कोइल विष्णु मंदिर के ऊपर है। यह भगवान मुरुगन के छह पवित्र धामों (आरुपडै वीडु) में से एक है।"
 legend: "Here Murugan, disguised as a boy, tested the great poetess Avvaiyar by asking whether she wanted roasted or unroasted fruit, teaching her humility."
 legend_hi: "यहाँ बालक बने मुरुगन ने महान कवयित्री अव्वैयार से पूछा कि वे भुना फल चाहेंगी या कच्चा, और उन्हें विनम्रता सिखाई।"

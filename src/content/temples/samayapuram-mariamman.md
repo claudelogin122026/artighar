@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Poochoriyal", "Chithirai festival"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Samayapuram is about 20 km from Tiruchirappalli. Tiruchirappalli has an airport and a major railway junction."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Temple_tower_of_Samayapuram_Mariamman.jpg/960px-Temple_tower_of_Samayapuram_Mariamman.jpg"
+cover_credit: "Photo: Thamizhpparithi Maari, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Temple_tower_of_Samayapuram_Mariamman.jpg"
 about_hi: "तिरुचिरापल्ली के पास समयपुरम मारियम्मन मंदिर तमिलनाडु के सबसे प्रसिद्ध देवी मंदिरों में है। मारियम्मन से स्वास्थ्य और रोगों से रक्षा की प्रार्थना की जाती है। पूचोरियल उत्सव में देवी लोगों के कल्याण के लिए 28 दिन उपवास करती हैं।"
 legend: "Tradition says the image was once in the Srirangam temple, and was moved here, where the goddess chose to stay for her devotees."
 legend_hi: "मान्यता है कि यह प्रतिमा पहले श्रीरंगम में थी और यहाँ लाई गई, जहाँ देवी ने भक्तों के लिए रहना चुना।"

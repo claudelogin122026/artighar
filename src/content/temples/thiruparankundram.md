@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Skanda Sashti", "Thaipusam", "Vaikasi Visakam"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Thiruparankundram is about 8 km from Madurai, which has an airport and railway station."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Thiruparankundram_temple_Arun_Jayan.jpg/960px-Thiruparankundram_temple_Arun_Jayan.jpg"
+cover_credit: "Photo: Arunjayantvm, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Thiruparankundram_temple_Arun_Jayan.jpg"
 about_hi: "मदुरै के छोर पर चट्टानी पहाड़ी में बना तिरुप्परनकुंड्रम मंदिर मुरुगन का पहला धाम है। यहीं मुरुगन का इंद्र की पुत्री देवयानी से विवाह हुआ। यह भगवान मुरुगन के छह पवित्र धामों (आरुपडै वीडु) में से एक है।"
 legend: "After Murugan defeated Surapadman, Indra gave him his daughter Deivanai in marriage, and the wedding took place here; many couples marry at this temple."
 legend_hi: "शूरपद्मन पर विजय के बाद इंद्र ने अपनी पुत्री देवयानी का विवाह मुरुगन से किया, जो यहीं हुआ; अनेक जोड़े यहाँ विवाह करते हैं।"
