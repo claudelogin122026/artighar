@@ -320,5 +320,18 @@ const PLACE_HI: Record<string, string> = {
   'Triyuginarayan': 'त्रियुगीनारायण',
   'Ukhimath': 'ऊखीमठ',
   'Urgam': 'उर्गम',
+  'Bharmour': 'भरमौर',
+  'Chamba': 'चंबा',
+  'Chamunda': 'चामुंडा',
+  'Deotsidh': 'दियोटसिद्ध',
+  'Hamirpur': 'हमीरपुर',
+  'Hatkoti': 'हाटकोटी',
+  'Jakhu Hill': 'जाखू पहाड़ी',
+  'Manikaran': 'मणिकरण',
+  'Masroor': 'मसरूर',
+  'Sarahan': 'सराहन',
+  'Shimla': 'शिमला',
+  'Sultanpur': 'सुल्तानपुर',
+  'Tara Devi': 'तारा देवी',
 };
 export const cityHi = (c: string) => c.replace(/[^,/()]+/g, (part) => { const k = part.trim(); const v = PLACE_HI[k]; return v ? part.replace(k, v) : part; });
