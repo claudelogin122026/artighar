@@ -12,7 +12,7 @@ how_to_reach: "Karauli is about 160 km south-east of Jaipur; the nearest railway
 about_hi: "करौली के पुराने राजमहल परिसर में मदन मोहन जी का मंदिर है, जहाँ श्रीकृष्ण की मदन मोहन रूप प्रतिमा है जो मूल रूप से वृंदावन के गौड़ीय वैष्णव मंदिर की है। अठारहवीं सदी में यह जयपुर होते हुए करौली आई।"
 legend: "The image of Madan Mohan is linked with Sanatana Goswami, a disciple of Chaitanya Mahaprabhu, who worshipped him in Vrindavan. When Braj was unsafe, the deity was taken to Jaipur and later given to the ruler of Karauli, who built this temple."
 legend_hi: "मदन मोहन जी की प्रतिमा चैतन्य महाप्रभु के शिष्य सनातन गोस्वामी से जुड़ी है, जिन्होंने वृंदावन में उनकी सेवा की। ब्रज के असुरक्षित होने पर प्रतिमा जयपुर ले जाई गई और बाद में करौली के शासक को मिली।"
-scriptures: []
+scriptures: ["Chaitanya Charitamrita"]
 significance: "Janmashtami and Holi are celebrated with great devotion, and many pilgrims combine the visit with the Govind Dev Ji temple in Jaipur."
 faqs: []
 keywords: ["Madan Mohan ji Karauli", "Karauli temple", "मदन मोहन जी मंदिर"]

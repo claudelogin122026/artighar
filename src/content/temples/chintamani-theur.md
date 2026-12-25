@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Shri_Cintamani_of_Theur.j
 about_hi: "पुणे के पास थेऊर का चिंतामणि मंदिर पेशवाओं से सबसे अधिक जुड़ा अष्टविनायक है; माधवराव पेशवा ने अपने अंतिम दिन यहीं बिताए। यहाँ गणेश जी चिंतामणि रूप में पूजे जाते हैं। यह महाराष्ट्र के अष्टविनायक में से एक है।"
 legend: "Ganesh recovered the wish-fulfilling Chintamani jewel for the sage Kapila from a greedy prince, and Kapila placed it around Ganesh's neck."
 legend_hi: "गणेश जी ने एक लोभी राजकुमार से कपिल मुनि की चिंतामणि वापस दिलाई, और कपिल ने वह गणेश जी के गले में पहना दी।"
-scriptures: []
+scriptures: ["Ganesha Purana (Ashtavinayak tradition)"]
 significance: "Pilgrims visit all eight Ashtavinayak temples in a set order, ideally in one journey."
 faqs: []
 keywords: ["Chintamani Temple", "Ashtavinayak", "चिंतामणि मंदिर"]

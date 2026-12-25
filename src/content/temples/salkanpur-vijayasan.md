@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Vindhyavasini_Vijayasana_
 about_hi: "भोपाल से लगभग 70 किमी दूर सीहोर ज़िले के सलकनपुर में पहाड़ी पर विजयासन देवी का मंदिर है, जहाँ 1000 से अधिक सीढ़ियाँ, सड़क या रोपवे से पहुँचते हैं। नवरात्रि में लाखों श्रद्धालु आते हैं।"
 legend: "Tradition says the goddess sat here (vijay-asan, \"seat of victory\") after slaying the demon Raktabeej."
 legend_hi: "मान्यता है कि रक्तबीज का वध करने के बाद देवी ने यहाँ विजय का आसन ग्रहण किया, इसलिए वे विजयासन कहलाईं।"
-scriptures: []
+scriptures: ["Devi Mahatmya (Durga Saptashati) – Raktabija episode"]
 significance: "Navratri is the main festival."
 faqs: []
 keywords: ["Salkanpur", "Vijayasan Devi", "विजयासन देवी मंदिर"]

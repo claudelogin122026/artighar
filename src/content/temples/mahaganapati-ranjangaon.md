@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Ranjangaon_Ganpati_Mandir
 about_hi: "पुणे-अहमदनगर मार्ग पर रांजणगाँव का महागणपति मंदिर पूर्वमुखी है ताकि सूर्य की किरणें प्रतिमा पर पड़ें। यहाँ गणेश जी शक्तिशाली महागणपति रूप में पूजे जाते हैं। यह महाराष्ट्र के अष्टविनायक में से एक है।"
 legend: "Shiva worshipped Ganesh here before fighting the demon Tripurasura, and with his blessing destroyed the three cities of the demon."
 legend_hi: "त्रिपुरासुर से युद्ध से पहले शिव ने यहाँ गणेश की आराधना की और उनके आशीर्वाद से त्रिपुरों का नाश किया।"
-scriptures: []
+scriptures: ["Ganesha Purana (Ashtavinayak tradition)"]
 significance: "Pilgrims visit all eight Ashtavinayak temples in a set order, ideally in one journey."
 faqs: []
 keywords: ["Mahaganapati Temple", "Ashtavinayak", "महागणपति मंदिर"]

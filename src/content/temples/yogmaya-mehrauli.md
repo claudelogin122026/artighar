@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Yogmaya_in_Sanctum.JPG"
 about_hi: "महरौली में कुतुब मीनार के पास योगमाया मंदिर दिल्ली के सबसे पुराने मंदिरों में है। योगमाया श्रीकृष्ण की बहन हैं। फूलवालों की सैर उत्सव में इस मंदिर और पास की दरगाह दोनों पर फूलों के पंखे चढ़ाए जाते हैं।"
 legend: "Yogmaya was born to Yashoda at the same time as Krishna was born to Devaki. Exchanged for Krishna, she slipped from Kamsa's hands when he tried to kill her and warned him that his slayer was alive."
 legend_hi: "योगमाया का जन्म यशोदा के यहाँ उसी समय हुआ जब देवकी के यहाँ कृष्ण का। कृष्ण के बदले लाई गई योगमाया को कंस ने मारना चाहा तो वे उसके हाथ से छूटकर बोलीं कि उसका वध करने वाला जन्म ले चुका है।"
-scriptures: []
+scriptures: ["Bhagavata Purana – Skandha 10 (birth of Krishna and Yogamaya)"]
 significance: "Phoolwalon ki Sair is a symbol of Delhi's shared culture."
 faqs: []
 keywords: ["Yogmaya temple", "Mehrauli temple", "योगमाया मंदिर"]

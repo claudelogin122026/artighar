@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Mahabhairab_Temple_Sonitp
 about_hi: "तेजपुर में एक टीले पर महाभैरव मंदिर प्राचीन शिव मंदिर है, जहाँ असम के सबसे बड़े शिवलिंगों में से एक है। तेजपुर पौराणिक कथा में बाणासुर और उषा-अनिरुद्ध से जुड़ा है।"
 legend: "Tradition says the Shivling was installed by Banasura, a great devotee of Shiva, whose daughter Usha married Aniruddha, Krishna's grandson, after a great battle here."
 legend_hi: "मान्यता है कि शिवलिंग शिव भक्त बाणासुर ने स्थापित किया, जिसकी पुत्री उषा का विवाह यहाँ हुए महायुद्ध के बाद कृष्ण के पौत्र अनिरुद्ध से हुआ।"
-scriptures: []
+scriptures: ["Bhagavata Purana – Skandha 10 (Usha, Aniruddha and Banasura)"]
 significance: "Maha Shivratri draws devotees from across upper Assam."
 faqs: []
 keywords: ["Mahabhairab temple Tezpur", "महाभैरव मंदिर"]

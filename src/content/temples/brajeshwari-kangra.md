@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Brajeshwari_Devi_temple_%
 about_hi: "कांगड़ा नगर में बज्रेश्वरी देवी (कांगड़ा देवी) का मंदिर उत्तर भारत के प्रमुख शक्तिपीठों में है। अपनी समृद्धि के कारण इस पर कई बार आक्रमण हुए; 1905 के भूकंप के बाद यह फिर बना। मकर संक्रांति सप्ताह में देवी की पिंडी पर मक्खन (घृत मंडल) चढ़ाया जाता है।"
 legend: "Tradition holds that the left breast of Sati fell here. The butter offering recalls the story that the goddess was wounded in battle with demons and the gods applied butter to her wounds."
 legend_hi: "मान्यता है कि यहाँ सती का बायाँ स्तन गिरा। मक्खन चढ़ाने की परंपरा उस कथा से है कि दैत्यों से युद्ध में देवी घायल हुईं और देवताओं ने घावों पर मक्खन लगाया।"
-scriptures: []
+scriptures: ["Devi Bhagavata Purana – Skandha 7 (Sati and the Shakti Peethas)"]
 significance: "The ghrit mandal festival around Makar Sankranti is unique to this temple."
 faqs: []
 keywords: ["Brajeshwari Devi", "Kangra Devi", "Bajreshwari", "बज्रेश्वरी देवी मंदिर"]

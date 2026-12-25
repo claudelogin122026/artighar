@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Alandi_Palki_08.jpg"
 about_hi: "पुणे के पास इंद्रायणी नदी किनारे आळंदी में संत ज्ञानेश्वर ने 1296 में 21 वर्ष की आयु में समाधि ली। \"ज्ञानेश्वरी\" के रचयिता का यह समाधि मंदिर वारकरी परंपरा का सबसे पवित्र स्थान है। हर वर्ष आषाढ़ में यहाँ से पंढरपुर वारी के लिए पालकी निकलती है।"
 legend: "Dnyaneshwar wrote the Dnyaneshwari, a commentary on the Gita in Marathi, so that ordinary people could understand it. Having completed his work, he entered living samadhi here, and devotees believe he is still present."
 legend_hi: "ज्ञानेश्वर ने गीता पर मराठी में ज्ञानेश्वरी लिखी ताकि सामान्य लोग समझ सकें। कार्य पूरा कर उन्होंने यहाँ जीवित समाधि ली, और भक्त मानते हैं कि वे आज भी यहाँ हैं।"
-scriptures: []
+scriptures: ["Dnyaneshwari"]
 significance: "Kartiki Ekadashi and the departure of the palkhi in Ashadha draw lakhs of Varkaris."
 faqs: []
 keywords: ["Alandi", "Dnyaneshwar samadhi", "Alandi palkhi", "संत ज्ञानेश्वर समाधि"]

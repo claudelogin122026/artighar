@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Harishankar_Temple.jpg"
 about_hi: "बलांगीर ज़िले में गंधमर्दन पहाड़ियों की ढलान पर झरने के पास हरिशंकर मंदिर विष्णु (हरि) और शिव (शंकर) दोनों को समर्पित है। पहाड़ी के दूसरी ओर नृसिंहनाथ मंदिर है।"
 legend: "Tradition says Hanuman dropped a piece of the Gandhamardan mountain here while carrying it with the Sanjeevani herb, and the hills are full of medicinal plants."
 legend_hi: "मान्यता है कि संजीवनी बूटी के साथ गंधमर्दन पर्वत ले जाते समय हनुमान जी से उसका एक टुकड़ा यहाँ गिरा, और ये पहाड़ियाँ औषधीय पौधों से भरी हैं।"
-scriptures: []
+scriptures: ["Valmiki Ramayana – Yuddha Kanda (Hanuman carries the mountain of herbs)"]
 significance: "Maha Shivratri and Kartik Purnima draw pilgrims."
 faqs: []
 keywords: ["Harishankar temple", "हरिशंकर मंदिर"]

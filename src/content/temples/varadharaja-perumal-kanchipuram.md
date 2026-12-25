@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Varadharaja_Perumal_Templ
 about_hi: "कांचीपुरम का वरदराज पेरुमल मंदिर दक्षिण भारत के सबसे महत्वपूर्ण विष्णु मंदिरों और 108 दिव्य देशमों में है। यहाँ अंजीर की लकड़ी की अत्ति वरदर प्रतिमा मंदिर के तालाब में रहती है और 40 वर्ष में एक बार दर्शन के लिए निकाली जाती है।"
 legend: "Brahma performed a yagya here, and Vishnu appeared from the fire as Varadaraja, the giver of boons."
 legend_hi: "ब्रह्मा ने यहाँ यज्ञ किया और विष्णु अग्नि से वरदराज, यानी वरदान देने वाले, के रूप में प्रकट हुए।"
-scriptures: []
+scriptures: ["Divya Prabandham of the Alvars (Divya Desam)", "Hastigiri Mahatmya (Brahmanda Purana tradition)"]
 significance: "The last Athi Varadar darshan was in 2019; the next will be in 2059."
 faqs: []
 keywords: ["Varadharaja Perumal", "Athi Varadar", "वरदराज पेरुमल मंदिर"]

@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:VimalKund.jpg"
 about_hi: "पूर्वी राजस्थान के ब्रज क्षेत्र में कामां 84 कोस ब्रज परिक्रमा का हिस्सा है, जहाँ पुष्टिमार्ग के दो मंदिर हैं: गोकुलचंद्रमा जी और मदन मोहन जी। प्राचीन काम्यवन ब्रज के बारह वनों में से एक है।"
 legend: "Kamyavan is described as a forest of Krishna's pastimes. The Pushtimarg images were brought here in the 17th century, when the deities of Braj were moved to safer places."
 legend_hi: "काम्यवन श्रीकृष्ण की लीलाओं का वन माना जाता है। सत्रहवीं सदी में जब ब्रज के स्वरूप सुरक्षित स्थानों पर ले जाए गए, तब ये पुष्टिमार्गीय स्वरूप यहाँ आए।"
-scriptures: []
+scriptures: ["Varaha Purana – Mathura Mahatmya (the forests of Braj)"]
 significance: "Pilgrims on the Braj 84-kos parikrama stop at Kaman, especially in the months of Bhadrapada and Kartik."
 faqs: []
 keywords: ["Kaman temples", "Gokulchandrama ji Kaman", "Kamyavan Braj", "गोकुलचंद्रमा जी एवं मदन मोहन जी मंदिर"]

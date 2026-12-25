@@ -12,7 +12,7 @@ how_to_reach: "Mahad is about 80 km from Mumbai and 85 km from Pune, near Khopol
 about_hi: "रायगड ज़िले में खोपोली के पास महड का वरदविनायक मंदिर, जहाँ की प्रतिमा 1690 में पास की झील से मिली। मान्यता है कि यहाँ का दीपक 1892 से लगातार जल रहा है। यह महाराष्ट्र के अष्टविनायक में से एक है।"
 legend: "The prince Rukmangada, cursed by a sage's wife, was freed by worshipping Ganesh here, who blessed him with boons (var), hence Varadvinayak."
 legend_hi: "ऋषि-पत्नी के श्राप से पीड़ित राजकुमार रुक्मांगद ने यहाँ गणेश की आराधना की और वरदान पाकर मुक्त हुआ; इसलिए वे वरदविनायक कहलाए।"
-scriptures: []
+scriptures: ["Ganesha Purana (Ashtavinayak tradition)"]
 significance: "Pilgrims visit all eight Ashtavinayak temples in a set order, ideally in one journey."
 faqs: []
 keywords: ["Varadvinayak Temple", "Ashtavinayak", "वरदविनायक मंदिर"]

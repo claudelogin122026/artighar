@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Govind_dev_temple_mathura
 about_hi: "वृंदावन का गोविंद देव मंदिर 1590 में आमेर के राजा मान सिंह ने बनवाया; कभी यह सात मंज़िला और उत्तर भारत के सबसे भव्य मंदिरों में था। मूल विग्रह सत्रहवीं सदी में जयपुर ले जाया गया, जहाँ आज उसकी पूजा होती है।"
 legend: "Rupa Goswami found the image of Govind Dev at Goma Tila in Vrindavan, guided by a cow that poured its milk there. Raja Man Singh, a devotee, built this great temple for it."
 legend_hi: "रूप गोस्वामी को वृंदावन के गोमा टीला पर, जहाँ एक गाय दूध गिराती थी, गोविंद देव का विग्रह मिला। भक्त राजा मान सिंह ने इसके लिए यह विशाल मंदिर बनवाया।"
-scriptures: []
+scriptures: ["Chaitanya Charitamrita"]
 significance: "The architecture is a rare blend of Hindu and Mughal styles."
 faqs: []
 keywords: ["Govind Dev temple Vrindavan", "गोविंद देव मंदिर"]

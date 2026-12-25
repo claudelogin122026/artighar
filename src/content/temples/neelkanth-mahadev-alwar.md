@@ -12,7 +12,7 @@ how_to_reach: "The temple is near Rajgarh, about 60 km south of Alwar, by a hill
 about_hi: "अलवर ज़िले में राजगढ़ के पास एक पठार पर नीलकंठ महादेव का मध्यकालीन मंदिर है, जिसके चारों ओर उसी काल के अनेक नक्काशीदार मंदिरों के खंडहर हैं। मुख्य शिव मंदिर में आज भी पूजा होती है।"
 legend: "Neelkanth, \"the blue-throated\", is the name of Shiva who drank the poison that rose from the churning of the ocean to save the world, holding it in his throat."
 legend_hi: "नीलकंठ भगवान शिव का वह नाम है जब उन्होंने समुद्र मंथन से निकला विष पीकर संसार की रक्षा की और उसे अपने कंठ में धारण किया।"
-scriptures: []
+scriptures: ["Bhagavata Purana – Skandha 8 (Samudra Manthan)"]
 significance: "Maha Shivratri and Shravan bring devotees to the hilltop shrine."
 faqs: []
 keywords: ["Neelkanth Mahadev Alwar", "Neelkanth temple Rajgarh", "नीलकंठ महादेव मंदिर"]

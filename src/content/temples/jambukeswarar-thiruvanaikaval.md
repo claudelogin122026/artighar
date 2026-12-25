@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Jambukeswarar_Temple_surr
 about_hi: "श्रीरंगम के पास तिरुवानैकावल का जम्बुकेश्वर मंदिर पंच भूत स्थलों में से है, जहाँ शिव जल (अप्पु लिंगम) के रूप में पूजे जाते हैं। भूमिगत जलधारा से गर्भगृह का फ़र्श पूरे वर्ष गीला रहता है।"
 legend: "Parvati made a linga of water from the Kaveri here and worshipped Shiva. An elephant (aanai) and a spider also worshipped the linga, giving the place its name."
 legend_hi: "पार्वती ने यहाँ कावेरी के जल से लिंग बनाकर शिव की पूजा की। एक हाथी (आनै) और एक मकड़ी ने भी लिंग की पूजा की, जिससे स्थान का नाम पड़ा।"
-scriptures: []
+scriptures: ["Tevaram hymns (Paadal Petra Sthalam)"]
 significance: "The noon puja with the priest dressed as Parvati is unique."
 faqs: []
 keywords: ["Jambukeswarar", "Appu lingam", "जम्बुकेश्वर मंदिर"]

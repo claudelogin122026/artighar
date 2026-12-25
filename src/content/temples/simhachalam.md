@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Simhachalam_Temple_Frontv
 about_hi: "विशाखापत्तनम के पास पहाड़ी पर सिंहाचलम में वराह लक्ष्मी नरसिंह मंदिर में विष्णु के वराह और नरसिंह अवतारों का संयुक्त रूप है। प्रतिमा पूरे वर्ष चंदन लेप से ढकी रहती है और केवल अक्षय तृतीया (चंदनोत्सवम्) पर उसके निज रूप के दर्शन होते हैं।"
 legend: "Prahlada is said to have built the first temple here after Narasimha saved him from Hiranyakashipu; the image is in Varaha form with Narasimha's presence, to cool whose anger it is covered in sandal."
 legend_hi: "मान्यता है कि नरसिंह द्वारा हिरण्यकशिपु से रक्षा के बाद प्रह्लाद ने यहाँ पहला मंदिर बनवाया; नरसिंह के क्रोध को शांत करने के लिए प्रतिमा पर चंदन लगाया जाता है।"
-scriptures: []
+scriptures: ["Bhagavata Purana – Skandha 7 (Prahlada and Narasimha)", "Bhagavata Purana – Skandha 3 (Varaha)"]
 significance: "Chandanotsavam on Akshaya Tritiya, the only day of nija roopa darshan, draws huge crowds."
 faqs: []
 keywords: ["Simhachalam", "Chandanotsavam", "वराह लक्ष्मी नरसिंह मंदिर"]

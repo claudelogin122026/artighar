@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:1632_px_-_Talakaveri_Indi
 about_hi: "कोडगु की ब्रह्मगिरि पहाड़ियों में तलकावेरी कावेरी नदी का उद्गम है, जहाँ छोटा कुंड और देवी कावेरी का मंदिर है। पास के भागमंडल में तीन नदियों के संगम पर भगंडेश्वर मंदिर है। तुला संक्रांति पर निर्धारित क्षण में जल उमड़ता है (तीर्थोद्भव)।"
 legend: "Kaveri was the daughter of the sage Kavera. Married to the sage Agastya, she flowed away as a river to bless the land when he neglected her, and has been worshipped as a goddess since."
 legend_hi: "कावेरी ऋषि कावेर की पुत्री थीं। अगस्त्य ऋषि से विवाह के बाद, उनकी उपेक्षा होने पर, वे धरती को आशीर्वाद देने के लिए नदी बनकर बह चलीं।"
-scriptures: []
+scriptures: ["Kaveri Mahatmya (Skanda Purana tradition)"]
 significance: "Teerthodbhava on Tula Sankranti is the most important event for the Kodava people."
 faqs: []
 keywords: ["Talakaveri", "Kaveri source", "तलकावेरी"]

@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Hayagriva_Madhava_Temple%
 about_hi: "गुवाहाटी के पास हाजो में मणिकूट पहाड़ी पर हयग्रीव माधव मंदिर हिंदुओं और बौद्धों दोनों के लिए पवित्र है: हिंदू यहाँ विष्णु को हयग्रीव रूप में पूजते हैं और कुछ बौद्ध मानते हैं कि बुद्ध ने यहाँ निर्वाण पाया। हाजो में पोआ मक्का मस्जिद भी है।"
 legend: "Hayagriva, the horse-headed form of Vishnu, recovered the Vedas stolen by demons and returned them to Brahma."
 legend_hi: "हयग्रीव, विष्णु का अश्वमुख रूप, दैत्यों द्वारा चुराए वेद वापस लाए और ब्रह्मा को लौटाए।"
-scriptures: []
+scriptures: ["Mahabharata – Shanti Parva (Hayagriva recovers the Vedas)"]
 significance: "Hajo is a symbol of the shared faith of Hindus, Buddhists and Muslims."
 faqs: []
 keywords: ["Hayagriva Madhava", "Hajo", "हयग्रीव माधव मंदिर"]

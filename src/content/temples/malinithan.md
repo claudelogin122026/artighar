@@ -12,7 +12,7 @@ how_to_reach: "Likabali is near the Assam border, about 45 km from North Lakhimp
 about_hi: "अरुणाचल प्रदेश में लिकाबाली के पास मालिनीथान पहाड़ी पर तेरहवीं-चौदहवीं सदी के पत्थर के मंदिर के खंडहर हैं, जिनमें दुर्गा, इंद्र, सूर्य आदि की प्रतिमाएँ हैं। यह कृष्ण और रुक्मिणी से जुड़ा है।"
 legend: "Tradition says Krishna rested here with Rukmini after carrying her away from Bhishmaka's kingdom, and Parvati welcomed them with garlands of flowers, so she was called Malini."
 legend_hi: "मान्यता है कि भीष्मक के राज्य से रुक्मिणी को ले जाते समय कृष्ण ने यहाँ विश्राम किया, और पार्वती ने फूलों की मालाओं से उनका स्वागत किया, इसलिए वे मालिनी कहलाईं।"
-scriptures: []
+scriptures: ["Bhagavata Purana – Skandha 10 (Rukmini's marriage)"]
 significance: "The site is a protected monument with active worship."
 faqs: []
 keywords: ["Malinithan", "मालिनीथान"]

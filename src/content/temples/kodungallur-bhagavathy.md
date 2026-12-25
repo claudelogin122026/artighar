@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Kodungallur_Bhagavathy_Te
 about_hi: "त्रिशूर ज़िले का कोडुंगल्लूर भगवती मंदिर केरल के सबसे पुराने देवी मंदिरों में है, जो भद्रकाली को समर्पित है। यह तमिल नायिका कण्णगी से जुड़ा है। मार्च-अप्रैल का भरणी उत्सव प्रसिद्ध है।"
 legend: "Tradition says Kannagi, after burning Madurai in her grief and anger at the unjust execution of her husband, came to Kodungallur and merged with the goddess."
 legend_hi: "मान्यता है कि पति के अन्यायपूर्ण वध पर दुख और क्रोध में मदुरै को जलाने के बाद कण्णगी कोडुंगल्लूर आईं और देवी में लीन हो गईं।"
-scriptures: []
+scriptures: ["Silappatikaram (Kannagi)"]
 significance: "The Bharani festival is the main event."
 faqs: []
 keywords: ["Kodungallur Bhagavathy", "कोडुंगल्लूर भगवती मंदिर"]

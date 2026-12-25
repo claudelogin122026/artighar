@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Kendusahi_Melana_2024_%2C
 about_hi: "पुरी और भुवनेश्वर के बीच साक्षी गोपाल मंदिर में श्रीकृष्ण \"साक्षी\" गोपाल रूप में हैं। परंपरा के अनुसार जगन्नाथ यात्रा साक्षी गोपाल के दर्शन से पूर्ण होती है। आंवला नवमी पर ही राधा जी के चरणों के दर्शन होते हैं।"
 legend: "A young Brahmin was promised the daughter of a rich man in marriage, with Krishna at Vrindavan as witness. When the man went back on his word, the deity walked all the way from Vrindavan to bear witness, and settled here as Sakhigopal."
 legend_hi: "एक धनी व्यक्ति ने वृंदावन में कृष्ण को साक्षी मानकर एक युवा ब्राह्मण से अपनी पुत्री के विवाह का वचन दिया। वचन से मुकरने पर भगवान स्वयं वृंदावन से चलकर गवाही देने आए और यहाँ साक्षी गोपाल रूप में बस गए।"
-scriptures: []
+scriptures: ["Chaitanya Charitamrita – Madhya Lila 5 (Sakshi Gopal)"]
 significance: "Anla Navami in Kartik is the special day of the temple."
 faqs: []
 keywords: ["Sakhigopal temple", "साक्षी गोपाल मंदिर"]

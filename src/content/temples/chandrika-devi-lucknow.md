@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Chandrika_devi_temple_luc
 about_hi: "लखनऊ के पास गोमती के किनारे चंद्रिका देवी का प्राचीन मंदिर महीसागर नामक पवित्र कुंड के पास है। यह लखनऊ क्षेत्र का सबसे प्रसिद्ध देवी मंदिर है।"
 legend: "Local tradition links the shrine with the Mahabharata: Barbarika, the grandson of Bhima, is said to have worshipped the goddess here before the great war."
 legend_hi: "स्थानीय परंपरा इस स्थान को महाभारत से जोड़ती है: मान्यता है कि भीम के पौत्र बर्बरीक ने महायुद्ध से पहले यहाँ देवी की आराधना की।"
-scriptures: []
+scriptures: ["Skanda Purana – Maheshwara Khanda, Kaumarika Khanda (Barbarika)"]
 significance: "Amavasya fairs and Navratri are the busiest times."
 faqs: []
 keywords: ["Chandrika Devi Lucknow", "चंद्रिका देवी मंदिर"]

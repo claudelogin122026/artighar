@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Bade_Hanuman_ji.jpg"
 about_hi: "प्रयागराज में संगम के पास बड़े हनुमान जी का मंदिर है, जहाँ हनुमान जी की विशाल लेटी हुई प्रतिमा भूमि-स्तर से नीचे है। वर्षा में गंगा का जल अक्सर मंदिर में आकर प्रतिमा को स्नान कराता है।"
 legend: "Tradition says a merchant carrying the image by boat could not move it beyond this point, and it was left lying here. Another belief says Hanuman rested here after returning from Lanka."
 legend_hi: "मान्यता है कि एक व्यापारी नाव से प्रतिमा ले जा रहा था पर यहाँ से आगे न ले जा सका, और प्रतिमा यहीं लेटी रह गई। एक मान्यता यह भी है कि लंका से लौटते हुए हनुमान जी ने यहाँ विश्राम किया।"
-scriptures: []
+scriptures: ["Valmiki Ramayana – Yuddha Kanda (Hanuman; the link with this place is tradition)"]
 significance: "Devotees consider the annual bath of the image by Mother Ganga a blessing for the whole city."
 faqs: []
 keywords: ["Lete Hanuman Prayagraj", "Bade Hanuman ji", "बड़े हनुमान जी (लेटे हनुमान)"]

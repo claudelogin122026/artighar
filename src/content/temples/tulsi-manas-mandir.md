@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Manas_Mandir.jpg"
 about_hi: "वाराणसी में 1964 में बना सफ़ेद संगमरमर का तुलसी मानस मंदिर उस स्थान पर है जहाँ मान्यता के अनुसार गोस्वामी तुलसीदास ने रामचरितमानस की रचना की। दीवारों पर मानस की चौपाइयाँ उकेरी गई हैं।"
 legend: "Tulsidas (16th century) lived in Varanasi and wrote the Ramcharitmanas in the Awadhi language, bringing the story of Rama to ordinary people across North India."
 legend_hi: "तुलसीदास (सोलहवीं सदी) वाराणसी में रहे और अवधी में रामचरितमानस लिखी, जिससे राम कथा उत्तर भारत के जन-जन तक पहुँची।"
-scriptures: []
+scriptures: ["Ramcharitmanas of Tulsidas"]
 significance: "Ramayan path and the Tulsi Jayanti celebrations are held here."
 faqs: []
 keywords: ["Tulsi Manas Mandir", "Ramcharitmanas temple", "तुलसी मानस मंदिर"]

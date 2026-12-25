@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Thiruparankundram_temple_
 about_hi: "मदुरै के छोर पर चट्टानी पहाड़ी में बना तिरुप्परनकुंड्रम मंदिर मुरुगन का पहला धाम है। यहीं मुरुगन का इंद्र की पुत्री देवयानी से विवाह हुआ। यह भगवान मुरुगन के छह पवित्र धामों (आरुपडै वीडु) में से एक है।"
 legend: "After Murugan defeated Surapadman, Indra gave him his daughter Deivanai in marriage, and the wedding took place here; many couples marry at this temple."
 legend_hi: "शूरपद्मन पर विजय के बाद इंद्र ने अपनी पुत्री देवयानी का विवाह मुरुगन से किया, जो यहीं हुआ; अनेक जोड़े यहाँ विवाह करते हैं।"
-scriptures: []
+scriptures: ["Thirumurugatrupadai (Arupadai Veedu)", "Skanda Purana (Kartikeya and Surapadman)"]
 significance: "Pilgrims try to visit all six abodes of Murugan; Thaipusam and Skanda Sashti are celebrated at each."
 faqs: []
 keywords: ["Thiruparankundram Murugan Temple", "Arupadai Veedu", "Murugan temple", "तिरुप्परनकुंड्रम मुरुगन मंदिर"]

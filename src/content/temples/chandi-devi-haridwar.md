@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Chandi_Devi_Mandir%2CHari
 about_hi: "हरिद्वार के ऊपर नील पर्वत पर चंडी देवी का मंदिर है, जहाँ रोपवे या चढ़ाई से पहुँचते हैं। यह मनसा देवी और माया देवी के साथ हरिद्वार के तीन सिद्ध पीठों में से एक है।"
 legend: "Chandi is the form of the goddess who slew the demons Shumbha and Nishumbha; tradition says she rested on Neel Parvat after the battle."
 legend_hi: "चंडी देवी का वह रूप हैं जिन्होंने शुंभ-निशुंभ का वध किया; मान्यता है कि युद्ध के बाद उन्होंने नील पर्वत पर विश्राम किया।"
-scriptures: []
+scriptures: ["Devi Mahatmya (Durga Saptashati) – Shumbha-Nishumbha episode"]
 significance: "Navratri and the Kumbh draw great crowds."
 faqs: []
 keywords: ["Chandi Devi Haridwar", "Chandi Devi ropeway", "चंडी देवी मंदिर"]

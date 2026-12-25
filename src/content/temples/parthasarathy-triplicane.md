@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Parthasarathy-Temple-Trip
 about_hi: "चेन्नई के ट्रिप्लिकेन में आठवीं सदी का पार्थसारथी मंदिर अर्जुन के सारथी श्रीकृष्ण का है। प्रतिमा में कृष्ण मूँछों के साथ और कुरुक्षेत्र युद्ध के बाणों के निशानों सहित दिखते हैं। यह 108 दिव्य देशमों में से एक है।"
 legend: "Krishna is shown as the charioteer who received the arrows aimed at Arjuna, and devotees honour him for that protection."
 legend_hi: "कृष्ण उस सारथी के रूप में हैं जिन्होंने अर्जुन पर चले बाण स्वयं पर लिए, और भक्त उस रक्षा के लिए उन्हें पूजते हैं।"
-scriptures: []
+scriptures: ["Mahabharata – Bhishma Parva (Krishna as Arjuna's charioteer)", "Divya Prabandham of the Alvars (Divya Desam)"]
 significance: "Vaikuntha Ekadashi draws very large crowds."
 faqs: []
 keywords: ["Parthasarathy temple", "Triplicane", "पार्थसारथी मंदिर"]

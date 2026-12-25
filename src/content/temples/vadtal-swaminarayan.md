@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Vadtal_temple.jpg"
 about_hi: "नडियाद के पास वडताल में 1824 में बना श्री लक्ष्मीनारायण देव मंदिर स्वामीनारायण संप्रदाय की वडताल गादी का मुख्यालय है। भगवान स्वामीनारायण ने 1826 में यहीं \"शिक्षापत्री\" लिखी।"
 legend: "Bhagwan Swaminarayan personally installed the deities here and composed the Shikshapatri at Vadtal, which his followers recite daily."
 legend_hi: "भगवान स्वामीनारायण ने यहाँ स्वयं देवताओं की स्थापना की और शिक्षापत्री की रचना की, जिसका अनुयायी प्रतिदिन पाठ करते हैं।"
-scriptures: []
+scriptures: ["Shikshapatri", "Vachanamrut"]
 significance: "Kartik Purnima and Chaitra Purnima are celebrated with large gatherings of devotees."
 faqs: []
 keywords: ["Vadtal Swaminarayan", "Vadtal temple", "स्वामीनारायण मंदिर"]

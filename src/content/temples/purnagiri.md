@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Kali_River_from_Annapurna
 about_hi: "नेपाल सीमा पर टनकपुर के पास शारदा नदी के ऊपर पहाड़ी पर पूर्णागिरी मंदिर शक्तिपीठों में गिना जाता है। श्रद्धालु लगभग 3 किमी चढ़कर पहुँचते हैं। चैत्र नवरात्रि से लगभग तीन महीने का मेला लगता है।"
 legend: "Tradition holds that the navel of Sati fell here."
 legend_hi: "मान्यता है कि यहाँ सती की नाभि गिरी।"
-scriptures: []
+scriptures: ["Devi Bhagavata Purana – Skandha 7 (Sati and the Shakti Peethas)"]
 significance: "Pilgrims also visit the shrine of Siddh Baba across the river in Nepal."
 faqs: []
 keywords: ["Purnagiri", "Purnagiri mela", "पूर्णागिरी मंदिर"]

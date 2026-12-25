@@ -35,6 +35,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: h.t
       </section>
     ); })}
     <h2 style="margin-top:20px;font-family:var(--font-hi);font-weight:500">और जानें</h2>
+    <a href="/hi/scriptures/" style="display:block;background:var(--soft);border-radius:16px;padding:18px 22px;margin:24px 0;color:var(--text)"><strong>ग्रंथों के अनुसार मंदिर और कथाएँ →</strong><br /><span class="small muted">देखें कि कौन से मंदिर शिव पुराण, स्कंद पुराण, भागवत, रामायण, महाभारत आदि में वर्णित हैं।</span></a>
     <div class="chips" style="margin-top:12px">{others.map((o) => <a class="chip" href={`/hi/sanatan/${o.slug}/`}>{hi[o.slug].title}</a>)}<a class="chip" href="/hi/sanatan/hanuman-chalisa/">हनुमान चालीसा</a></div>
   </article>
 </Base>

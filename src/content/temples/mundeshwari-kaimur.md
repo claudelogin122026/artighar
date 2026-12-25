@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Maa_Mundeshwari_Devi.jpg"
 about_hi: "कैमूर ज़िले में पहाड़ी पर मुंडेश्वरी मंदिर भारत के सबसे पुराने चालू हिंदू मंदिरों में माना जाता है, जहाँ आरंभिक शताब्दियों के शिलालेख हैं। इसके अष्टकोणीय पत्थर के मंदिर में चतुर्मुख शिवलिंग और देवी मुंडेश्वरी की प्रतिमा है। यहाँ रक्तहीन बलि की परंपरा है।"
 legend: "The goddess is believed to have slain the demon Munda here, giving her the name Mundeshwari."
 legend_hi: "मान्यता है कि देवी ने यहाँ मुंड दैत्य का वध किया, इसलिए वे मुंडेश्वरी कहलाईं।"
-scriptures: []
+scriptures: ["Devi Mahatmya (Durga Saptashati) – Chanda-Munda episode"]
 significance: "In the bloodless sacrifice, rice and flowers are sprinkled on a goat, which faints briefly and is then set free, unharmed."
 faqs: []
 keywords: ["Mundeshwari temple", "oldest temple India", "मुंडेश्वरी मंदिर"]

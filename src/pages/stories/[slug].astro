@@ -2,6 +2,9 @@
 import Base from '../../layouts/Base.astro';
 import { getCollection, getEntry, render } from 'astro:content';
 import Bilingual from '../../components/Bilingual.astro';
+import TempleCard from '../../components/TempleCard.astro';
+import StoryCard from '../../components/StoryCard.astro';
+import { matchCitation, storyScriptures, templeScriptures, bySlug } from '../../lib/scriptures';
 
 export async function getStaticPaths() {
   const stories = await getCollection('stories', ({ data }) => data.published);
@@ -12,6 +15,12 @@ const { Content } = await render(s);
 const V = s.data.versions;
 const mdP = (t) => t.trim().split(/\n\s*\n/).map((x) => x.trim());
 const temple = s.data.temple ? await getEntry('temples', s.data.temple) : undefined;
+const myScr = storyScriptures(s);
+const allT = await getCollection('temples', ({ data }) => data.published !== false);
+const linkedT = allT.map((t) => ({ t, w: (t.data.story === s.id || t.id === s.data.temple ? 20 : 0) + templeScriptures(t).filter((k) => myScr.includes(k)).length * 3 + (s.data.deity && t.data.deity === s.data.deity ? 3 : 0) }))
+  .filter((r) => r.w >= 6 || r.w >= 20).sort((a, b) => b.w - a.w || a.t.data.name.localeCompare(b.t.data.name)).slice(0, 8).map((r) => r.t);
+const moreS = (await getCollection('stories', ({ data }) => data.published)).filter((x) => x.id !== s.id)
+  .map((x) => ({ x, w: storyScriptures(x).filter((k) => myScr.includes(k)).length * 2 + (s.data.deity && x.data.deity === s.data.deity ? 1 : 0) })).filter((r) => r.w > 0).sort((a, b) => b.w - a.w).slice(0, 3).map((r) => r.x);
 const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: s.data.title, inLanguage: ['en', 'hi'], datePublished: (s.data.date ?? new Date('2026-12-18')).toISOString().slice(0, 10), dateModified: new Date().toISOString().slice(0, 10), mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href, articleSection: s.data.type, about: s.data.versions.map((v) => ({ '@type': 'CreativeWork', name: v.source })), alternativeHeadline: s.data.title_hi, description: s.data.summary, url: new URL(Astro.url.pathname, Astro.site).href,
   image: temple?.data.cover ?? new URL('/og-default.png?v=4', Astro.site).href, author: { '@type': 'Organization', name: 'ArtiGhar' },
   publisher: { '@type': 'Organization', name: 'ArtiGhar', logo: { '@type': 'ImageObject', url: new URL('/favicon-512.png', Astro.site).href } } };
@@ -43,7 +52,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: s.d
         </div>
         {V.map((v, n) => (
           <article class="tl-panel" id={`v-${v.id}`} role="tabpanel" aria-labelledby={`tab-${v.id}`} data-tl-panel={v.id}>
-            <p class="tl-src"><span class={`tl-kind k-${v.kind.toLowerCase().replace(/\s+/g, '-')}`}>{v.kind}</span> {v.source}{v.where && <span class="muted"> · {v.where}</span>}</p>
+            <p class="tl-src"><span class={`tl-kind k-${v.kind.toLowerCase().replace(/\s+/g, '-')}`}>{v.kind}</span> {matchCitation(v.source)[0] ? <a href={`/scriptures/${matchCitation(v.source)[0].slug}/`}>{v.source}</a> : v.source}{v.where && <span class="muted"> · {v.where}</span>}</p>
             {v.body_hi ? (
               <Bilingual id={`v-${v.id}`} hi={v.body_hi} hiTitle={v.title_hi} enTitle={v.title}>{mdP(v.body).map((p) => <p>{p}</p>)}</Bilingual>
             ) : (<>
@@ -74,6 +83,24 @@ const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: s.d
         <span><strong>Watch {temple.data.name} live</strong><br /><span class="small muted">{temple.data.city}</span></span>
         <a class="btn" href={`/temples/${temple.id}/`}>Go to darshan</a>
       </div>
+    )}
+    {linkedT.length > 0 && (
+      <section style="margin-top:40px">
+        <h2 style="font-size:26px;margin-bottom:12px">Temples connected to this story <span class="hi" style="font-size:19px">· इस कथा से जुड़े मंदिर</span></h2>
+        <div class="grid-4">{linkedT.map((t) => <TempleCard t={t} />)}</div>
+      </section>
+    )}
+    {myScr.length > 0 && (
+      <section style="margin-top:32px">
+        <h2 style="font-size:22px;margin-bottom:10px">Read more from these scriptures</h2>
+        <div class="chips">{myScr.map((k) => <a class="chip" href={`/scriptures/${k}/`}>{bySlug[k].name} · {bySlug[k].name_hi}</a>)}<a class="chip" href="/scriptures/">All scriptures</a></div>
+      </section>
+    )}
+    {moreS.length > 0 && (
+      <section style="margin-top:32px">
+        <h2 style="font-size:24px;margin-bottom:12px">More stories like this</h2>
+        <div class="story-grid">{moreS.map((x) => <StoryCard s={x} compact />)}</div>
+      </section>
     )}
   </article>
   <script is:inline>

@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Draksharamam_temple.jpg"
 about_hi: "द्राक्षारामम का भीमेश्वर मंदिर आंध्र प्रदेश के पाँच शिव मंदिरों (पंचाराम क्षेत्र) में से एक है और माणिक्यांबा देवी के स्थान के कारण शक्तिपीठों में भी गिना जाता है। शिवलिंग लगभग 15 फ़ुट ऊँचा है।"
 legend: "Daksha is said to have performed his yagya here, giving the name Draksharamam. The Pancharama lingas are believed to be pieces of the linga held by the demon Tarakasura, broken by Kartikeya."
 legend_hi: "मान्यता है कि दक्ष ने यहाँ यज्ञ किया, जिससे नाम द्राक्षारामम पड़ा। पंचाराम लिंग तारकासुर के लिंग के टुकड़े माने जाते हैं, जिसे कार्तिकेय ने तोड़ा।"
-scriptures: []
+scriptures: ["Shiva Purana – Rudra Samhita (Daksha's yajna)", "Shiva Purana – Rudra Samhita, Kumara Khanda (Tarakasura)"]
 significance: "Maha Shivratri and Kartik month draw large crowds."
 faqs: []
 keywords: ["Draksharamam", "Pancharama", "भीमेश्वर मंदिर"]

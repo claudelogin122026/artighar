@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Dehu_Temple.jpg"
 about_hi: "पुणे के पास इंद्रायणी किनारे देहू सत्रहवीं सदी के संत तुकाराम का गाँव है, जो वारकरी परंपरा के सबसे प्रिय संत कवि हैं। मंदिर उस स्थान पर है जहाँ से मान्यता के अनुसार वे वैकुंठ गए। हर आषाढ़ में यहाँ से पंढरपुर वारी के लिए पालकी निकलती है।"
 legend: "When jealous critics threw Tukaram's abhangas into the Indrayani, he sat fasting on the riverbank for thirteen days; the notebooks rose up undamaged, a story that showed the people the truth of his devotion."
 legend_hi: "जब ईर्ष्यालु आलोचकों ने तुकाराम के अभंग इंद्रायणी में फेंक दिए, तो वे तेरह दिन नदी किनारे उपवास पर बैठे; बही सुरक्षित ऊपर आ गईं, जिससे लोगों ने उनकी भक्ति का सत्य जाना।"
-scriptures: []
+scriptures: ["Abhangs of Sant Tukaram"]
 significance: "Tukaram Beej, the day of his ascent, is the main festival."
 faqs: []
 keywords: ["Dehu Tukaram", "Tukaram palkhi", "संत तुकाराम मंदिर"]

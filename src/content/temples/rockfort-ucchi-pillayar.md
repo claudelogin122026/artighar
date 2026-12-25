@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:The_tank_and_Rockfort_Tri
 about_hi: "तिरुचिरापल्ली में 83 मीटर ऊँचे रॉकफ़ोर्ट की चोटी पर उच्ची पिल्लैयार (गणेश) मंदिर है, जहाँ चट्टान में कटी लगभग 400 सीढ़ियों से पहुँचते हैं। बीच में शिव का थायुमानवर मंदिर है।"
 legend: "Vibhishana, carrying the image of Ranganatha to Lanka, set it down at Srirangam with Ganesh, disguised as a boy. Ganesh refused to lift it again and fled up the rock; when Vibhishana struck him, the image stayed at Srirangam."
 legend_hi: "लंका ले जाते समय विभीषण ने रंगनाथ प्रतिमा बालक रूप गणेश को दी, जिन्होंने उसे श्रीरंगम में रख दिया। गणेश चट्टान पर भाग गए; विभीषण ने उन्हें मारा, पर प्रतिमा श्रीरंगम में ही रही।"
-scriptures: []
+scriptures: ["Sri Ranga Mahatmya (Brahmanda Purana tradition)"]
 significance: "Vinayaka Chaturthi sees a giant modak offered."
 faqs: []
 keywords: ["Ucchi Pillayar", "Rockfort temple", "रॉकफ़ोर्ट उच्ची पिल्लैयार मंदिर"]

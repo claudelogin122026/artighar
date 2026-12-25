@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Tiruchendur_murugan_templ
 about_hi: "मन्नार की खाड़ी के तट पर तिरुचेंदूर मंदिर मुरुगन के छह धामों में एकमात्र समुद्र किनारे का धाम है। यहाँ मुरुगन ने शूरपद्मन दैत्य को हराया। यह भगवान मुरुगन के छह पवित्र धामों (आरुपडै वीडु) में से एक है।"
 legend: "Murugan fought the demon Surapadman here and split him into two, a peacock and a rooster, which became his mount and his banner. Skanda Sashti re-enacts this victory as Soorasamharam on the beach."
 legend_hi: "मुरुगन ने यहाँ शूरपद्मन से युद्ध किया और उसे दो भागों में चीर दिया, जो मोर और मुर्गा बने, उनका वाहन और ध्वज। स्कंद षष्ठी पर तट पर सूरसंहारम् का मंचन होता है।"
-scriptures: []
+scriptures: ["Thirumurugatrupadai (Arupadai Veedu)", "Skanda Purana (Kartikeya and Surapadman)"]
 significance: "Pilgrims try to visit all six abodes of Murugan; Thaipusam and Skanda Sashti are celebrated at each."
 faqs: []
 keywords: ["Subramanya Swamy Temple", "Arupadai Veedu", "Murugan temple", "सुब्रमण्य स्वामी मंदिर"]

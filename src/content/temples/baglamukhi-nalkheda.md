@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Mata_Baglamukhi_Temple.jp
 about_hi: "आगर मालवा ज़िले के नलखेड़ा में लखुंदर नदी के किनारे दस महाविद्याओं में से एक माँ बगलामुखी का प्रमुख मंदिर है। भक्त शत्रु और मुकदमों से मुक्ति के लिए हवन-पूजा करवाते हैं। देवी की पूजा पीले रंग से होती है।"
 legend: "Tradition holds that the Pandavas worshipped the goddess here during their exile, on Krishna's advice, to gain victory."
 legend_hi: "मान्यता है कि श्रीकृष्ण की सलाह पर पांडवों ने वनवास में यहाँ विजय के लिए देवी की आराधना की।"
-scriptures: []
+scriptures: ["Mahabharata (the Pandavas; the link with this place is local tradition)"]
 significance: "Havans with yellow mustard and turmeric are performed through the year, especially in Navratri."
 faqs: []
 keywords: ["Baglamukhi Nalkheda", "Pitambara Baglamukhi", "बगलामुखी मंदिर"]

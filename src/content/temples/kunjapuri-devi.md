@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Kunjapuri_Temple%2C_Rishi
 about_hi: "ऋषिकेश के ऊपर नरेंद्र नगर के पास पहाड़ी की चोटी पर कुंजापुरी देवी का मंदिर हिमालय के सूर्योदय दृश्य के लिए प्रसिद्ध है। इसे शक्तिपीठों में गिना जाता है।"
 legend: "Tradition holds that the upper part of Sati's body fell here."
 legend_hi: "मान्यता है कि यहाँ सती के शरीर का ऊपरी भाग गिरा।"
-scriptures: []
+scriptures: ["Devi Bhagavata Purana – Skandha 7 (Sati and the Shakti Peethas)"]
 significance: "Navratri fairs draw devotees from the region."
 faqs: []
 keywords: ["Kunjapuri temple", "Kunjapuri sunrise", "कुंजापुरी देवी मंदिर"]

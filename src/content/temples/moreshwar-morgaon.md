@@ -12,7 +12,7 @@ how_to_reach: "Morgaon is about 65 km south-east of Pune. Pune has the nearest a
 about_hi: "पुणे से लगभग 65 किमी दूर मोरगाँव का मयूरेश्वर मंदिर अष्टविनायक का पहला और सबसे प्रमुख मंदिर है। यहाँ गणेश जी मोर पर सवार मयूरेश्वर रूप में पूजे जाते हैं। यह महाराष्ट्र के अष्टविनायक में से एक है।"
 legend: "The Ganesha Purana tells that Ganesh took the form of Mayureshwar, riding a peacock, to slay the demon Sindhu at this place."
 legend_hi: "गणेश पुराण के अनुसार गणेश जी ने मोर पर सवार मयूरेश्वर रूप में यहाँ सिंधु दैत्य का वध किया।"
-scriptures: []
+scriptures: ["Ganesha Purana (Ashtavinayak tradition)"]
 significance: "Pilgrims visit all eight Ashtavinayak temples in a set order, ideally in one journey."
 faqs: []
 keywords: ["Mayureshwar (Moreshwar) Temple", "Ashtavinayak", "मयूरेश्वर (मोरेश्वर) मंदिर"]

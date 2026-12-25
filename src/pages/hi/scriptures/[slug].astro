@@ -1,0 +1,45 @@
+---
+import Base from '../../../layouts/Base.astro';
+import TempleCardHi from '../../../components/TempleCardHi.astro';
+import StoryCardHi from '../../../components/StoryCardHi.astro';
+import { SCRIPTURES, scriptureIndex } from '../../../lib/scriptures';
+import { STATE_HI } from '../../../lib/hi';
+export async function getStaticPaths() {
+  const idx = await scriptureIndex();
+  return SCRIPTURES.filter((s) => idx[s.slug].temples.length + idx[s.slug].stories.length > 0).map((s) => ({ params: { slug: s.slug }, props: { s } }));
+}
+const { s } = Astro.props;
+const idx = await scriptureIndex();
+const temples = idx[s.slug].temples;
+const stories = idx[s.slug].stories.filter((x) => x.s.data.body_hi);
+const states = [...new Set(temples.map((x) => x.t.data.state))].sort().map((x) => STATE_HI[x] ?? x);
+const others = SCRIPTURES.filter((x) => x.slug !== s.slug && x.kind === s.kind && idx[x.slug].temples.length + idx[x.slug].stories.length > 0);
+---
+<Base lang="hi" alt={{ en: `/scriptures/${s.slug}/` }} title={`${s.name_hi}: ${temples.length} मंदिर और उनकी कथाएँ`} description={`${temples.length} मंदिर जिनकी कथा ${s.name_hi} में है। ${s.about_hi.split('। ')[0]}।`.slice(0, 158)} active="sanatan">
+  <section class="page-hero"><div class="wrap">
+    <p class="small muted" style="margin:0 0 16px"><a href="/hi/sanatan/">सनातन धर्म</a> › <a href="/hi/scriptures/">ग्रंथ</a> › {s.name_hi}</p>
+    <h1>{s.name_hi}</h1>
+    <p style="max-width:820px;font-size:18px;margin:8px 0 0">{s.about_hi}</p>
+  </div></section>
+  <div class="wrap section">
+    {temples.length > 0 && (
+      <section>
+        <h2 style="font-size:26px;margin-bottom:6px">{s.name_hi} में वर्णित {temples.length} मंदिर</h2>
+        <p class="muted" style="margin:0 0 14px">{states.join(', ')}</p>
+        <div class="grid-4">{temples.map((x) => <TempleCardHi t={x.t} />)}</div>
+      </section>
+    )}
+    {stories.length > 0 && (
+      <section style="margin-top:40px">
+        <h2 style="font-size:26px;margin-bottom:12px">{s.name_hi} से कथाएँ</h2>
+        <div class="story-grid">{stories.map((x) => <StoryCardHi s={x.s} />)}</div>
+      </section>
+    )}
+    {others.length > 0 && (
+      <section style="margin-top:40px">
+        <h2 style="font-size:22px;margin-bottom:12px">अन्य ग्रंथ</h2>
+        <div class="chips">{others.map((o) => <a class="chip" href={`/hi/scriptures/${o.slug}/`}>{o.name_hi}</a>)}<a class="chip" href="/hi/scriptures/">सभी ग्रंथ</a></div>
+      </section>
+    )}
+  </div>
+</Base>

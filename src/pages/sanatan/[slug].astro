@@ -34,6 +34,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: t.t
       </section>
     ))}
     <h2 style="margin-top:20px">Continue exploring</h2>
+    <a href="/scriptures/" style="display:block;background:var(--soft);border-radius:16px;padding:18px 22px;margin:24px 0;color:var(--text)"><strong>Temples & stories by scripture →</strong><br /><span class="small muted">See which temples come from the Shiva Purana, Skanda Purana, Bhagavata, Ramayana, Mahabharata and more.</span></a>
     <div class="chips" style="margin-top:12px">{others.map((o) => <a class="chip" href={`/sanatan/${o.slug}/`}>{o.title}</a>)}<a class="chip" href="/sanatan/mantras/">Mantra & Chalisa</a></div>
   </article>
 </Base>

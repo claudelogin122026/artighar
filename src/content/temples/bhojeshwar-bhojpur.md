@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Shiva_Temple%2C_Bhojpur_0
 about_hi: "भोपाल के पास भोजपुर में भोजेश्वर मंदिर में भारत के सबसे बड़े शिवलिंगों में से एक है, जो एक ही पत्थर से बना है। ग्यारहवीं सदी में परमार राजा भोज ने इसे बनवाना शुरू किया पर यह कभी पूरा नहीं हुआ।"
 legend: "King Bhoja, a great scholar and builder, began the temple on the Betwa. Local tradition also links it to the Pandavas, saying Kunti worshipped Shiva here."
 legend_hi: "विद्वान और निर्माता राजा भोज ने बेतवा के किनारे यह मंदिर शुरू किया। स्थानीय परंपरा इसे पांडवों से भी जोड़ती है कि कुंती ने यहाँ शिव की पूजा की।"
-scriptures: []
+scriptures: ["Mahabharata (the Pandavas; the link with this place is local tradition)"]
 significance: "Maha Shivratri and Makar Sankranti fairs draw large crowds."
 faqs: []
 keywords: ["Bhojeshwar temple", "Bhojpur Shivling", "भोजेश्वर मंदिर"]

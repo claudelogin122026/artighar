@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Kankalitala_Temple_comple
 about_hi: "बीरभूम ज़िले में बोलपुर के पास कोपाई नदी किनारे कंकालीतला शक्तिपीठों में गिना जाता है। यहाँ प्रतिमा के बजाय चित्र और पवित्र कुंड के रूप में देवी की पूजा होती है।"
 legend: "Tradition holds that the waist bone (kankal) of Sati fell into the pond here."
 legend_hi: "मान्यता है कि यहाँ के कुंड में सती की कमर की अस्थि (कंकाल) गिरी।"
-scriptures: []
+scriptures: ["Devi Bhagavata Purana – Skandha 7 (Sati and the Shakti Peethas)"]
 significance: "Kali Puja and Navratri draw large crowds."
 faqs: []
 keywords: ["Kankalitala", "कंकालीतला मंदिर"]

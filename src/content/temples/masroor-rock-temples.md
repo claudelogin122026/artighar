@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Masroor-Kangra-Himachal-R
 about_hi: "कांगड़ा ज़िले के मसरूर में आठवीं सदी के मंदिर एक ही बलुआ पत्थर की चट्टान को काटकर नागर शैली में बनाए गए हैं। सामने का बड़ा कुंड मंदिरों का प्रतिबिंब दिखाता है।"
 legend: "Local tradition says the Pandavas carved the temples during their exile."
 legend_hi: "स्थानीय परंपरा कहती है कि पांडवों ने वनवास में ये मंदिर बनाए।"
-scriptures: []
+scriptures: ["Mahabharata (the Pandavas; the link with this place is local tradition)"]
 significance: "The temples are dedicated mainly to Shiva, with images of Rama, Sita and Lakshmana in the main shrine today."
 faqs: []
 keywords: ["Masroor temples", "मसरूर शैल मंदिर"]

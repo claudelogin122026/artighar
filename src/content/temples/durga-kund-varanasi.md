@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Durga_Kund_Temple.jpg"
 about_hi: "वाराणसी में दुर्गा कुंड के पास अठारहवीं सदी का लाल रंग का दुर्गा मंदिर एक बंगाली रानी ने बनवाया। यहाँ देवी कूष्मांडा रूप में पूजी जाती हैं। नवरात्रि और सावन में यहाँ भीड़ रहती है।"
 legend: "Tradition holds that the image of the goddess appeared here by herself (swayambhu), and that Durga rested here after slaying the demon Durgamasur."
 legend_hi: "मान्यता है कि देवी की प्रतिमा यहाँ स्वयं प्रकट हुई, और दुर्गमासुर का वध करने के बाद माँ दुर्गा ने यहाँ विश्राम किया।"
-scriptures: []
+scriptures: ["Devi Bhagavata Purana – Skandha 7 (Durgamasura)"]
 significance: "The nearby Tulsi Manas Mandir and Sankat Mochan make an easy circuit of pilgrimage."
 faqs: []
 keywords: ["Durga Kund Varanasi", "Durga temple Varanasi", "दुर्गा मंदिर (दुर्गा कुंड)"]

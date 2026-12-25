@@ -2,6 +2,8 @@
 // Hindi version of a story page.
 import Base from '../../../layouts/Base.astro';
 import StoryCardHi from '../../../components/StoryCardHi.astro';
+import TempleCardHi from '../../../components/TempleCardHi.astro';
+import { storyScriptures, templeScriptures, bySlug } from '../../../lib/scriptures';
 import { getCollection, getEntry } from 'astro:content';
 import { marked } from 'marked';
 import { TYPE_HI, KIND_HI, sourceHi, cityHi } from '../../../lib/hi';
@@ -15,6 +17,9 @@ const d = s.data;
 const V = d.versions.filter((v) => v.body_hi);
 const paras = (t) => t.trim().split(/\n\s*\n/).map((x) => x.trim());
 const temple = d.temple ? await getEntry('temples', d.temple) : undefined;
+const myScr = storyScriptures(s);
+const linkedT = (await getCollection('temples', ({ data }) => data.published !== false)).map((t) => ({ t, w: (t.data.story === s.id || t.id === d.temple ? 20 : 0) + templeScriptures(t).filter((k) => myScr.includes(k)).length * 3 + (d.deity && t.data.deity === d.deity ? 3 : 0) }))
+  .filter((r) => r.w >= 6).sort((a, b) => b.w - a.w || a.t.data.name.localeCompare(b.t.data.name)).slice(0, 8).map((r) => r.t);
 const related = (await getCollection('stories', ({ data }) => data.published && !!data.body_hi)).filter((x) => x.id !== s.id && (x.data.deity === d.deity || x.data.type === d.type)).slice(0, 3);
 const here = new URL(Astro.url.pathname, Astro.site).href;
 const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: d.title_hi, alternativeHeadline: d.title, description: d.summary_hi ?? d.summary, inLanguage: 'hi', url: here, mainEntityOfPage: here,
@@ -61,6 +66,15 @@ const title = `${d.title_hi} – ${V.length ? `${V.length} रूपों म�
         <span><strong>{temple.data.name_hi ?? temple.data.name} के लाइव दर्शन</strong><br /><span class="small muted">{cityHi(temple.data.city)}</span></span>
         <a class="btn" href={`/hi/temples/${temple.id}/`}>दर्शन करें</a>
       </div>
+    )}
+    {linkedT.length > 0 && (
+      <section style="margin-top:40px">
+        <h2 style="font-size:26px;margin-bottom:12px">इस कथा से जुड़े मंदिर</h2>
+        <div class="grid grid-4">{linkedT.map((t) => <TempleCardHi t={t} />)}</div>
+      </section>
+    )}
+    {myScr.length > 0 && (
+      <p style="margin-top:24px"><strong>ग्रंथ:</strong> {myScr.map((k, i) => <>{i > 0 && ' · '}<a href={`/hi/scriptures/${k}/`}>{bySlug[k].name_hi}</a></>)} · <a href="/hi/scriptures/">सभी ग्रंथ</a></p>
     )}
     {related.length > 0 && (
       <section style="margin-top:40px">

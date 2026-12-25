@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Ajgaibinath_temple_Day-Vi
 about_hi: "सुल्तानगंज में उत्तरवाहिनी गंगा के बीच एक चट्टान पर अजगैबीनाथ मंदिर है। सावन में लाखों काँवड़िए यहाँ से गंगाजल भरकर लगभग 105 किमी पैदल देवघर के बाबा बैद्यनाथ धाम जाते हैं।"
 legend: "Tradition says the sage Jahnu meditated here and swallowed the Ganga when she disturbed him, releasing her through his thigh; she is therefore called Jahnavi."
 legend_hi: "मान्यता है कि जह्नु ऋषि यहाँ तप कर रहे थे और गंगा ने उन्हें विघ्न दिया तो उन्होंने उसे पी लिया, फिर जंघा से निकाला; इसलिए गंगा जाह्नवी कहलाईं।"
-scriptures: []
+scriptures: ["Valmiki Ramayana – Bala Kanda (Jahnu and the Ganga)"]
 significance: "The Shravani Mela kanwar yatra from Sultanganj to Deoghar is one of the largest pilgrimages in the world."
 faqs: []
 keywords: ["Ajgaibinath", "Sultanganj kanwar", "अजगैबीनाथ मंदिर"]

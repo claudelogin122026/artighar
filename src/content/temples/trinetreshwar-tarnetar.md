@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Trinetreshwar_Temple_01.j
 about_hi: "सुरेंद्रनगर ज़िले के तरणेतर में पवित्र कुंड के पास त्रिनेत्रेश्वर महादेव का मंदिर है। भाद्रपद शुक्ल चतुर्थी से छठ तक लगने वाला तरणेतर मेला प्रसिद्ध है, जहाँ युवक कढ़ाईदार छाते लेकर आते हैं।"
 legend: "Local tradition links Tarnetar with the Mahabharata, saying Arjuna pierced the eye of a fish to win Draupadi at a swayamvar held here."
 legend_hi: "स्थानीय परंपरा तरणेतर को महाभारत से जोड़ती है कि यहीं द्रौपदी के स्वयंवर में अर्जुन ने मछली की आँख भेदी थी।"
-scriptures: []
+scriptures: ["Mahabharata – Adi Parva (Draupadi's swayamvara; local tradition places it here)"]
 significance: "The fair is one of the most colourful folk festivals of Saurashtra."
 faqs: []
 keywords: ["Tarnetar fair", "Trinetreshwar temple", "त्रिनेत्रेश्वर महादेव मंदिर"]

@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Auniati_satra_entry_path.
 about_hi: "ब्रह्मपुत्र के विशाल नदी-द्वीप माजुली पर औनीआटी सत्र एकशरण वैष्णव परंपरा के प्रमुख सत्रों में है, जिसकी स्थापना 1653 में हुई। इसके नामघर और संग्रहालय में पुरानी पांडुलिपियाँ हैं। माजुली के सत्र सत्रिया नृत्य और रास लीला की परंपरा जीवित रखते हैं।"
 legend: "The satras were founded by followers of Sankardev and Madhavdev to spread devotion to Krishna through prayer, music and drama."
 legend_hi: "सत्रों की स्थापना शंकरदेव और माधवदेव के अनुयायियों ने प्रार्थना, संगीत और नाटक से कृष्ण भक्ति फैलाने के लिए की।"
-scriptures: []
+scriptures: ["Bhagavata Purana (Sankardev's Assamese rendering)"]
 significance: "Raas Leela in Kartik is Majuli's most famous festival."
 faqs: []
 keywords: ["Auniati Satra", "Majuli satra", "औनीआटी सत्र"]

@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Kalpeshwar_Mahadev%2C_Kal
 about_hi: "चमोली ज़िले की उर्गम घाटी में लगभग 2200 मीटर ऊँचाई पर कल्पेश्वर छोटा गुफा मंदिर है और पंच केदार में एकमात्र जो पूरे वर्ष खुला रहता है।"
 legend: "After the Kurukshetra war, the Pandavas sought Shiva to be freed from sin; Shiva took the form of a bull and sank into the earth, his body appearing in five places. At Kalpeshwar his matted hair (jata) is worshipped."
 legend_hi: "कुरुक्षेत्र युद्ध के बाद पांडवों से बचने के लिए शिव बैल बनकर धरती में समा गए और उनका शरीर पाँच स्थानों पर प्रकट हुआ। कल्पेश्वर में उनकी जटाओं की पूजा होती है।"
-scriptures: []
+scriptures: ["Skanda Purana – Kedar Khanda (Panch Kedar tradition)"]
 significance: "It is one of the Panch Kedar and the easiest to reach."
 faqs: []
 keywords: ["Kalpeshwar", "Panch Kedar", "कल्पेश्वर मंदिर"]

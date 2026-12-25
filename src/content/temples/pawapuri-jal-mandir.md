@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Jal_Mandir_-_Pawapuri_19.
 about_hi: "नालंदा ज़िले के पावापुरी में कमल भरे सरोवर के बीच सफ़ेद संगमरमर का जल मंदिर है, जो लंबे पुल से किनारे से जुड़ा है। यह वह स्थान है जहाँ निर्वाण के बाद भगवान महावीर का अंतिम संस्कार हुआ।"
 legend: "Mahavir attained nirvana at Pawapuri. So many people took earth from the site of his cremation that a pit formed, which filled with water and became the present lake."
 legend_hi: "महावीर ने पावापुरी में निर्वाण पाया। उनके अंतिम संस्कार स्थल से इतने लोगों ने मिट्टी ली कि गड्ढा बन गया, जो जल से भरकर आज का सरोवर बना।"
-scriptures: []
+scriptures: ["Kalpa Sutra (Jain) – life of Mahavira"]
 significance: "Jains celebrate Diwali as Mahavir Nirvan Divas with lamps on the lake."
 faqs: []
 keywords: ["Pawapuri Jal Mandir", "जल मंदिर"]

@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Shiv_temple_kansua%2C_kot
 about_hi: "कोटा के बाहरी भाग में कंसुआ शिव मंदिर हाड़ौती क्षेत्र के सबसे पुराने मंदिरों में से एक है, जहाँ आठवीं सदी का शिलालेख है। यहाँ के शिवलिंग की आज भी पूजा होती है।"
 legend: "Tradition holds that the sage Kanva, foster-father of Shakuntala, had his ashram here, and the place is named Kansua after him."
 legend_hi: "मान्यता है कि शकुंतला के पालक पिता कण्व ऋषि का आश्रम यहाँ था और उन्हीं के नाम पर इसका नाम कंसुआ पड़ा।"
-scriptures: []
+scriptures: ["Mahabharata – Adi Parva (Kanva and Shakuntala)"]
 significance: "Maha Shivratri and Shravan Mondays bring devotees from Kota city."
 faqs: []
 keywords: ["Kansua temple Kota", "Kanva ashram Kota", "कंसुआ शिव मंदिर"]

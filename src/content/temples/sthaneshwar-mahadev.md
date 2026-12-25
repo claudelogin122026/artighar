@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Sthaneshwar_Mahadev_templ
 about_hi: "थानेसर में स्थानेश्वर महादेव का प्राचीन मंदिर है, जिसके नाम पर नगर का नाम पड़ा। यह सातवीं सदी में थानेसर से शासन करने वाले सम्राट हर्षवर्धन का कुल मंदिर था।"
 legend: "Tradition says the Pandavas worshipped Shiva here and received his blessing for victory before the Mahabharata war."
 legend_hi: "मान्यता है कि पांडवों ने महाभारत युद्ध से पहले यहाँ शिव की पूजा की और विजय का आशीर्वाद पाया।"
-scriptures: []
+scriptures: ["Mahabharata (the Pandavas; the link with this place is local tradition)"]
 significance: "Maha Shivratri is the main festival."
 faqs: []
 keywords: ["Sthaneshwar Mahadev", "Thanesar temple", "स्थानेश्वर महादेव मंदिर"]

@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Thiruthani_Murugan_Temple
 about_hi: "चेन्नई के उत्तर-पश्चिम में पहाड़ी पर तिरुत्तणी मंदिर है, जहाँ वर्ष के हर दिन के लिए एक, कुल 365 सीढ़ियाँ हैं। यहाँ युद्धों के बाद शांत मुरुगन ने वल्ली से विवाह किया। यह भगवान मुरुगन के छह पवित्र धामों (आरुपडै वीडु) में से एक है।"
 legend: "Murugan came here after his anger at Surapadman had cooled (tani, \"calm\"), and won the heart of Valli, a girl of the hill tribes."
 legend_hi: "शूरपद्मन पर क्रोध शांत (तणी) होने के बाद मुरुगन यहाँ आए और पहाड़ी जनजाति की कन्या वल्ली का मन जीता।"
-scriptures: []
+scriptures: ["Thirumurugatrupadai (Arupadai Veedu)", "Skanda Purana (Kartikeya and Surapadman)"]
 significance: "Pilgrims try to visit all six abodes of Murugan; Thaipusam and Skanda Sashti are celebrated at each."
 faqs: []
 keywords: ["Subramanya Swamy Temple", "Arupadai Veedu", "Murugan temple", "सुब्रमण्य स्वामी मंदिर"]

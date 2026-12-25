@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Front_view_from_left_side
 about_hi: "जाजपुर का बिरजा मंदिर भारत के प्रमुख शक्तिपीठों में है; यहाँ महिषासुर का वध करती द्विभुजा दुर्गा गिरिजा रूप में पूजी जाती हैं। जाजपुर में गया की तरह श्राद्ध भी होते हैं।"
 legend: "Tradition holds that the navel of Sati fell here, and that Brahma performed a yagya here from which the goddess appeared."
 legend_hi: "मान्यता है कि यहाँ सती की नाभि गिरी और ब्रह्मा ने यहाँ यज्ञ किया जिससे देवी प्रकट हुईं।"
-scriptures: []
+scriptures: ["Devi Bhagavata Purana – Skandha 7 (Sati and the Shakti Peethas)"]
 significance: "The sixteen-day Durga Puja is unique to Biraja."
 faqs: []
 keywords: ["Biraja temple Jajpur", "Girija Shaktipeeth", "बिरजा मंदिर"]

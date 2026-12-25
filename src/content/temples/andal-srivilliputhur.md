@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Srivilliputhur_Andal_temp
 about_hi: "श्रीविल्लिपुत्तूर का आंडाल मंदिर बारह आळवार संतों में एकमात्र महिला आंडाल का जन्मस्थान है, जिन्होंने तिरुप्पावै की रचना की। इसका ऊँचा गोपुरम तमिलनाडु सरकार का प्रतीक चिह्न है।"
 legend: "Andal, found as a baby under a tulsi plant by Periyalvar, grew up devoted to Vishnu and wore his garlands before they were offered. She married Lord Ranganatha and merged with him at Srirangam."
 legend_hi: "तुलसी के पौधे के नीचे पेरियाळवार को मिली आंडाल विष्णु की भक्त बनीं और उनकी मालाएँ चढ़ाने से पहले स्वयं पहनती थीं। उनका विवाह रंगनाथ से हुआ और वे श्रीरंगम में उनमें लीन हुईं।"
-scriptures: []
+scriptures: ["Divya Prabandham – Andal's Tiruppavai and Nachiyar Tirumozhi"]
 significance: "In Margazhi, the Thiruppavai is sung daily, and Andal's garland is sent to Tirumala and Madurai for the deities."
 faqs: []
 keywords: ["Andal temple", "Srivilliputhur", "आंडाल मंदिर"]

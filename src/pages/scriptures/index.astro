@@ -1,0 +1,30 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SCRIPTURES, KINDS, scriptureIndex } from '../../lib/scriptures';
+const idx = await scriptureIndex();
+const live = SCRIPTURES.filter((s) => idx[s.slug].temples.length + idx[s.slug].stories.length > 0);
+const kinds = Object.keys(KINDS).filter((k) => live.some((s) => s.kind === k));
+const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Temples and stories by scripture', url: new URL('/scriptures/', Astro.site).href,
+  hasPart: live.map((s) => ({ '@type': 'CollectionPage', name: s.name, url: new URL(`/scriptures/${s.slug}/`, Astro.site).href })) };
+---
+<Base alt={{ hi: '/hi/scriptures/' }} title="Temples & Stories in the Puranas, Ramayana & Mahabharata" description="Which temples and stories come from the Shiva Purana, Skanda Purana, Bhagavata, Devi Mahatmya, Ramayana, Mahabharata, Tevaram and other scriptures. Browse temple legends by their source." active="sanatan">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="page-hero"><div class="wrap">
+    <p class="small muted" style="margin:0 0 16px"><a href="/sanatan/">Sanatan Dharma</a> › Scriptures</p>
+    <h1>Temples & stories by scripture</h1>
+    <p class="hi" style="font-size:24px;margin:2px 0 12px">ग्रंथों के अनुसार मंदिर और कथाएँ</p>
+    <p class="muted" style="max-width:760px;margin:0">Most temple legends come from a Purana, an epic or a saint's hymns. Pick a scripture to see every temple on ArtiGhar whose story it tells, and the stories we have retold from it.</p>
+  </div></section>
+  <div class="wrap section">
+    {kinds.map((k) => (
+      <section style="margin-bottom:34px">
+        <h2 style="font-size:24px;margin-bottom:14px">{KINDS[k].en} <span class="hi" style="font-size:19px">· {KINDS[k].hi}</span></h2>
+        <div class="s-grid">{live.filter((s) => s.kind === k).map((s) => (
+          <a class="s-tile" href={`/scriptures/${s.slug}/`}><span class="s-sk">{s.name_hi}</span><h3>{s.name}</h3><p>{s.about.split('. ')[0]}.</p>
+            <span class="s-go">{idx[s.slug].temples.length} temples{idx[s.slug].stories.length ? ` · ${idx[s.slug].stories.length} stories` : ''} →</span></a>
+        ))}</div>
+      </section>
+    ))}
+    <p class="small muted">The sections named (for example "Koti Rudra Samhita") are given as each temple's tradition cites them. Temple traditions sometimes credit a story to a Purana that it does not appear in, or appears in only in some manuscripts; we note "tradition" where that is so.</p>
+  </div>
+</Base>

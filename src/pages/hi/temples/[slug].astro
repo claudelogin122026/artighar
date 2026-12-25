@@ -1,4 +1,5 @@
 ---
+import { templeScriptures, storyScriptures, bySlug } from '../../../lib/scriptures';
 // Hindi version of a temple page.
 import Base from '../../../layouts/Base.astro';
 import LivePlayer from '../../../components/LivePlayer.astro';
@@ -20,15 +21,20 @@ const nm = d.name_hi ?? d.name;
 const hasLive = !!(d.youtube_video_id || d.youtube_channel_id);
 const rows = [...d.aartis].sort((a, b) => a.time.localeCompare(b.time));
 const story = d.story ? await getEntry('stories', d.story) : undefined;
-const stories = (await getCollection('stories', ({ data }) => data.published && !!data.body_hi)).filter((x) => x.data.temple === t.id || x.id === d.story || x.data.deity === d.deity)
-  .sort((a, b) => (b.data.temple === t.id || b.id === d.story ? 1 : 0) - (a.data.temple === t.id || a.id === d.story ? 1 : 0)).slice(0, 3);
+const myScr = templeScriptures(t);
+const stories = (await getCollection('stories', ({ data }) => data.published && !!data.body_hi))
+  .map((x) => ({ x, w: (x.data.temple === t.id || x.id === d.story ? 10 : 0) + storyScriptures(x).filter((k) => myScr.includes(k)).length * 3 + (x.data.deity === d.deity ? 2 : 0) }))
+  .filter((r) => r.w >= 2).sort((a, b) => b.w - a.w).slice(0, 3).map((r) => r.x);
 const allT = (await publishedTemples()).filter((x) => x.data.name_hi && x.data.about_hi);
 const hsh = [...t.id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
 const rot = (arr) => arr.length ? arr.slice(hsh % arr.length).concat(arr.slice(0, hsh % arr.length)) : arr;
 const district = (c) => c.split(',').pop().trim();
 const sameState = allT.filter((x) => x.id !== t.id && x.data.state === d.state);
 const near = [...sameState.filter((x) => district(x.data.city) === district(d.city)), ...rot(sameState.filter((x) => district(x.data.city) !== district(d.city)))].slice(0, 8);
-const more = rot(allT.filter((x) => x.id !== t.id && x.data.deity === d.deity && x.data.state !== d.state)).slice(0, 4);
+const myCites = new Set(d.scriptures);
+const sameScrAll = myScr.length ? rot(allT.filter((x) => x.id !== t.id && templeScriptures(x).includes(myScr[0]))) : [];
+const sameScr = [...sameScrAll.filter((x) => x.data.scriptures.some((c) => myCites.has(c))), ...sameScrAll.filter((x) => !x.data.scriptures.some((c) => myCites.has(c)))].slice(0, 4);
+const more = rot(allT.filter((x) => x.id !== t.id && x.data.deity === d.deity && x.data.state !== d.state)).filter((x) => !sameScr.includes(x)).slice(0, 4);
 const firstPara = d.about_hi.replace(/[*_#>]/g, '').trim().split(/\n\s*\n/)[0];
 const desc = `${nm}, ${cityHi(d.city)} (${stateHi(d.state)}): ${hasLive ? 'लाइव दर्शन, ' : ''}आरती का समय${rows.length ? ` (${rows.slice(0, 2).map((a) => aartiHi(a.name)).join(', ')})` : ''}, पौराणिक कथा और इतिहास। ${firstPara}`;
 const nmBase = nm.replace(/\s*\([^)]*\)/, '');
@@ -96,6 +102,13 @@ const ld = [
       <h2 style="font-size:26px;margin-bottom:10px;font-family:var(--font-hi);font-weight:500">अक्सर पूछे जाने वाले प्रश्न</h2>
       {faqs.map((f) => <details class="faq" open><summary>{f.q}</summary><p>{f.a}</p></details>)}
     </div>
+    {myScr.length > 0 && (
+      <div>
+        <h2 style="font-size:26px;margin-bottom:6px;font-family:var(--font-hi);font-weight:500">{bySlug[myScr[0]].name_hi} में वर्णित और मंदिर</h2>
+        <p style="margin:0 0 14px"><a href={`/hi/scriptures/${myScr[0]}/`}>{bySlug[myScr[0]].name_hi} के सभी मंदिर →</a>{myScr.slice(1).map((k) => <> · <a href={`/hi/scriptures/${k}/`}>{bySlug[k].name_hi}</a></>)}</p>
+        {sameScr.length > 0 && <div class="grid grid-4">{sameScr.map((x) => <TempleCardHi t={x} />)}</div>}
+      </div>
+    )}
     {near.length > 0 && (
       <div>
         <h2 style="font-size:26px;margin-bottom:14px;font-family:var(--font-hi);font-weight:500">{stateHi(d.state)} के और मंदिर</h2>

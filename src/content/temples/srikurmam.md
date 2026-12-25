@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Srikurmam_Temple_view_Sri
 about_hi: "श्रीकाकुलम के पास श्रीकूर्मम मंदिर भारत में विष्णु के कूर्म (कछुआ) अवतार का एकमात्र प्रमुख मंदिर है। यहाँ 108 नक्काशीदार स्तंभ और कछुओं वाला तालाब है।"
 legend: "In the Kurma avatar, Vishnu became a giant tortoise to support Mount Mandara on his back during the churning of the ocean."
 legend_hi: "कूर्म अवतार में विष्णु ने समुद्र मंथन के समय विशाल कछुआ बनकर मंदार पर्वत को अपनी पीठ पर संभाला।"
-scriptures: []
+scriptures: ["Bhagavata Purana – Skandha 8 (Kurma avatar)"]
 significance: "Kurma Jayanti is celebrated here."
 faqs: []
 keywords: ["Srikurmam", "Kurma temple", "श्रीकूर्मम मंदिर"]

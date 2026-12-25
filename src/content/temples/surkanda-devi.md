@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Surkanda_devi.jpg"
 about_hi: "टिहरी गढ़वाल में धनौल्टी के पास लगभग 2750 मीटर ऊँची चोटी पर सुरकंडा देवी का मंदिर है, जहाँ से हिमालय के विशाल दृश्य दिखते हैं। कद्दूखाल से 2 किमी पैदल या रोपवे से पहुँचते हैं।"
 legend: "Tradition holds that the head of Sati fell here, giving the name Sirkanda, later Surkanda."
 legend_hi: "मान्यता है कि यहाँ सती का सिर गिरा, जिससे नाम सिरकंडा और फिर सुरकंडा पड़ा।"
-scriptures: []
+scriptures: ["Devi Bhagavata Purana – Skandha 7 (Sati and the Shakti Peethas)"]
 significance: "Ganga Dussehra and Navratri fairs are held here."
 faqs: []
 keywords: ["Surkanda Devi", "सुरकंडा देवी मंदिर"]

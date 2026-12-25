@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Bakreswar_Temples_and_Hot
 about_hi: "बीरभूम ज़िले का बक्रेश्वर गर्म झरनों और मंदिरों के समूह के लिए प्रसिद्ध है, जिनमें देवी महिषमर्दिनी का शक्तिपीठ और बक्रनाथ शिव का मंदिर है। श्रद्धालु गर्म झरनों में स्नान करते हैं।"
 legend: "Tradition holds that the space between the eyebrows of Sati fell here. The sage Ashtavakra, whose body was bent in eight places, is said to have meditated here, giving the name Bakreshwar."
 legend_hi: "मान्यता है कि यहाँ सती की भौंहों के बीच का भाग गिरा। आठ जगह से टेढ़े शरीर वाले अष्टावक्र ऋषि ने यहाँ तप किया, इसलिए नाम बक्रेश्वर पड़ा।"
-scriptures: []
+scriptures: ["Devi Bhagavata Purana – Skandha 7 (Sati and the Shakti Peethas)"]
 significance: "Maha Shivratri draws a large fair."
 faqs: []
 keywords: ["Bakreshwar", "Bakreshwar hot springs", "बक्रेश्वर मंदिर"]

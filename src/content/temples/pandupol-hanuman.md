@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Pandupol-_Lord_Hanuman_id
 about_hi: "अलवर के पास सरिस्का बाघ अभयारण्य के भीतर एक झरने के पास पांडुपोल हनुमान मंदिर है। यहाँ हनुमान जी की लेटी हुई प्रतिमा है। भाद्रपद में यहाँ मेला लगता है।"
 legend: "Tradition says the Pandavas spent part of their exile here. Bhima found an old monkey lying across the path and asked it to move its tail; however hard he tried, he could not lift it. The monkey revealed himself as Hanuman, Bhima's brother as son of the Wind, and blessed him. The place where Bhima struck the hill to open a way is called Pandupol, \"the Pandavas' gate\"."
 legend_hi: "मान्यता है कि वनवास के समय पांडव यहाँ रहे। भीम को रास्ते में लेटा एक बूढ़ा वानर मिला; भीम ने उसकी पूँछ हटाने को कहा पर पूरी शक्ति लगाकर भी उठा न सके। तब वानर ने हनुमान रूप में दर्शन देकर उन्हें आशीर्वाद दिया। भीम ने जहाँ पहाड़ तोड़कर रास्ता बनाया, वह पांडुपोल कहलाया।"
-scriptures: []
+scriptures: ["Mahabharata – Vana Parva (Bhima meets Hanuman)"]
 significance: "Darshan of the reclining Hanuman is linked with the humbling of Bhima's pride, a reminder that strength must be joined with humility."
 faqs: []
 keywords: ["Pandupol Hanuman", "Sariska Hanuman temple", "reclining Hanuman", "पांडुपोल हनुमान मंदिर"]

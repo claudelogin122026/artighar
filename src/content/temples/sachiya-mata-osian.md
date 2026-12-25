@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Osian%2C_Sachiya_Mata_%28
 about_hi: "जोधपुर के उत्तर में थार मरुस्थल के प्राचीन मंदिर-नगर ओसियाँ में पहाड़ी पर सच्चियाय माता का मंदिर है। ओसियाँ में आठवीं से बारहवीं सदी के हिंदू और जैन मंदिरों का समूह है। सच्चियाय माता ओसवाल समाज सहित अनेक परिवारों की कुलदेवी हैं।"
 legend: "Sachiya Mata is worshipped as a form of Durga (Mahishasuramardini). Tradition holds that the Oswal community took its name from Osian, the ancient Upkeshpur, where their ancestors lived under the goddess's protection."
 legend_hi: "सच्चियाय माता माँ दुर्गा (महिषासुरमर्दिनी) का रूप मानी जाती हैं। परंपरा के अनुसार ओसवाल समाज का नाम प्राचीन उपकेशपुर यानी ओसियाँ से पड़ा, जहाँ उनके पूर्वज देवी की छत्रछाया में रहते थे।"
-scriptures: []
+scriptures: ["Devi Mahatmya (Durga Saptashati) – Mahishasura episode"]
 significance: "Families come to the kuldevi for mundan, weddings and in Navratri; the nearby ancient temples make Osian an important heritage site."
 faqs: []
 keywords: ["Sachiya Mata Osian", "Osian temples", "Oswal kuldevi", "सच्चियाय माता मंदिर"]

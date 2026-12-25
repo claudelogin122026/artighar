@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Shikharji_Parasnath_Girid
 about_hi: "गिरिडीह ज़िले में पारसनाथ पहाड़ी पर शिखरजी जैनों का सबसे पवित्र तीर्थ है: मान्यता है कि चौबीस में से बीस तीर्थंकरों ने यहाँ मोक्ष पाया। श्रद्धालु भोर से पहले चलकर लगभग 27 किमी में पहाड़ी की चोटियों पर बने टोंकों के दर्शन करते हैं।"
 legend: "The highest peak is named after Parshvanath, the 23rd Tirthankara, who attained nirvana here. Jains believe that a pilgrimage to Shikharji at least once in life is a great blessing."
 legend_hi: "सबसे ऊँची चोटी तेइसवें तीर्थंकर पार्श्वनाथ पर है, जिन्होंने यहाँ निर्वाण पाया। जैन मानते हैं कि जीवन में एक बार शिखरजी की वंदना बड़ा पुण्य है।"
-scriptures: []
+scriptures: ["Kalpa Sutra (Jain) – life of Parshvanatha"]
 significance: "The hill is an eco-sensitive and sacred zone; pilgrims walk barefoot in respect."
 faqs: []
 keywords: ["Shikharji", "Parasnath hill", "Sammed Shikhar", "शिखरजी (पारसनाथ पहाड़ी)"]

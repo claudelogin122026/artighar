@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Radharani_Temple_Barsana_
 about_hi: "बरसाना में भानुगढ़ पहाड़ी पर श्री राधा रानी (लाडली जी) का मंदिर है, जहाँ लगभग 250 सीढ़ियाँ चढ़कर पहुँचते हैं। बरसाना राधा जी का गाँव है और यहाँ की लट्ठमार होली प्रसिद्ध है।"
 legend: "Barsana was the home of Radha's father, King Vrishabhanu. Krishna came from nearby Nandgaon to tease the gopis, and the women of Barsana chased him away with sticks, the story behind Lathmar Holi."
 legend_hi: "बरसाना राधा जी के पिता वृषभानु जी का गाँव था। पास के नंदगाँव से कृष्ण गोपियों को छेड़ने आते और बरसाना की गोपियाँ उन्हें लाठियों से भगातीं; यही लट्ठमार होली की कथा है।"
-scriptures: []
+scriptures: ["Brahma Vaivarta Purana – Krishna Janma Khanda (Radha)"]
 significance: "Radha Ashtami and Lathmar Holi are the biggest festivals."
 faqs: []
 keywords: ["Barsana Radha Rani temple", "Lathmar Holi", "श्री राधा रानी मंदिर"]

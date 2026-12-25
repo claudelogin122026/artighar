@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:0121821_Matangeshwar_Maha
 about_hi: "खजुराहो मंदिर समूह में मतंगेश्वर एकमात्र मंदिर है जहाँ दसवीं सदी से लगातार पूजा होती आई है। यहाँ 8 फ़ुट से ऊँचा चमकदार शिवलिंग है। महाशिवरात्रि पर यहाँ शिव विवाह का बड़ा मेला लगता है।"
 legend: "Tradition says the Shivling here rests on a sacred gem (markat mani) given to Yudhishthira by Shiva and later placed here by the Chandela kings, and that the linga grows a little every year."
 legend_hi: "मान्यता है कि यह शिवलिंग शिव द्वारा युधिष्ठिर को दी गई मरकत मणि पर स्थापित है, जिसे बाद में चंदेल राजाओं ने यहाँ रखा, और लिंग हर वर्ष थोड़ा बढ़ता है।"
-scriptures: []
+scriptures: ["Mahabharata (the Pandavas; the link with this place is local tradition)"]
 significance: "The Maha Shivratri celebration of Shiva's wedding is the biggest festival in Khajuraho."
 faqs: []
 keywords: ["Matangeshwar temple", "Khajuraho temple worship", "मतंगेश्वर मंदिर"]

@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:CHK03-Kapaleeshwarar-temp
 about_hi: "चेन्नई के मायलापुर में कपालीश्वर मंदिर शिव और उनकी पत्नी कर्पगांबल का है, जिसका रंगीन गोपुरम तालाब के ऊपर उठता है। पंगुनी में 63 नायनार संतों की शोभायात्रा (अरुबत्तिमूवर) सबसे बड़ा उत्सव है।"
 legend: "Parvati, cursed to be born as a peahen (mayil), worshipped Shiva here and regained her form, giving Mylapore its name."
 legend_hi: "मोरनी (मयिल) बनने का श्राप पाने वाली पार्वती ने यहाँ शिव की आराधना कर अपना रूप पाया, जिससे मायलापुर नाम पड़ा।"
-scriptures: []
+scriptures: ["Tevaram hymns (Paadal Petra Sthalam)"]
 significance: "The Panguni Brahmotsavam draws huge crowds."
 faqs: []
 keywords: ["Kapaleeshwarar temple", "Mylapore temple", "कपालीश्वर मंदिर"]

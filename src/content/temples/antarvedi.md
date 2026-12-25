@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Antarvedi_temple_compound
 about_hi: "अंतर्वेदी का लक्ष्मी नरसिंह मंदिर वहाँ है जहाँ गोदावरी की वशिष्ठ शाखा बंगाल की खाड़ी से मिलती है। यह गोदावरी डेल्टा का प्रमुख तीर्थ है।"
 legend: "Tradition says the sage Vasishtha installed the image here after Narasimha slew a demon who troubled the sages."
 legend_hi: "मान्यता है कि ऋषियों को सताने वाले दैत्य का नरसिंह द्वारा वध होने के बाद वशिष्ठ ऋषि ने यहाँ प्रतिमा स्थापित की।"
-scriptures: []
+scriptures: ["Bhagavata Purana – Skandha 7 (Prahlada and Narasimha)"]
 significance: "The Magha Kalyanotsavam and rath yatra are the main events."
 faqs: []
 keywords: ["Antarvedi temple", "लक्ष्मी नरसिंह मंदिर"]

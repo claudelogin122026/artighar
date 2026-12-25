@@ -12,7 +12,7 @@ how_to_reach: "The temple is about 5 km from Srinagar city centre. Srinagar has 
 about_hi: "श्रीनगर के ऊपर लगभग 300 मीटर ऊँची पहाड़ी पर डल झील को निहारता शंकराचार्य मंदिर है। यह पत्थर का शिव मंदिर बहुत प्राचीन है; परंपरा इसे आदि शंकराचार्य से जोड़ती है, जिन्होंने यहाँ तप किया।"
 legend: "Adi Shankaracharya is said to have come to Kashmir and composed the Saundarya Lahari here after realising the importance of Shakti alongside Shiva."
 legend_hi: "मान्यता है कि आदि शंकराचार्य कश्मीर आए और शिव के साथ शक्ति के महत्व को समझकर यहीं सौंदर्य लहरी की रचना की।"
-scriptures: []
+scriptures: ["Soundarya Lahari (tradition)"]
 significance: "Amarnath pilgrims often visit the temple, and the chhadi mubarak procession halts here."
 faqs: []
 keywords: ["Shankaracharya temple Srinagar", "शंकराचार्य मंदिर"]

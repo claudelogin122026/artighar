@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Shri_Mahalasa_Narayani_Te
 about_hi: "पोंडा के पास मार्दोल में महालसा नारायणी मंदिर मोहिनी रूप विष्णु महालसा को समर्पित है, जो अनेक कोंकणी परिवारों की कुलदेवी हैं। यहाँ पीतल का ऊँचा दीपस्तंभ और बड़ी घंटी है। सोलहवीं सदी में पुर्तगाली काल में प्रतिमा वर्णा से यहाँ लाई गई।"
 legend: "Mahalasa is identified with Mohini, the enchanting form Vishnu took to distribute the nectar of immortality to the gods."
 legend_hi: "महालसा को मोहिनी माना जाता है, वह मनमोहक रूप जो विष्णु ने देवताओं को अमृत बाँटने के लिए लिया।"
-scriptures: []
+scriptures: ["Bhagavata Purana – Skandha 8 (Mohini)"]
 significance: "The Zatra (temple festival) and Navratri are the main events."
 faqs: []
 keywords: ["Mahalasa Narayani", "Mardol temple", "महालसा नारायणी मंदिर"]

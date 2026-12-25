@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Charbhuja_Ji_Temple_in_Ra
 about_hi: "राजसमंद ज़िले के गढ़बोर में चारभुजा मंदिर में भगवान विष्णु की चतुर्भुज प्रतिमा है, जो पूरे मेवाड़ में पूजी जाती है। यह एकलिंगजी, नाथद्वारा और केसरियाजी के साथ मेवाड़ के चार धामों में गिना जाता है। भाद्रपद की जलझूलनी एकादशी पर बड़ा मेला लगता है।"
 legend: "Local tradition holds that the image was worshipped by the Pandavas and was later found and installed here by a ruler of the region, after the deity appeared to him in a dream."
 legend_hi: "स्थानीय मान्यता है कि यह प्रतिमा पांडवों द्वारा पूजी गई थी और बाद में क्षेत्र के एक शासक को स्वप्न में दर्शन देने के बाद मिली और यहाँ स्थापित हुई।"
-scriptures: []
+scriptures: ["Mahabharata (the Pandavas; the link with this place is local tradition)"]
 significance: "The Jal Jhulni Ekadashi procession, with the deity carried to the water, is one of the great festivals of Mewar."
 faqs: []
 keywords: ["Charbhuja Garhbor", "Charbhuja temple", "Mewar four dham", "चारभुजा मंदिर"]

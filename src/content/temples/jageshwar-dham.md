@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Jageshwar_temple_%2861332
 about_hi: "अल्मोड़ा के पास देवदार के वन से घिरी घाटी में जागेश्वर नौवीं से तेरहवीं सदी के बीच बने 100 से अधिक शिव मंदिरों का समूह है। कई लोग इसे नागेश्वर ज्योतिर्लिंग का स्थान मानते हैं। सावन का मेला प्रसिद्ध है।"
 legend: "Tradition says Shiva came here to meditate, and that the practice of worshipping Shiva in the form of the linga began in this forest."
 legend_hi: "मान्यता है कि शिव यहाँ ध्यान करने आए और शिवलिंग रूप में पूजा की परंपरा इसी वन से शुरू हुई।"
-scriptures: []
+scriptures: ["Skanda Purana – Manas Khanda"]
 significance: "The temples, protected by the Archaeological Survey, are still in active worship."
 faqs: []
 keywords: ["Jageshwar Dham", "Jageshwar temples", "जागेश्वर धाम"]

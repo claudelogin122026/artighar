@@ -12,7 +12,7 @@ how_to_reach: "Ozar is about 85 km north of Pune."
 about_hi: "जुन्नर के पास कुकड़ी नदी किनारे ओझर का विघ्नेश्वर मंदिर सुनहरे गुंबद और दीपमालाओं वाले आँगन के लिए प्रसिद्ध है। यहाँ गणेश जी विघ्नेश्वर रूप में पूजे जाते हैं। यह महाराष्ट्र के अष्टविनायक में से एक है।"
 legend: "The demon Vighnasur, sent by Indra to disrupt a yagya, was defeated by Ganesh here. The demon begged that Ganesh take his name, and so he is called Vighneshwar."
 legend_hi: "इंद्र द्वारा यज्ञ भंग करने भेजे गए विघ्नासुर को गणेश जी ने यहाँ हराया। दैत्य ने प्रार्थना की कि गणेश जी उसका नाम लें, इसलिए वे विघ्नेश्वर कहलाए।"
-scriptures: []
+scriptures: ["Ganesha Purana (Ashtavinayak tradition)"]
 significance: "Pilgrims visit all eight Ashtavinayak temples in a set order, ideally in one journey."
 faqs: []
 keywords: ["Vighneshwar Temple", "Ashtavinayak", "विघ्नेश्वर मंदिर"]

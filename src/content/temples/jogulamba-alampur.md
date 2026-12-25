@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Jogulamba_temple_gopuram_
 about_hi: "तुंगभद्रा किनारे आलमपुर का जोगुलांबा मंदिर अठारह महाशक्तिपीठों में से एक है। आलमपुर में सातवीं-आठवीं सदी के चालुक्य कालीन नौ शिव मंदिरों (नव ब्रह्म) का समूह भी है।"
 legend: "Tradition holds that the upper teeth of Sati fell here."
 legend_hi: "मान्यता है कि यहाँ सती के ऊपरी दाँत गिरे।"
-scriptures: []
+scriptures: ["Devi Bhagavata Purana – Skandha 7 (Sati and the Shakti Peethas)"]
 significance: "Navratri draws devotees from Telangana and Karnataka."
 faqs: []
 keywords: ["Jogulamba", "Alampur temples", "जोगुलांबा मंदिर"]

@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Umananda_Temple_in_Peacoc
 about_hi: "गुवाहाटी में ब्रह्मपुत्र के बीच छोटे से मयूर द्वीप पर उमानंद मंदिर है, जहाँ नाव से पहुँचते हैं। यह शिव मंदिर सत्रहवीं सदी में अहोम राजा गदाधर सिंह ने बनवाया।"
 legend: "Tradition says Shiva lived here in the form of Bhayananda, and that Kamadeva was burned to ashes by Shiva's third eye on this island when he disturbed his meditation."
 legend_hi: "मान्यता है कि शिव यहाँ भयानंद रूप में रहते थे, और ध्यान भंग करने पर कामदेव शिव के तीसरे नेत्र से इसी द्वीप पर भस्म हुए।"
-scriptures: []
+scriptures: ["Shiva Purana – Rudra Samhita (Kama burnt by Shiva)", "Kalika Purana"]
 significance: "The ferry ride across the Brahmaputra is part of the experience."
 faqs: []
 keywords: ["Umananda temple", "Peacock Island", "उमानंद मंदिर"]

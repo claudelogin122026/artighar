@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Banashankari_Car.jpg"
 about_hi: "बागलकोट ज़िले में बादामी के पास बनशंकरी मंदिर देवी बनशंकरी (पार्वती का रूप) का है और चालुक्य राजाओं की कुलदेवी थीं। सामने पत्थर के मंडपों वाला बड़ा तालाब है।"
 legend: "The goddess is believed to have slain the demon Durgamasura in the forest (bana) here, giving her the name Banashankari."
 legend_hi: "मान्यता है कि देवी ने यहाँ वन (बन) में दुर्गमासुर का वध किया, जिससे वे बनशंकरी कहलाईं।"
-scriptures: []
+scriptures: ["Devi Bhagavata Purana – Skandha 7 (Durgamasura and Shakambhari)"]
 significance: "The Banashankari Jatre with its car festival draws lakhs."
 faqs: []
 keywords: ["Banashankari Badami", "बनशंकरी मंदिर"]

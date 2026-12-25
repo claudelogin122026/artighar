@@ -12,7 +12,7 @@ how_to_reach: "The temple is about 3 km from the Mount Abu bus stand. Mount Abu 
 about_hi: "माउंट आबू नगर के ऊपर चट्टानों की एक प्राकृतिक गुफा में अर्बुदा देवी (अधर देवी) का मंदिर है, जहाँ कई सौ सीढ़ियाँ चढ़कर पहुँचते हैं। आबू का प्राचीन नाम अर्बुदाचल इन्हीं देवी के नाम पर है।"
 legend: "Arbuda Devi is worshipped as a form of Katyayani. Tradition counts the shrine among the places where a part of Sati's body fell (her lips, adhar), giving the name Adhar Devi."
 legend_hi: "अर्बुदा देवी कात्यायनी का रूप मानी जाती हैं। परंपरा के अनुसार यहाँ सती के अधर (होंठ) गिरे थे, इसलिए इन्हें अधर देवी कहा जाता है।"
-scriptures: []
+scriptures: ["Devi Bhagavata Purana – Skandha 7 (Sati and the Shakti Peethas)"]
 significance: "Navratri is the main festival, with special worship and crowds on the steps."
 faqs: []
 keywords: ["Arbuda Devi", "Adhar Devi Mount Abu", "अर्बुदा देवी (अधर देवी) मंदिर"]

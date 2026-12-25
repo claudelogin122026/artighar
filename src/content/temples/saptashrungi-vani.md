@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Goddess_Saptashrungi_Devi
 about_hi: "नासिक से लगभग 60 किमी दूर वणी के पास सात शिखरों से घिरी चट्टान पर सप्तशृंगी देवी का मंदिर है। अठारह भुजाओं वाली देवी महाराष्ट्र के साढ़े तीन शक्तिपीठों में गिनी जाती हैं।"
 legend: "The goddess is believed to be Mahishasuramardini, who rested here after slaying Mahishasura. Tradition also says Rama and Sita worshipped her during their stay in the Dandakaranya forest."
 legend_hi: "देवी महिषासुरमर्दिनी मानी जाती हैं, जिन्होंने महिषासुर वध के बाद यहाँ विश्राम किया। परंपरा के अनुसार दंडकारण्य में रहते हुए राम-सीता ने भी उनकी पूजा की।"
-scriptures: []
+scriptures: ["Devi Mahatmya (Durga Saptashati) – Mahishasura episode"]
 significance: "Chaitra Navratri and the Chaitra Purnima fair draw huge crowds."
 faqs: []
 keywords: ["Saptashrungi", "Vani devi", "Saptashrungi trolley", "सप्तशृंगी देवी मंदिर"]

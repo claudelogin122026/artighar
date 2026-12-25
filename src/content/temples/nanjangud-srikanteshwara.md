@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Sri_Srikanteswara_Swamy_T
 about_hi: "मैसूरु के पास कपिला नदी किनारे नंजनगूडु का श्रीकंठेश्वर (नंजुंडेश्वर) मंदिर कर्नाटक के सबसे बड़े मंदिरों में है। शिव यहाँ नंजुंडेश्वर, यानी \"विष पीने वाले\", के रूप में पूजे जाते हैं।"
 legend: "Shiva drank the poison that rose from the churning of the ocean and held it in his throat, which turned blue; he is called Nanjundeshwara for this."
 legend_hi: "शिव ने समुद्र मंथन से निकला विष पीकर कंठ में रोका, जो नीला हो गया; इसलिए वे नंजुंडेश्वर कहलाए।"
-scriptures: []
+scriptures: ["Bhagavata Purana – Skandha 8 (Samudra Manthan)"]
 significance: "Tipu Sultan is said to have offered an emerald linga here after his elephant was cured."
 faqs: []
 keywords: ["Nanjangud temple", "श्रीकंठेश्वर मंदिर"]

@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Devotees_performing_Naam_
 about_hi: "नगाँव ज़िले में बरदोवा थान श्रीमंत शंकरदेव (1449–1568) का जन्मस्थान है, जिन्होंने असम की एकशरण वैष्णव परंपरा की स्थापना की। यहाँ नामघर (प्रार्थना भवन) और अन्य भवन हैं।"
 legend: "Sankardev taught devotion to Krishna through naam (singing God's name) and created the arts of Borgeet, Sattriya dance and Ankiya Naat to spread it."
 legend_hi: "शंकरदेव ने नाम-कीर्तन से श्रीकृष्ण की भक्ति सिखाई और इसके प्रसार के लिए बरगीत, सत्रिया नृत्य और अंकीया नाट की रचना की।"
-scriptures: []
+scriptures: ["Bhagavata Purana (Sankardev's Assamese rendering)"]
 significance: "The birth and death anniversaries of Sankardev are celebrated with naam-kirtan."
 faqs: []
 keywords: ["Batadrava Than", "Sankardev birthplace", "बरदोवा थान"]

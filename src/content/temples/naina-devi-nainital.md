@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Maa_Naina_Devi_Temple%2C_
 about_hi: "नैनीताल में नैनी झील के उत्तरी किनारे पर नैना देवी का मंदिर है, जिनके नाम पर नगर का नाम पड़ा। देवी को दो नेत्रों के रूप में पूजा जाता है।"
 legend: "Tradition holds that the eyes of Sati fell here, forming the lake, and so the goddess is worshipped as Naina Devi."
 legend_hi: "मान्यता है कि यहाँ सती के नेत्र गिरे, जिससे झील बनी, इसलिए देवी नैना देवी के रूप में पूजी जाती हैं।"
-scriptures: []
+scriptures: ["Devi Bhagavata Purana – Skandha 7 (Sati and the Shakti Peethas)"]
 significance: "The Nanda Devi Mahotsav in September is celebrated with processions."
 faqs: []
 keywords: ["Naina Devi Nainital", "नैना देवी मंदिर"]

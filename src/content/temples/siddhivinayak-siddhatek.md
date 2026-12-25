@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Siddhi_Vinayak_at_Siddhat
 about_hi: "अहमदनगर ज़िले के सिद्धटेक में भीमा नदी के किनारे टीले पर सिद्धिविनायक मंदिर है। यहाँ गणेश जी की सूँड़ दाईं ओर मुड़ी है, जो विशेष फलदायी मानी जाती है। यह महाराष्ट्र के अष्टविनायक में से एक है।"
 legend: "Vishnu is said to have worshipped Ganesh here and gained the siddhi (power) to slay the demons Madhu and Kaitabha."
 legend_hi: "मान्यता है कि विष्णु ने यहाँ गणेश की आराधना कर मधु-कैटभ के वध की सिद्धि पाई।"
-scriptures: []
+scriptures: ["Ganesha Purana (Ashtavinayak tradition)"]
 significance: "Pilgrims visit all eight Ashtavinayak temples in a set order, ideally in one journey."
 faqs: []
 keywords: ["Siddhivinayak Temple", "Ashtavinayak", "सिद्धिविनायक मंदिर"]

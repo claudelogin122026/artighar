@@ -1,4 +1,5 @@
 ---
+import { matchCitation, templeScriptures, storyScriptures, bySlug } from '../../lib/scriptures';
 import StoryCard from '../../components/StoryCard.astro';
 import Base from '../../layouts/Base.astro';
 import AartiRow from '../../components/AartiRow.astro';
@@ -20,18 +21,24 @@ const { Content } = await render(t);
 const story = d.story ? await getEntry('stories', d.story) : undefined;
 const pujas = d.offer_pujas ? (await getCollection('pujas', (p) => p.data.published && p.data.temple === t.id)) : [];
 const allT = await publishedTemples();
+const myScr = templeScriptures(t);
 // Internal links that differ per page: rotate each list by a hash of this temple's id.
 const hsh = [...t.id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
 const rot = (arr) => arr.length ? arr.slice(hsh % arr.length).concat(arr.slice(0, hsh % arr.length)) : arr;
 const district = (c) => c.split(',').pop().trim();
 const sameState = allT.filter((x) => x.id !== t.id && x.data.state === d.state);
 const near = [...sameState.filter((x) => district(x.data.city) === district(d.city)), ...rot(sameState.filter((x) => district(x.data.city) !== district(d.city)))].slice(0, 8);
-const more = rot(allT.filter((x) => x.id !== t.id && x.data.deity === d.deity && x.data.state !== d.state)).slice(0, 4);
+const myCites = new Set(d.scriptures);
+const sameScrAll = myScr.length ? rot(allT.filter((x) => x.id !== t.id && templeScriptures(x).includes(myScr[0]))) : [];
+const sameScr = [...sameScrAll.filter((x) => x.data.scriptures.some((c) => myCites.has(c))), ...sameScrAll.filter((x) => !x.data.scriptures.some((c) => myCites.has(c)))].slice(0, 6);
+const more = rot(allT.filter((x) => x.id !== t.id && x.data.deity === d.deity && x.data.state !== d.state)).filter((x) => !sameScr.includes(x)).slice(0, 4);
 const sslug = (x) => x.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const stateUrl = `/temples/in/${sslug(d.state)}/`;
 const circuits = yatras.filter((y) => y.temples.includes(t.id));
 const deityPage = deityPages[d.deity];
-const related = (await getCollection('stories', ({ data }) => data.published)).filter((x) => x.id !== story?.id && (x.data.temple === t.id || x.data.deity === d.deity)).sort((a, b) => (b.data.temple === t.id ? 1 : 0) - (a.data.temple === t.id ? 1 : 0)).slice(0, 3);
+const related = (await getCollection('stories', ({ data }) => data.published)).filter((x) => x.id !== story?.id)
+  .map((x) => ({ x, w: (x.data.temple === t.id ? 10 : 0) + storyScriptures(x).filter((k) => myScr.includes(k)).length * 3 + (x.data.deity === d.deity ? 2 : 0) }))
+  .filter((r) => r.w >= 2).sort((a, b) => b.w - a.w).slice(0, 3).map((r) => r.x);
 const hasLive = !!(d.youtube_video_id || d.youtube_channel_id);
 const fmt = (hm) => { const [h, m] = hm.split(':').map(Number); return `${((h + 11) % 12) + 1}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
 const sortedA = [...d.aartis].sort((a, b) => a.time.localeCompare(b.time));
@@ -114,9 +121,17 @@ const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.ci
           <h2 style="font-size:26px;margin-bottom:10px">Origin & Puranic legend <span class="hi" style="font-size:20px">· पौराणिक कथा</span></h2>
           {d.legend && d.legend.split(/\n\n+/).map((para) => <p>{para}</p>)}
           {d.legend_hi && <div class="lore-hi" lang="hi">{d.legend_hi.split(/\n\n+/).map((para) => <p>{para}</p>)}</div>}
-          {d.scriptures.length > 0 && <p class="small muted" style="margin-top:10px"><strong>Scripture references:</strong> {d.scriptures.join(' · ')}</p>}
+          
         </div>
       )}
+      {d.scriptures.length > 0 && (
+        <div>
+          <h2 style="font-size:22px;margin-bottom:10px">In the scriptures <span class="hi" style="font-size:18px">· ग्रंथों में</span></h2>
+          <p class="small muted" style="margin:0 0 8px">The texts where the story told here appears. That an event took place at this particular temple often rests on the temple's own tradition.</p>
+          <ul style="margin:0;padding-left:20px">{d.scriptures.map((c) => { const m = matchCitation(c)[0]; return <li>{c}{m && <> · <a class="small" href={`/scriptures/${m.slug}/`}>all {m.name} temples →</a></>}</li>; })}</ul>
+        </div>
+      )}
+      {d.scriptures.length === 0 && (d.legend || d.legend_hi) && <p class="small muted" style="margin:-12px 0 0">We have not found this temple's story in a Purana or epic; it is kept alive by local tradition. <a href="/scriptures/">Browse temples by scripture →</a></p>}
       {d.significance && (
         <div>
           <h2 style="font-size:24px;margin-bottom:10px">Why devotees come here</h2>
@@ -167,6 +182,17 @@ const rows = d.aartis.map((a) => ({ ...a, slug: t.id, temple: d.name, city: d.ci
     </div>
   </section>
 
+  {sameScr.length > 0 && (
+    <section style="background:var(--soft)">
+      <div class="wrap section" style="padding-bottom:28px">
+        <div class="mini-head" style="margin-bottom:16px"><h2 style="font-size:24px">Also told in the {bySlug[myScr[0]].name}</h2><a href={`/scriptures/${myScr[0]}/`}>All {bySlug[myScr[0]].name} temples →</a></div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px">
+          {sameScr.map((m) => <a href={`/temples/${m.id}/`} style="background:var(--bg);border-radius:14px;padding:16px;color:var(--text)"><strong>{m.data.name}</strong><br /><span class="small muted">{m.data.city}, {m.data.state}</span></a>)}
+        </div>
+        {myScr.length > 1 && <div class="chips" style="margin-top:14px">{myScr.slice(1).map((k) => <a class="chip" href={`/scriptures/${k}/`}>{bySlug[k].name}</a>)}</div>}
+      </div>
+    </section>
+  )}
   {near.length > 0 && (
     <section>
       <div class="wrap section" style="padding-bottom:8px">

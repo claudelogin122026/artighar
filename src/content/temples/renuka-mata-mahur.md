@@ -12,7 +12,7 @@ how_to_reach: "Mahur is about 130 km from Nanded; the nearest railway station is
 about_hi: "नांदेड़ ज़िले के माहूर में रेणुका माता का मंदिर महाराष्ट्र के शक्तिपीठों में से एक है। परशुराम की माता रेणुका देवी रूप में पूजी जाती हैं; पहाड़ी पर दत्तात्रेय और परशुराम के भी मंदिर हैं।"
 legend: "Renuka was the wife of the sage Jamadagni. When she was beheaded at his command, Parashurama asked for her life as a boon; tradition says her head is worshipped here at Mahur."
 legend_hi: "रेणुका जमदग्नि ऋषि की पत्नी थीं। उनके आदेश पर उनका सिर काटे जाने के बाद परशुराम ने वरदान में उनका जीवन माँगा; परंपरा के अनुसार माहूर में उनके मस्तक की पूजा होती है।"
-scriptures: []
+scriptures: ["Bhagavata Purana – Skandha 9 (Jamadagni, Renuka and Parashurama)"]
 significance: "Mahur is also considered the sleeping place of Dattatreya."
 faqs: []
 keywords: ["Renuka Mata Mahur", "Mahurgad", "रेणुका माता मंदिर"]

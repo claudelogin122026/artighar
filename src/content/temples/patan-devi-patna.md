@@ -12,7 +12,7 @@ how_to_reach: "The temples are in Patna City, about 10 km east of Patna Junction
 about_hi: "पटना सिटी में बड़ी पटन देवी और छोटी पटन देवी के मंदिर पटना की रक्षक देवियाँ हैं और शक्तिपीठों में गिने जाते हैं। माना जाता है कि नगर का नाम देवी पर पड़ा।"
 legend: "Tradition holds that the right thigh of Sati fell here."
 legend_hi: "मान्यता है कि यहाँ सती की दाहिनी जंघा गिरी।"
-scriptures: []
+scriptures: ["Devi Bhagavata Purana – Skandha 7 (Sati and the Shakti Peethas)"]
 significance: "Navratri Ashtami is the busiest day."
 faqs: []
 keywords: ["Patan Devi", "Patna Shaktipeeth", "पटन देवी मंदिर"]

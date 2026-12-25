@@ -1,0 +1,25 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { SCRIPTURES, KINDS, scriptureIndex } from '../../../lib/scriptures';
+const idx = await scriptureIndex();
+const live = SCRIPTURES.filter((s) => idx[s.slug].temples.length + idx[s.slug].stories.length > 0);
+const kinds = Object.keys(KINDS).filter((k) => live.some((s) => s.kind === k));
+---
+<Base lang="hi" alt={{ en: '/scriptures/' }} title="पुराण, रामायण और महाभारत में वर्णित मंदिर और कथाएँ" description="कौन से मंदिर और कथाएँ शिव पुराण, स्कंद पुराण, भागवत, देवी माहात्म्य, रामायण, महाभारत, तेवारम और अन्य ग्रंथों से आती हैं। ग्रंथ के अनुसार मंदिरों की कथाएँ देखें।" active="sanatan">
+  <section class="page-hero"><div class="wrap">
+    <p class="small muted" style="margin:0 0 16px"><a href="/hi/sanatan/">सनातन धर्म</a> › ग्रंथ</p>
+    <h1>ग्रंथों के अनुसार मंदिर और कथाएँ</h1>
+    <p class="muted" style="max-width:760px;margin:0">अधिकतर मंदिरों की कथाएँ किसी पुराण, महाकाव्य या संतों की वाणी से आती हैं। कोई ग्रंथ चुनें और देखें कि आरतीघर पर किन मंदिरों की कथा उसमें है, और उससे ली गई कौन सी कथाएँ हमने लिखी हैं।</p>
+  </div></section>
+  <div class="wrap section">
+    {kinds.map((k) => (
+      <section style="margin-bottom:34px">
+        <h2 style="font-size:24px;margin-bottom:14px">{KINDS[k].hi}</h2>
+        <div class="s-grid">{live.filter((s) => s.kind === k).map((s) => (
+          <a class="s-tile" href={`/hi/scriptures/${s.slug}/`}><span class="s-sk">{s.name}</span><h3>{s.name_hi}</h3><p>{s.about_hi.split('। ')[0]}।</p>
+            <span class="s-go">{idx[s.slug].temples.length} मंदिर{idx[s.slug].stories.length ? ` · ${idx[s.slug].stories.length} कथाएँ` : ''} →</span></a>
+        ))}</div>
+      </section>
+    ))}
+  </div>
+</Base>

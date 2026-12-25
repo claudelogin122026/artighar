@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Aranmula_Parthasarathy_1.
 about_hi: "पत्तनमतिट्टा ज़िले में पंपा नदी किनारे अरनमुला पार्थसारथी मंदिर 108 दिव्य देशमों में है और मान्यता है कि इसे अर्जुन ने बनवाया। यहाँ की सर्प नौका दौड़ (वल्लमकळि) प्रसिद्ध है।"
 legend: "Arjuna built the temple to atone for killing Karna, who was unarmed, in the Mahabharata war."
 legend_hi: "महाभारत युद्ध में निहत्थे कर्ण को मारने के प्रायश्चित के लिए अर्जुन ने यह मंदिर बनवाया।"
-scriptures: []
+scriptures: ["Mahabharata – Karna Parva (death of Karna)", "Divya Prabandham of the Alvars (Divya Desam)"]
 significance: "The Uthrattathi boat race during Onam is the highlight of the year."
 faqs: []
 keywords: ["Aranmula temple", "Aranmula boat race", "अरनमुला पार्थसारथी मंदिर"]

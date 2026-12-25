@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Taratarini_maa.jpg"
 about_hi: "गंजाम ज़िले में रुषिकुल्या नदी के ऊपर पहाड़ी पर तारा तारिणी मंदिर प्रमुख शक्तिपीठों में है। यहाँ दो देवियाँ तारा और तारिणी पूजी जाती हैं। चैत्र के मंगलवारों का उत्सव प्रसिद्ध है।"
 legend: "Tradition holds that the breasts of Sati fell here."
 legend_hi: "मान्यता है कि यहाँ सती के स्तन गिरे।"
-scriptures: []
+scriptures: ["Devi Bhagavata Purana – Skandha 7 (Sati and the Shakti Peethas)"]
 significance: "Families bring children here for their first haircut, especially in Chaitra."
 faqs: []
 keywords: ["Tara Tarini", "तारा तारिणी मंदिर"]

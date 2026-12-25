@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Tiruchanur_19.JPG"
 about_hi: "तिरुपति के पास तिरुचानूर में पद्मावती मंदिर भगवान वेंकटेश्वर की पत्नी देवी पद्मावती को समर्पित है। परंपरा के अनुसार तिरुमला यात्रा पद्मावती के दर्शन के बाद ही पूर्ण होती है।"
 legend: "Lakshmi was born as Padmavathi, daughter of King Akasa Raja, and married Venkateswara; to pay for the wedding, the Lord took a loan from Kubera, which devotees help repay through their offerings at Tirumala."
 legend_hi: "लक्ष्मी राजा आकाश राज की पुत्री पद्मावती के रूप में जन्मीं और वेंकटेश्वर से विवाह किया; विवाह के लिए भगवान ने कुबेर से ऋण लिया, जिसे भक्त तिरुमला में चढ़ावे से चुकाने में सहायता करते हैं।"
-scriptures: []
+scriptures: ["Venkatachala Mahatmya (Varaha Purana, Bhavishyottara Purana)"]
 significance: "The Panchami Theertham at the end of the Karthika Brahmotsavam draws huge crowds."
 faqs: []
 keywords: ["Padmavathi temple Tiruchanur", "Alamelu Manga", "पद्मावती अम्मावारी मंदिर"]

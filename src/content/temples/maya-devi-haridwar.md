@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Maya_Devi_Temple%2C_Harid
 about_hi: "हरिद्वार का माया देवी मंदिर नगर की अधिष्ठात्री देवी का है, और हरिद्वार का पुराना नाम मायापुरी इन्हीं पर है। यह शक्तिपीठों और हरिद्वार के तीन सिद्ध पीठों में गिना जाता है।"
 legend: "Tradition holds that the heart and navel of Sati fell here when Shiva carried her body."
 legend_hi: "मान्यता है कि शिव जब सती का शरीर लेकर घूम रहे थे तब यहाँ उनका हृदय और नाभि गिरे।"
-scriptures: []
+scriptures: ["Devi Bhagavata Purana – Skandha 7 (Sati and the Shakti Peethas)"]
 significance: "Pilgrims to Haridwar often visit all three Siddha Peeths in one day."
 faqs: []
 keywords: ["Maya Devi Haridwar", "Mayapuri", "माया देवी मंदिर"]

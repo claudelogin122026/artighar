@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Karanja_Narasimha_Temple_
 about_hi: "नंदयाल ज़िले के नल्लमला वन में अहोबिलम में भगवान नरसिंह के नौ मंदिर (नव नरसिंह) पहाड़ियों और वन में फैले हैं। मान्यता है कि यहीं नरसिंह खंभे से प्रकट होकर हिरण्यकशिपु का वध किया।"
 legend: "The gods, seeing Narasimha's ferocity, cried \"Aho balam!\" (what strength!), giving the place its name. A cleft rock called Ugra Stambha is believed to be the pillar from which he emerged."
 legend_hi: "नरसिंह का उग्र रूप देखकर देवताओं ने \"अहो बलम्!\" (क्या बल है!) कहा, जिससे स्थान का नाम पड़ा। उग्र स्तंभ नामक चट्टान वह खंभा मानी जाती है।"
-scriptures: []
+scriptures: ["Bhagavata Purana – Skandha 7 (Prahlada and Narasimha)", "Divya Prabandham of the Alvars (Divya Desam)"]
 significance: "It is one of the 108 Divya Desams of the Sri Vaishnava tradition."
 faqs: []
 keywords: ["Ahobilam", "Nava Narasimha", "अहोबिलम नरसिंह मंदिर"]

@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Ekambareswarar_Temple_2.j
 about_hi: "कांचीपुरम का एकाम्बरेश्वर मंदिर भारत के सबसे बड़े मंदिरों में और पंच भूत स्थलों में से एक है; यहाँ शिव पृथ्वी लिंगम के रूप में पूजे जाते हैं। आँगन में लगभग 3500 वर्ष पुराना माना जाने वाला आम का पेड़ है।"
 legend: "Parvati worshipped Shiva here with a Shivling of sand under a mango tree. When Shiva sent a flood to test her, she embraced the linga to protect it, and Shiva appeared and married her."
 legend_hi: "पार्वती ने आम के पेड़ के नीचे रेत के शिवलिंग से शिव की पूजा की। परीक्षा के लिए शिव ने बाढ़ भेजी तो उन्होंने लिंग को गले लगाकर बचाया, और शिव ने प्रकट होकर उनसे विवाह किया।"
-scriptures: []
+scriptures: ["Tevaram hymns (Paadal Petra Sthalam)"]
 significance: "Panguni Uthiram, the celebration of the divine wedding, is the main festival."
 faqs: []
 keywords: ["Ekambareswarar", "Prithvi lingam", "Pancha Bhoota", "एकाम्बरेश्वर मंदिर"]

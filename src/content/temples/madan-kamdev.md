@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Madan_Kamdev_2.jpg"
 about_hi: "गुवाहाटी से लगभग 35 किमी दूर मदन कामदेव दसवीं-बारहवीं सदी के मंदिरों के खंडहरों का समूह है, जिनमें शिव, पार्वती और दिव्य आकृतियों की सुंदर मूर्तियाँ हैं। इसे असम का खजुराहो भी कहते हैं।"
 legend: "Tradition says Kamadeva, burned to ashes by Shiva, was restored to life here, giving the place its name."
 legend_hi: "मान्यता है कि शिव के क्रोध से भस्म हुए कामदेव को यहाँ पुनर्जीवन मिला, जिससे स्थान का नाम पड़ा।"
-scriptures: []
+scriptures: ["Shiva Purana – Rudra Samhita (Kama burnt by Shiva)"]
 significance: "The site is a protected monument."
 faqs: []
 keywords: ["Madan Kamdev", "मदन कामदेव मंदिर"]

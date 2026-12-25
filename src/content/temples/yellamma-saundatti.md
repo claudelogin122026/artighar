@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Renuka_Yellamma_temple_ou
 about_hi: "बेलगावी ज़िले में सौंदत्ती के पास पहाड़ी पर रेणुका येल्लम्मा मंदिर उत्तर कर्नाटक और महाराष्ट्र के सबसे प्रसिद्ध देवी मंदिरों में है। येल्लम्मा परशुराम की माता रेणुका मानी जाती हैं।"
 legend: "Renuka, wife of the sage Jamadagni, was beheaded at his command and restored to life by Parashurama's boon; she is worshipped here as the mother of all."
 legend_hi: "जमदग्नि ऋषि की पत्नी रेणुका उनके आदेश पर मारी गईं और परशुराम के वरदान से जीवित हुईं; वे यहाँ सबकी माता के रूप में पूजी जाती हैं।"
-scriptures: []
+scriptures: ["Bhagavata Purana – Skandha 9 (Jamadagni, Renuka and Parashurama)"]
 significance: "Full-moon fairs are the busiest times."
 faqs: []
 keywords: ["Yellamma temple Saundatti", "येल्लम्मा मंदिर"]

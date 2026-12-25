@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Shri_tripura_sundari_temp
 about_hi: "बांसवाड़ा के पास तलवाड़ा में त्रिपुरा सुंदरी का मंदिर है, जहाँ काले पत्थर की अठारह भुजाओं वाली देवी की प्रतिमा है। यह दक्षिणी राजस्थान का प्रमुख शक्ति स्थल है, जहाँ राजस्थान, गुजरात और मध्य प्रदेश से श्रद्धालु आते हैं।"
 legend: "Tripura Sundari, \"the most beautiful in the three worlds\", is a supreme form of the Goddess in the Shakta tradition. Local tradition holds that the shrine dates back to very early times and was rebuilt by the rulers and merchants of the region."
 legend_hi: "त्रिपुरा सुंदरी, यानी \"तीनों लोकों में सबसे सुंदर\", शाक्त परंपरा में देवी का सर्वोच्च रूप हैं। स्थानीय मान्यता है कि यह स्थान अति प्राचीन है।"
-scriptures: []
+scriptures: ["Brahmanda Purana – Lalitopakhyana (Tripura Sundari)"]
 significance: "Navratri fairs and special Ashtami worship are the high points."
 faqs: []
 keywords: ["Tripura Sundari Banswara", "Tripura Sundari temple Talwara", "त्रिपुरा सुंदरी मंदिर"]

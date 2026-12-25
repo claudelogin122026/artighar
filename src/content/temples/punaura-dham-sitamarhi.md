@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Punaura_Sitamarhi.jpg"
 about_hi: "सीतामढ़ी के पास पुनौरा धाम माँ सीता (जानकी) की जन्मस्थली माना जाता है। मंदिर और पवित्र कुंड उस स्थान को दर्शाते हैं जहाँ मान्यता के अनुसार राजा जनक को हल चलाते समय धरती से सीता मिलीं। वैशाख की जानकी नवमी धूमधाम से मनती है।"
 legend: "During a drought, King Janaka of Mithila ploughed the land himself as a ritual, and his plough struck a box in which lay a baby girl, Sita, whom he raised as his daughter."
 legend_hi: "अकाल के समय मिथिला के राजा जनक ने अनुष्ठान के रूप में स्वयं हल चलाया, और हल एक पेटी से टकराया जिसमें बालिका सीता थीं; जनक ने उन्हें पुत्री रूप में पाला।"
-scriptures: []
+scriptures: ["Valmiki Ramayana – Bala Kanda (Sita found in the furrow)"]
 significance: "A grand Sita temple is being developed here as a pilgrimage centre."
 faqs: []
 keywords: ["Punaura Dham", "Sita janmasthali", "पुनौरा धाम (जानकी जन्मस्थली)"]

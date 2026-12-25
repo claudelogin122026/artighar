@@ -12,7 +12,7 @@ how_to_reach: "Ram Tirath is about 11 km from Amritsar, which has an airport and
 about_hi: "अमृतसर से लगभग 11 किमी दूर राम तीर्थ को महर्षि वाल्मीकि का आश्रम माना जाता है, जहाँ अयोध्या छोड़ने के बाद सीता जी रहीं और लव-कुश का जन्म हुआ। बड़े सरोवर के चारों ओर मंदिर हैं। कार्तिक पूर्णिमा का मेला प्रसिद्ध है।"
 legend: "Here, tradition says, Valmiki composed the Ramayana and taught it to Luv and Kush, who later sang it before Rama."
 legend_hi: "मान्यता है कि यहीं वाल्मीकि ने रामायण की रचना की और लव-कुश को सिखाई, जिन्होंने बाद में राम के सामने उसका गान किया।"
-scriptures: []
+scriptures: ["Valmiki Ramayana – Uttara Kanda (Valmiki, Lava and Kusha)"]
 significance: "Pilgrims bathe in the sarovar and visit the hut said to be Sita's."
 faqs: []
 keywords: ["Ram Tirath Amritsar", "Valmiki ashram", "राम तीर्थ मंदिर"]

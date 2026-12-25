@@ -12,7 +12,7 @@ how_to_reach: "Lenyadri is about 95 km north of Pune, near Junnar."
 about_hi: "जुन्नर के पास लेण्याद्री में गिरिजात्मज मंदिर एकमात्र अष्टविनायक है जो गुफा में है; यह पहाड़ी पर प्राचीन बौद्ध गुफाओं के बीच है। लगभग 300 सीढ़ियाँ चढ़कर पहुँचते हैं। यह महाराष्ट्र के अष्टविनायक में से एक है।"
 legend: "Parvati (Girija) performed penance here to have Ganesh as her son, and he was born to her at this place as Girijatmaj, \"son of Girija\"."
 legend_hi: "पार्वती (गिरिजा) ने गणेश को पुत्र रूप में पाने के लिए यहाँ तप किया, और वे गिरिजात्मज रूप में यहाँ प्रकट हुए।"
-scriptures: []
+scriptures: ["Ganesha Purana (Ashtavinayak tradition)"]
 significance: "Pilgrims visit all eight Ashtavinayak temples in a set order, ideally in one journey."
 faqs: []
 keywords: ["Girijatmaj Temple", "Ashtavinayak", "गिरिजात्मज मंदिर"]

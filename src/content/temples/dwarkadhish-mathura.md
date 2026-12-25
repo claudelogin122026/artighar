@@ -15,7 +15,7 @@ cover_source: "https://commons.wikimedia.org/wiki/File:Carved_toran_roof_detail%
 about_hi: "मथुरा में विश्राम घाट के पास द्वारकाधीश मंदिर 1814 में सेठ गोकुलदास पारिख ने बनवाया; यहाँ पुष्टिमार्ग परंपरा से सेवा होती है। इसकी चित्रकारी और सावन का झूला उत्सव प्रसिद्ध हैं।"
 legend: "Dwarkadhish, \"king of Dwarka\", is Krishna as he ruled at Dwarka; here he is worshipped in his birth city of Mathura."
 legend_hi: "द्वारकाधीश यानी \"द्वारका के राजा\" श्रीकृष्ण हैं; यहाँ वे अपनी जन्मभूमि मथुरा में पूजे जाते हैं।"
-scriptures: []
+scriptures: ["Bhagavata Purana – Skandha 10 (life of Krishna)"]
 significance: "Hindola (swing) darshans through Shravan draw large crowds."
 faqs: []
 keywords: ["Dwarkadhish temple Mathura", "द्वारकाधीश मंदिर"]

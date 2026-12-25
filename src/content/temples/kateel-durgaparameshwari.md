@@ -12,7 +12,7 @@ how_to_reach: "Kateel is about 25 km from Mangaluru. Mangaluru has an internatio
 about_hi: "मंगलूरु के पास कटील में दुर्गापरमेश्वरी मंदिर नंदिनी नदी के बीच एक टापू पर है। यह तटीय कर्नाटक के प्रमुख देवी मंदिरों में है और यक्षगान लोक नाट्य का संरक्षक है।"
 legend: "The goddess appeared as a bee (bhramari) to slay the demon Arunasura, who had a boon that no two- or four-legged being could kill him; she then rested on this islet."
 legend_hi: "देवी भ्रमरी (मधुमक्खी) रूप में प्रकट होकर अरुणासुर का वध किया, जिसे वरदान था कि कोई दो या चार पैर वाला उसे नहीं मार सकता; फिर वे इस टापू पर विराजीं।"
-scriptures: []
+scriptures: ["Devi Bhagavata Purana – Skandha 10 (Bhramari and Arunasura)"]
 significance: "Navratri and the annual festival with Yakshagana are the main events."
 faqs: []
 keywords: ["Kateel temple", "Kateel Durgaparameshwari", "दुर्गापरमेश्वरी मंदिर"]
