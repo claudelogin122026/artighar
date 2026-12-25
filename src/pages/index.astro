@@ -38,6 +38,8 @@ const quick = [['/live/', 'Live Darshan', 'live'], ['/calendar/', 'Calendar', 'c
 const allV = await allVidhi();
 const smallV = allV.filter((v) => v.data.group !== 'festival');
 const vidhiList = allV.filter((v) => v.data.group === 'festival').map((v) => ({ v, next: vidhiDates(v.data).find((x) => x.type !== 'purnima') })).sort((a, b) => (a.next?.date ?? '9999').localeCompare(b.next?.date ?? '9999')).slice(0, 6);
+const byState = Object.entries(allPublished.reduce((m, t) => ((m[t.data.state] = (m[t.data.state] ?? 0) + 1), m), {})).sort((a, b) => b[1] - a[1]);
+const sslugH = (x) => x.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const totalTemples = (await publishedTemples()).length;
 const totalLyrics = (await getCollection('lyrics', ({ data }) => data.published)).length;
 const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' });
@@ -152,6 +154,10 @@ const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'nu
     </div>
   </section>
 
+  <section class="wrap" style="padding-top:8px;padding-bottom:0">
+    <h3 style="font-size:18px;margin:12px 0 10px">Temples by state <span class="hi" style="font-size:16px">· राज्य के अनुसार मंदिर</span></h3>
+    <div style="display:flex;flex-wrap:wrap;gap:8px">{byState.map(([s, n]) => <a class="chip" href={`/temples/in/${sslugH(s)}/`}>{s} <span class="muted" style="margin-left:4px">{n}</span></a>)}</div>
+  </section>
   <section class="wrap section">
     <div class="grid-4">{temples.map((t) => <TempleCard t={t} />)}</div>
     <p style="text-align:center;margin:24px 0 0"><a class="btn ghost" href="/temples/">See all {allPublished.length} temples →</a></p>
