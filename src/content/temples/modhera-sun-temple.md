@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Modhera Dance Festival (January)", "Makar Sankranti"]
 opening_hours: "Open from sunrise to sunset as a protected monument."
 how_to_reach: "Modhera is about 100 km from Ahmedabad and 25 km from Mehsana."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Sun_Temple%2C_Modhera_08.jpg/960px-Sun_Temple%2C_Modhera_08.jpg"
+cover_credit: "Photo: Bernard Gagnon, CC BY-SA 3.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Sun_Temple%2C_Modhera_08.jpg"
 about_hi: "मेहसाणा ज़िले के मोढेरा में सूर्य मंदिर 1026–27 में सोलंकी राजा भीमदेव प्रथम ने बनवाया। सूर्य कुंड, सभा मंडप और गर्भगृह वाला यह मंदिर सोलंकी स्थापत्य का उत्कृष्ट उदाहरण है। अब यहाँ पूजा नहीं होती, पर हर जनवरी में मोढेरा नृत्य उत्सव होता है।"
 legend: "The temple honours Surya, the Sun god. Modhera is linked in tradition with the place where Rama performed a yagya after slaying Ravana, to cleanse himself of the sin of killing a Brahmin."
 legend_hi: "यह मंदिर सूर्यदेव को समर्पित है। परंपरा मोढेरा को उस स्थान से जोड़ती है जहाँ श्रीराम ने रावण वध के बाद ब्रह्महत्या के दोष से मुक्ति के लिए यज्ञ किया।"
