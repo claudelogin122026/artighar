@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Chaitra Chaudas fair", "Pitru Paksha"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Pehowa is about 27 km from Kurukshetra."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Pehowa%2C_Arunai_-_16.jpeg/960px-Pehowa%2C_Arunai_-_16.jpeg"
+cover_credit: "Photo: Manoj Khurana, CC BY-SA 3.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Pehowa%2C_Arunai_-_16.jpeg"
 about_hi: "कुरुक्षेत्र ज़िले में सरस्वती नदी के किनारे पेहोवा प्राचीन तीर्थ है, जहाँ गया की तरह पितरों के श्राद्ध होते हैं। यहाँ पृथूदकेश्वर (शिव) और कार्तिकेय के मंदिर हैं। यहाँ के पंडे कई पीढ़ियों की वंशावली रखते हैं।"
 legend: "The town is named after King Prithu, who is said to have performed the last rites of his father here on the bank of the Saraswati."
 legend_hi: "नगर का नाम राजा पृथु पर है, जिन्होंने मान्यता के अनुसार सरस्वती के तट पर अपने पिता का श्राद्ध किया।"

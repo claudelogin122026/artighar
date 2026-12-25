@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Navratri"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Alampur is about 200 km from Hyderabad and 25 km from Kurnool."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Jogulamba_temple_gopuram_alampur.JPG/960px-Jogulamba_temple_gopuram_alampur.JPG"
+cover_credit: "Photo: రహ్మానుద్దీన్, CC BY-SA 3.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Jogulamba_temple_gopuram_alampur.JPG"
 about_hi: "तुंगभद्रा किनारे आलमपुर का जोगुलांबा मंदिर अठारह महाशक्तिपीठों में से एक है। आलमपुर में सातवीं-आठवीं सदी के चालुक्य कालीन नौ शिव मंदिरों (नव ब्रह्म) का समूह भी है।"
 legend: "Tradition holds that the upper teeth of Sati fell here."
 legend_hi: "मान्यता है कि यहाँ सती के ऊपरी दाँत गिरे।"

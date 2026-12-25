@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Rash Purnima", "Bishnupur Mela"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Bishnupur has a railway station, about 150 km from Kolkata."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Rasmancha_-_Bishnupur_Heritage.jpg/960px-Rasmancha_-_Bishnupur_Heritage.jpg"
+cover_credit: "Photo: Suman Banerjee, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Rasmancha_-_Bishnupur_Heritage.jpg"
 about_hi: "बांकुड़ा ज़िले का विष्णुपुर सत्रहवीं-अठारहवीं सदी में मल्ल राजाओं द्वारा बनवाए टेराकोटा और लैटराइट मंदिरों के लिए प्रसिद्ध है, जो मुख्य रूप से श्रीकृष्ण को समर्पित हैं। रासमंच, जोड़ बांग्ला, श्याम राय और मदन मोहन मंदिर प्रसिद्ध हैं।"
 legend: "The Malla kings became devoted Vaishnavas under the influence of Chaitanya's followers, and built temples to Krishna in their capital."
 legend_hi: "चैतन्य के अनुयायियों के प्रभाव से मल्ल राजा वैष्णव बने और अपनी राजधानी में कृष्ण के मंदिर बनवाए।"

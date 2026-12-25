@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Magh Mela", "Hanuman Jayanti"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "The temple is near the Sangam and Allahabad Fort. Prayagraj has an airport and Prayagraj Junction railway station."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Bade_Hanuman_ji.jpg/960px-Bade_Hanuman_ji.jpg"
+cover_credit: "Photo: Vanshiikaa, CC0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Bade_Hanuman_ji.jpg"
 about_hi: "प्रयागराज में संगम के पास बड़े हनुमान जी का मंदिर है, जहाँ हनुमान जी की विशाल लेटी हुई प्रतिमा भूमि-स्तर से नीचे है। वर्षा में गंगा का जल अक्सर मंदिर में आकर प्रतिमा को स्नान कराता है।"
 legend: "Tradition says a merchant carrying the image by boat could not move it beyond this point, and it was left lying here. Another belief says Hanuman rested here after returning from Lanka."
 legend_hi: "मान्यता है कि एक व्यापारी नाव से प्रतिमा ले जा रहा था पर यहाँ से आगे न ले जा सका, और प्रतिमा यहीं लेटी रह गई। एक मान्यता यह भी है कि लंका से लौटते हुए हनुमान जी ने यहाँ विश्राम किया।"

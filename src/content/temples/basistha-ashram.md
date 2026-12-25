@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Maha Shivaratri"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Basistha is about 12 km from central Guwahati. Guwahati has the Lokpriya Gopinath Bordoloi International Airport and Guwahati railway station."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Basistha_temple.jpg/960px-Basistha_temple.jpg"
+cover_credit: "Photo: ComparingQuantities, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Basistha_temple.jpg"
 about_hi: "गुवाहाटी के दक्षिणी छोर पर वशिष्ठ मंदिर महर्षि वशिष्ठ के आश्रम का स्थान है, जहाँ तीन पहाड़ी धाराएँ मिलती हैं। शिव मंदिर अठारहवीं सदी में अहोम राजा राजेश्वर सिंह ने बनवाया।"
 legend: "Tradition says Vashishtha, the guru of Rama's family, meditated here and the three streams, Sandhya, Lalita and Kanta, flow from his ashram."
 legend_hi: "मान्यता है कि राम के कुलगुरु वशिष्ठ ने यहाँ तप किया और संध्या, ललिता और कांता नाम की तीन धाराएँ उनके आश्रम से बहती हैं।"

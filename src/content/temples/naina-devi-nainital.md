@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Nanda Devi Mahotsav", "Navratri"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Nainital is about 35 km from Kathgodam railway station."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Maa_Naina_Devi_Temple%2C_Mallital%2C_Nainital%2C_Uttarakhand%2C_India.jpg/960px-Maa_Naina_Devi_Temple%2C_Mallital%2C_Nainital%2C_Uttarakhand%2C_India.jpg"
+cover_credit: "Photo: Praveen Singh Bisht, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Maa_Naina_Devi_Temple%2C_Mallital%2C_Nainital%2C_Uttarakhand%2C_India.jpg"
 about_hi: "नैनीताल में नैनी झील के उत्तरी किनारे पर नैना देवी का मंदिर है, जिनके नाम पर नगर का नाम पड़ा। देवी को दो नेत्रों के रूप में पूजा जाता है।"
 legend: "Tradition holds that the eyes of Sati fell here, forming the lake, and so the goddess is worshipped as Naina Devi."
 legend_hi: "मान्यता है कि यहाँ सती के नेत्र गिरे, जिससे झील बनी, इसलिए देवी नैना देवी के रूप में पूजी जाती हैं।"

@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Maha Shivaratri", "Shravan"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Jalpesh is about 20 km from Jalpaiguri; the nearest airport is Bagdogra."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Jalpesh_Shiva_temple_06.jpg/960px-Jalpesh_Shiva_temple_06.jpg"
+cover_credit: "Photo: Pinakpani, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Jalpesh_Shiva_temple_06.jpg"
 about_hi: "जलपाईगुड़ी ज़िले में मैनागुड़ी के पास जल्पेश मंदिर उत्तर बंगाल का सबसे प्रमुख शिव मंदिर है। शिवलिंग फ़र्श से नीचे एक गहरे गड्ढे में है।"
 legend: "Tradition holds that the temple was first built by King Jalpa, after whom it is named, and rebuilt by the Koch kings in the 17th century."
 legend_hi: "मान्यता है कि मंदिर पहले राजा जल्प ने बनवाया, जिनके नाम पर इसका नाम पड़ा, और सत्रहवीं सदी में कोच राजाओं ने पुनर्निर्माण किया।"

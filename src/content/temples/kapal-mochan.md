@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Kartik Purnima fair"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Kapal Mochan is about 20 km from Yamunanagar."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Kapal_Mochan_Sarovar.jpg/960px-Kapal_Mochan_Sarovar.jpg"
+cover_credit: "Photo: Karantsingh, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Kapal_Mochan_Sarovar.jpg"
 about_hi: "यमुनानगर ज़िले में बिलासपुर के पास कपाल मोचन पवित्र सरोवरों और मंदिरों वाला तीर्थ है, जहाँ हिंदू और सिख दोनों आते हैं। कार्तिक पूर्णिमा के मेले में लाखों श्रद्धालु आते हैं।"
 legend: "Shiva, after cutting off a head of Brahma, carried the skull (kapal) stuck to his hand until he bathed here and was freed, so the place is called Kapal Mochan, \"release from the skull\"."
 legend_hi: "ब्रह्मा का सिर काटने के बाद वह कपाल शिव के हाथ से चिपका रहा, जब तक उन्होंने यहाँ स्नान कर मुक्ति नहीं पाई; इसलिए यह कपाल मोचन कहलाया।"

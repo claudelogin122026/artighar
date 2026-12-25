@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Maha Shivaratri", "Shravan"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Aundha is about 50 km from Hingoli and 60 km from Parbhani."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Aundha_Nagnath_Shiva_Temple_Maharashtra_India.jpg/960px-Aundha_Nagnath_Shiva_Temple_Maharashtra_India.jpg"
+cover_credit: "Photo: Vijay Chennupati, CC BY 2.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Aundha_Nagnath_Shiva_Temple_Maharashtra_India.jpg"
 about_hi: "हिंगोली ज़िले का औंढा नागनाथ मंदिर कई लोगों द्वारा बारह ज्योतिर्लिंगों में से नागेश्वर ज्योतिर्लिंग माना जाता है। शिवलिंग भूमि-स्तर से नीचे एक छोटे कक्ष में है।"
 legend: "Tradition says the Pandavas built the first temple here during their exile. The saint Namdev is said to have sung so devotedly that the temple turned to face him."
 legend_hi: "मान्यता है कि पांडवों ने वनवास में यहाँ पहला मंदिर बनाया। संत नामदेव के भक्तिपूर्ण कीर्तन से मंदिर का मुख उनकी ओर घूम गया, ऐसी कथा है।"

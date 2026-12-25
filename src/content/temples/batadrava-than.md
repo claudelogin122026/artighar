@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Sankardev Tithi", "Janmashtami"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Batadrava is about 15 km from Nagaon."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Devotees_performing_Naam_Prasanga_at_Batadrava_Than%2C_Assam.jpg/960px-Devotees_performing_Naam_Prasanga_at_Batadrava_Than%2C_Assam.jpg"
+cover_credit: "Photo: Doli Haloi, CC BY 4.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Devotees_performing_Naam_Prasanga_at_Batadrava_Than%2C_Assam.jpg"
 about_hi: "नगाँव ज़िले में बरदोवा थान श्रीमंत शंकरदेव (1449–1568) का जन्मस्थान है, जिन्होंने असम की एकशरण वैष्णव परंपरा की स्थापना की। यहाँ नामघर (प्रार्थना भवन) और अन्य भवन हैं।"
 legend: "Sankardev taught devotion to Krishna through naam (singing God's name) and created the arts of Borgeet, Sattriya dance and Ankiya Naat to spread it."
 legend_hi: "शंकरदेव ने नाम-कीर्तन से श्रीकृष्ण की भक्ति सिखाई और इसके प्रसार के लिए बरगीत, सत्रिया नृत्य और अंकीया नाट की रचना की।"

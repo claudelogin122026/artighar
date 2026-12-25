@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Navratri"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Haridwar has a major railway station; the nearest airport is Jolly Grant, Dehradun (about 35 km)."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Chandi_Devi_Mandir%2CHaridwar.JPG/960px-Chandi_Devi_Mandir%2CHaridwar.JPG"
+cover_credit: "Photo: World8115, CC BY 3.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Chandi_Devi_Mandir%2CHaridwar.JPG"
 about_hi: "हरिद्वार के ऊपर नील पर्वत पर चंडी देवी का मंदिर है, जहाँ रोपवे या चढ़ाई से पहुँचते हैं। यह मनसा देवी और माया देवी के साथ हरिद्वार के तीन सिद्ध पीठों में से एक है।"
 legend: "Chandi is the form of the goddess who slew the demons Shumbha and Nishumbha; tradition says she rested on Neel Parvat after the battle."
 legend_hi: "चंडी देवी का वह रूप हैं जिन्होंने शुंभ-निशुंभ का वध किया; मान्यता है कि युद्ध के बाद उन्होंने नील पर्वत पर विश्राम किया।"

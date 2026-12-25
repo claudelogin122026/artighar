@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Navratri", "Harivallabh Sangeet Sammelan (December)"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "The temple is near Jalandhar City railway station; the nearest airport is Adampur."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Devi_talab_jal.jpg/960px-Devi_talab_jal.jpg"
+cover_credit: "Photo: Nitjsandy, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Devi_talab_jal.jpg"
 about_hi: "जालंधर में पवित्र तालाब के पास देवी तालाब मंदिर प्राचीन देवी मंदिर है और शक्तिपीठों में गिना जाता है। यहाँ हर दिसंबर हरिवल्लभ संगीत सम्मेलन होता है, जो भारत के सबसे पुराने शास्त्रीय संगीत उत्सवों में है।"
 legend: "Tradition holds that the right breast of Sati fell here, and the goddess is worshipped as Tripurmalini."
 legend_hi: "मान्यता है कि यहाँ सती का दायाँ स्तन गिरा और देवी त्रिपुरमालिनी के रूप में पूजी जाती हैं।"
