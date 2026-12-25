@@ -6,7 +6,7 @@ export const STATE_HI: Record<string, string> = {
   Jharkhand: 'झारखंड', Karnataka: 'कर्नाटक', Kerala: 'केरल', 'Madhya Pradesh': 'मध्य प्रदेश', Maharashtra: 'महाराष्ट्र',
   Meghalaya: 'मेघालय', Odisha: 'ओडिशा', Punjab: 'पंजाब', Rajasthan: 'राजस्थान', Sikkim: 'सिक्किम', 'Tamil Nadu': 'तमिलनाडु',
   Telangana: 'तेलंगाना', Tripura: 'त्रिपुरा', 'Uttar Pradesh': 'उत्तर प्रदेश', Uttarakhand: 'उत्तराखंड', 'West Bengal': 'पश्चिम बंगाल',
-  'All India': 'संपूर्ण भारत',
+  Manipur: 'मणिपुर', 'Arunachal Pradesh': 'अरुणाचल प्रदेश', 'All India': 'संपूर्ण भारत',
 };
 export const stateHi = (s: string) => STATE_HI[s] ?? s;
 
@@ -401,5 +401,28 @@ const PLACE_HI: Record<string, string> = {
   'Purushottampur': 'पुरुषोत्तमपुर',
   'Sakhigopal': 'साक्षी गोपाल',
   'Sambalpur': 'संबलपुर',
+  'Baihata Chariali': 'बैहाटा चारिआली',
+  'Basistha': 'वशिष्ठ',
+  'Batadrava': 'बरदोवा',
+  'Chitrachal Hill': 'चित्रचल पहाड़ी',
+  'Hajo': 'हाजो',
+  'Kamrup': 'कामरूप',
+  'Majuli': 'माजुली',
+  'Nagaon': 'नगाँव',
+  'Peacock Island': 'मयूर द्वीप',
+  'Sivasagar': 'शिवसागर',
+  'Sonitpur': 'शोणितपुर',
+  'Tezpur': 'तेजपुर',
+  'Kailashahar': 'कैलाशहर',
+  'Old Agartala': 'पुराना अगरतला',
+  'Unakoti': 'उनाकोटी',
+  'Imphal': 'इंफाल',
+  'Likabali': 'लिकाबाली',
+  'Lohit': 'लोहित',
+  'Lower Siang': 'निचला सियांग',
+  'Gyalshing': 'ग्यालशिंग',
+  'Legship': 'लेगशिप',
+  'Namchi': 'नामची',
+  'Solophok': 'सोलोफोक',
 };
 export const cityHi = (c: string) => c.replace(/[^,/()]+/g, (part) => { const k = part.trim(); const v = PLACE_HI[k]; return v ? part.replace(k, v) : part; });
