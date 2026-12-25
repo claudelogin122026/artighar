@@ -9,6 +9,9 @@ aartis: []
 festivals: []
 opening_hours: "Open from sunrise to sunset as protected monuments."
 how_to_reach: "Gwalior has an airport and a major railway station; the fort is in the city centre."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Teli_Ka_Mandir_Front.jpg/960px-Teli_Ka_Mandir_Front.jpg"
+cover_credit: "Photo: Dharmendra106, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Teli_Ka_Mandir_Front.jpg"
 about_hi: "ग्वालियर किले में तेली का मंदिर आठवीं-नौवीं सदी का लगभग 30 मीटर ऊँचा मंदिर है, जिसकी छत दुर्लभ गजपृष्ठ आकार की है। पास में ग्यारहवीं सदी के विष्णु (सहस्रबाहु) के सास-बहू मंदिर हैं।"
 legend: "The name Sas-Bahu comes from Sahastrabahu, \"the thousand-armed\" Vishnu, to whom the larger temple was dedicated by the Kachchhapaghata king Mahipala in 1093."
 legend_hi: "सास-बहू नाम सहस्रबाहु विष्णु से आया है, जिन्हें कच्छपघात राजा महीपाल ने 1093 में बड़ा मंदिर समर्पित किया।"

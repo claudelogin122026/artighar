@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Chaitra Navratri", "Shardiya Navratri"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Salkanpur is about 70 km from Bhopal."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Vindhyavasini_Vijayasana_Mata_Temple%2C_Salkanpur.jpg/960px-Vindhyavasini_Vijayasana_Mata_Temple%2C_Salkanpur.jpg"
+cover_credit: "Photo: 03Ani03, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Vindhyavasini_Vijayasana_Mata_Temple%2C_Salkanpur.jpg"
 about_hi: "भोपाल से लगभग 70 किमी दूर सीहोर ज़िले के सलकनपुर में पहाड़ी पर विजयासन देवी का मंदिर है, जहाँ 1000 से अधिक सीढ़ियाँ, सड़क या रोपवे से पहुँचते हैं। नवरात्रि में लाखों श्रद्धालु आते हैं।"
 legend: "Tradition says the goddess sat here (vijay-asan, \"seat of victory\") after slaying the demon Raktabeej."
 legend_hi: "मान्यता है कि रक्तबीज का वध करने के बाद देवी ने यहाँ विजय का आसन ग्रहण किया, इसलिए वे विजयासन कहलाईं।"
