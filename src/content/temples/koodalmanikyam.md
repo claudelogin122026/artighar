@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Koodalmanikyam Utsavam", "Nalambalam yatra"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Irinjalakuda is about 20 km from Thrissur. The nearest airport is Kochi (Cochin International)."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Sree_Koodalmanikyam_Temple.jpg/960px-Sree_Koodalmanikyam_Temple.jpg"
+cover_credit: "Photo: Pyngodan, CC BY 2.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Sree_Koodalmanikyam_Temple.jpg"
 about_hi: "इरिंजालकुडा का कूडलमाणिक्यम मंदिर भारत के गिने-चुने मंदिरों में है जो राम के भाई भरत को समर्पित हैं। यह नालंबलम यात्रा का दूसरा मंदिर है।"
 legend: "Tradition says a ruby (manikyam) brought to compare with the brilliance of the image merged into it, giving the temple its name."
 legend_hi: "मान्यता है कि प्रतिमा की चमक से तुलना के लिए लाया गया माणिक्य उसमें विलीन हो गया, जिससे मंदिर का नाम पड़ा।"

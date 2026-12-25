@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Thriputhu Arattu", "Maha Shivaratri"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Chengannur has a railway station. The nearest airport is Kochi (Cochin International)."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Chengannur_Mahadeva4.JPG/960px-Chengannur_Mahadeva4.JPG"
+cover_credit: "Photo: Ssriram mt, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Chengannur_Mahadeva4.JPG"
 about_hi: "आलप्पुझा ज़िले का चेंगन्नूर महादेव मंदिर शिव और पार्वती (भगवती) का है, जो एक अनोखे अनुष्ठान के लिए प्रसिद्ध है जिसमें देवी के रजस्वला होने की मान्यता है और उसके बाद शुद्धि उत्सव होता है।"
 legend: "Tradition holds that Shiva and Parvati stayed here after their wedding, and the goddess's cycle is honoured as a sign of fertility."
 legend_hi: "मान्यता है कि विवाह के बाद शिव-पार्वती यहाँ रहे, और देवी के चक्र को उर्वरता के प्रतीक के रूप में सम्मान दिया जाता है।"

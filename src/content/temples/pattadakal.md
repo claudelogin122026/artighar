@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Pattadakal Dance Festival"]
 opening_hours: "Open from sunrise to sunset as a protected monument."
 how_to_reach: "Pattadakal is about 22 km from Badami."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/A-temple-at-pattadakal-badami.jpg/960px-A-temple-at-pattadakal-badami.jpg"
+cover_credit: "Photo: rajeshodayanchal, CC BY 3.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:A-temple-at-pattadakal-badami.jpg"
 about_hi: "मालप्रभा नदी किनारे पट्टदकल सातवीं-आठवीं सदी के चालुक्य मंदिरों का समूह है, जो यूनेस्को धरोहर है, जहाँ उत्तर और दक्षिण भारतीय मंदिर शैलियाँ साथ-साथ हैं। रानी लोकमहादेवी द्वारा बनवाया विरूपाक्ष मंदिर सबसे बड़ा है।"
 legend: "Pattadakal, \"the place of coronation\", was where the Chalukya kings were crowned, and they built temples here to mark their victories."
 legend_hi: "पट्टदकल यानी \"राज्याभिषेक का स्थान\", जहाँ चालुक्य राजाओं का अभिषेक होता था और उन्होंने विजयों की स्मृति में मंदिर बनाए।"

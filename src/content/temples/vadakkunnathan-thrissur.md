@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Thrissur Pooram", "Maha Shivaratri"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Thrissur has a railway station. The nearest airport is Kochi (Cochin International)."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Vadakkunnathan_Temple-_south.JPG/960px-Vadakkunnathan_Temple-_south.JPG"
+cover_credit: "Photo: Arjuncm3, CC BY-SA 3.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Vadakkunnathan_Temple-_south.JPG"
 about_hi: "त्रिशूर के केंद्र में एक टीले पर वडक्कुन्नाथन मंदिर केरल के सबसे पुराने शिव मंदिरों में है और केरल शैली का उत्कृष्ट उदाहरण है। शिवलिंग सदियों से चढ़ाए घी के टीले से ढका है। प्रसिद्ध त्रिशूर पूरम यहीं होता है।"
 legend: "Tradition says the temple was founded by Parashurama, who reclaimed Kerala from the sea, as the first temple of the land."
 legend_hi: "मान्यता है कि समुद्र से केरल को निकालने वाले परशुराम ने इसे इस भूमि के पहले मंदिर के रूप में स्थापित किया।"
