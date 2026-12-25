@@ -9,6 +9,9 @@ aartis: []
 festivals: ["Makar Sankranti", "Maha Shivaratri"]
 opening_hours: "About 5:00 AM to 9:00 PM, with a short midday closure; hours change with the season and on festival days."
 how_to_reach: "Bengaluru has the Kempegowda International Airport and major railway stations."
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Gavi_Gangadhareshwara_temple%2C_Bengaluru.jpg/960px-Gavi_Gangadhareshwara_temple%2C_Bengaluru.jpg"
+cover_credit: "Photo: Dineshkannambadi, CC BY-SA 4.0, via Wikimedia Commons"
+cover_source: "https://commons.wikimedia.org/wiki/File:Gavi_Gangadhareshwara_temple%2C_Bengaluru.jpg"
 about_hi: "बेंगलुरु के गविपुरम में गवि गंगाधरेश्वर सोलहवीं सदी में केंपेगौड़ा द्वारा बनवाया गुफा शिव मंदिर है। मकर संक्रांति पर शाम का सूर्य खिड़की से और नंदी के सींगों के बीच से शिवलिंग को प्रकाशित करता है।"
 legend: "Kempegowda built the temple in thanksgiving after his release from captivity, according to tradition."
 legend_hi: "परंपरा के अनुसार केंपेगौड़ा ने कारावास से मुक्ति के बाद धन्यवाद स्वरूप यह मंदिर बनवाया।"
