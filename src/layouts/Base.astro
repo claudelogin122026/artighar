@@ -25,7 +25,7 @@ if (segs.length && SEC[segs[0]]) crumbItems.push({ name: SEC[segs[0]], url: new 
 if (segs.length > 1 && title) crumbItems.push({ name: title.replace(/\s*\|\s*ArtiGhar.*$/, ''), url: new URL(Astro.url.pathname, Astro.site).href });
 const crumbLd = crumbs && segs.length && crumbItems.length > 1 ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbItems.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url })) } : null;
 const trimTitle = (t: string) => {
-  const steps: [RegExp, string][] = [[/ with Meaning$/, ''], [/: Date, Tithi & Significance$/, ': Date & Tithi'], [/ कब है: तिथि, महत्व और पूजा$/, ': तिथि और महत्व'], [/ & English$/, ''], [/ \(Keerthana\)| Keerthana(?= Lyrics)| Song(?= Lyrics)/, ''], [/ · /g, ', ']];
+  const steps: [RegExp, string][] = [[/ with Meaning$/, ''], [/: Date, Tithi & Significance$/, ': Date & Tithi'], [/ कब है: तिथि, महत्व और पूजा$/, ': तिथि और महत्व'], [/ & English$/, ''], [/ \(Keerthana\)| Keerthana(?= Lyrics)| Song(?= Lyrics)/, ''], [/ (Shyama Sangeet|Kirtan|Vandana)(?= Lyrics)/, ''], [/ · /g, ', ']];
   for (const [re, to] of steps) { if (t.length <= 60) break; t = t.replace(re, to); }
   return t;
 };
