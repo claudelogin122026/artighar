@@ -168,6 +168,7 @@ const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/hi/calendar/', 'कै�
             <hr />
             {more.map(([href, label]) => <a href={href}>{label}</a>)}
             <hr />
+            <button type="button" class="menu-size" data-size-proxy>{HI ? 'अक्षर बड़े करें' : 'Larger text'} <span aria-hidden="true">A+</span></button>
             <div class="theme-switch" role="group" aria-label="Colour theme">
               <button type="button" data-set-theme="saffron"><i style="background:#E8821C"></i>Kesari</button>
               <button type="button" data-set-theme="ganga"><i style="background:#2F6E8E"></i>Ganga</button>
@@ -236,6 +237,7 @@ const tabs = HI ? [['/hi/', 'होम', 'home', ''], ['/hi/calendar/', 'कै�
     (function () {
       var d = document.documentElement;
       var mt = document.querySelector('[data-mode-toggle]'), st = document.querySelector('[data-size-toggle]');
+      var sp = document.querySelector('[data-size-proxy]'); if (sp && st) sp.addEventListener('click', function () { st.click(); });
       mt && mt.addEventListener('click', function () { var on = d.dataset.mode !== 'dark'; if (on) d.dataset.mode = 'dark'; else delete d.dataset.mode; try { localStorage.setItem('ag-mode', on ? 'dark' : ''); } catch (e) {} });
       st && st.addEventListener('click', function () { var on = d.dataset.size !== 'lg'; if (on) d.dataset.size = 'lg'; else delete d.dataset.size; try { localStorage.setItem('ag-size', on ? 'lg' : ''); } catch (e) {} });
       // announcement bar: today's or the next festival / ekadashi

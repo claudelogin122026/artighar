@@ -666,3 +666,14 @@ html[lang="hi"] .faq summary, html[lang="hi"] .faq p { font-size: 17px; }
 @media (min-width: 641px) { .lang-page { display: none; } }
 @media (max-width: 640px) { .hdr-lang { display: none !important; } }
 @media (max-width: 640px) { .lang-sheet { position: fixed; left: 12px; right: 12px; top: 64px; width: auto; } }
+
+.menu-size { display: none; grid-column: 1 / -1; text-align: left; margin: 0 4px; padding: 8px 10px; border: 0; border-radius: 10px; background: transparent; color: var(--text); font: inherit; font-weight: 500; cursor: pointer; }
+.menu-size:hover { background: var(--soft); }
+@media (max-width: 420px) {
+  .hdr-tools [data-size-toggle] { display: none; }
+  .menu-size { display: block; }
+  .site-header .icon-btn { width: 35px; }
+  .site-header .logo { gap: 6px; min-width: 0; }
+  .site-header .logo b[lang="sa"] { font-size: 21px; }
+  .site-header .logo b[lang="sa"] + span { font-size: 11px; }
+}
