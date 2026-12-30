@@ -20,7 +20,7 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name:
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Scriptures', item: new URL('/scriptures/', Astro.site).href }, { '@type': 'ListItem', position: 2, name: s.name, item: url }] }];
 const title = `${s.name}: ${temples.length} Temples & Their Stories`;
 ---
-<Base alt={{ hi: `/hi/scriptures/${s.slug}/` }} title={title.length <= 56 ? title : `${s.name} Temples & Stories`} description={`${temples.length} temples whose legends come from the ${s.name}${stories.length ? `, and ${stories.length} stories retold from it` : ''}. ${s.about.split('. ')[0]}.`.slice(0, 158)} active="sanatan">
+<Base alt={{ hi: `/hi/scriptures/${s.slug}/` }} title={title.length <= 56 ? title : `${s.name} Temples & Stories`.length <= 60 ? `${s.name} Temples & Stories` : `${s.name}: Temples`} description={`${temples.length} temples whose legends come from the ${s.name}${stories.length ? `, and ${stories.length} stories retold from it` : ''}. ${s.about.split('. ')[0]}.`.slice(0, 158)} active="sanatan">
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <section class="page-hero"><div class="wrap">
     <p class="small muted" style="margin:0 0 16px"><a href="/sanatan/">Sanatan Dharma</a> › <a href="/scriptures/">Scriptures</a> › {s.name}</p>

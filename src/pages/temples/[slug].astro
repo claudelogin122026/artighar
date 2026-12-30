@@ -19,7 +19,7 @@ const { t } = Astro.props;
 const d = t.data;
 const { Content } = await render(t);
 const story = d.story ? await getEntry('stories', d.story) : undefined;
-const pujas = d.offer_pujas ? (await getCollection('pujas', (p) => p.data.published && p.data.temple === t.id)) : [];
+const pujas = d.offer_pujas ? (await getCollection('pujas', (p) => p.data.published && p.data.temple === t.id && !String(p.data.price).includes('['))) : [];
 const allT = await publishedTemples();
 const myScr = templeScriptures(t);
 // Internal links that differ per page: rotate each list by a hash of this temple's id.

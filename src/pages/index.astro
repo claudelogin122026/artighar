@@ -29,7 +29,8 @@ const story = home.story_of_the_day ? await getEntry('stories', home.story_of_th
 const liveTemple = home.featured_live ? await getEntry('temples', home.featured_live) : undefined;
 const liveAll = (await publishedTemples()).filter((t) => t.data.youtube_channel_id || t.data.youtube_video_id)
   .sort((a, b) => Number(b.id === home.featured_live) - Number(a.id === home.featured_live) || Number(!!b.data.featured) - Number(!!a.data.featured));
-const puja = home.featured_puja ? await getEntry('pujas', home.featured_puja) : undefined;
+const pujaEntry = home.featured_puja ? await getEntry('pujas', home.featured_puja) : undefined;
+const puja = pujaEntry && !String(pujaEntry.data.price).includes('[') ? pujaEntry : undefined;
 const deities = ['Shiva', 'Vishnu', 'Devi Maa', 'Krishna', 'Ram', 'Hanuman', 'Ganesh', 'Sai Baba'];
 const buildDay = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10);
 const upcoming = events.filter((e) => e.date >= buildDay && e.type !== 'vrat').slice(0, 16);

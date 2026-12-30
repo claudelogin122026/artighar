@@ -24,7 +24,13 @@ const crumbItems = [{ name: HI ? 'होम' : 'Home', url: new URL(`${pre}/`, A
 if (segs.length && SEC[segs[0]]) crumbItems.push({ name: SEC[segs[0]], url: new URL(`${pre}/${segs[0]}/`, Astro.site).href });
 if (segs.length > 1 && title) crumbItems.push({ name: title.replace(/\s*\|\s*ArtiGhar.*$/, ''), url: new URL(Astro.url.pathname, Astro.site).href });
 const crumbLd = crumbs && segs.length && crumbItems.length > 1 ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbItems.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url })) } : null;
-const fullTitle = title ? (title.length > 56 ? title : `${title} | ${HI ? 'आरती घर' : 'ArtiGhar'}`) : 'ArtiGhar · Live Aarti, Darshan & Puja';
+const trimTitle = (t: string) => {
+  const steps: [RegExp, string][] = [[/ with Meaning$/, ''], [/: Date, Tithi & Significance$/, ': Date & Tithi'], [/ कब है: तिथि, महत्व और पूजा$/, ': तिथि और महत्व'], [/ & English$/, ''], [/ \(Keerthana\)| Keerthana(?= Lyrics)| Song(?= Lyrics)/, ''], [/ · /g, ', ']];
+  for (const [re, to] of steps) { if (t.length <= 60) break; t = t.replace(re, to); }
+  return t;
+};
+const baseTitle = title ? trimTitle(title) : '';
+const fullTitle = title ? (baseTitle.length > 49 ? baseTitle : `${baseTitle} | ${HI ? 'आरती घर' : 'ArtiGhar'}`) : 'ArtiGhar · Live Aarti, Darshan & Puja';
 const rawDesc = description ?? 'Watch live aarti from India\'s temples, follow today\'s aarti schedule and read the stories behind each temple.';
 const desc = rawDesc.length > 160 ? rawDesc.slice(0, 157).replace(/\s+\S*$/, '') + '…' : rawDesc;
 const nav = HI ? [
