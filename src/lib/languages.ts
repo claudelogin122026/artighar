@@ -2,6 +2,7 @@
 export const LANGUAGES: Record<string, { code: string; native: string; font?: string; family: string }> = {
   Hindi:     { code: 'hi', native: 'हिंदी',   family: "'Tiro Devanagari Hindi', serif" },
   Sanskrit:  { code: 'sa', native: 'संस्कृतम्', family: "'Tiro Devanagari Hindi', serif" },
+  Bhojpuri:  { code: 'bho', native: 'भोजपुरी', family: "'Tiro Devanagari Hindi', serif" },
   Marathi:   { code: 'mr', native: 'मराठी',   family: "'Tiro Devanagari Hindi', serif" },
   Gujarati:  { code: 'gu', native: 'ગુજરાતી',  font: 'Noto+Sans+Gujarati', family: "'Noto Sans Gujarati', sans-serif" },
   Bengali:   { code: 'bn', native: 'বাংলা',    font: 'Noto+Sans+Bengali', family: "'Noto Sans Bengali', sans-serif" },
